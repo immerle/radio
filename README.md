@@ -35,6 +35,7 @@ text and checked by the same rules:
 | Field | Value |
 | --- | --- |
 | `description` | `{ "en": "...", "fr": "..." }`, by ISO 639-1 code, up to 12 languages, 600 characters each |
+| `type` | `broadcast` (FM, AM, DAB+), `webchannel` (online channel of a broadcast station) or `web` (online only) |
 | `city`, `owner` | text |
 | `languages` | up to 3 ISO 639-1 codes: `["fr"]` |
 | `founded` | year |

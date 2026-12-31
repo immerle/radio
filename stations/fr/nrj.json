@@ -2,6 +2,7 @@
   "name": "NRJ",
   "streamUrl": "https://scdn.nrjaudio.fm/audio1/fr/30001/mp3_128.mp3?origine=immerle",
   "homepageUrl": "https://www.nrj.fr/",
+  "type": "broadcast",
   "genres": [
     "hits",
     "pop"

@@ -40,6 +40,12 @@ export const en = {
     world: 'World',
   },
 
+  types: {
+    broadcast: 'On-air station (FM, AM, DAB+)',
+    webchannel: 'Web channel of an on-air station',
+    web: 'Independent web radio',
+  },
+
   page: {
     tagline: 'The open directory of internet radio.',
     skip: 'Skip to content',
@@ -81,6 +87,7 @@ export const en = {
     facts: 'Facts',
     noText: 'This page has no description yet.',
     writeIt: 'Write it',
+    type: 'Type',
     country: 'Country',
     city: 'City',
     language: 'Language',
@@ -137,6 +144,9 @@ export const en = {
     homepageUrl: 'Website (optional)',
     country: 'Country',
     pickCountry: 'Pick a country',
+    type: 'Type of station',
+    unknownType: 'Not specified',
+    typeHelp: 'A web radio is only online. A web channel is an online extra of a station that is on the air, such as FIP Jazz.',
     genres: 'Genres (up to 3)',
     cover: 'Logo (optional)',
     coverHelp: 'PNG, JPEG or WebP, at least 64 pixels wide. It is resized here, in your browser.',
@@ -186,6 +196,7 @@ export const en = {
     'error.https_only': 'Give an address that starts with https://.',
     'error.private_host': 'Give a public address with a domain name.',
     'error.invalid_country': 'Pick a country.',
+    'error.invalid_type': 'Pick a type from the list.',
     'error.invalid_genres': 'Pick up to 3 genres.',
     'error.invalid_year': 'Give a year, such as 1981.',
     'error.invalid_frequency': 'Write each line like "100.3 FM Paris".',

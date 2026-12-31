@@ -2,6 +2,7 @@
   "name": "Classic FM",
   "streamUrl": "https://media-ssl.musicradio.com/ClassicFMMP3",
   "homepageUrl": "https://www.classicfm.com/",
+  "type": "broadcast",
   "genres": [
     "classical"
   ],

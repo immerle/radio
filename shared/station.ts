@@ -17,6 +17,9 @@ export const GENRES = [
   'sports', 'talk', 'world',
 ];
 
+/** On the air, online only from a station that is on the air, or online only. */
+export const TYPES = ['broadcast', 'webchannel', 'web'];
+
 // ISO 639-1.
 export const LANGUAGES = (
   'aa ab ae af ak am an ar as av ay az ba be bg bh bi bm bn bo br bs ca ce ch co cr cs cu cv cy da de dv dz ee el en eo es et eu ' +
@@ -52,6 +55,8 @@ export interface StationFile {
   name: string;
   streamUrl: string;
   homepageUrl?: string;
+  /** One of TYPES. */
+  type?: string;
   genres?: string[];
   /** Plain text, one paragraph per language. */
   description?: ByLang;
@@ -158,7 +163,7 @@ export function socialName(raw: string): string | undefined {
 
 /** The fields of a station file, in the order they are written. */
 export const FIELDS = [
-  'name', 'streamUrl', 'homepageUrl', 'genres', 'description', 'city', 'languages', 'founded', 'owner', 'frequencies', 'wikidata',
+  'name', 'streamUrl', 'homepageUrl', 'type', 'genres', 'description', 'city', 'languages', 'founded', 'owner', 'frequencies', 'wikidata',
   'wikipedia', 'social', 'sources', 'order',
 ] as const satisfies (keyof StationFile)[];
 
@@ -174,6 +179,7 @@ export function stationErrors(s: StationFile): FieldError[] {
   const check = (field: keyof StationFile, code: (v: unknown) => string | null) => {
     if (s[field] !== undefined) add(field, code(s[field]));
   };
+  check('type', (v) => (TYPES.includes(v as string) ? null : 'invalid_type'));
   check('genres', (v) => listError(v, LIMITS.genres, (g) => (GENRES.includes(g as string) ? null : 'invalid_genres')) && 'invalid_genres');
   if (s.description !== undefined) errors.push(...byLangErrors('description', s.description, (x) => textError(x, LIMITS.description)));
   check('city', (v) => textError(v, LIMITS.city));

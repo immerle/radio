@@ -2,6 +2,7 @@
   "name": "Cadena Dial",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
   "homepageUrl": "https://www.cadenadial.com/",
+  "type": "broadcast",
   "genres": [
     "pop",
     "latin"

@@ -2,6 +2,7 @@
   "name": "RMC",
   "streamUrl": "https://audio.bfmtv.com/rmcradio_128.mp3",
   "homepageUrl": "https://rmc.bfmtv.com/",
+  "type": "broadcast",
   "genres": [
     "talk",
     "sports"

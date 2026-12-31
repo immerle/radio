@@ -2,6 +2,7 @@
   "name": "SomaFM — Groove Salad",
   "streamUrl": "https://ice.somafm.com/groovesalad-128-mp3",
   "homepageUrl": "https://somafm.com/groovesalad/",
+  "type": "web",
   "genres": [
     "ambient",
     "electronic"

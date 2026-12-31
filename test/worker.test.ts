@@ -184,6 +184,7 @@ test('refused submissions never write to GitHub', async (t) => {
     ['script as a source', { ...valid, sources: ['javascript:alert(1)'] }, {}, 422],
     ['another site as Wikipedia', { ...valid, wikipedia: { en: 'https://en.wikipedia.org.evil.com/wiki/X' } }, {}, 422, field('wikipedia.en', 'invalid_wikipedia')],
     ['another site as a social network', { ...valid, social: ['https://evil.com/x.com'] }, {}, 422, field('social', 'invalid_social')],
+    ['unknown type', { ...valid, type: 'pirate' }, {}, 422, field('type', 'invalid_type')],
     ['year to come', { ...valid, founded: 3000 }, {}, 422, field('founded', 'invalid_year')],
     ['order set by a contributor', { ...valid, order: 1 }, {}, 422, field('order', 'unknown_field')],
     ['SVG cover', { ...valid, cover: btoa('<svg xmlns="http://www.w3.org/2000/svg"/>') }, {}, 422, field('cover', 'cover_type')],

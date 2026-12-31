@@ -2,6 +2,7 @@
   "name": "WNYC 93.9 FM",
   "streamUrl": "https://fm939.wnyc.org/wnycfm",
   "homepageUrl": "https://www.wnyc.org/",
+  "type": "broadcast",
   "genres": [
     "news",
     "talk"

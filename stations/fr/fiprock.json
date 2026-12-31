@@ -2,6 +2,7 @@
   "name": "FIP Rock",
   "streamUrl": "https://stream.radiofrance.fr/fiprock/fiprock_hifi.m3u8",
   "homepageUrl": "https://www.radiofrance.fr/fip",
+  "type": "webchannel",
   "genres": [
     "rock"
   ],

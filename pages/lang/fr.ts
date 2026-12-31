@@ -38,6 +38,12 @@ export const fr: Language = {
     world: 'Musiques du monde',
   },
 
+  types: {
+    broadcast: 'Radio hertzienne (FM, AM, DAB+)',
+    webchannel: "Webradio d'une radio hertzienne",
+    web: 'Webradio indépendante',
+  },
+
   page: {
     tagline: "L'annuaire ouvert des radios en ligne.",
     skip: 'Aller au contenu',
@@ -79,6 +85,7 @@ export const fr: Language = {
     facts: 'Fiche',
     noText: "Cette fiche n'a pas encore de description.",
     writeIt: "L'écrire",
+    type: 'Type',
     country: 'Pays',
     city: 'Ville',
     language: 'Langue',
@@ -133,6 +140,9 @@ export const fr: Language = {
     homepageUrl: 'Site web (facultatif)',
     country: 'Pays',
     pickCountry: 'Choisissez un pays',
+    type: 'Type de radio',
+    unknownType: 'Non précisé',
+    typeHelp: "Une webradio n'existe qu'en ligne. Certaines dépendent d'une radio hertzienne, comme FIP Jazz.",
     genres: "Genres (jusqu'à 3)",
     cover: 'Logo (facultatif)',
     coverHelp: "PNG, JPEG ou WebP, d'au moins 64 pixels de large. L'image est redimensionnée ici, dans votre navigateur.",
@@ -182,6 +192,7 @@ export const fr: Language = {
     'error.https_only': 'Donnez une adresse qui commence par https://.',
     'error.private_host': 'Donnez une adresse publique avec un nom de domaine.',
     'error.invalid_country': 'Choisissez un pays.',
+    'error.invalid_type': 'Choisissez un type dans la liste.',
     'error.invalid_genres': "Choisissez jusqu'à 3 genres.",
     'error.invalid_year': 'Donnez une année, comme 1981.',
     'error.invalid_frequency': 'Écrivez chaque ligne comme « 100.3 FM Paris ».',

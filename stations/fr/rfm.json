@@ -2,6 +2,7 @@
   "name": "RFM",
   "streamUrl": "https://rfm.lmn.fm/rfm.mp3",
   "homepageUrl": "https://www.rfm.fr/",
+  "type": "broadcast",
   "genres": [
     "pop"
   ],
