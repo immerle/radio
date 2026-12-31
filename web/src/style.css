@@ -127,11 +127,10 @@ h2 small { color: var(--muted); font: 0.85rem var(--mono); letter-spacing: 0; }
   color: var(--text);
   font: 800 1.1rem/1.05 var(--display);
 }
-/* Never larger than it is: it would be blurry. */
-.tile img { display: block; max-width: 100%; height: auto; }
-.tile.plate img { width: 5.5rem; max-width: 62%; padding: 0.75rem; border-radius: 22%; background: var(--plate); box-shadow: 0 8px 22px -8px rgb(0 0 0 / 0.55); }
+.tile img { display: block; width: 100%; height: auto; }
+.tile.plate img { width: 64%; padding: 6%; border-radius: 22%; background: var(--plate); box-shadow: 0 8px 22px -8px rgb(0 0 0 / 0.55); }
 .tile.dark { --plate: #0a0a0c; }
-.tile.photo img { border-radius: 0.7rem; box-shadow: 0 8px 22px -8px rgb(0 0 0 / 0.55); }
+.tile.photo img { width: 76%; border-radius: 0.7rem; box-shadow: 0 8px 22px -8px rgb(0 0 0 / 0.55); }
 /* Its few pixels are cut out of the empty image, and the name does the rest. */
 .tile.tiny img { width: 1.9rem; height: 1.9rem; padding: 0.3rem; object-fit: none; border-radius: 0.4rem; }
 .tile b { max-width: 88%; font-weight: 800; letter-spacing: -0.02em; text-align: center; }
@@ -258,7 +257,6 @@ body:has(.bb) .tools .ghost { color: color-mix(in srgb, var(--text) 82%, var(--b
 .bb-aside::before { content: ''; position: absolute; inset: -14%; z-index: -1; border-radius: 50%; background: color-mix(in oklab, var(--tone) 80%, transparent); filter: blur(52px); }
 /* Solid, or its halo would show through. */
 .bb-aside .tile { border-radius: 1.3rem; box-shadow: 0 30px 54px -20px rgb(0 0 0 / 0.65), inset 0 0 0 1px rgb(255 255 255 / 0.14); font-size: clamp(2rem, 4.4vw, 3.4rem); transform: rotateX(4deg) rotateY(-9deg) rotate(2deg); animation: sway 9s ease-in-out infinite alternate; }
-.bb-aside .tile.plate img { width: auto; max-width: none; padding: 1.4rem; }
 .bb-aside .tile.tiny img { width: 2.4rem; height: 2.4rem; padding: 0.4rem; }
 @keyframes sway {
   50% { transform: translateY(-9px) rotateX(3deg) rotateY(7deg) rotate(1deg); }
