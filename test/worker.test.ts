@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { generateKeyPairSync, verify } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { beforeEach, test } from 'node:test';
+import { serializeStation, type StationFile } from '../shared/station.ts';
 import worker, { type Env } from '../worker/index.ts';
 import { sealCookie } from '../worker/session.ts';
 
@@ -13,7 +14,10 @@ const nrjCover = readFileSync(new URL('../stations/fr/nrj.webp', import.meta.url
 const published = [
   { id: 'builtin:nrj', name: 'NRJ', streamUrl: 'https://nrj.example.org/live', homepageUrl: '', country: 'fr', genres: [], cover: '' },
 ];
-const nrjFile = '{\n  "name": "NRJ",\n  "streamUrl": "https://nrj.example.org/live",\n  "order": 1\n}\n';
+const nrj = { name: 'NRJ', streamUrl: 'https://nrj.example.org/live' };
+/** The file on main, and what the site was built from. */
+let nrjFile: StationFile;
+let deployed: object;
 
 interface Call {
   method: string;
@@ -25,9 +29,10 @@ let calls: Call[] = [];
 let pulls: unknown[] = [];
 let failPull = false;
 let allowed = true;
+let installation = 200;
 
 const env: Env = {
-  ASSETS: { fetch: async () => Response.json({ version: 1, stations: published }) },
+  ASSETS: { fetch: async (req) => (String(req).endsWith('/nrj.json') ? Response.json(deployed) : Response.json({ version: 1, stations: published })) },
   SUBMIT_LIMITER: { limit: async () => ({ success: allowed }) },
   GITHUB_REPO: 'immerle/radio',
   GITHUB_CLIENT_ID: 'Iv1.test',
@@ -45,12 +50,12 @@ globalThis.fetch = async (input, init) => {
   const routes: Record<string, () => Response> = {
     'POST /login/oauth/access_token': () => Response.json(body.code === 'good' ? { access_token: 'user-token' } : { error: 'bad_verification_code' }),
     'GET /user': () => Response.json({ id: 42, login: 'alice' }),
-    'GET installation': () => Response.json({ id: 7 }),
+    'GET installation': () => Response.json({ id: 7 }, { status: installation }),
     'POST /app/installations/7/access_tokens': () => Response.json({ token: 'app-token', expires_at: new Date(Date.now() + 3_600_000).toISOString() }),
     'GET git/ref/heads/main': () => Response.json({ object: { sha: 'main-sha' } }),
     'GET git/trees/main-sha?recursive=1': () =>
       Response.json({ tree: [['stations/fr/nrj.json', 'nrj-json'], ['stations/fr/nrj.webp', 'nrj-cover']].map(([path, sha]) => ({ path, sha, type: 'blob' })) }),
-    'GET git/blobs/nrj-json': () => Response.json({ content: Buffer.from(nrjFile).toString('base64') }),
+    'GET git/blobs/nrj-json': () => Response.json({ content: Buffer.from(serializeStation(nrjFile)).toString('base64') }),
     'POST git/blobs': () => Response.json({ sha: 'new-cover' }),
     'POST git/trees': () => Response.json({ sha: 'new-tree' }),
     'POST git/commits': () => Response.json({ sha: 'new-commit' }),
@@ -70,6 +75,9 @@ beforeEach(() => {
   pulls = [];
   failPull = false;
   allowed = true;
+  installation = 200;
+  nrjFile = { ...nrj, order: 1 };
+  deployed = { ...published[0], ...nrj };
 });
 
 const cookieOf = (setCookie: string) => setCookie.split(';')[0]!;
@@ -131,6 +139,16 @@ test('an edit keeps the order, and moves the files with the country', async () =
   ]));
 });
 
+test('an edit only changes the fields that the contributor changed', async () => {
+  // main moved on since the site was deployed: a city, and another founding year.
+  nrjFile = { ...nrj, genres: ['hits'], city: 'Paris', founded: 1981, owner: 'Old', order: 1 };
+  deployed = { ...published[0], ...nrj, genres: ['hits'], founded: 1980, owner: 'Old' };
+  const res = await submit({ ...nrj, id: 'builtin:nrj', country: 'fr', genres: ['hits'], founded: 1980, description: { en: 'Hits.' } });
+  assert.equal(res.status, 201);
+  const file = JSON.parse(sent('git/trees').tree[0].content);
+  assert.deepEqual(file, { ...nrj, genres: ['hits'], description: { en: 'Hits.' }, city: 'Paris', founded: 1981, order: 1 });
+});
+
 test('refused submissions never write to GitHub', async (t) => {
   const field = (f: string, code: string) => (r: any) => assert.deepEqual(r.body.error.fields, [{ field: f, code }]);
   const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64');
@@ -151,6 +169,14 @@ test('refused submissions never write to GitHub', async (t) => {
     ['traversal in the country', { ...valid, country: '../../.github' }, {}, 422, field('country', 'invalid_country')],
     ['traversal in the id', { ...valid, id: 'builtin:../../x' }, {}, 422, field('id', 'invalid_id')],
     ['unknown field', { ...valid, path: 'x' }, {}, 422, field('path', 'unknown_field')],
+    ['HTML in a description', { ...valid, description: { en: 'a <b>b</b>' } }, {}, 422, field('description', 'invalid_text')],
+    ['description that is too long', { ...valid, description: { fr: 'a'.repeat(601) } }, {}, 422, field('description', 'too_long')],
+    ['description in another language', { ...valid, description: { __html: 'x' } }, {}, 422],
+    ['link without https', { ...valid, sources: ['http://example.org/'] }, {}, 422, field('sources', 'https_only')],
+    ['script as a source', { ...valid, sources: ['javascript:alert(1)'] }, {}, 422],
+    ['another site as Wikipedia', { ...valid, wikipedia: { en: 'https://en.wikipedia.org.evil.com/wiki/X' } }, {}, 422, field('wikipedia', 'invalid_wikipedia')],
+    ['another site as a social network', { ...valid, social: ['https://evil.com/x.com'] }, {}, 422, field('social', 'invalid_social')],
+    ['year to come', { ...valid, founded: 3000 }, {}, 422, field('founded', 'invalid_year')],
     ['order set by a contributor', { ...valid, order: 1 }, {}, 422, field('order', 'unknown_field')],
     ['SVG cover', { ...valid, cover: btoa('<svg xmlns="http://www.w3.org/2000/svg"/>') }, {}, 422, field('cover', 'cover_type')],
     ['HTML after a PNG', { ...valid, cover: Buffer.concat([png, Buffer.from('<script>')]).toString('base64') }, {}, 422, field('cover', 'cover_type')],
@@ -214,13 +240,15 @@ test('signing in: state is checked, no scope is asked, and the way back stays on
   assert.equal(ok.headers.get('Location'), '/contribute?id=builtin:nrj');
   const set = ok.headers.getSetCookie().find((c) => c.startsWith('__Host-radio-session'))!;
   assert.match(set, /; HttpOnly; Secure; SameSite=Lax$/);
-  assert.deepEqual(await (await get('/api/session', cookieOf(set))).json(), { configured: true, user: { login: 'alice' } });
+  assert.deepEqual(await (await get('/api/session', cookieOf(set))).json(), { open: true, user: { login: 'alice' } });
 
   for (const [query, cookie] of [[`code=good&state=${state}`, ''], ['code=good&state=other', oauth], [`code=bad&state=${state}`, oauth], [`error=access_denied&state=${state}`, oauth]]) {
     const res = await get(`/api/auth/callback?${query}`, cookie);
     assert.equal(res.headers.get('Location'), '/contribute?error=signin');
     assert.equal(res.headers.getSetCookie().some((c) => c.startsWith('__Host-radio-session')), false);
   }
+  const french = await get('/api/auth/login?return=/fr/contribute');
+  assert.equal((await get('/api/auth/callback?code=bad', cookieOf(french.headers.get('Set-Cookie')!))).headers.get('Location'), '/fr/contribute?error=signin');
   for (const path of ['//evil.example', 'https://evil.example', '/\\evil.example', '/contribute/../..//evil.example']) {
     const res = await get(`/api/auth/login?return=${encodeURIComponent(path)}`);
     const s = new URL(res.headers.get('Location')!).searchParams.get('state');
@@ -240,6 +268,23 @@ test('only the pull requests of the user are listed', async () => {
 test('without its secrets the site says that contributing is off', async () => {
   const off = { ...env, SESSION_SECRET: undefined };
   const res = await worker.fetch(new Request(`${ORIGIN}/api/session`), off);
-  assert.deepEqual(await res.json(), { configured: false, user: null });
+  assert.deepEqual(await res.json(), { open: false, user: null });
   assert.equal((await submit(valid, {}, off)).status, 503);
+});
+
+test('without the app on the repository, suggestions are closed rather than broken', async () => {
+  // Other API addresses, so that nothing cached by the other tests is used.
+  const ask = async (e: Env, path: string) => worker.fetch(new Request(ORIGIN + path, { headers: { Cookie: await session() } }), e);
+  const missing = { ...env, GITHUB_API_URL: 'https://missing.example' };
+  installation = 404;
+  assert.deepEqual(await (await ask(missing, '/api/session')).json(), { open: false, user: { login: 'alice' } });
+  const asked = calls.length;
+  assert.equal((await ask(missing, '/api/submissions')).status, 503);
+  assert.equal((await submit(valid, {}, missing)).body.error.code, 'not_open');
+  assert.equal(calls.length, asked, 'the answer is remembered');
+
+  installation = 500;
+  const down = { ...env, GITHUB_API_URL: 'https://down.example' };
+  assert.equal(((await (await ask(down, '/api/session')).json()) as any).open, true);
+  assert.equal((await ask(down, '/api/submissions')).status, 502);
 });

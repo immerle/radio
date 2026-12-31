@@ -7,12 +7,12 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "data": "node scripts/build-data.ts",
     "validate": "node scripts/validate.ts",
     "check-streams": "node scripts/check-streams.ts",
     "typecheck": "tsc -p tsconfig.json && tsc -p worker/tsconfig.json",
+    "check-site": "node scripts/check-site.ts",
     "test": "node --test \"test/*.test.ts\"",
-    "build": "npm run data && vite build",
+    "build": "vite build && node scripts/build-site.ts",
     "dev": "npm run build && wrangler dev --port 8788 --host localhost:8788",
     "deploy": "npm run build && wrangler deploy"
   },

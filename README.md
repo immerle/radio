@@ -1,7 +1,7 @@
 # immerle radio
 
 The internet radio stations of [Immerle](https://immerle.com), the self-hosted
-music server, and the website to browse them and add new ones:
+music server, and their directory, with one page per station:
 **[radio.immerle.com](https://radio.immerle.com)**.
 
 ## Add or fix a station
@@ -27,7 +27,26 @@ stations/fr/nrj.webp    WebP, PNG or JPEG, 64 to 512 pixels, 150 kB at most
 }
 ```
 
-`homepageUrl` and `genres` are optional ([the list of genres](shared/station.ts)).
+Everything but `name` and `streamUrl` is optional ([the list of genres](shared/station.ts)).
+
+What the page of a station tells comes from more optional fields, all in plain
+text and checked by the same rules:
+
+| Field | Value |
+| --- | --- |
+| `description` | `{ "en": "...", "fr": "..." }`, 600 characters each |
+| `city`, `owner` | text |
+| `languages` | up to 3 ISO 639-1 codes: `["fr"]` |
+| `founded` | year |
+| `frequencies` | `["100.3 FM Paris", "9A DAB+ Paris", "1026 AM"]` |
+| `wikidata` | item: `"Q1961361"` |
+| `wikipedia` | `{ "en": "https://en.wikipedia.org/wiki/...", "fr": "..." }` |
+| `social` | `https` links to the station's own accounts |
+| `sources` | `https` links that support the facts |
+
+Leave out what you cannot verify. Write descriptions in your own words: the text
+of Wikipedia and of the stations' sites is not free to copy here.
+
 `order` places a station before the others of its country, and is up to the
 maintainers. `npm run validate` checks everything, with nothing to install.
 
@@ -59,13 +78,18 @@ anyone may use it:
 `cover` is relative to `stations.json`, and changes when the image does. Fields
 may be added to `/v1/`, but none changes or goes away.
 
+The optional fields above are in `/v1/stations/<slug>.json`, one file per station.
+
 ## How it works
 
 One Cloudflare Worker, no database.
 
-- `stations/` is checked and turned into static files by `scripts/`.
-- `web/` is the site: Vite and TypeScript, without a framework. hls.js is only
-  loaded by the browsers that cannot play HLS.
+- `scripts/build-site.ts` checks `stations/` and writes the site as plain HTML
+  files, from the templates in `pages/`: one page per station, country and genre,
+  in English and in French under `/fr/`, with the sitemap and the `/v1/` data.
+  `npm run check-site` then checks links, hreflang, JSON-LD and the sitemap.
+- `web/` holds the styles and the scripts: search, player and form. Pages can be
+  read without them. hls.js is only loaded by the browsers that cannot play HLS.
 - `worker/` answers `/api/*`: GitHub sign-in, and the pull requests.
 - `shared/station.ts` holds the rules, used by the form, the Worker and the CI.
 
@@ -152,7 +176,8 @@ npm run deploy
 This creates the Worker `immerle-radio`, and `radio.immerle.com` with its DNS
 record and certificate (see `routes` in `wrangler.jsonc`). A DNS record that
 already has this name must be removed first. The list is then online, and the
-form says that suggestions are not open yet. Open them with:
+form says that suggestions are not open yet, as long as the secrets are missing or
+the app is not installed on the repository. Open them with:
 
 ```bash
 npx wrangler secret put GITHUB_CLIENT_ID
