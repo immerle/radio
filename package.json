@@ -1,0 +1,32 @@
+{
+  "name": "immerle-radio",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "data": "node scripts/build-data.ts",
+    "validate": "node scripts/validate.ts",
+    "check-streams": "node scripts/check-streams.ts",
+    "typecheck": "tsc -p tsconfig.json && tsc -p worker/tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "build": "npm run data && vite build",
+    "dev": "npm run build && wrangler dev --port 8788 --host localhost:8788",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261229.1",
+    "@fontsource-variable/bricolage-grotesque": "6.0.3",
+    "@fontsource/space-mono": "6.0.2",
+    "@types/node": "26.6.12",
+    "hls.js": "1.7.5",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "wrangler": "4.177.0"
+  },
+  "overrides": {
+    "ws": "8.23.4"
+  }
+}

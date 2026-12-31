@@ -1,0 +1,6 @@
+{
+  "name": "FIP",
+  "streamUrl": "https://icecast.radiofrance.fr/fip-midfi.mp3",
+  "homepageUrl": "https://www.fip.fr/",
+  "order": 11
+}

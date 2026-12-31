@@ -1,0 +1,6 @@
+{
+  "name": "France Info",
+  "streamUrl": "https://icecast.radiofrance.fr/franceinfo-midfi.mp3",
+  "homepageUrl": "https://www.radiofrance.fr/franceinfo",
+  "order": 8
+}
