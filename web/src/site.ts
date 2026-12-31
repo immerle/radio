@@ -1,7 +1,7 @@
 // On every page: the theme, the search and the player. The pages work without it.
 import './style.css';
 import { siteText } from '../../pages/text-site.ts';
-import { $, fillCover, h, icon, lang } from './dom.ts';
+import { $, fillTile, h, icon, lang } from './dom.ts';
 import { play, stop, type PlayerState } from './player.ts';
 
 const t = siteText(lang);
@@ -28,18 +28,29 @@ other.addEventListener('click', () => (other.search = location.search));
 // ---- search: filters the home page as one types, leads to it elsewhere ----
 
 const q = $<HTMLInputElement>('#q');
-const found = document.querySelector('#found');
+const found = document.querySelector<HTMLElement>('#found');
 if (found) {
   const fold = (s: string) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
-  const rows = [...document.querySelectorAll<HTMLElement>('tr[data-station]')].map((el) => ({ el, text: fold(el.dataset.station!) }));
+  const groups = [...document.querySelectorAll<HTMLElement>('.group')].map((el) => ({
+    el,
+    items: [...el.querySelectorAll<HTMLElement>('[data-station]')].map((li) => ({ li, text: fold(li.dataset.station!) })),
+  }));
   const filter = () => {
     const words = fold(q.value).split(/\s+/).filter(Boolean);
     let n = 0;
-    for (const { el, text } of rows) {
-      el.hidden = !words.every((w) => text.includes(w));
-      if (!el.hidden) n++;
+    for (const { el, items } of groups) {
+      let shown = 0;
+      for (const { li, text } of items) {
+        li.hidden = !words.every((w) => text.includes(w));
+        if (!li.hidden) shown++;
+      }
+      el.hidden = !shown;
+      n += shown;
     }
-    found.replaceChildren(h('span', { 'aria-hidden': 'true' }, String(n)), h('span', { class: 'sr' }, n === 1 ? t('found1') : t('foundN', { n })));
+    // Results take the place of the player and of the pills.
+    $('main').classList.toggle('searching', !!words.length);
+    found.hidden = !words.length;
+    found.textContent = n === 1 ? t('found1') : t('foundN', { n });
     $('#none').hidden = n > 0;
   };
   q.value = new URLSearchParams(location.search).get('q') ?? '';
@@ -48,60 +59,108 @@ if (found) {
     history.replaceState(null, '', q.value ? `?q=${encodeURIComponent(q.value)}` : location.pathname);
     filter();
   });
-  $('.search').addEventListener('submit', (e) => {
-    e.preventDefault();
-    $('#all').scrollIntoView();
-  });
+  $('.search').addEventListener('submit', (e) => e.preventDefault());
 }
 
-// ---- player ----
+// ---- player: the deck of the home page and the bar at the bottom show the same station ----
 
 interface Tuned {
   slug: string;
   name: string;
   cover: string;
-  page: string;
   url: string;
+  page: string;
+  /** Place and genres. */
+  sub: string;
+  country: string;
+  look: string;
 }
 
 const STORE = 'player';
+const deck = document.querySelector<HTMLElement>('#deck');
+const isForm = 'form' in document.body.dataset;
+let stations: Tuned[] = [];
 let tuned: Tuned | undefined;
 let state: PlayerState = 'idle';
+let resume = false;
 
-const cover = h('span', { class: 'cover' });
-const name = h('a');
-const status = h('span', { role: 'status' });
-const button = h('button', { type: 'button', class: 'play' });
-const close = h('button', { type: 'button', class: 'tool', 'aria-label': t('close') }, icon('close'));
-const bar = h('section', { class: 'player', 'aria-label': t('player') }, h('div', { class: 'wrap' }, button, cover, h('p', {}, name, status), close));
+const barDial = h('div', { class: 'dial' }, h('input', { type: 'range', min: '0', step: '1', 'aria-label': t('dial') }), h('div', { class: 'bands', 'aria-hidden': 'true' }));
+const bar = h(
+  'section',
+  { class: 'tuner', 'aria-label': t('player') },
+  h('button', { type: 'button', class: 'play' }, icon('play')),
+  h('div', { class: 'now' }, h('span', { class: 'tile' }), h('p', {}, h('a', { 'data-name': '' }), h('span', { 'data-status': '', role: 'status' }))),
+  barDial,
+);
+const views = deck ? [deck, bar] : [bar];
+const dials = views.map((v) => v.querySelector<HTMLInputElement>('.dial input')!);
 
 const isOn = () => state === 'loading' || state === 'live';
 
 function render(): void {
-  if (!tuned) {
-    bar.remove();
-  } else {
-    if (!bar.isConnected) document.body.append(bar);
-    bar.dataset.state = state;
-    fillCover(cover, tuned);
-    name.textContent = tuned.name;
-    name.href = tuned.page;
-    status.textContent = state === 'failed' && tuned.url.startsWith('http:') ? t('http') : t(state);
-    button.replaceChildren(icon(isOn() ? 'stop' : 'play'));
-    button.setAttribute('aria-label', t(isOn() ? 'stop' : 'play', { name: tuned.name }));
+  const on = isOn();
+  if (tuned) {
+    const s = tuned;
+    const status = state === 'failed' && s.url.startsWith('http:') ? t('http') : t(state);
+    for (const view of views) {
+      view.dataset.state = state;
+      const tile = view.querySelector('.tile')!;
+      if (tile.className !== `tile ${s.look}` || view === bar) fillTile(tile, s);
+      const name = view.querySelector<HTMLAnchorElement>('[data-name]')!;
+      name.textContent = s.name;
+      name.href = s.page;
+      view.querySelector('[data-status]')!.textContent = view === bar && state === 'idle' ? s.sub : status;
+      const button = view.querySelector<HTMLElement>('.play')!;
+      button.replaceChildren(icon(on ? 'stop' : 'play'));
+      button.setAttribute('aria-label', t(on ? 'stop' : 'play', { name: s.name }));
+    }
+    if (deck) {
+      deck.querySelector('[data-sub]')!.textContent = s.sub;
+      const button = deck.querySelector<HTMLAnchorElement>('.play')!;
+      button.href = s.url;
+      button.dataset.play = s.slug;
+      const art = deck.querySelector('.art')!;
+      if (art.className !== `art ${s.look}`) {
+        art.className = `art ${s.look}`;
+        art.replaceChildren(...(s.cover ? [h('img', { src: `/v1/${s.cover}`, alt: '' })] : []));
+      }
+    }
+    for (const dial of dials) {
+      dial.value = String(stations.indexOf(s));
+      dial.setAttribute('aria-valuetext', `${s.name}, ${s.sub}`);
+    }
   }
   for (const link of document.querySelectorAll<HTMLElement>('[data-play]')) {
-    const on = link.dataset.play === tuned?.slug && isOn();
-    link.setAttribute('aria-pressed', String(on));
-    link.querySelector('svg')!.replaceWith(icon(on ? 'stop' : 'play'));
+    const isTuned = link.dataset.play === tuned?.slug;
+    link.setAttribute('aria-pressed', String(isTuned && on));
+    link.querySelector('svg')!.replaceWith(icon(isTuned && on ? 'stop' : 'play'));
+    link.closest('li')?.classList.toggle('tuned', isTuned && on);
+  }
+}
+
+/** Where each country starts, like the bands of a real dial. */
+function renderBands(): void {
+  for (const view of views) {
+    const bands = view.querySelector<HTMLElement>('.bands')!;
+    const width = bands.clientWidth;
+    let last = -Infinity;
+    bands.replaceChildren();
+    stations.forEach((s, i) => {
+      if (i && stations[i - 1]!.country === s.country) return;
+      const x = (i / Math.max(stations.length - 1, 1)) * width;
+      if (x - last < 34 || x > width - 20) return;
+      last = x;
+      const label = h('span', {}, s.country.toUpperCase());
+      label.style.left = `${x}px`;
+      bands.append(label);
+    });
   }
 }
 
 /** The next page picks the station up from here. */
 function save(): void {
   try {
-    if (tuned) sessionStorage.setItem(STORE, JSON.stringify({ ...tuned, on: isOn() }));
-    else sessionStorage.removeItem(STORE);
+    if (tuned) sessionStorage.setItem(STORE, JSON.stringify({ slug: tuned.slug, on: isOn() }));
   } catch {
     // Storage may be blocked: playback then stops with the page.
   }
@@ -109,6 +168,7 @@ function save(): void {
 
 function start(s: Tuned): void {
   tuned = s;
+  resume = false;
   if ('mediaSession' in navigator) {
     navigator.mediaSession.metadata = new MediaMetadata({ title: s.name, artwork: s.cover ? [{ src: `/v1/${s.cover}` }] : [] });
   }
@@ -127,51 +187,105 @@ function halt(): void {
   save();
 }
 
-for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-play]')) {
-  // With a script, the link to the stream is a button.
-  link.setAttribute('role', 'button');
-  link.addEventListener('keydown', (e) => {
-    if (e.key !== ' ') return;
+/** Shows a station. The sound follows once the dial rests, if the radio was on. */
+function tune(s: Tuned): void {
+  if (s === tuned) return;
+  if (isOn()) resume = true;
+  tuned = undefined; // so that stopping is not saved as a choice
+  if (state !== 'idle') stop();
+  state = 'idle';
+  tuned = s;
+  render();
+}
+
+function settle(): void {
+  if (resume) start(tuned!);
+  else save();
+}
+
+const toggle = () => (isOn() ? halt() : tuned && start(tuned));
+
+function listen(): void {
+  document.addEventListener('click', (e) => {
+    const link = (e.target as Element).closest<HTMLAnchorElement>('[data-play]');
+    if (!link || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const s = stations.find((x) => x.slug === link.dataset.play);
+    if (!s) return;
+    e.preventDefault();
+    if (s === tuned) toggle();
+    else start(s);
+  });
+  for (const link of document.querySelectorAll('[data-play]')) {
+    // With a script, the link to the stream is a button.
+    link.setAttribute('role', 'button');
+  }
+  document.addEventListener('keydown', (e) => {
+    const link = (e.target as Element).closest<HTMLElement>('[data-play]');
+    if (e.key !== ' ' || !link) return;
     e.preventDefault();
     link.click();
   });
-  link.addEventListener('click', (e) => {
-    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-    e.preventDefault();
-    const { play: slug = '', name = '', cover = '', page = '' } = link.dataset;
-    if (tuned?.slug === slug && isOn()) halt();
-    else start({ slug, name, cover, page, url: link.href });
-  });
+  bar.querySelector('.play')!.addEventListener('click', toggle);
+  for (const dial of dials) {
+    dial.max = String(stations.length - 1);
+    dial.addEventListener('input', () => tune(stations[Number(dial.value)]!));
+    dial.addEventListener('change', settle);
+  }
+  for (const button of document.querySelectorAll<HTMLElement>('[data-step]')) {
+    button.addEventListener('click', () => {
+      const at = stations.indexOf(tuned!) + Number(button.dataset.step);
+      tune(stations[(at + stations.length) % stations.length]!);
+      settle();
+    });
+  }
+  addEventListener('resize', renderBands);
 }
-button.addEventListener('click', () => (isOn() ? halt() : tuned && start(tuned)));
-close.addEventListener('click', () => {
-  stop();
-  tuned = undefined;
-  state = 'idle';
-  render();
-  save();
-});
 
-/** A page change stops the sound: go on where the previous page was. */
-function resume(): void {
+/** What the previous page was playing, or else the station of this page. */
+function restore(): void {
+  let saved: { slug: string; on: boolean } | undefined;
   try {
-    const saved = JSON.parse(sessionStorage.getItem(STORE) ?? 'null') as (Tuned & { on: boolean }) | null;
-    if (!saved) return;
-    const { on, ...s } = saved;
-    if (on) start(s);
-    else tuned = s;
+    saved = JSON.parse(sessionStorage.getItem(STORE) ?? 'null') ?? undefined;
   } catch {
-    // Nothing to resume.
+    // Nothing to pick up.
+  }
+  const find = (slug?: string) => stations.find((s) => s.slug === slug);
+  const heard = find(saved?.slug);
+  const here = find(document.querySelector<HTMLElement>('main [data-play]')?.dataset.play);
+  tuned = saved?.on ? heard : deck ? (heard ?? here) : (here ?? heard ?? stations[0]);
+  if (saved?.on && heard) start(heard);
+  // On the form, the bar would only be in the way of someone who listens to nothing.
+  if (isForm && !saved?.on) return;
+  if (!deck) document.body.append(bar);
+}
+
+try {
+  const res = await fetch(document.body.dataset.stations!);
+  if (res.ok) stations = await res.json();
+} catch {
+  // Offline: the links to the streams stay links.
+}
+if (stations.length) {
+  listen();
+  restore();
+  render();
+  renderBands();
+  if (deck) {
+    // Two players at once would be one too many: the bar is there when the deck is not.
+    new IntersectionObserver(([entry]) => {
+      if (entry!.isIntersecting) bar.remove();
+      else {
+        document.body.append(bar);
+        renderBands();
+      }
+    }).observe(deck);
   }
 }
-resume();
-render();
 addEventListener('pageshow', (e) => {
-  if (!e.persisted) return;
+  if (!e.persisted || !stations.length) return;
   // Back from the browser's cache, with the player as it was then.
   state = 'idle';
-  tuned = undefined;
-  resume();
+  restore();
   render();
 });
 addEventListener('pagehide', () => {

@@ -3,12 +3,14 @@
 // the wild: add fields, never change or remove one.
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname } from 'node:path';
 import { contributePage } from '../pages/contribute.ts';
-import { countriesOf, countryPage, genresOf, genrePage, homePage, notFoundPage, stationPage } from '../pages/directory.ts';
+import { countriesOf, countryPage, genresOf, genrePage, homePage, notFoundPage, stationPage, stationPath, subtitle, type Station } from '../pages/directory.ts';
 import { ORIGIN, layout, localPath, type Assets, type Page } from '../pages/layout.ts';
 import { SITE_LANGS, type PublishedStation, type SiteLang, type StationDetails } from '../shared/station.ts';
 import { loadOrExit } from './data.ts';
+import { NEUTRAL, lookOf } from './looks.ts';
 
 const root = new URL('..', import.meta.url).pathname;
 const dist = `${root}dist/`;
@@ -32,27 +34,41 @@ function commitDates(): Map<string, string> {
 }
 
 const dates = commitDates();
-const stations = loadOrExit().map((s) => {
+let looks = `.look-neutral{--tone:${NEUTRAL}}\n`;
+const stations = await Promise.all(loadOrExit().map(async (s) => {
   const base = `stations/${s.country}/${s.slug}`;
   const updated = [`${base}.json`, `${base}.${s.cover.split('.').at(-1)}`].map((f) => dates.get(f) ?? '').sort().at(-1)!;
-  return { ...s, updated };
-});
+  if (!s.cover) return { ...s, updated, look: 'look-neutral letter', css: '' };
+  const { tone, tile, kind, tiny } = await lookOf(s.coverFile);
+  return { ...s, updated, look: `look-${s.slug} ${kind}${tiny ? ' tiny' : ''}`, css: `.look-${s.slug}{--tone:${tone}${tile ? `;--tile:${tile}` : ''}}\n` };
+}));
+// In a file of its own: the CSP allows no inline style.
+for (const s of stations) looks += s.css;
 
 // Data.
 mkdirSync(`${dist}v1/covers`, { recursive: true });
 for (const s of stations) if (s.cover) copyFileSync(s.coverFile, `${dist}v1/${s.cover}`);
 const published = stations.map(({ id, name, streamUrl, homepageUrl, country, genres, cover }): PublishedStation => ({ id, name, streamUrl, homepageUrl, country, genres, cover }));
 write('v1/stations.json', `${JSON.stringify({ version: 1, stations: published })}\n`);
-for (const { slug, order: _order, coverFile: _coverFile, ...details } of stations) write(`v1/stations/${slug}.json`, `${JSON.stringify(details satisfies StationDetails)}\n`);
+for (const { slug, order: _order, coverFile: _coverFile, look: _look, css: _css, ...details } of stations) write(`v1/stations/${slug}.json`, `${JSON.stringify(details satisfies StationDetails)}\n`);
 
 // Pages.
 const manifest: Record<string, { file: string; css?: string[]; assets?: string[] }> = JSON.parse(readFileSync(`${dist}.vite/manifest.json`, 'utf8'));
 rmSync(`${dist}.vite`, { recursive: true });
 const site = manifest['src/site.ts']!;
+/** Named after its content, so that it can be cached for good. */
+function writeAsset(name: string, ext: string, content: string): string {
+  const path = `assets/${name}-${createHash('sha256').update(content).digest('hex').slice(0, 8)}.${ext}`;
+  write(path, content);
+  return `/${path}`;
+}
+const tuner = (lang: SiteLang) =>
+  writeAsset(`stations-${lang}`, 'json', JSON.stringify(stations.map((s: Station) => ({ slug: s.slug, name: s.name, cover: s.cover, url: s.streamUrl, page: stationPath(lang, s), sub: subtitle(lang, s), country: s.country, look: s.look }))));
 const assets: Assets = {
+  stations: { en: tuner('en'), fr: tuner('fr') },
   script: `/${site.file}`,
   form: `/${manifest['src/contribute.ts']!.file}`,
-  styles: Object.values(manifest).flatMap((e) => e.css ?? []).map((f) => `/${f}`),
+  styles: [...Object.values(manifest).flatMap((e) => e.css ?? []).map((f) => `/${f}`), writeAsset('looks', 'css', looks)],
   font: `/${Object.values(manifest).flatMap((e) => [e.file, ...(e.assets ?? [])]).find((f) => /bricolage-grotesque-latin-wght/.test(f))}`,
 };
 

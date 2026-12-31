@@ -88,6 +88,8 @@ One Cloudflare Worker, no database.
   files, from the templates in `pages/`: one page per station, country and genre,
   in English and in French under `/fr/`, with the sitemap and the `/v1/` data.
   `npm run check-site` then checks links, hreflang, JSON-LD and the sitemap.
+- `scripts/looks.ts` works out the main color of each logo at build time, for its
+  tile and its halo.
 - `web/` holds the styles and the scripts: search, player and form. Pages can be
   read without them. hls.js is only loaded by the browsers that cannot play HLS.
 - `worker/` answers `/api/*`: GitHub sign-in, and the pull requests.

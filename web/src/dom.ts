@@ -12,7 +12,7 @@ export function h<K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<s
   return el;
 }
 
-const ICONS = { play: 'M8 5v14l11-7z', stop: 'M7 7h10v10H7z', close: 'm6 7.4 1.4-1.4 4.6 4.6L16.6 6 18 7.4 13.4 12l4.6 4.6-1.4 1.4-4.6-4.6L7.4 18 6 16.6l4.6-4.6z' };
+const ICONS = { play: 'M8 5v14l11-7z', stop: 'M7 7h10v10H7z' };
 
 export function icon(name: keyof typeof ICONS): SVGSVGElement {
   const ns = 'http://www.w3.org/2000/svg';
@@ -24,6 +24,13 @@ export function icon(name: keyof typeof ICONS): SVGSVGElement {
   path.setAttribute('fill', 'currentColor');
   svg.append(path);
   return svg;
+}
+
+/** The same tile as in pages/directory.ts. */
+export function fillTile(el: Element, s: { name: string; cover: string; look: string }): void {
+  el.className = `tile ${s.look}`;
+  el.replaceChildren(s.cover ? h('img', { src: `/v1/${s.cover}`, alt: '', width: '64', height: '64' }) : h('b', { 'aria-hidden': 'true' }, [...s.name.toUpperCase()][0]!));
+  if (s.look.includes('tiny')) el.append(h('b', { 'aria-hidden': 'true' }, s.name));
 }
 
 /** The station's logo, or its first letter when it has none. */

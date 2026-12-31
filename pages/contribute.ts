@@ -29,9 +29,8 @@ ${content}</div></details>
     description: t('addDescription'),
     crumbs: [{ name: t('addTitle'), path: '/contribute' }],
     form: true,
-    main: html`<header class="intro"><h1 id="title">${t('addTitle')}</h1>
-<p id="intro">${t('addLede')}</p></header>
-<div class="narrow">
+    main: html`<div class="narrow"><header class="intro"><h1 id="title">${t('addTitle')}</h1>
+<p id="intro" class="lede">${t('addLede')}</p></header>
 <noscript><p class="notice">${t('noscript')}</p></noscript>
 <div id="notice" role="alert"></div>
 <section class="card" id="account" hidden></section>

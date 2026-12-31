@@ -14,6 +14,8 @@ export interface Assets {
   form: string;
   styles: string[];
   font: string;
+  /** What the player can tune to, in each language. */
+  stations: Record<SiteLang, string>;
 }
 
 export interface Page {
@@ -22,6 +24,8 @@ export interface Page {
   title: string;
   description: string;
   main: Html;
+  /** Full-width header, which then holds the breadcrumb. */
+  head?: (crumbs: Html | undefined) => Html;
   /** Structured data that only this page has. */
   graph?: object[];
   /** From the page's parents to itself; none on the home page. */
@@ -88,34 +92,34 @@ ${assets.styles.map((href) => html`<link rel="stylesheet" href="${href}">
 ${page.form && html`<script type="module" src="${assets.form}"></script>
 `}${graph.length > 0 && jsonLd(graph)}
 </head>
-<body>
+<body data-stations="${assets.stations[lang]}"${page.form && ' data-form'}>
 <a class="skip" href="#main">${t('skip')}</a>
-<header class="top">
-<div class="wrap">
-<a class="brand" href="${localPath(lang, '/')}"><img src="/logo.svg" alt="" width="34" height="28"><span>Immerle <b>Radio</b></span></a>
-<form class="search" role="search" action="${localPath(lang, '/')}"><input type="search" name="q" id="q" autocomplete="off" placeholder="${t('search')}" aria-label="${t('search')}"></form>
+<header class="top wrap">
+<a class="brand" href="${localPath(lang, '/')}"><img src="/logo.svg" alt="" width="34" height="28"><span>Immerle <b>radio</b></span></a>
 <nav aria-label="${t('nav')}">
-<a class="button" href="${localPath(lang, '/contribute')}">${t('add')}</a>
-<a class="tool" href="${localPath(other, isError ? '/' : page.path)}" hreflang="${other}" lang="${other}" data-lang-link>${other === 'fr' ? 'Français' : 'English'}</a>
-<button type="button" class="tool" id="theme" aria-label="${t('theme')}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18V3Z" fill="currentColor"/><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+<a href="${localPath(lang, '/')}"${page.path === '/' && html` aria-current="page"`}>${t('stations')}</a>
+<a href="${localPath(lang, '/contribute')}"${page.form && html` aria-current="page"`}>${t('add')}</a>
 </nav>
+<form class="search" role="search" action="${localPath(lang, '/')}"><input type="search" name="q" id="q" autocomplete="off" placeholder="${t('search')}" aria-label="${t('search')}"></form>
+<div class="tools">
+<a class="ghost" href="${localPath(other, isError ? '/' : page.path)}" hreflang="${other}" lang="${other}" aria-label="${other === 'fr' ? 'FR, en français' : 'EN, in English'}" data-lang-link>${other.toUpperCase()}</a>
+<button type="button" class="ghost" id="theme" aria-label="${t('theme')}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18V3Z" fill="currentColor"/><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
 </div>
 </header>
-<div class="wrap page">
-${crumbs?.nav}
 <main id="main">
+${page.head?.(crumbs?.nav)}
+<div class="wrap page">
+${!page.head && crumbs?.nav}
 ${page.main}
-</main>
 </div>
-<footer class="foot">
-<div class="wrap">
+</main>
+<footer class="foot wrap">
 <p>${t('footWhat')}</p>
 <ul>
 <li><a href="https://immerle.com">immerle.com</a></li>
 <li><a href="${REPO}">GitHub</a></li>
 <li><a href="${REPO}#data">${t('footData')}</a></li>
 </ul>
-</div>
 </footer>
 </body>
 </html>
