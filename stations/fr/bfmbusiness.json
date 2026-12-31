@@ -2,5 +2,29 @@
   "name": "BFM Business",
   "streamUrl": "https://audio.bfmtv.com/bfmbusiness_128.mp3",
   "homepageUrl": "https://www.bfmtv.com/economie/bfm-business/",
+  "genres": [
+    "news"
+  ],
+  "description": {
+    "en": "French business and economic news station. Its name was BFM until 2010, when it also became a television channel.",
+    "fr": "Station française d’information économique et financière. Elle s’appelait BFM jusqu’en 2010, année où elle est aussi devenue une chaîne de télévision."
+  },
+  "languages": [
+    "fr"
+  ],
+  "owner": "RMC BFM",
+  "wikidata": "Q2877016",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/BFM_Business",
+    "fr": "https://fr.wikipedia.org/wiki/BFM_Business"
+  },
+  "social": [
+    "https://x.com/bfmbusiness",
+    "https://www.facebook.com/BFMBUSINESS"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q2877016",
+    "https://fr.wikipedia.org/wiki/BFM_Business"
+  ],
   "order": 24
 }

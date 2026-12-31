@@ -2,5 +2,32 @@
   "name": "France Info",
   "streamUrl": "https://icecast.radiofrance.fr/franceinfo-midfi.mp3",
   "homepageUrl": "https://www.radiofrance.fr/franceinfo",
+  "genres": [
+    "news"
+  ],
+  "description": {
+    "en": "Rolling news station of the French public broadcaster Radio France, on air since June 1987.",
+    "fr": "Station d’information en continu de Radio France, à l’antenne depuis juin 1987."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1987,
+  "owner": "Radio France",
+  "wikidata": "Q19904",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/France_Info_(radio_network)",
+    "fr": "https://fr.wikipedia.org/wiki/France_Info"
+  },
+  "social": [
+    "https://x.com/franceinfo",
+    "https://www.facebook.com/franceinforadio",
+    "https://www.instagram.com/franceinfo"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q19904",
+    "https://fr.wikipedia.org/wiki/France_Info"
+  ],
   "order": 8
 }

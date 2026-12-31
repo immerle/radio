@@ -2,5 +2,26 @@
   "name": "Radio FG",
   "streamUrl": "https://radiofg.impek.com/fg",
   "homepageUrl": "https://www.radiofg.com/",
+  "genres": [
+    "electronic",
+    "dance"
+  ],
+  "description": {
+    "en": "Paris music station that mainly plays house and techno.",
+    "fr": "Station musicale parisienne qui diffuse principalement de la house et de la techno."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "wikidata": "Q1756850",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_FG",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_FG"
+  },
+  "sources": [
+    "https://www.wikidata.org/wiki/Q1756850",
+    "https://fr.wikipedia.org/wiki/Radio_FG"
+  ],
   "order": 12
 }

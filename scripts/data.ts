@@ -2,17 +2,14 @@ import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import {
-  COUNTRIES, ID_PREFIX, SLUG, SLUG_MAX, inspectCover, serializeStation, stationErrors, streamKey,
-  type PublishedStation, type StationFile,
+  COUNTRIES, FIELDS, ID_PREFIX, SLUG, SLUG_MAX, inspectCover, serializeStation, stationErrors, streamKey,
+  type StationDetails, type StationFile,
 } from '../shared/station.ts';
 
 // The groups Immerle has always shown first, in its order; others follow by code.
 const FIRST_COUNTRIES = ['fr', 'es', 'gb', 'us', 'ch', 'int'];
 
-interface Loaded extends PublishedStation {
-  order: number;
-  coverFile: string;
-}
+export type Loaded = StationDetails & { slug: string; order: number; coverFile: string };
 
 /** Reads and checks every station. Never throws on bad data: it reports it all. */
 export function loadStations(root: string): { stations: Loaded[]; errors: string[] } {
@@ -55,7 +52,7 @@ export function loadStations(root: string): { stations: Loaded[]; errors: string
         continue;
       }
       if (raw !== serializeStation(data)) {
-        errors.push(`${path}: expected two-space JSON with the keys in this order: name, streamUrl, homepageUrl, genres, order`);
+        errors.push(`${path}: expected two-space JSON with the keys in this order: ${FIELDS.join(', ')}`);
       }
       const sameId = ids.get(slug);
       if (sameId) errors.push(`${path}: id already used by ${sameId}`);
@@ -78,15 +75,17 @@ export function loadStations(root: string): { stations: Loaded[]; errors: string
         const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 10);
         cover = `covers/${slug}.${hash}.${covers[0].split('.')[1]}`;
       }
+      const { order, ...facts } = data;
       stations.push({
+        ...facts,
+        slug,
         id: ID_PREFIX + slug,
-        name: data.name,
-        streamUrl: data.streamUrl,
         homepageUrl: data.homepageUrl ?? '',
         country,
         genres: data.genres ?? [],
         cover,
-        order: data.order ?? Infinity,
+        updated: '',
+        order: order ?? Infinity,
         coverFile,
       });
     }

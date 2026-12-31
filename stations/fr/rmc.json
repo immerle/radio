@@ -2,5 +2,32 @@
   "name": "RMC",
   "streamUrl": "https://audio.bfmtv.com/rmcradio_128.mp3",
   "homepageUrl": "https://rmc.bfmtv.com/",
+  "genres": [
+    "talk",
+    "sports"
+  ],
+  "description": {
+    "en": "French talk station centred on news debates and live sport. Created in Monaco in 1943 as Radio Monte-Carlo, its studios have been in Paris since 2002.",
+    "fr": "Station de radio parlée française, tournée vers les débats d’actualité et le sport en direct. Créée à Monaco en 1943 sous le nom de Radio Monte-Carlo, ses studios sont à Paris depuis 2002."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1943,
+  "owner": "RMC BFM",
+  "wikidata": "Q686375",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/RMC_(France)",
+    "fr": "https://fr.wikipedia.org/wiki/RMC"
+  },
+  "social": [
+    "https://x.com/RMCinfo",
+    "https://www.youtube.com/channel/UCgGb7tN3tIH5_Kk05D1J_bA"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q686375",
+    "https://fr.wikipedia.org/wiki/RMC"
+  ],
   "order": 18
 }

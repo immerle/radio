@@ -2,5 +2,31 @@
   "name": "Capital FM",
   "streamUrl": "https://media-ssl.musicradio.com/CapitalMP3",
   "homepageUrl": "https://www.capitalfm.com/",
+  "genres": [
+    "hits"
+  ],
+  "description": {
+    "en": "London hit music station, on air since October 1973. It is part of the national Capital network.",
+    "fr": "Station londonienne de tubes, à l’antenne depuis octobre 1973. Elle fait partie du réseau national Capital."
+  },
+  "city": "London",
+  "languages": [
+    "en"
+  ],
+  "founded": 1973,
+  "owner": "Global",
+  "wikidata": "Q5035608",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Capital_London"
+  },
+  "social": [
+    "https://x.com/CapitalOfficial",
+    "https://www.facebook.com/CapitalFM",
+    "https://www.instagram.com/capitalofficial"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q5035608",
+    "https://en.wikipedia.org/wiki/Capital_London"
+  ],
   "order": 1
 }

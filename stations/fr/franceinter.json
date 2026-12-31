@@ -2,5 +2,34 @@
   "name": "France Inter",
   "streamUrl": "https://icecast.radiofrance.fr/franceinter-midfi.mp3",
   "homepageUrl": "https://www.radiofrance.fr/franceinter",
+  "genres": [
+    "talk",
+    "news"
+  ],
+  "description": {
+    "en": "General-interest national station of the French public broadcaster Radio France, launched in 1947.",
+    "fr": "Station généraliste nationale de Radio France, lancée en 1947."
+  },
+  "languages": [
+    "fr"
+  ],
+  "founded": 1947,
+  "owner": "Radio France",
+  "wikidata": "Q19905",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/France_Inter",
+    "fr": "https://fr.wikipedia.org/wiki/France_Inter"
+  },
+  "social": [
+    "https://x.com/franceinter",
+    "https://www.facebook.com/franceinter",
+    "https://www.instagram.com/franceinter",
+    "https://www.youtube.com/channel/UCJldRgT_D7Am-ErRHQZ90uw",
+    "https://www.tiktok.com/@france.inter"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q19905",
+    "https://fr.wikipedia.org/wiki/France_Inter"
+  ],
   "order": 7
 }

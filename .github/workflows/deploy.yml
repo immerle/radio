@@ -27,6 +27,7 @@ jobs:
         if: steps.token.outputs.set
         with:
           ref: main
+          fetch-depth: 0 # the pages show when each station last changed
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.token.outputs.set
@@ -38,6 +39,7 @@ jobs:
           npm ci
           npm test
           npm run build
+          npm run check-site
       - name: Deploy
         if: steps.token.outputs.set
         run: npx wrangler deploy

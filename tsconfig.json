@@ -15,5 +15,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["shared", "scripts", "web/src", "vite.config.ts"]
+  "include": ["shared", "pages", "scripts", "web/src", "vite.config.ts"]
 }

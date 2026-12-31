@@ -2,5 +2,33 @@
   "name": "Skyrock",
   "streamUrl": "https://icecast.skyrock.net/s/natio_mp3_128k",
   "homepageUrl": "https://www.skyrock.fm/",
+  "genres": [
+    "hiphop",
+    "rnb"
+  ],
+  "description": {
+    "en": "French commercial music station founded in 1986 by Pierre Bellanger. First a rock station, it turned to rap and R&B in the 1990s.",
+    "fr": "Station musicale privée française fondée en 1986 par Pierre Bellanger. D’abord consacrée au rock, elle s’est tournée vers le rap et le R’n’B dans les années 1990."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1986,
+  "wikidata": "Q3486468",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Skyrock_(radio_station)",
+    "fr": "https://fr.wikipedia.org/wiki/Skyrock"
+  },
+  "social": [
+    "https://x.com/SkyrockFM",
+    "https://www.facebook.com/SkyrockFM",
+    "https://www.instagram.com/skyrockfm",
+    "https://www.youtube.com/channel/UC5BYACI8gIm3wDlVnhKFG5A"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q3486468",
+    "https://fr.wikipedia.org/wiki/Skyrock"
+  ],
   "order": 5
 }

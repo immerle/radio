@@ -1,7 +1,10 @@
-import { COUNTRIES, GENRES, LIMITS, stationErrors, type FieldError, type PublishedStation, type StationFile } from '../../shared/station.ts';
-import { $, fillCover, h, loadStations } from './common.ts';
-import { countryName, hasKey, t, type Key } from './i18n.ts';
+import { LIMITS, SITE_LANGS, stationErrors, type FieldError, type SiteLang, type StationDetails, type StationFile } from '../../shared/station.ts';
+import { formText } from '../../pages/text-form.ts';
+import { $, fillCover, h, lang } from './dom.ts';
 import { play, stop } from './player.ts';
+
+const t = formText(lang);
+type Key = Parameters<typeof t>[0];
 
 interface Pull {
   number: number;
@@ -18,7 +21,9 @@ const id = params.get('id');
 const draftKey = `draft:${id ?? ''}`;
 let cover: { base64: string; url: string } | undefined;
 
-const input = (name: string) => form.elements.namedItem(name) as HTMLInputElement;
+type TextField = HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement;
+const input = (name: string) => form.elements.namedItem(name) as TextField;
+const languages = [...form.querySelectorAll<HTMLSelectElement>('#languages select')];
 const checkedGenres = () => [...form.querySelectorAll<HTMLInputElement>('#genres input:checked')].map((c) => c.value);
 
 class ApiFailure extends Error {
@@ -38,11 +43,15 @@ async function api<T>(path: string, body?: unknown): Promise<T> {
 
 const message = (code: string) => {
   const [kind = '', ...name] = code.split(':');
-  return t(hasKey(`error.${kind}`) ? (`error.${kind}` as Key) : 'error.unknown', { name: name.join(':') });
+  try {
+    return t(`error.${kind}` as Key, { name: name.join(':') });
+  } catch {
+    return t('error.unknown'); // a code that this version of the page does not know
+  }
 };
 
 function notice(text: string): void {
-  $('#notice').replaceChildren(...(text ? [h('p', {}, text)] : []));
+  $('#notice').replaceChildren(...(text ? [h('p', { class: 'notice' }, text)] : []));
 }
 
 /** Shows each error under its field, and moves to the first one. */
@@ -54,8 +63,9 @@ function showErrors(errors: FieldError[]): void {
   }
   let first: HTMLElement | undefined;
   for (const { field, code } of errors) {
-    const el = field === 'genres' ? $('#genres') : form.querySelector<HTMLElement>(`[name="${CSS.escape(field)}"]`);
+    const el = form.querySelector<HTMLElement>(`#${CSS.escape(field === 'description' || field === 'wikipedia' ? `${field}En` : field)}`);
     if (!el) continue;
+    el.closest('details')?.setAttribute('open', '');
     el.closest('.field')!.append(h('p', { class: 'error', id: `${field}-error` }, message(code)));
     el.setAttribute('aria-invalid', 'true');
     el.setAttribute('aria-errormessage', `${field}-error`);
@@ -64,25 +74,58 @@ function showErrors(errors: FieldError[]): void {
   first?.focus();
 }
 
+const capital = (l: SiteLang) => (l === 'en' ? 'En' : 'Fr');
+const textOf = (name: string) => input(name).value.trim().normalize('NFC');
+/** Lines of a text area, or nothing when it is empty. */
+const linesOf = (name: string) => {
+  const lines = textOf(name).split('\n').map((l) => l.trim().replace(/\s+/g, ' ')).filter(Boolean);
+  return lines.length ? lines : undefined;
+};
+const byLang = (name: string, clean = (v: string) => v) => {
+  const entries = SITE_LANGS.map((l) => [l, clean(textOf(name + capital(l)))]).filter(([, v]) => v);
+  return entries.length ? (Object.fromEntries(entries) as Partial<Record<SiteLang, string>>) : undefined;
+};
+
+/** The form as a station file. Empty fields are left out. */
 function read(): StationFile & { country: string } {
   const genres = checkedGenres();
-  const homepageUrl = input('homepageUrl').value.trim();
-  return {
-    name: input('name').value.trim().normalize('NFC'),
-    streamUrl: input('streamUrl').value.trim(),
-    ...(homepageUrl && { homepageUrl }),
-    ...(genres.length && { genres }),
-    country: input('country').value,
+  const spoken = [...new Set(languages.map((l) => l.value).filter(Boolean))];
+  const year = textOf('founded');
+  const data: StationFile & { country: string } = {
+    name: textOf('name'),
+    streamUrl: textOf('streamUrl'),
+    homepageUrl: textOf('homepageUrl') || undefined,
+    genres: genres.length ? genres : undefined,
+    description: byLang('description', (v) => v.replace(/\s+/g, ' ')),
+    city: textOf('city') || undefined,
+    languages: spoken.length ? spoken : undefined,
+    founded: year ? Number(year) : undefined,
+    owner: textOf('owner') || undefined,
+    frequencies: linesOf('frequencies'),
+    wikidata: textOf('wikidata').toUpperCase() || undefined,
+    wikipedia: byLang('wikipedia'),
+    social: linesOf('social'),
+    sources: linesOf('sources'),
+    country: textOf('country'),
   };
+  return Object.fromEntries(Object.entries(data).filter(([, v]) => v !== undefined)) as typeof data;
 }
 
 function fill(s: Partial<StationFile> & { country?: string }): void {
-  input('name').value = s.name ?? '';
-  input('streamUrl').value = s.streamUrl ?? '';
-  input('homepageUrl').value = s.homepageUrl ?? '';
-  input('country').value = s.country ?? '';
+  for (const name of ['name', 'streamUrl', 'homepageUrl', 'country', 'city', 'owner', 'wikidata'] as const) input(name).value = s[name] ?? '';
+  for (const name of ['frequencies', 'social', 'sources'] as const) input(name).value = s[name]?.join('\n') ?? '';
+  for (const l of SITE_LANGS) {
+    input(`description${capital(l)}`).value = s.description?.[l] ?? '';
+    input(`wikipedia${capital(l)}`).value = s.wikipedia?.[l] ?? '';
+  }
+  input('founded').value = s.founded ? String(s.founded) : '';
+  languages.forEach((l, i) => (l.value = s.languages?.[i] ?? ''));
   for (const c of form.querySelectorAll<HTMLInputElement>('#genres input')) c.checked = !!s.genres?.includes(c.value);
   limitGenres();
+  // What is already filled in should be seen.
+  for (const d of form.querySelectorAll('details')) {
+    d.open = [...d.querySelectorAll<TextField>('input, select, textarea')].some((f) => f.value);
+  }
 }
 
 function limitGenres(): void {
@@ -139,44 +182,54 @@ function restoreDraft(): boolean {
   }
 }
 
-function account(session: { configured: boolean; user: { login: string } | null }): void {
+interface Session {
+  open: boolean;
+  user: { login: string } | null;
+}
+
+function account(session: Session): void {
   const box = $('#account');
-  if (!session.configured) {
-    box.replaceChildren(h('p', {}, t('account.off')), h('a', { class: 'secondary', href: 'https://github.com/immerle/radio/issues' }, t('account.issue')));
+  box.hidden = false;
+  form.hidden = !session.open || !session.user;
+  if (!session.open) {
+    box.replaceChildren(h('p', {}, t('closed')), h('a', { class: 'button', href: 'https://github.com/immerle/radio/issues' }, t('openIssue')));
     return;
   }
   if (!session.user) {
-    const back = `/contribute${id ? `?id=${encodeURIComponent(id)}` : ''}`;
-    box.replaceChildren(h('p', {}, t('account.why')), h('a', { class: 'primary', href: `/api/auth/login?return=${encodeURIComponent(back)}` }, t('account.signIn')));
-    form.hidden = true;
+    const back = location.pathname + (id ? `?id=${encodeURIComponent(id)}` : '');
+    box.replaceChildren(h('p', {}, t('why')), h('a', { class: 'button primary', href: `/api/auth/login?return=${encodeURIComponent(back)}` }, t('signIn')));
     return;
   }
-  const out = h('button', { type: 'button', class: 'link' }, t('account.signOut'));
+  const out = h('button', { type: 'button', class: 'link' }, t('signOut'));
   out.addEventListener('click', async () => {
     await api('auth/logout', {}).catch(() => {});
     location.reload();
   });
-  box.replaceChildren(h('p', {}, t('account.as', { login: session.user.login })), out);
-  form.hidden = false;
+  box.replaceChildren(h('p', {}, t('signedAs', { login: session.user.login })), out);
 }
 
+/** The earlier suggestions are only a comfort: whatever happens, the form stays. */
 async function showMine(): Promise<void> {
-  const { submissions } = await api<{ submissions: Pull[] }>('submissions');
-  $('#mine').hidden = !submissions.length;
-  $('#mine .pulls').replaceChildren(
-    ...submissions.map((p) =>
-      h('li', {}, h('a', { href: p.url, target: '_blank', rel: 'noopener noreferrer' }, `#${p.number} ${p.title}`), h('span', { class: `status ${p.status}` }, t(`status.${p.status}`))),
-    ),
-  );
+  const list = $('#mine .pulls');
+  try {
+    const { submissions } = await api<{ submissions: Pull[] }>('submissions');
+    $('#mine').hidden = !submissions.length;
+    list.replaceChildren(
+      ...submissions.map((p) => h('li', {}, h('a', { href: p.url }, `#${p.number} ${p.title}`), h('span', { class: `status ${p.status}` }, t(`status.${p.status}`)))),
+    );
+  } catch {
+    $('#mine').hidden = false;
+    list.replaceChildren(h('li', { class: 'muted' }, t('mineFailed')));
+  }
 }
 
 function showDone(p: Pull): void {
   form.hidden = true;
   const done = $('#done');
   done.replaceChildren(
-    h('h2', {}, t('done.title')),
-    h('p', {}, t('done.body', { number: p.number })),
-    h('p', { class: 'ctas' }, h('a', { class: 'primary', href: p.url, target: '_blank', rel: 'noopener noreferrer' }, t('done.open')), h('a', { class: 'secondary', href: '/contribute' }, t('done.again'))),
+    h('h2', {}, t('doneTitle')),
+    h('p', {}, t('doneBody', { number: p.number })),
+    h('p', { class: 'actions' }, h('a', { class: 'button primary', href: p.url }, t('doneOpen')), h('a', { class: 'button', href: location.pathname }, t('doneAgain'))),
   );
   done.hidden = false;
   done.focus();
@@ -192,24 +245,25 @@ form.addEventListener('submit', async (e) => {
   showErrors(errors);
   if (errors.length) return;
   send.disabled = true;
-  send.textContent = t('add.sending');
+  send.textContent = t('sending');
   stop();
   try {
     const { submission } = await api<{ submission: Pull }>('submissions', { ...data, ...(id && { id }), ...(cover && { cover: cover.base64 }) });
     sessionStorage.removeItem(draftKey);
     showDone(submission);
-    await showMine().catch(() => {});
+    await showMine();
   } catch (err) {
     const failure = err instanceof ApiFailure ? err : new ApiFailure('unknown');
     if (failure.message === 'signed_out') {
       saveDraft();
-      account({ configured: true, user: null });
+      account({ open: true, user: null });
     }
+    if (failure.message === 'not_open') account({ open: false, user: null });
     notice(message(failure.fields[0]?.code.startsWith('duplicate:') ? failure.fields[0].code : failure.message));
     showErrors(failure.fields);
   } finally {
     send.disabled = false;
-    send.textContent = t('add.send');
+    send.textContent = t('send');
   }
 });
 form.addEventListener('input', () => {
@@ -243,36 +297,24 @@ test.addEventListener('click', () => {
   result.textContent = '';
   void play(url, (state) => {
     testing = state === 'loading' || state === 'live';
-    test.textContent = t(testing ? 'add.stop' : 'add.test');
-    if (state === 'live') result.textContent = t('add.testOk');
-    if (state === 'failed') result.textContent = t('add.testBad');
+    test.textContent = t(testing ? 'testStop' : 'test');
+    if (state === 'live') result.textContent = t('testOk');
+    if (state === 'failed') result.textContent = t('testBad');
   });
 });
 
-$('#country').append(
-  h('option', { value: '' }, t('add.pickCountry')),
-  h('option', { value: 'int' }, countryName('int')),
-  ...COUNTRIES.filter((c) => c !== 'int')
-    .map((c): [string, string] => [c, countryName(c)])
-    .sort((a, b) => a[1].localeCompare(b[1]))
-    .map(([value, name]) => h('option', { value }, name)),
-);
-$('#genres .chips').append(
-  ...GENRES.map((g): [string, string] => [g, t(`genre.${g}` as Key)])
-    .sort((a, b) => a[1].localeCompare(b[1]))
-    .map(([value, name]) => h('label', {}, h('input', { type: 'checkbox', value }), h('span', {}, name))),
-);
-
-async function loadEdited(): Promise<PublishedStation | undefined> {
+async function loadEdited(): Promise<StationDetails | undefined> {
   if (!id) return undefined;
-  const station = (await loadStations()).find((s) => s.id === id);
-  if (!station) {
-    notice(t('edit.unknown'));
+  const res = /^builtin:[a-z0-9-]+$/.test(id) ? await fetch(`/v1/stations/${id.slice(8)}.json`) : undefined;
+  if (!res?.ok) {
+    notice(t('error.unknown_station'));
     return undefined;
   }
-  $('#title').textContent = t('edit.title');
-  $('#intro').textContent = t('edit.lede', { name: station.name });
-  document.title = `${t('edit.title')} | Immerle`;
+  const station = (await res.json()) as StationDetails;
+  const title = t('editTitle', { name: station.name });
+  $('#title').textContent = title;
+  $('#intro').textContent = t('editLede');
+  document.title = document.title.replace(/^[^|]+/, `${title} `);
   return station;
 }
 
@@ -281,15 +323,14 @@ if (params.get('error') === 'signin') {
   history.replaceState(null, '', location.pathname);
 }
 try {
-  const [session, edited] = await Promise.all([api<Parameters<typeof account>[0]>('session'), loadEdited()]);
+  const [session, edited] = await Promise.all([api<Session>('session'), loadEdited()]);
   if (edited) {
     fill(edited);
     fillCover($('#preview'), edited);
   }
   restoreDraft();
-  if (id && !edited) $('#account').hidden = true;
-  else account(session);
-  if (session.user) await showMine();
+  if (!id || edited) account(session);
+  if (session.open && session.user) void showMine();
 } catch {
   notice(t('error.unknown'));
 }

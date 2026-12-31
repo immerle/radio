@@ -2,5 +2,31 @@
   "name": "Radio Classique",
   "streamUrl": "https://radioclassique.ice.infomaniak.ch/radioclassique-high.aac",
   "homepageUrl": "https://www.radioclassique.fr/",
+  "genres": [
+    "classical"
+  ],
+  "description": {
+    "en": "French commercial classical music station, founded in 1983. It also broadcasts business and political news.",
+    "fr": "Station privée française de musique classique, fondée en 1983. Elle propose aussi de l’information économique et politique."
+  },
+  "languages": [
+    "fr"
+  ],
+  "founded": 1983,
+  "owner": "Groupe Les Échos-Le Parisien",
+  "wikidata": "Q1340362",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Classique",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Classique"
+  },
+  "social": [
+    "https://x.com/radioclassique",
+    "https://www.facebook.com/r.classique",
+    "https://www.instagram.com/radioclassique"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q1340362",
+    "https://fr.wikipedia.org/wiki/Radio_Classique"
+  ],
   "order": 22
 }

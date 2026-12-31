@@ -2,5 +2,31 @@
   "name": "Radio Nova",
   "streamUrl": "https://novazz.ice.infomaniak.ch/novazz-128.mp3",
   "homepageUrl": "https://www.nova.fr/",
+  "genres": [
+    "eclectic"
+  ],
+  "description": {
+    "en": "Paris music station founded in 1981 by Jean-François Bizot. Its playlist ranges from alternative rock and jazz to hip-hop, electronic and world music.",
+    "fr": "Station musicale parisienne fondée en 1981 par Jean-François Bizot. Sa programmation va du rock alternatif et du jazz au hip-hop, à l’électro et aux musiques du monde."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1981,
+  "wikidata": "Q2292969",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Nova_(France)",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Nova_(France)"
+  },
+  "social": [
+    "https://x.com/laRadioNova",
+    "https://www.instagram.com/laradionova",
+    "https://www.youtube.com/channel/UCGvjUWz3mGV9cssraATuEsw"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q2292969",
+    "https://fr.wikipedia.org/wiki/Radio_Nova_(France)"
+  ],
   "order": 21
 }

@@ -2,5 +2,20 @@
   "name": "FIP Rock",
   "streamUrl": "https://stream.radiofrance.fr/fiprock/fiprock_hifi.m3u8",
   "homepageUrl": "https://www.radiofrance.fr/fip",
+  "genres": [
+    "rock"
+  ],
+  "description": {
+    "en": "Rock web radio from FIP, the music station of Radio France.",
+    "fr": "Webradio de FIP, la station musicale de Radio France, consacrée au rock."
+  },
+  "languages": [
+    "fr"
+  ],
+  "owner": "Radio France",
+  "sources": [
+    "https://www.wikidata.org/wiki/Q961891",
+    "https://www.radiofrance.fr/fip"
+  ],
   "order": 14
 }

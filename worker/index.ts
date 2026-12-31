@@ -1,8 +1,8 @@
 import {
-  COUNTRIES, ID_PREFIX, LIMITS, SLUG, inspectCover, serializeStation, slugify, stationErrors, streamKey,
-  type FieldError, type PublishedStation, type StationFile,
+  COUNTRIES, FIELDS, ID_PREFIX, LIMITS, SLUG, inspectCover, serializeStation, slugify, stationErrors, streamKey,
+  type FieldError, type PublishedStation, type StationDetails, type StationFile,
 } from '../shared/station.ts';
-import { GitHub, GitHubError, type Pull, type TreeEntry, type User } from './github.ts';
+import { GitHub, GitHubError, NotInstalledError, type Pull, type TreeEntry, type User } from './github.ts';
 import { clearCookie, openCookie, sealCookie } from './session.ts';
 
 export interface Env {
@@ -27,7 +27,7 @@ const MAX_OPEN_PER_USER = 5;
 /** One page of the GitHub API: past it, open pull requests need reviews, not company. */
 const MAX_OPEN_TOTAL = 100;
 /** The cover in base64, and room for the text fields. */
-const MAX_BODY = Math.ceil((LIMITS.coverBytes * 4) / 3) + 8_192;
+const MAX_BODY = Math.ceil((LIMITS.coverBytes * 4) / 3) + 32_768;
 
 class ApiError extends Error {
   readonly status: number;
@@ -59,6 +59,7 @@ export default {
     try {
       return await route(req, env, url);
     } catch (e) {
+      if (e instanceof NotInstalledError) return json({ error: { code: 'not_open' } }, 503);
       if (e instanceof ApiError) return json({ error: { code: e.code, fields: e.fields } }, e.status);
       console.error(e instanceof Error ? e.message : 'unknown error');
       return json({ error: { code: e instanceof GitHubError ? 'github' : 'internal' } }, e instanceof GitHubError ? 502 : 500);
@@ -71,8 +72,8 @@ async function route(req: Request, env: Env, url: URL): Promise<Response> {
   const configured = !!secret && secret.length >= 32 && !!GITHUB_CLIENT_ID && !!GITHUB_CLIENT_SECRET && !!GITHUB_APP_PRIVATE_KEY;
   const call = `${req.method} ${url.pathname}`;
   if (!configured) {
-    if (call === 'GET /api/session') return json({ configured: false, user: null });
-    throw new ApiError(503, 'not_configured');
+    if (call === 'GET /api/session') return json({ open: false, user: null });
+    throw new ApiError(503, 'not_open');
   }
   const github = new GitHub({
     apiUrl: env.GITHUB_API_URL ?? 'https://api.github.com',
@@ -87,7 +88,7 @@ async function route(req: Request, env: Env, url: URL): Promise<Response> {
   switch (call) {
     case 'GET /api/session': {
       const user = await openCookie<User>('session', secret, req);
-      return json({ configured: true, user: user && { login: user.login } });
+      return json({ open: await github.isInstalled(), user: user && { login: user.login } });
     }
 
     case 'GET /api/auth/login': {
@@ -100,14 +101,14 @@ async function route(req: Request, env: Env, url: URL): Promise<Response> {
       const pending = await openCookie<{ state: string; back: string }>('oauth', secret, req);
       const code = url.searchParams.get('code');
       if (!pending || !code || url.searchParams.get('state') !== pending.state) {
-        return redirect('/contribute?error=signin', clearCookie('oauth'));
+        return redirect(signInFailed(pending?.back), clearCookie('oauth'));
       }
       let user: User;
       try {
         user = await github.identify(code, callback);
       } catch (e) {
         console.error(e instanceof Error ? e.message : 'sign-in failed');
-        return redirect('/contribute?error=signin', clearCookie('oauth'));
+        return redirect(signInFailed(pending.back), clearCookie('oauth'));
       }
       return redirect(pending.back, clearCookie('oauth'), await sealCookie('session', secret, user, SESSION_SECONDS));
     }
@@ -130,7 +131,12 @@ async function route(req: Request, env: Env, url: URL): Promise<Response> {
       const published = await env.ASSETS.fetch(`${url.origin}/v1/stations.json`);
       if (!published.ok) throw new Error(`stations.json answered ${published.status}`);
       const { stations } = await published.json<{ stations: PublishedStation[] }>();
-      return json({ submission: pullView(await submit(github, user, submission, stations)) }, 201);
+      let base: StationDetails | undefined;
+      if (submission.slug) {
+        const res = await env.ASSETS.fetch(`${url.origin}/v1/stations/${submission.slug}.json`);
+        if (res.ok) base = await res.json<StationDetails>();
+      }
+      return json({ submission: pullView(await submit(github, user, submission, stations, base)) }, 201);
     }
   }
   throw new ApiError(404, 'not_found');
@@ -150,8 +156,11 @@ async function requireUser(req: Request, env: Env, secret: string): Promise<User
 
 /** Only a path of this site, or signing in would be an open redirect. */
 function safePath(path: string | null): string {
-  return path && /^\/(?:contribute(?:\?[\w=:%&-]*)?)?$/.test(path) ? path : '/contribute';
+  return path && /^\/(?:fr\/)?(?:contribute(?:\?[\w=:%&-]*)?)?$/.test(path) ? path : '/contribute';
 }
+
+/** Back to the form, in the language it was in. */
+const signInFailed = (back = '/contribute') => `${back.startsWith('/fr/') ? '/fr' : ''}/contribute?error=signin`;
 
 const isBy = (p: Pull, user: User) => p.head.ref.startsWith(`contrib/${user.id}/`);
 
@@ -223,7 +232,24 @@ async function readSubmission(req: Request): Promise<Submission> {
   return { slug, country: country as string, station: station as unknown as StationFile, cover: image };
 }
 
-async function submit(github: GitHub, user: User, s: Submission, published: PublishedStation[]): Promise<Pull> {
+/**
+ * What the contributor changed, on top of the file as it is now. The form was
+ * filled from the deployed site, which may be older than main: a field left as it
+ * was there must not undo what was merged since.
+ */
+function mergeEdit(current: StationFile, edited: StationFile, base: StationDetails | undefined): StationFile {
+  const same = (a: unknown, b: unknown) => serializeValue(a) === serializeValue(b);
+  const pick = (f: keyof StationFile) => (f === 'order' || (base && same(edited[f], base[f as keyof StationDetails])) ? current[f] : edited[f]);
+  return Object.fromEntries(FIELDS.map((f) => [f, pick(f)]).filter(([, v]) => v !== undefined)) as unknown as StationFile;
+}
+
+/** Published stations have "" and [] where files have nothing. */
+const serializeValue = (v: unknown) => {
+  if (v === undefined || v === '' || (Array.isArray(v) && !v.length)) return '';
+  return JSON.stringify(v, typeof v === 'object' && !Array.isArray(v) ? Object.keys(v as object).sort() : undefined);
+};
+
+async function submit(github: GitHub, user: User, s: Submission, published: PublishedStation[], base?: StationDetails): Promise<Pull> {
   const id = s.slug && ID_PREFIX + s.slug;
   const key = streamKey(s.station.streamUrl);
   const same = published.find((p) => p.id !== id && streamKey(p.streamUrl) === key);
@@ -255,7 +281,9 @@ async function submit(github: GitHub, user: User, s: Submission, published: Publ
     const file = `stations/${existing?.country}/${slug}.json`;
     if (!existing || !files.has(file)) throw new ApiError(404, 'unknown_station');
     const before = await github.readText(files.get(file)!);
-    station = { ...station, order: (JSON.parse(before) as StationFile).order };
+    station = mergeEdit(JSON.parse(before) as StationFile, station, base);
+    // Same rule for the country, which is the folder.
+    if (base?.country === s.country) s.country = existing.country;
     const moved = existing.country !== s.country;
     if (!moved && !s.cover && serializeStation(station) === before) throw new ApiError(422, 'no_change');
     for (const path of existing.files) {

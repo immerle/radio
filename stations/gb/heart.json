@@ -2,5 +2,26 @@
   "name": "Heart",
   "streamUrl": "https://media-ssl.musicradio.com/HeartLondonMP3",
   "homepageUrl": "https://www.heart.co.uk/",
+  "genres": [
+    "pop"
+  ],
+  "description": {
+    "en": "British network of adult contemporary music stations. This stream is Heart London.",
+    "fr": "Réseau britannique de stations de musique pop pour adultes. Ce flux est celui de Heart London."
+  },
+  "city": "London",
+  "languages": [
+    "en"
+  ],
+  "owner": "Global",
+  "wikidata": "Q3129015",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Heart_(radio_network)",
+    "fr": "https://fr.wikipedia.org/wiki/Heart_(radio_network)"
+  },
+  "sources": [
+    "https://www.wikidata.org/wiki/Q3129015",
+    "https://en.wikipedia.org/wiki/Heart_(radio_network)"
+  ],
   "order": 2
 }

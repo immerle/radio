@@ -1,6 +1,5 @@
 node_modules/
-dist/
-web/public/v1/
 .wrangler/
 .dev.vars*
 *.pem
+dist/

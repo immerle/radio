@@ -2,5 +2,34 @@
   "name": "France Musique",
   "streamUrl": "https://icecast.radiofrance.fr/francemusique-midfi.mp3",
   "homepageUrl": "https://www.radiofrance.fr/francemusique",
+  "genres": [
+    "classical",
+    "jazz"
+  ],
+  "description": {
+    "en": "Music station of the French public broadcaster Radio France, founded in 1954. It is mostly devoted to classical music and jazz, and airs the concerts of the two Radio France orchestras.",
+    "fr": "Station musicale de Radio France, fondée en 1954. Principalement consacrée au classique et au jazz, elle retransmet les concerts des deux orchestres de la maison."
+  },
+  "languages": [
+    "fr"
+  ],
+  "founded": 1954,
+  "owner": "Radio France",
+  "wikidata": "Q19909",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/France_Musique",
+    "fr": "https://fr.wikipedia.org/wiki/France_Musique"
+  },
+  "social": [
+    "https://x.com/francemusique",
+    "https://www.facebook.com/RadioFranceMusique",
+    "https://www.instagram.com/francemusique",
+    "https://www.youtube.com/channel/UCiPYZkZeNbYTQZKNMlB0Gsw",
+    "https://www.tiktok.com/@francemusique"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q19909",
+    "https://fr.wikipedia.org/wiki/France_Musique"
+  ],
   "order": 10
 }

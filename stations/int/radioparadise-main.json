@@ -2,5 +2,29 @@
   "name": "Radio Paradise — Main Mix",
   "streamUrl": "https://stream.radioparadise.com/mp3-128",
   "homepageUrl": "https://radioparadise.com/",
+  "genres": [
+    "eclectic"
+  ],
+  "description": {
+    "en": "Listener-supported internet radio from the United States. Its mixes, across many genres, are put together by people rather than software.",
+    "fr": "Radio en ligne américaine financée par ses auditeurs. Ses enchaînements, tous genres confondus, sont composés par des humains et non par un logiciel."
+  },
+  "languages": [
+    "en"
+  ],
+  "wikidata": "Q3416792",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Paradise",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Paradise"
+  },
+  "social": [
+    "https://x.com/radioparadise",
+    "https://www.facebook.com/RadioParadise"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q3416792",
+    "https://radioparadise.com/about",
+    "https://en.wikipedia.org/wiki/Radio_Paradise"
+  ],
   "order": 1
 }

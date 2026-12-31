@@ -2,5 +2,21 @@
   "name": "SomaFM — Groove Salad",
   "streamUrl": "https://ice.somafm.com/groovesalad-128-mp3",
   "homepageUrl": "https://somafm.com/groovesalad/",
+  "genres": [
+    "ambient",
+    "electronic"
+  ],
+  "description": {
+    "en": "Channel of the listener-supported web radio SomaFM, devoted to downtempo and chillout electronic music.",
+    "fr": "Canal de la webradio SomaFM, financée par ses auditeurs, consacré à la musique électronique downtempo et chillout."
+  },
+  "city": "San Francisco",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://somafm.com/groovesalad/",
+    "https://en.wikipedia.org/wiki/SomaFM"
+  ],
   "order": 2
 }

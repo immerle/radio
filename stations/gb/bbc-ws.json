@@ -2,5 +2,34 @@
   "name": "BBC World Service",
   "streamUrl": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
   "homepageUrl": "https://www.bbc.co.uk/worldserviceradio",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "description": {
+    "en": "The BBC’s international radio service, launched in December 1932. It broadcasts news and discussion in more than 40 languages; this stream is in English.",
+    "fr": "Service international de la BBC, lancé en décembre 1932. Il diffuse informations et débats dans plus de 40 langues ; ce flux est en anglais."
+  },
+  "city": "London",
+  "languages": [
+    "en"
+  ],
+  "founded": 1932,
+  "owner": "BBC",
+  "wikidata": "Q423289",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/BBC_World_Service",
+    "fr": "https://fr.wikipedia.org/wiki/BBC_World_Service"
+  },
+  "social": [
+    "https://x.com/bbcworldservice",
+    "https://www.facebook.com/bbcworldservice",
+    "https://www.instagram.com/bbcworldservice",
+    "https://www.youtube.com/channel/UCQXHTFnQYFTqN0MqmNh9EIA"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q423289",
+    "https://en.wikipedia.org/wiki/BBC_World_Service"
+  ],
   "order": 5
 }

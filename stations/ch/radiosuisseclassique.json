@@ -2,5 +2,23 @@
   "name": "Radio Suisse Classique",
   "streamUrl": "https://stream.srg-ssr.ch/m/rsc_de/mp3_128",
   "homepageUrl": "https://www.radioswissclassic.ch/",
+  "genres": [
+    "classical"
+  ],
+  "description": {
+    "en": "Swiss public radio station that plays classical music around the clock, without advertising. It belongs to SRG SSR.",
+    "fr": "Station publique suisse qui diffuse de la musique classique jour et nuit, sans publicité. Elle appartient à la SSR."
+  },
+  "founded": 1998,
+  "owner": "SRG SSR",
+  "wikidata": "Q2126309",
+  "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Swiss_Classic"
+  },
+  "sources": [
+    "https://www.wikidata.org/wiki/Q2126309",
+    "https://www.radioswissclassic.ch/en/about-us",
+    "https://fr.wikipedia.org/wiki/Radio_Swiss_Classic"
+  ],
   "order": 1
 }

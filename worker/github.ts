@@ -42,6 +42,9 @@ export class GitHubError extends Error {
   }
 }
 
+/** The GitHub App is not installed on the repository (yet, or any more). */
+export class NotInstalledError extends Error {}
+
 const b64url = (bytes: Uint8Array) => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
 
 /** Imports the key as GitHub hands it out (PKCS#1), or already in PKCS#8. */
@@ -59,6 +62,8 @@ async function importKey(pem: string): Promise<CryptoKey> {
 }
 
 let installation: { token: string; expires: number; key: string } | undefined;
+/** When and where the app was last seen missing, so as not to ask on each visit. */
+let missing: { until: number; key: string } | undefined;
 
 export class GitHub {
   readonly config: GitHubConfig;
@@ -113,12 +118,17 @@ export class GitHub {
   private async installationToken(): Promise<string> {
     const key = `${this.config.apiUrl} ${this.config.repo}`;
     if (installation?.key === key && installation.expires > Date.now() + 60_000) return installation.token;
+    if (missing?.key === key && missing.until > Date.now()) throw new NotInstalledError();
     const now = Math.floor(Date.now() / 1000);
     const text = (v: unknown) => b64url(new TextEncoder().encode(JSON.stringify(v)));
     const payload = `${text({ alg: 'RS256', typ: 'JWT' })}.${text({ iat: now - 60, exp: now + 540, iss: this.config.clientId })}`;
     const signature = await crypto.subtle.sign('RSASSA-PKCS1-v1_5', await importKey(this.config.privateKey), new TextEncoder().encode(payload));
     const jwt = `${payload}.${b64url(new Uint8Array(signature))}`;
-    const { id } = await this.request<{ id: number }>('installation', `${this.config.apiUrl}/repos/${this.config.repo}/installation`, jwt);
+    const { id } = await this.request<{ id: number }>('installation', `${this.config.apiUrl}/repos/${this.config.repo}/installation`, jwt).catch((e) => {
+      if (!(e instanceof GitHubError) || e.status !== 404) throw e;
+      missing = { until: Date.now() + 60_000, key };
+      throw new NotInstalledError();
+    });
     const created = await this.request<{ token: string; expires_at: string }>(
       'installation token',
       `${this.config.apiUrl}/app/installations/${id}/access_tokens`,
@@ -128,6 +138,17 @@ export class GitHub {
     );
     installation = { token: created.token, expires: Date.parse(created.expires_at), key };
     return created.token;
+  }
+
+  /** Whether suggestions can be sent. A GitHub failure is not a no: it says nothing. */
+  async isInstalled(): Promise<boolean> {
+    try {
+      await this.installationToken();
+    } catch (e) {
+      if (e instanceof NotInstalledError) return false;
+      console.error(e instanceof Error ? e.message : 'installation check failed');
+    }
+    return true;
   }
 
   private async repo<T>(what: string, path: string, method = 'GET', body?: unknown): Promise<T> {

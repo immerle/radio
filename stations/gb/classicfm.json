@@ -2,5 +2,32 @@
   "name": "Classic FM",
   "streamUrl": "https://media-ssl.musicradio.com/ClassicFMMP3",
   "homepageUrl": "https://www.classicfm.com/",
+  "genres": [
+    "classical"
+  ],
+  "description": {
+    "en": "British commercial classical music station, launched nationwide in 1992.",
+    "fr": "Station privée britannique de musique classique, lancée en 1992 dans tout le pays."
+  },
+  "city": "London",
+  "languages": [
+    "en"
+  ],
+  "founded": 1992,
+  "owner": "Global",
+  "wikidata": "Q5128150",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Classic_FM_(UK)",
+    "fr": "https://fr.wikipedia.org/wiki/Classic_FM"
+  },
+  "social": [
+    "https://x.com/ClassicFM",
+    "https://www.instagram.com/classicfm",
+    "https://www.youtube.com/channel/UCw7UqWQHu9ouxy6laSdtiiw"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q5128150",
+    "https://en.wikipedia.org/wiki/Classic_FM_(UK)"
+  ],
   "order": 3
 }

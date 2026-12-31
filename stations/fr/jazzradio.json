@@ -2,5 +2,27 @@
   "name": "Jazz Radio",
   "streamUrl": "https://start-jazzradio.ice.infomaniak.ch/jazzradio-high.mp3",
   "homepageUrl": "https://www.jazzradio.fr/",
+  "genres": [
+    "jazz",
+    "soul"
+  ],
+  "description": {
+    "en": "French station based in Lyon, devoted to jazz, with soul, funk and blues alongside.",
+    "fr": "Station française installée à Lyon, consacrée au jazz et ouverte à la soul, au funk et au blues."
+  },
+  "city": "Lyon",
+  "languages": [
+    "fr"
+  ],
+  "owner": "Espace Group",
+  "wikidata": "Q977817",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Jazz_Radio",
+    "fr": "https://fr.wikipedia.org/wiki/Jazz_Radio"
+  },
+  "sources": [
+    "https://www.wikidata.org/wiki/Q977817",
+    "https://fr.wikipedia.org/wiki/Jazz_Radio"
+  ],
   "order": 23
 }

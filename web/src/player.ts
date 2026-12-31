@@ -43,7 +43,8 @@ export async function play(url: string, onState: (state: PlayerState) => void): 
       audio.src = url;
     }
     await audio.play();
-  } catch {
-    if (mine === run) notify('failed');
+  } catch (e) {
+    // Browsers may refuse a sound that no click asked for: that is not a failure.
+    if (mine === run) notify((e as Error).name === 'NotAllowedError' ? 'idle' : 'failed');
   }
 }

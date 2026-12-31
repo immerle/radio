@@ -2,5 +2,33 @@
   "name": "Cadena Dial",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
   "homepageUrl": "https://www.cadenadial.com/",
+  "genres": [
+    "pop",
+    "latin"
+  ],
+  "description": {
+    "en": "Spanish music network of the PRISA group, on air since 1990. It plays pop sung in Spanish.",
+    "fr": "Réseau musical espagnol du groupe PRISA, à l’antenne depuis 1990. Il diffuse de la pop chantée en espagnol."
+  },
+  "city": "Madrid",
+  "languages": [
+    "es"
+  ],
+  "founded": 1990,
+  "owner": "Grupo PRISA",
+  "wikidata": "Q1700228",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Cadena_Dial",
+    "fr": "https://fr.wikipedia.org/wiki/Cadena_Dial"
+  },
+  "social": [
+    "https://x.com/Cadena_Dial",
+    "https://www.facebook.com/cadenadial",
+    "https://www.instagram.com/cadena_dial"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q1700228",
+    "https://en.wikipedia.org/wiki/Cadena_Dial"
+  ],
   "order": 3
 }

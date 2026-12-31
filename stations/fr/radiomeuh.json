@@ -2,5 +2,32 @@
   "name": "Radio Meuh",
   "streamUrl": "http://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3",
   "homepageUrl": "https://www.radiomeuh.com/",
+  "genres": [
+    "eclectic"
+  ],
+  "description": {
+    "en": "Independent web radio created in 2007 in La Clusaz, in the French Alps.",
+    "fr": "Webradio indépendante créée en 2007 à La Clusaz, dans les Alpes."
+  },
+  "city": "La Clusaz",
+  "languages": [
+    "fr"
+  ],
+  "founded": 2007,
+  "owner": "Association Radio Meuh",
+  "wikidata": "Q30739985",
+  "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Meuh"
+  },
+  "social": [
+    "https://x.com/radiomeuh",
+    "https://www.facebook.com/radiomeuh",
+    "https://www.instagram.com/radiomeuh",
+    "https://www.youtube.com/channel/UCvh-jNzdhDuhyuXUk9O1aXg"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q30739985",
+    "https://fr.wikipedia.org/wiki/Radio_Meuh"
+  ],
   "order": 13
 }

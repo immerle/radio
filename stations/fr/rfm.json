@@ -2,5 +2,29 @@
   "name": "RFM",
   "streamUrl": "https://rfm.lmn.fm/rfm.mp3",
   "homepageUrl": "https://www.rfm.fr/",
+  "genres": [
+    "pop"
+  ],
+  "description": {
+    "en": "French commercial music network, on air since 1981, with local stations that add their own programmes.",
+    "fr": "Réseau musical privé français, à l’antenne depuis 1981, dont les stations locales proposent aussi leurs propres programmes."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1981,
+  "wikidata": "Q3415172",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/RFM_(French_radio_station)",
+    "fr": "https://fr.wikipedia.org/wiki/RFM"
+  },
+  "social": [
+    "https://x.com/RFMFrance"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q3415172",
+    "https://fr.wikipedia.org/wiki/RFM"
+  ],
   "order": 20
 }

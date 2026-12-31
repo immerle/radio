@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; media-src blob: https: http:; connect-src 'self' https:; worker-src blob:; form-action 'none'; base-uri 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; media-src blob: https: http:; connect-src 'self' https:; worker-src blob:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Strict-Transport-Security: max-age=31536000
@@ -11,7 +11,7 @@
 /v1/*
   Access-Control-Allow-Origin: *
 
-/v1/stations.json
+/v1/*.json
   Cache-Control: public, max-age=300
 
 /v1/covers/*

@@ -2,5 +2,20 @@
   "name": "SomaFM — Drone Zone",
   "streamUrl": "https://ice.somafm.com/dronezone-128-mp3",
   "homepageUrl": "https://somafm.com/dronezone/",
+  "genres": [
+    "ambient"
+  ],
+  "description": {
+    "en": "Channel of the listener-supported web radio SomaFM, devoted to atmospheric space music and ambient textures with very little beat.",
+    "fr": "Canal de la webradio SomaFM, financée par ses auditeurs, consacré à la space music et aux textures ambient, presque sans rythme."
+  },
+  "city": "San Francisco",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://somafm.com/dronezone/",
+    "https://en.wikipedia.org/wiki/SomaFM"
+  ],
   "order": 3
 }
