@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Page not found | Immerle radio</title>
+    <meta name="description" content="This page does not exist." />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.png" />
+    <script src="/theme.js"></script>
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/common.ts"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="28" /><span>Immerle <b>radio</b></span></a>
+      <nav aria-label="Main" data-i18n-label="nav.main">
+        <a href="/" data-i18n="nav.stations">Stations</a>
+        <a href="/contribute" data-i18n="nav.add">Add a station</a>
+      </nav>
+      <div class="tools">
+        <button type="button" class="ghost" id="lang" lang="fr" aria-label="Passer en français">FR</button>
+        <button type="button" class="ghost" id="theme" aria-label="Switch theme" data-i18n-label="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18V3Z" fill="currentColor" /><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6" /></svg></button>
+      </div>
+    </header>
+    <main id="main" class="narrow">
+      <h1 data-i18n="404.title">Nothing on this frequency</h1>
+      <p class="lede" data-i18n="404.lede">This page does not exist.</p>
+      <p><a class="primary" href="/" data-i18n="404.back">See the stations</a></p>
+    </main>
+    <footer class="foot">
+      <p data-i18n="foot.what">The station list of Immerle, the self-hosted music server.</p>
+      <p>
+        <a href="https://immerle.com">immerle.com</a>
+        <a href="https://github.com/immerle/radio">GitHub</a>
+        <a href="/v1/stations.json">stations.json</a>
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Internet radio stations | Immerle</title>
+    <meta name="description" content="The internet radio stations that come with Immerle, the self-hosted music server. Listen to them here, or add the one that is missing." />
+    <meta name="color-scheme" content="dark light" />
+    <meta property="og:title" content="Internet radio stations | Immerle" />
+    <meta property="og:description" content="The internet radio stations that come with Immerle, the self-hosted music server. Listen to them here, or add the one that is missing." />
+    <meta property="og:url" content="https://radio.immerle.com/" />
+    <meta property="og:image" content="https://immerle.com/img/social-card.png" />
+    <link rel="canonical" href="https://radio.immerle.com/" />
+    <link rel="icon" href="/favicon.png" />
+    <script src="/theme.js"></script>
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/index.ts"></script>
+  </head>
+  <body data-page="index">
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="28" /><span>Immerle <b>radio</b></span></a>
+      <nav aria-label="Main" data-i18n-label="nav.main">
+        <a href="/" data-i18n="nav.stations" aria-current="page">Stations</a>
+        <a href="/contribute" data-i18n="nav.add">Add a station</a>
+      </nav>
+      <div class="tools">
+        <button type="button" class="ghost" id="lang" lang="fr" aria-label="Passer en français">FR</button>
+        <button type="button" class="ghost" id="theme" aria-label="Switch theme" data-i18n-label="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18V3Z" fill="currentColor" /><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6" /></svg></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <p class="kicker" id="count">&nbsp;</p>
+        <h1 data-i18n="hero.title">The world's radio, on your own server</h1>
+        <p class="lede" data-i18n="hero.lede">Every station here comes with Immerle. Listen right away, or add the one that is missing.</p>
+        <p class="ctas"><a class="primary" href="/contribute" data-i18n="nav.add">Add a station</a></p>
+      </section>
+      <form class="filters" role="search" id="filters">
+        <input type="search" id="q" autocomplete="off" placeholder="Search a station" aria-label="Search a station" data-i18n-placeholder="search" data-i18n-label="search" />
+        <select id="country" aria-label="Country" data-i18n-label="field.country"></select>
+        <select id="genre" aria-label="Genre" data-i18n-label="field.genre" hidden></select>
+      </form>
+      <p class="sr" id="result" role="status"></p>
+      <div id="list"><noscript>This list needs JavaScript. The stations are also in <a href="https://github.com/immerle/radio/tree/main/stations">the repository</a>.</noscript></div>
+    </main>
+    <footer class="foot">
+      <p data-i18n="foot.what">The station list of Immerle, the self-hosted music server.</p>
+      <p>
+        <a href="https://immerle.com">immerle.com</a>
+        <a href="https://github.com/immerle/radio">GitHub</a>
+        <a href="/v1/stations.json">stations.json</a>
+      </p>
+    </footer>
+    <section class="tuner" id="tuner" aria-label="Player" data-i18n-label="player" hidden>
+      <button type="button" class="play" id="play"></button>
+      <div class="now">
+        <span class="cover" id="now-cover"></span>
+        <p><strong id="now-name"></strong><span id="now-sub" role="status"></span></p>
+      </div>
+      <div class="dial">
+        <input type="range" id="dial" min="0" step="1" aria-label="Turn the dial" data-i18n-label="dial" />
+        <div class="bands" id="bands" aria-hidden="true"></div>
+      </div>
+    </section>
+  </body>
+</html>
