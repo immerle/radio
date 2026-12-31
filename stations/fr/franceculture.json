@@ -1,0 +1,6 @@
+{
+  "name": "France Culture",
+  "streamUrl": "https://icecast.radiofrance.fr/franceculture-midfi.mp3",
+  "homepageUrl": "https://www.radiofrance.fr/franceculture",
+  "order": 9
+}
