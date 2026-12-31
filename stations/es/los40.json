@@ -2,5 +2,31 @@
   "name": "LOS40",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40.mp3",
   "homepageUrl": "https://los40.com/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "description": {
+    "en": "Spanish hit music station. It began in 1966 as a programme on Radio Madrid and became a station of its own in 1979.",
+    "fr": "Station musicale espagnole consacrée aux tubes. Née en 1966 comme émission de Radio Madrid, elle devient une station à part entière en 1979."
+  },
+  "city": "Madrid",
+  "languages": [
+    "es"
+  ],
+  "founded": 1966,
+  "owner": "Grupo PRISA",
+  "wikidata": "Q686964",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Los_40",
+    "fr": "https://fr.wikipedia.org/wiki/Los_40"
+  },
+  "social": [
+    "https://www.facebook.com/los40"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q686964",
+    "https://en.wikipedia.org/wiki/Los_40"
+  ],
   "order": 1
 }

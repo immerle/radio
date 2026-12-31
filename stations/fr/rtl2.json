@@ -2,5 +2,30 @@
   "name": "RTL2",
   "streamUrl": "https://streaming.radio.rtl.fr/rtl2-1-44-128",
   "homepageUrl": "https://www.rtl2.fr/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "description": {
+    "en": "French commercial pop and rock station. It took the name RTL2 in 1995.",
+    "fr": "Station privée française au format pop-rock. Elle s’appelle RTL2 depuis 1995."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "owner": "Groupe M6",
+  "wikidata": "Q1613740",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/RTL2_(France)",
+    "fr": "https://fr.wikipedia.org/wiki/RTL2"
+  },
+  "social": [
+    "https://www.instagram.com/rtl2officiel"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q1613740",
+    "https://fr.wikipedia.org/wiki/RTL2"
+  ],
   "order": 3
 }

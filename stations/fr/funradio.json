@@ -2,5 +2,34 @@
   "name": "Fun Radio",
   "streamUrl": "https://streaming.radio.funradio.fr/fun-1-44-128",
   "homepageUrl": "https://www.funradio.fr/",
+  "genres": [
+    "dance",
+    "hits"
+  ],
+  "description": {
+    "en": "French commercial music station created in 1985, centred on dance and electronic hits.",
+    "fr": "Station musicale privée française créée en 1985, axée sur les tubes dance et électro."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1985,
+  "owner": "Groupe M6",
+  "wikidata": "Q650913",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Fun_Radio_(France)",
+    "fr": "https://fr.wikipedia.org/wiki/Fun_Radio"
+  },
+  "social": [
+    "https://x.com/funradio_fr",
+    "https://www.facebook.com/funradiofr",
+    "https://www.instagram.com/funradio",
+    "https://www.youtube.com/channel/UCr6XHXxTQTCnbH-D5_gOzDA"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q650913",
+    "https://fr.wikipedia.org/wiki/Fun_Radio"
+  ],
   "order": 4
 }

@@ -2,5 +2,20 @@
   "name": "FIP Electro",
   "streamUrl": "https://stream.radiofrance.fr/fipelectro/fipelectro_hifi.m3u8",
   "homepageUrl": "https://www.radiofrance.fr/fip",
+  "genres": [
+    "electronic"
+  ],
+  "description": {
+    "en": "Electronic music web radio from FIP, the music station of Radio France.",
+    "fr": "Webradio de FIP, la station musicale de Radio France, consacrée aux musiques électroniques."
+  },
+  "languages": [
+    "fr"
+  ],
+  "owner": "Radio France",
+  "sources": [
+    "https://www.wikidata.org/wiki/Q961891",
+    "https://www.radiofrance.fr/fip"
+  ],
   "order": 17
 }

@@ -2,5 +2,34 @@
   "name": "NRJ",
   "streamUrl": "https://scdn.nrjaudio.fm/audio1/fr/30001/mp3_128.mp3?origine=immerle",
   "homepageUrl": "https://www.nrj.fr/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "description": {
+    "en": "French commercial hit music station, founded in 1981. It gave its name to NRJ Group.",
+    "fr": "Station musicale privée française dédiée aux tubes, fondée en 1981. Elle a donné son nom à NRJ Group."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1981,
+  "owner": "NRJ Group",
+  "wikidata": "Q1961361",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/NRJ",
+    "fr": "https://fr.wikipedia.org/wiki/NRJ"
+  },
+  "social": [
+    "https://x.com/NRJhitmusiconly",
+    "https://www.facebook.com/nrjradio",
+    "https://www.instagram.com/nrjhitmusiconly",
+    "https://www.youtube.com/channel/UCCXCqCR3s-McFHDGnl4ta_A"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q1961361",
+    "https://fr.wikipedia.org/wiki/NRJ"
+  ],
   "order": 1
 }

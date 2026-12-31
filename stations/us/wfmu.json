@@ -2,5 +2,37 @@
   "name": "WFMU Freeform",
   "streamUrl": "https://stream0.wfmu.org/freeform-128k",
   "homepageUrl": "https://wfmu.org/",
+  "genres": [
+    "eclectic"
+  ],
+  "description": {
+    "en": "Non-commercial community station funded by its listeners. Programming is freeform: each presenter is free to choose what to play.",
+    "fr": "Station communautaire non commerciale, financée par ses auditeurs. Sa programmation est libre : chaque animateur choisit ce qu’il diffuse."
+  },
+  "city": "Jersey City",
+  "languages": [
+    "en"
+  ],
+  "founded": 1958,
+  "owner": "Auricle Communications",
+  "frequencies": [
+    "91.1 FM New Jersey",
+    "90.1 FM Mount Hope, New York"
+  ],
+  "wikidata": "Q1434878",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/WFMU",
+    "fr": "https://fr.wikipedia.org/wiki/WFMU"
+  },
+  "social": [
+    "https://x.com/WFMU",
+    "https://www.facebook.com/wfmuradio",
+    "https://www.instagram.com/wfmu",
+    "https://www.youtube.com/channel/UC5VDxBkZ9ftHkP82UoHPuEg"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q1434878",
+    "https://en.wikipedia.org/wiki/WFMU"
+  ],
   "order": 3
 }

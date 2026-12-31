@@ -2,5 +2,38 @@
   "name": "KEXP 90.3 Seattle",
   "streamUrl": "https://kexp-mp3-128.streamguys1.com/kexp128.mp3",
   "homepageUrl": "https://www.kexp.org/",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "description": {
+    "en": "Non-profit station in Seattle, affiliated with the University of Washington. Its presenters choose the music, mostly indie and alternative rock, and artists regularly play live in its studios.",
+    "fr": "Station associative de Seattle, affiliée à l’université de Washington. Ses animateurs choisissent la musique, surtout du rock indépendant et alternatif, et des artistes jouent régulièrement dans ses studios."
+  },
+  "city": "Seattle",
+  "languages": [
+    "en"
+  ],
+  "founded": 1972,
+  "owner": "Friends of KEXP",
+  "frequencies": [
+    "90.3 FM Seattle"
+  ],
+  "wikidata": "Q761627",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/KEXP",
+    "fr": "https://fr.wikipedia.org/wiki/KEXP-FM"
+  },
+  "social": [
+    "https://x.com/kexp",
+    "https://www.facebook.com/kexp.fm",
+    "https://www.instagram.com/kexp",
+    "https://www.youtube.com/channel/UC3I2GFN_F8WudD_2jUZbojA"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q761627",
+    "https://www.kexp.org/about/",
+    "https://en.wikipedia.org/wiki/KEXP"
+  ],
   "order": 1
 }

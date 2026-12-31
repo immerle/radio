@@ -2,5 +2,32 @@
   "name": "FIP",
   "streamUrl": "https://icecast.radiofrance.fr/fip-midfi.mp3",
   "homepageUrl": "https://www.fip.fr/",
+  "genres": [
+    "eclectic"
+  ],
+  "description": {
+    "en": "Music station of the French public broadcaster Radio France, created in 1971. The name first stood for France Inter Paris.",
+    "fr": "Station musicale du service public, créée en 1971 et rattachée à Radio France. Son nom signifiait à l’origine France Inter Paris."
+  },
+  "languages": [
+    "fr"
+  ],
+  "founded": 1971,
+  "owner": "Radio France",
+  "wikidata": "Q961891",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/FIP_(radio_station)",
+    "fr": "https://fr.wikipedia.org/wiki/FIP_(radio)"
+  },
+  "social": [
+    "https://x.com/fipradio",
+    "https://www.facebook.com/fipradio",
+    "https://www.instagram.com/fipradio"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q961891",
+    "https://www.radiofrance.com/fip",
+    "https://fr.wikipedia.org/wiki/FIP_(radio)"
+  ],
   "order": 11
 }

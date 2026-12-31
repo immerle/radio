@@ -2,5 +2,28 @@
   "name": "Cadena SER",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3",
   "homepageUrl": "https://cadenaser.com/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "description": {
+    "en": "Spanish general-interest radio network, founded in 1924. Local studios across the country add their own news to the national programmes from Madrid.",
+    "fr": "Réseau de radio généraliste espagnol, fondé en 1924. Des studios locaux dans tout le pays complètent les programmes nationaux venus de Madrid."
+  },
+  "city": "Madrid",
+  "languages": [
+    "es"
+  ],
+  "founded": 1924,
+  "owner": "Grupo PRISA",
+  "wikidata": "Q1025113",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Cadena_SER",
+    "fr": "https://fr.wikipedia.org/wiki/Cadena_SER"
+  },
+  "sources": [
+    "https://www.wikidata.org/wiki/Q1025113",
+    "https://en.wikipedia.org/wiki/Cadena_SER"
+  ],
   "order": 2
 }

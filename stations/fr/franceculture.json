@@ -2,5 +2,34 @@
   "name": "France Culture",
   "streamUrl": "https://icecast.radiofrance.fr/franceculture-midfi.mp3",
   "homepageUrl": "https://www.radiofrance.fr/franceculture",
+  "genres": [
+    "culture",
+    "talk"
+  ],
+  "description": {
+    "en": "Cultural station of the French public broadcaster Radio France. Descended from a national programme launched in 1945, it has carried its present name since 1963.",
+    "fr": "Station culturelle nationale de Radio France. Héritière d’un programme national lancé en 1945, elle porte son nom actuel depuis 1963."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "owner": "Radio France",
+  "wikidata": "Q19908",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/France_Culture",
+    "fr": "https://fr.wikipedia.org/wiki/France_Culture"
+  },
+  "social": [
+    "https://x.com/franceculture",
+    "https://www.facebook.com/franceculture",
+    "https://www.instagram.com/franceculture",
+    "https://www.youtube.com/channel/UCd5DKToXYTKAQ6khzewww2g",
+    "https://www.tiktok.com/@franceculture"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q19908",
+    "https://fr.wikipedia.org/wiki/France_Culture"
+  ],
   "order": 9
 }

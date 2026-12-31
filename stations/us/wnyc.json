@@ -2,5 +2,31 @@
   "name": "WNYC 93.9 FM",
   "streamUrl": "https://fm939.wnyc.org/wnycfm",
   "homepageUrl": "https://www.wnyc.org/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "description": {
+    "en": "Public radio station in New York. It broadcasts NPR and BBC World Service programmes as well as its own, such as Radiolab and On the Media.",
+    "fr": "Station de radio publique de New York. Elle diffuse des programmes de NPR et du BBC World Service, ainsi que les siens, comme Radiolab et On the Media."
+  },
+  "city": "New York",
+  "languages": [
+    "en"
+  ],
+  "founded": 1943,
+  "owner": "New York Public Radio",
+  "frequencies": [
+    "93.9 FM New York"
+  ],
+  "wikidata": "Q24204255",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/WNYC-FM"
+  },
+  "sources": [
+    "https://www.wikidata.org/wiki/Q24204255",
+    "https://www.wnyc.org/about/",
+    "https://en.wikipedia.org/wiki/WNYC-FM"
+  ],
   "order": 2
 }

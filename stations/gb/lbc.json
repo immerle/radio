@@ -2,5 +2,35 @@
   "name": "LBC",
   "streamUrl": "https://media-ssl.musicradio.com/LBCLondonMP3",
   "homepageUrl": "https://www.lbc.co.uk/",
+  "genres": [
+    "talk",
+    "news"
+  ],
+  "description": {
+    "en": "British talk and phone-in station. It opened in London in October 1973 as the first licensed commercial radio station in the UK, and has been available nationwide since 2014.",
+    "fr": "Station britannique de débats et d’échanges avec les auditeurs. Ouverte à Londres en octobre 1973, première radio commerciale autorisée du pays, elle est diffusée dans tout le Royaume-Uni depuis 2014."
+  },
+  "city": "London",
+  "languages": [
+    "en"
+  ],
+  "founded": 1973,
+  "owner": "Global",
+  "frequencies": [
+    "97.3 FM London"
+  ],
+  "wikidata": "Q6457273",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/LBC"
+  },
+  "social": [
+    "https://x.com/LBC",
+    "https://www.facebook.com/LBC",
+    "https://www.instagram.com/lbc"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q6457273",
+    "https://en.wikipedia.org/wiki/LBC"
+  ],
   "order": 4
 }

@@ -2,5 +2,34 @@
   "name": "Europe 1",
   "streamUrl": "https://stream.europe1.fr/europe1.mp3",
   "homepageUrl": "https://www.europe1.fr/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "description": {
+    "en": "French general-interest commercial station, on air since 1955. It started out as Europe no 1.",
+    "fr": "Station généraliste privée française, à l’antenne depuis 1955. Elle s’est d’abord appelée Europe no 1."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1955,
+  "wikidata": "Q314407",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Europe_1",
+    "fr": "https://fr.wikipedia.org/wiki/Europe_1"
+  },
+  "social": [
+    "https://x.com/Europe1",
+    "https://www.facebook.com/Europe1",
+    "https://www.instagram.com/europe1",
+    "https://www.youtube.com/channel/UCIMGfEAERXjmWwQeg15BFsg",
+    "https://www.tiktok.com/@europe1"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q314407",
+    "https://fr.wikipedia.org/wiki/Europe_1"
+  ],
   "order": 6
 }

@@ -2,5 +2,33 @@
   "name": "RTL",
   "streamUrl": "https://streaming.radio.rtl.fr/rtl-1-44-128",
   "homepageUrl": "https://www.rtl.fr/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "description": {
+    "en": "French general-interest commercial station. It was created in 1933 as Radio Luxembourg.",
+    "fr": "Station généraliste privée française. Elle est née en 1933 sous le nom de Radio Luxembourg."
+  },
+  "city": "Neuilly-sur-Seine",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1933,
+  "owner": "Groupe M6",
+  "wikidata": "Q1351173",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/RTL_(French_radio)",
+    "fr": "https://fr.wikipedia.org/wiki/RTL"
+  },
+  "social": [
+    "https://x.com/RTLFrance",
+    "https://www.facebook.com/RTL",
+    "https://www.instagram.com/rtl_france"
+  ],
+  "sources": [
+    "https://www.wikidata.org/wiki/Q1351173",
+    "https://fr.wikipedia.org/wiki/RTL"
+  ],
   "order": 2
 }
