@@ -26,9 +26,8 @@ export const LANGUAGES = (
   'ty ug uk ur uz ve vi vo wa wo xh yi yo za zh zu'
 ).split(' ');
 
-/** The languages of the site, and so of the descriptions. English is the default. */
-export const SITE_LANGS = ['en', 'fr'] as const;
-export type SiteLang = (typeof SITE_LANGS)[number];
+/** One text per language, by ISO 639-1 code: any of them, not only those of the site. */
+export type ByLang = Record<string, string>;
 
 /** Where a social link may point, and how it is called. */
 export const SOCIAL: Record<string, string> = {
@@ -45,7 +44,7 @@ export const SOCIAL: Record<string, string> = {
 
 export const LIMITS = {
   name: 80, url: 500, genres: 3, coverBytes: 150_000, coverMin: 64, coverMax: 512,
-  description: 600, city: 80, languages: 3, owner: 100, frequencies: 30, frequencyArea: 60, social: 8, sources: 10,
+  description: 600, texts: 12, city: 80, languages: 3, owner: 100, frequencies: 30, frequencyArea: 60, social: 8, sources: 10,
 };
 
 /** What a stations/<country>/<slug>.json file holds. */
@@ -55,7 +54,7 @@ export interface StationFile {
   homepageUrl?: string;
   genres?: string[];
   /** Plain text, one paragraph per language. */
-  description?: Partial<Record<SiteLang, string>>;
+  description?: ByLang;
   city?: string;
   languages?: string[];
   /** Year. */
@@ -64,7 +63,7 @@ export interface StationFile {
   /** "100.3 FM Paris", "9A DAB+ Paris", "1026 AM". */
   frequencies?: string[];
   wikidata?: string;
-  wikipedia?: Partial<Record<SiteLang, string>>;
+  wikipedia?: ByLang;
   social?: string[];
   /** Where the facts come from. */
   sources?: string[];
@@ -125,14 +124,16 @@ const listError = (v: unknown, max: number, check: (x: unknown) => string | null
   return null;
 };
 
-/** Checks an object with one value per language of the site. */
-const byLangError = (v: unknown, check: (x: unknown, lang: SiteLang) => string | null): string | null => {
-  if (typeof v !== 'object' || v === null || Array.isArray(v) || !Object.keys(v).length) return 'invalid_list';
-  for (const [lang, x] of Object.entries(v)) {
-    const code = SITE_LANGS.includes(lang as SiteLang) ? check(x, lang as SiteLang) : 'invalid_language';
-    if (code) return code;
-  }
-  return null;
+/** Checks an object with one value per language. An error tells which one: "description.fr". */
+const byLangErrors = (field: string, v: unknown, check: (x: unknown, lang: string) => string | null): FieldError[] => {
+  if (typeof v !== 'object' || v === null || Array.isArray(v) || !Object.keys(v).length) return [{ field, code: 'invalid_list' }];
+  const entries = Object.entries(v);
+  if (entries.length > LIMITS.texts) return [{ field, code: 'too_many' }];
+  if (entries.some(([lang]) => !LANGUAGES.includes(lang))) return [{ field, code: 'invalid_language' }];
+  return entries.flatMap(([lang, x]) => {
+    const code = check(x, lang);
+    return code ? [{ field: `${field}.${lang}`, code }] : [];
+  });
 };
 
 export interface Frequency {
@@ -174,16 +175,17 @@ export function stationErrors(s: StationFile): FieldError[] {
     if (s[field] !== undefined) add(field, code(s[field]));
   };
   check('genres', (v) => listError(v, LIMITS.genres, (g) => (GENRES.includes(g as string) ? null : 'invalid_genres')) && 'invalid_genres');
-  check('description', (v) => byLangError(v, (x) => textError(x, LIMITS.description)));
+  if (s.description !== undefined) errors.push(...byLangErrors('description', s.description, (x) => textError(x, LIMITS.description)));
   check('city', (v) => textError(v, LIMITS.city));
   check('languages', (v) => listError(v, LIMITS.languages, (l) => (LANGUAGES.includes(l as string) ? null : 'invalid_language')));
   check('founded', (v) => (Number.isInteger(v) && (v as number) >= 1900 && (v as number) <= new Date().getFullYear() ? null : 'invalid_year'));
   check('owner', (v) => textError(v, LIMITS.owner));
   check('frequencies', (v) => listError(v, LIMITS.frequencies, (f) => (parseFrequency(f) ? null : 'invalid_frequency')));
   check('wikidata', (v) => (typeof v === 'string' && /^Q[1-9]\d{0,11}$/.test(v) ? null : 'invalid_wikidata'));
-  check('wikipedia', (v) =>
-    byLangError(v, (x, lang) => httpsError(x) ?? (new RegExp(`^https://${lang}\\.wikipedia\\.org/wiki/[^?#]+$`).test(x as string) ? null : 'invalid_wikipedia')),
-  );
+  if (s.wikipedia !== undefined) {
+    const isPage = (x: string, lang: string) => new RegExp(`^https://${lang}\\.wikipedia\\.org/wiki/[^?#]+$`).test(x);
+    errors.push(...byLangErrors('wikipedia', s.wikipedia, (x, lang) => httpsError(x) ?? (isPage(x as string, lang) ? null : 'invalid_wikipedia')));
+  }
   check('social', (v) => listError(v, LIMITS.social, (x) => httpsError(x) ?? (socialName(x as string) ? null : 'invalid_social')));
   check('sources', (v) => listError(v, LIMITS.sources, httpsError));
   if (s.order !== undefined && (!Number.isInteger(s.order) || s.order < 1 || s.order > 9999)) add('order', 'invalid_order');
@@ -209,9 +211,12 @@ export function slugify(name: string): string {
     .replace(/^-+|-+$/g, '');
 }
 
+/** English first, then by code. */
+const sortLangs = (codes: string[]) => codes.toSorted((a, b) => Number(b === 'en') - Number(a === 'en') || (a < b ? -1 : 1));
+
 /** Canonical file content, so that a diff only shows what changed. */
 export function serializeStation(s: StationFile): string {
-  const byLang = <T>(v: Partial<Record<SiteLang, T>>) => Object.fromEntries(SITE_LANGS.filter((l) => l in v).map((l) => [l, v[l]]));
+  const byLang = (v: ByLang) => Object.fromEntries(sortLangs(Object.keys(v)).map((l) => [l, v[l]]));
   const ordered = { ...s, ...(s.description && { description: byLang(s.description) }), ...(s.wikipedia && { wikipedia: byLang(s.wikipedia) }) };
   return `${JSON.stringify(Object.fromEntries(FIELDS.map((f) => [f, ordered[f]])), null, 2)}\n`;
 }

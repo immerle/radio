@@ -1,6 +1,6 @@
 import {
   COUNTRIES, FIELDS, ID_PREFIX, LIMITS, SLUG, inspectCover, serializeStation, slugify, stationErrors, streamKey,
-  type FieldError, type PublishedStation, type StationDetails, type StationFile,
+  type ByLang, type FieldError, type PublishedStation, type StationDetails, type StationFile,
 } from '../shared/station.ts';
 import { GitHub, GitHubError, NotInstalledError, type Pull, type TreeEntry, type User } from './github.ts';
 import { clearCookie, openCookie, sealCookie } from './session.ts';
@@ -27,7 +27,7 @@ const MAX_OPEN_PER_USER = 5;
 /** One page of the GitHub API: past it, open pull requests need reviews, not company. */
 const MAX_OPEN_TOTAL = 100;
 /** The cover in base64, and room for the text fields. */
-const MAX_BODY = Math.ceil((LIMITS.coverBytes * 4) / 3) + 32_768;
+const MAX_BODY = Math.ceil((LIMITS.coverBytes * 4) / 3) + 65_536;
 
 class ApiError extends Error {
   readonly status: number;
@@ -154,13 +154,13 @@ async function requireUser(req: Request, env: Env, secret: string): Promise<User
   return user;
 }
 
-/** Only a path of this site, or signing in would be an open redirect. */
+/** Only the form or the home page, in any language, or signing in would be an open redirect. */
 function safePath(path: string | null): string {
-  return path && /^\/(?:fr\/)?(?:contribute(?:\?[\w=:%&-]*)?)?$/.test(path) ? path : '/contribute';
+  return path && /^\/(?:[a-z]{2}\/)?(?:contribute(?:\?[\w=:%&-]*)?)?$/.test(path) ? path : '/contribute';
 }
 
 /** Back to the form, in the language it was in. */
-const signInFailed = (back = '/contribute') => `${back.startsWith('/fr/') ? '/fr' : ''}/contribute?error=signin`;
+const signInFailed = (back = '/contribute') => `${/^\/[a-z]{2}(?=\/)/.exec(back)?.[0] ?? ''}/contribute?error=signin`;
 
 const isBy = (p: Pull, user: User) => p.head.ref.startsWith(`contrib/${user.id}/`);
 
@@ -235,11 +235,19 @@ async function readSubmission(req: Request): Promise<Submission> {
 /**
  * What the contributor changed, on top of the file as it is now. The form was
  * filled from the deployed site, which may be older than main: a field left as it
- * was there must not undo what was merged since.
+ * was there must not undo what was merged since. Each language counts as a field.
  */
 function mergeEdit(current: StationFile, edited: StationFile, base: StationDetails | undefined): StationFile {
   const same = (a: unknown, b: unknown) => serializeValue(a) === serializeValue(b);
-  const pick = (f: keyof StationFile) => (f === 'order' || (base && same(edited[f], base[f as keyof StationDetails])) ? current[f] : edited[f]);
+  const byLang = (now: ByLang = {}, mine: ByLang = {}, was: ByLang = {}) => {
+    const langs = Object.keys({ ...now, ...mine });
+    const merged = langs.map((l) => [l, base && mine[l] === was[l] ? now[l] : mine[l]]).filter(([, v]) => v !== undefined);
+    return merged.length ? (Object.fromEntries(merged) as ByLang) : undefined;
+  };
+  const pick = (f: keyof StationFile) => {
+    if (f === 'description' || f === 'wikipedia') return byLang(current[f], edited[f], base?.[f]);
+    return f === 'order' || (base && same(edited[f], base[f as keyof StationDetails])) ? current[f] : edited[f];
+  };
   return Object.fromEntries(FIELDS.map((f) => [f, pick(f)]).filter(([, v]) => v !== undefined)) as unknown as StationFile;
 }
 

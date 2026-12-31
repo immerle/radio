@@ -20,6 +20,11 @@ function render(v: Value): string {
 export const html = (parts: TemplateStringsArray, ...values: Value[]) =>
   new Html(parts.reduce((out, part, i) => out + render(values[i - 1]) + part));
 
-/** Data for search engines. "<" is escaped so that no value can close the script. */
-export const jsonLd = (graph: object[]) =>
-  new Html(`<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`);
+/** "<" is escaped so that no value can close the script. */
+const data = (attrs: string, value: unknown) => new Html(`<script ${attrs}>${JSON.stringify(value).replace(/</g, '\\u003c')}</script>`);
+
+/** Data for search engines. */
+export const jsonLd = (graph: object[]) => data('type="application/ld+json"', { '@context': 'https://schema.org', '@graph': graph });
+
+/** Data for the scripts of the page. */
+export const json = (id: string, value: object) => data(`type="application/json" id="${id}"`, value);

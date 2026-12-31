@@ -1,10 +1,7 @@
-import { LIMITS, SITE_LANGS, stationErrors, type FieldError, type SiteLang, type StationDetails, type StationFile } from '../../shared/station.ts';
-import { formText } from '../../pages/text-form.ts';
-import { $, fillCover, h, lang } from './dom.ts';
+import { LIMITS, stationErrors, type FieldError, type StationDetails, type StationFile } from '../../shared/station.ts';
+import { $, fillCover, h, hasText, t } from './dom.ts';
 import { play, stop } from './player.ts';
-
-const t = formText(lang);
-type Key = Parameters<typeof t>[0];
+import { fillTexts, markTabs, readTexts, showLanguage } from './texts.ts';
 
 interface Pull {
   number: number;
@@ -43,11 +40,9 @@ async function api<T>(path: string, body?: unknown): Promise<T> {
 
 const message = (code: string) => {
   const [kind = '', ...name] = code.split(':');
-  try {
-    return t(`error.${kind}` as Key, { name: name.join(':') });
-  } catch {
-    return t('error.unknown'); // a code that this version of the page does not know
-  }
+  const key = `error.${kind}`;
+  // The Worker may know codes that this version of the page does not.
+  return t(hasText(key) ? (key as Parameters<typeof t>[0]) : 'error.unknown', { name: name.join(':') });
 };
 
 function notice(text: string): void {
@@ -63,7 +58,8 @@ function showErrors(errors: FieldError[]): void {
   }
   let first: HTMLElement | undefined;
   for (const { field, code } of errors) {
-    const el = form.querySelector<HTMLElement>(`#${CSS.escape(field === 'description' || field === 'wikipedia' ? `${field}En` : field)}`);
+    // What is wrong with all the languages at once is told with the first one.
+    const el = document.getElementById(field === 'description' || field === 'wikipedia' ? `${field}.en` : field);
     if (!el) continue;
     el.closest('details')?.setAttribute('open', '');
     el.closest('.field')!.append(h('p', { class: 'error', id: `${field}-error` }, message(code)));
@@ -71,19 +67,16 @@ function showErrors(errors: FieldError[]): void {
     el.setAttribute('aria-errormessage', `${field}-error`);
     first ??= el;
   }
+  markTabs();
+  if (first) showLanguage(first);
   first?.focus();
 }
 
-const capital = (l: SiteLang) => (l === 'en' ? 'En' : 'Fr');
 const textOf = (name: string) => input(name).value.trim().normalize('NFC');
 /** Lines of a text area, or nothing when it is empty. */
 const linesOf = (name: string) => {
   const lines = textOf(name).split('\n').map((l) => l.trim().replace(/\s+/g, ' ')).filter(Boolean);
   return lines.length ? lines : undefined;
-};
-const byLang = (name: string, clean = (v: string) => v) => {
-  const entries = SITE_LANGS.map((l) => [l, clean(textOf(name + capital(l)))]).filter(([, v]) => v);
-  return entries.length ? (Object.fromEntries(entries) as Partial<Record<SiteLang, string>>) : undefined;
 };
 
 /** The form as a station file. Empty fields are left out. */
@@ -96,14 +89,14 @@ function read(): StationFile & { country: string } {
     streamUrl: textOf('streamUrl'),
     homepageUrl: textOf('homepageUrl') || undefined,
     genres: genres.length ? genres : undefined,
-    description: byLang('description', (v) => v.replace(/\s+/g, ' ')),
+    description: readTexts('description'),
     city: textOf('city') || undefined,
     languages: spoken.length ? spoken : undefined,
     founded: year ? Number(year) : undefined,
     owner: textOf('owner') || undefined,
     frequencies: linesOf('frequencies'),
     wikidata: textOf('wikidata').toUpperCase() || undefined,
-    wikipedia: byLang('wikipedia'),
+    wikipedia: readTexts('wikipedia'),
     social: linesOf('social'),
     sources: linesOf('sources'),
     country: textOf('country'),
@@ -114,17 +107,14 @@ function read(): StationFile & { country: string } {
 function fill(s: Partial<StationFile> & { country?: string }): void {
   for (const name of ['name', 'streamUrl', 'homepageUrl', 'country', 'city', 'owner', 'wikidata'] as const) input(name).value = s[name] ?? '';
   for (const name of ['frequencies', 'social', 'sources'] as const) input(name).value = s[name]?.join('\n') ?? '';
-  for (const l of SITE_LANGS) {
-    input(`description${capital(l)}`).value = s.description?.[l] ?? '';
-    input(`wikipedia${capital(l)}`).value = s.wikipedia?.[l] ?? '';
-  }
+  fillTexts({ description: s.description, wikipedia: s.wikipedia });
   input('founded').value = s.founded ? String(s.founded) : '';
   languages.forEach((l, i) => (l.value = s.languages?.[i] ?? ''));
   for (const c of form.querySelectorAll<HTMLInputElement>('#genres input')) c.checked = !!s.genres?.includes(c.value);
   limitGenres();
   // What is already filled in should be seen.
   for (const d of form.querySelectorAll('details')) {
-    d.open = [...d.querySelectorAll<TextField>('input, select, textarea')].some((f) => f.value);
+    d.open = [...d.querySelectorAll<TextField>('input:not(.picker input), select, textarea')].some((f) => f.value);
   }
 }
 

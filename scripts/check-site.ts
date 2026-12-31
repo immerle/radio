@@ -1,6 +1,7 @@
 // Checks the built pages as a search engine would: links, titles, hreflang,
 // structured data and sitemap. Run it after `npm run build`.
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { SITE_LANGS } from '../pages/lang/index.ts';
 
 const ORIGIN = 'https://radio.immerle.com';
 const dist = new URL('../dist/', import.meta.url).pathname;
@@ -25,7 +26,7 @@ for (const [url, html] of pages) {
     expect(found.length === 1 && found[0], url, `${found.length} ${what}`);
     return found[0] ?? '';
   };
-  const lang = url === '/fr/' || url.startsWith('/fr/') ? 'fr' : 'en';
+  const lang = SITE_LANGS.find((l) => url.startsWith(`/${l}/`)) ?? 'en';
   expect(html.includes(`<html lang="${lang}">`), url, 'wrong lang');
   one(/<h1[^>]*>([^<]+)<\/h1>/g, 'h1');
   const isError = url.endsWith('/404');
@@ -47,7 +48,7 @@ for (const [url, html] of pages) {
   if (!isError) {
     expect(one(/<link rel="canonical" href="([^"]+)"/g, 'canonical') === ORIGIN + url, url, 'canonical is another page');
     const alternates = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => `${m[1]} ${m[2]}`);
-    expect(alternates.length === 3 && alternates.includes(`${lang} ${ORIGIN}${url}`), url, 'hreflang does not list the page itself');
+    expect(alternates.length === SITE_LANGS.length + 1 && alternates.includes(`${lang} ${ORIGIN}${url}`), url, 'hreflang does not list the page itself');
     for (const a of alternates) {
       const target = pages.get(a.split(' ')[1]!.replace(ORIGIN, '')) ?? '';
       const back = alternates.every((x) => target.includes(`hreflang="${x.split(' ')[0]}" href="${x.split(' ')[1]}"`));
