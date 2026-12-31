@@ -1,25 +1,19 @@
 {
-  "name": "M80 Radio",
+  "name": "LOS40 Classic",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/M80RADIO.mp3",
-  "homepageUrl": "https://www.m80radio.com/",
+  "homepageUrl": "https://los40.com/los40_classic/",
   "genres": [
     "oldies"
   ],
   "description": {
-    "en": "Spanish station of past decades’ hits, launched in 1993. It closed in November 2018, and its stream now carries LOS40 Classic.",
-    "fr": "Station espagnole consacrée aux succès des décennies passées, lancée en 1993. Elle s’est arrêtée en novembre 2018 et son flux diffuse désormais LOS40 Classic."
+    "en": "Spanish station of LOS40 for the hits of past decades. It replaced M80 Radio in November 2018.",
+    "fr": "Station espagnole de LOS40 consacrée aux succès des décennies passées. Elle a remplacé M80 Radio en novembre 2018."
   },
   "languages": [
     "es"
   ],
-  "founded": 1993,
-  "wikidata": "Q2052890",
-  "wikipedia": {
-    "en": "https://en.wikipedia.org/wiki/M80_Radio",
-    "fr": "https://fr.wikipedia.org/wiki/M80_Radio"
-  },
+  "founded": 2018,
   "sources": [
-    "https://www.wikidata.org/wiki/Q2052890",
     "https://los40.com/los40_classic/",
     "https://en.wikipedia.org/wiki/M80_Radio"
   ],
