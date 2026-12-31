@@ -7,8 +7,9 @@ import { createHash } from 'node:crypto';
 import { dirname } from 'node:path';
 import { contributePage } from '../pages/contribute.ts';
 import { countriesOf, countryPage, genresOf, genrePage, homePage, notFoundPage, stationPage, stationPath, subtitle, type Station } from '../pages/directory.ts';
+import { LANGS, SITE_LANGS, type SiteLang } from '../pages/lang/index.ts';
 import { ORIGIN, layout, localPath, type Assets, type Page } from '../pages/layout.ts';
-import { SITE_LANGS, type PublishedStation, type SiteLang, type StationDetails } from '../shared/station.ts';
+import type { PublishedStation, StationDetails } from '../shared/station.ts';
 import { loadOrExit } from './data.ts';
 import { NEUTRAL, lookOf } from './looks.ts';
 
@@ -64,8 +65,11 @@ function writeAsset(name: string, ext: string, content: string): string {
 }
 const tuner = (lang: SiteLang) =>
   writeAsset(`stations-${lang}`, 'json', JSON.stringify(stations.map((s: Station) => ({ slug: s.slug, name: s.name, cover: s.cover, url: s.streamUrl, page: stationPath(lang, s), sub: subtitle(lang, s), country: s.country, look: s.look }))));
+const byLang = (value: (lang: SiteLang) => string) => Object.fromEntries(SITE_LANGS.map((l) => [l, value(l)])) as Record<SiteLang, string>;
 const assets: Assets = {
-  stations: { en: tuner('en'), fr: tuner('fr') },
+  stations: byLang(tuner),
+  flags: byLang((l) => writeAsset(`flag-${l}`, 'svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 15">${LANGS[l].flag}</svg>`)),
+  offers: writeAsset('offers', 'json', JSON.stringify(Object.fromEntries(SITE_LANGS.map((l) => [l, LANGS[l].offer])))),
   script: `/${site.file}`,
   form: `/${manifest['src/contribute.ts']!.file}`,
   styles: [...Object.values(manifest).flatMap((e) => e.css ?? []).map((f) => `/${f}`), writeAsset('looks', 'css', looks)],

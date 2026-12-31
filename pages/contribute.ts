@@ -1,13 +1,13 @@
-import { COUNTRIES, GENRES, LANGUAGES, LIMITS, SOCIAL, type SiteLang } from '../shared/station.ts';
+import { COUNTRIES, GENRES, LANGUAGES, LIMITS, SOCIAL } from '../shared/station.ts';
 import { countryName, languageName } from './directory.ts';
 import { html, type Html } from './html.ts';
+import type { SiteLang } from './lang/index.ts';
 import type { Page } from './layout.ts';
-import { formText } from './text-form.ts';
-import { genreText } from './text.ts';
+import { formText, genreText, localeOf } from './texts.ts';
 
 export function contributePage(lang: SiteLang): Page {
   const t = formText(lang);
-  const sorted = (codes: string[], name: (c: string) => string) => codes.map((c): [string, string] => [c, name(c)]).sort((a, b) => a[1].localeCompare(b[1], lang));
+  const sorted = (codes: string[], name: (c: string) => string) => codes.map((c): [string, string] => [c, name(c)]).sort((a, b) => a[1].localeCompare(b[1], localeOf(lang)));
   const options = (list: [string, string][]) => list.map(([value, name]) => html`<option value="${value}">${name}</option>`);
   const languages = options(sorted(LANGUAGES, (c) => languageName(lang, c)));
 
@@ -18,10 +18,19 @@ export function contributePage(lang: SiteLang): Page {
   const urlAttrs = html`type="url" inputmode="url" maxlength="${LIMITS.url}" spellcheck="false" placeholder="https://"`;
   const lines = (name: string, placeholder: string) =>
     html`<textarea id="${name}" name="${name}" rows="3" spellcheck="false" aria-describedby="${name}-help" placeholder="${placeholder}"></textarea>`;
-  const prose = (name: string, l: SiteLang) => html`<textarea id="${name}" name="${name}" rows="4" lang="${l}" maxlength="${LIMITS.description}" aria-describedby="descriptionEn-help"></textarea>`;
   const group = (title: string, content: Html) => html`<details class="card"><summary><h2>${title}</h2> <span>${t('optional')}</span></summary><div class="fields">
 ${content}</div></details>
 `;
+
+  // One panel per language. The script copies the English one for the others.
+  const texts = html`<div class="field" id="texts" role="group" aria-labelledby="texts-label"><p class="label" id="texts-label">${t('texts')}</p>
+<div class="langs"><div class="chips" role="tablist" aria-labelledby="texts-label"><button type="button" role="tab" id="tab.en" aria-controls="panel.en" aria-selected="true">${languageName(lang, 'en')}</button></div>
+<button type="button" class="ghost" id="add-language" aria-expanded="false" aria-controls="other-languages" aria-label="${t('addLanguage')}" title="${t('addLanguage')}">+</button>
+<div id="other-languages" class="picker" hidden><input type="search" autocomplete="off" aria-label="${t('findLanguage')}" placeholder="${t('findLanguage')}"><ul></ul><p class="help" role="status"></p></div></div>
+<div class="panel fields" role="tabpanel" id="panel.en" aria-labelledby="tab.en">
+${field('description.en', t('description'), html`<textarea id="description.en" name="description.en" rows="4" lang="en" dir="auto" maxlength="${LIMITS.description}" aria-describedby="description.en-help"></textarea>`, t('descriptionHelp'))}
+${field('wikipedia.en', t('wikipedia'), html`<input id="wikipedia.en" name="wikipedia.en" autocomplete="off" type="url" inputmode="url" maxlength="${LIMITS.url}" spellcheck="false" placeholder="https://en.wikipedia.org/wiki/">`)}
+</div></div>`;
 
   return {
     path: '/contribute',
@@ -48,15 +57,12 @@ ${field('country', t('country'), html`<select id="country" name="country" requir
 <div class="with-cover"><span class="cover" id="preview"></span><input id="cover" name="cover" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="cover-help"></div>
 <p class="help" id="cover-help">${t('coverHelp')}</p></div>
 </div></section>
-${group(t('about'), html`${field('descriptionEn', t('descriptionEn'), prose('descriptionEn', 'en'), t('descriptionHelp'))}
-${field('descriptionFr', t('descriptionFr'), prose('descriptionFr', 'fr'))}
+${group(t('about'), html`${texts}
 <div class="pair">${field('city', t('city'), input('city', html`maxlength="${LIMITS.city}"`))}${field('founded', t('founded'), input('founded', html`inputmode="numeric" maxlength="4"`))}</div>
 ${field('owner', t('owner'), input('owner', html`maxlength="${LIMITS.owner}"`))}
 <fieldset class="field" id="languages" tabindex="-1"><legend>${t('languages')}</legend><div class="trio">${Array.from({ length: LIMITS.languages }, (_, i) => html`<select aria-label="${t('languageN', { n: i + 1 })}"><option value="">${t('none')}</option>${languages}</select>`)}</div></fieldset>`)}
 ${group(t('links'), html`${field('frequencies', t('frequencies'), lines('frequencies', '100.3 FM Paris'), t('frequenciesHelp'))}
 ${field('wikidata', t('wikidata'), input('wikidata', html`maxlength="13" spellcheck="false" placeholder="Q" aria-describedby="wikidata-help"`), t('wikidataHelp'))}
-${field('wikipediaEn', t('wikipediaEn'), input('wikipediaEn', urlAttrs))}
-${field('wikipediaFr', t('wikipediaFr'), input('wikipediaFr', urlAttrs))}
 ${field('social', t('social'), lines('social', 'https://'), t('socialHelp', { names: Object.values(SOCIAL).join(', ') }))}
 ${field('sources', t('sources'), lines('sources', 'https://'), t('sourcesHelp'))}`)}
 <div class="submit"><button type="submit" class="button primary" id="send">${t('send')}</button><p class="help">${t('public')}</p></div>

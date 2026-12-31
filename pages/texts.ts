@@ -1,10 +1,14 @@
-import type { SiteLang } from '../shared/station.ts';
+import { fillIn } from './fill-in.ts';
+import { LANGS, type SiteLang } from './lang/index.ts';
+import type { en } from './lang/en.ts';
 
-export type Dict = Record<string, Record<SiteLang, string>>;
 type Vars = Record<string, string | number>;
 
-export const texts =
-  <T extends Dict>(dict: T) =>
-  (lang: SiteLang) =>
-  (key: keyof T, vars: Vars = {}): string =>
-    dict[key]![lang].replace(/\{(\w+)\}/g, (_, name: string) => String(vars[name] ?? ''));
+export const localeOf = (lang: SiteLang) => LANGS[lang].locale;
+
+export const pageText = (lang: SiteLang) => {
+  const all = { ...LANGS[lang].page, ...LANGS[lang].site };
+  return (key: keyof typeof en.page | keyof typeof en.site, vars: Vars = {}) => fillIn(all[key], vars, localeOf(lang));
+};
+export const formText = (lang: SiteLang) => (key: keyof typeof en.form, vars: Vars = {}) => fillIn(LANGS[lang].form[key], vars, localeOf(lang));
+export const genreText = (lang: SiteLang, genre: string) => LANGS[lang].genres[genre as keyof typeof en.genres];

@@ -149,6 +149,14 @@ test('an edit only changes the fields that the contributor changed', async () =>
   assert.deepEqual(file, { ...nrj, genres: ['hits'], description: { en: 'Hits.' }, city: 'Paris', founded: 1981, order: 1 });
 });
 
+test('an edit in one language keeps what was merged since in the others', async () => {
+  nrjFile = { ...nrj, description: { en: 'New.', fr: 'Neuf.' } };
+  deployed = { ...published[0], ...nrj, description: { en: 'Old.' } };
+  const res = await submit({ ...nrj, id: 'builtin:nrj', country: 'fr', description: { en: 'Old.', ja: 'ラジオ' } });
+  assert.equal(res.status, 201);
+  assert.deepEqual(JSON.parse(sent('git/trees').tree[0].content).description, { en: 'New.', fr: 'Neuf.', ja: 'ラジオ' });
+});
+
 test('refused submissions never write to GitHub', async (t) => {
   const field = (f: string, code: string) => (r: any) => assert.deepEqual(r.body.error.fields, [{ field: f, code }]);
   const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64');
@@ -169,12 +177,12 @@ test('refused submissions never write to GitHub', async (t) => {
     ['traversal in the country', { ...valid, country: '../../.github' }, {}, 422, field('country', 'invalid_country')],
     ['traversal in the id', { ...valid, id: 'builtin:../../x' }, {}, 422, field('id', 'invalid_id')],
     ['unknown field', { ...valid, path: 'x' }, {}, 422, field('path', 'unknown_field')],
-    ['HTML in a description', { ...valid, description: { en: 'a <b>b</b>' } }, {}, 422, field('description', 'invalid_text')],
-    ['description that is too long', { ...valid, description: { fr: 'a'.repeat(601) } }, {}, 422, field('description', 'too_long')],
+    ['HTML in a description', { ...valid, description: { en: 'a <b>b</b>' } }, {}, 422, field('description.en', 'invalid_text')],
+    ['description that is too long', { ...valid, description: { fr: 'a'.repeat(601) } }, {}, 422, field('description.fr', 'too_long')],
     ['description in another language', { ...valid, description: { __html: 'x' } }, {}, 422],
     ['link without https', { ...valid, sources: ['http://example.org/'] }, {}, 422, field('sources', 'https_only')],
     ['script as a source', { ...valid, sources: ['javascript:alert(1)'] }, {}, 422],
-    ['another site as Wikipedia', { ...valid, wikipedia: { en: 'https://en.wikipedia.org.evil.com/wiki/X' } }, {}, 422, field('wikipedia', 'invalid_wikipedia')],
+    ['another site as Wikipedia', { ...valid, wikipedia: { en: 'https://en.wikipedia.org.evil.com/wiki/X' } }, {}, 422, field('wikipedia.en', 'invalid_wikipedia')],
     ['another site as a social network', { ...valid, social: ['https://evil.com/x.com'] }, {}, 422, field('social', 'invalid_social')],
     ['year to come', { ...valid, founded: 3000 }, {}, 422, field('founded', 'invalid_year')],
     ['order set by a contributor', { ...valid, order: 1 }, {}, 422, field('order', 'unknown_field')],
@@ -247,8 +255,8 @@ test('signing in: state is checked, no scope is asked, and the way back stays on
     assert.equal(res.headers.get('Location'), '/contribute?error=signin');
     assert.equal(res.headers.getSetCookie().some((c) => c.startsWith('__Host-radio-session')), false);
   }
-  const french = await get('/api/auth/login?return=/fr/contribute');
-  assert.equal((await get('/api/auth/callback?code=bad', cookieOf(french.headers.get('Set-Cookie')!))).headers.get('Location'), '/fr/contribute?error=signin');
+  const german = await get('/api/auth/login?return=/de/contribute');
+  assert.equal((await get('/api/auth/callback?code=bad', cookieOf(german.headers.get('Set-Cookie')!))).headers.get('Location'), '/de/contribute?error=signin');
   for (const path of ['//evil.example', 'https://evil.example', '/\\evil.example', '/contribute/../..//evil.example']) {
     const res = await get(`/api/auth/login?return=${encodeURIComponent(path)}`);
     const s = new URL(res.headers.get('Location')!).searchParams.get('state');

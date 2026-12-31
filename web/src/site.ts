@@ -1,10 +1,7 @@
 // On every page: the theme, the search and the player. The pages work without it.
 import './style.css';
-import { siteText } from '../../pages/text-site.ts';
-import { $, fillTile, h, icon, lang } from './dom.ts';
+import { $, fillTile, h, icon, lang, remembered, t } from './dom.ts';
 import { play, stop, type PlayerState } from './player.ts';
-
-const t = siteText(lang);
 
 // ---- theme ----
 
@@ -13,17 +10,61 @@ theme.hidden = false;
 theme.addEventListener('click', () => {
   const root = document.documentElement;
   root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
-  try {
-    localStorage.setItem('theme', root.dataset.theme);
-  } catch {
-    // Storage may be blocked: the choice then lasts as long as the page.
-  }
+  remembered('theme', root.dataset.theme);
 });
+
+// ---- menus: links that work alone, and that close like any menu ----
+
+for (const menu of document.querySelectorAll<HTMLDetailsElement>('.menu')) {
+  addEventListener('click', (e) => {
+    if (!menu.contains(e.target as Node)) menu.open = false;
+  });
+  menu.addEventListener('focusout', (e) => {
+    if (e.relatedTarget && !menu.contains(e.relatedTarget as Node)) menu.open = false;
+  });
+  menu.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !menu.open) return;
+    menu.open = false;
+    menu.querySelector('summary')!.focus();
+  });
+}
 
 // ---- language: same page, with the same search or station to edit ----
 
-const other = $<HTMLAnchorElement>('[data-lang-link]');
-other.addEventListener('click', () => (other.search = location.search));
+/** The language that someone picked, or NONE when they refused to change. */
+const CHOICE = 'language';
+const NONE = '-';
+const languages = [...document.querySelectorAll<HTMLAnchorElement>('#language a')];
+const go = (link: HTMLAnchorElement) => {
+  remembered(CHOICE, link.lang);
+  link.search = location.search;
+};
+for (const link of languages) link.addEventListener('click', () => go(link));
+
+/** On the home page, offers the visitor's language, in that language. */
+async function offerLanguage(): Promise<void> {
+  const url = document.body.dataset.offers;
+  const choice = remembered(CHOICE);
+  if (!url || choice === NONE) return;
+  const wanted = [choice, ...navigator.languages].map((l) => l?.split('-')[0]?.toLowerCase());
+  const link = languages.find((a) => a.lang === wanted.find((l) => languages.some((x) => x.lang === l)));
+  if (!link || link.lang === lang) return;
+  const offers: Record<string, { text: string; yes: string; no: string }> = await (await fetch(url)).json();
+  const offer = offers[link.lang]!;
+  const yes = h('a', { class: 'button primary', href: link.href, hreflang: link.lang }, offer.yes);
+  yes.addEventListener('click', () => {
+    go(link);
+    yes.search = location.search;
+  });
+  const no = h('button', { type: 'button', class: 'ghost', 'aria-label': offer.no, title: offer.no }, icon('close'));
+  const box = h('aside', { class: 'offer', lang: link.lang, 'aria-label': link.textContent! }, link.querySelector('img')!.cloneNode(), h('p', {}, offer.text), yes, no);
+  no.addEventListener('click', () => {
+    remembered(CHOICE, NONE);
+    box.remove();
+  });
+  document.body.append(box);
+}
+offerLanguage().catch(() => {}); // offline: the menu is still there
 
 // ---- search: filters the home page as one types, leads to it elsewhere ----
 
@@ -50,7 +91,7 @@ if (found) {
     // Results take the place of the player and of the pills.
     $('main').classList.toggle('searching', !!words.length);
     found.hidden = !words.length;
-    found.textContent = n === 1 ? t('found1') : t('foundN', { n });
+    found.textContent = n === 1 ? t('station1') : t('stationN', { n });
     $('#none').hidden = n > 0;
   };
   q.value = new URLSearchParams(location.search).get('q') ?? '';

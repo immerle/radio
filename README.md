@@ -34,17 +34,18 @@ text and checked by the same rules:
 
 | Field | Value |
 | --- | --- |
-| `description` | `{ "en": "...", "fr": "..." }`, 600 characters each |
+| `description` | `{ "en": "...", "fr": "..." }`, by ISO 639-1 code, up to 12 languages, 600 characters each |
 | `city`, `owner` | text |
 | `languages` | up to 3 ISO 639-1 codes: `["fr"]` |
 | `founded` | year |
 | `frequencies` | `["100.3 FM Paris", "9A DAB+ Paris", "1026 AM"]` |
 | `wikidata` | item: `"Q1961361"` |
-| `wikipedia` | `{ "en": "https://en.wikipedia.org/wiki/...", "fr": "..." }` |
+| `wikipedia` | `{ "en": "https://en.wikipedia.org/wiki/...", "fr": "..." }`, by language too |
 | `social` | `https` links to the station's own accounts |
 | `sources` | `https` links that support the facts |
 
-Leave out what you cannot verify. Write descriptions in your own words: the text
+A page shows the description in its own language, else in English, else in any
+other. Leave out what you cannot verify. Write descriptions in your own words: the text
 of Wikipedia and of the stations' sites is not free to copy here.
 
 `order` places a station before the others of its country, and is up to the
@@ -86,8 +87,12 @@ One Cloudflare Worker, no database.
 
 - `scripts/build-site.ts` checks `stations/` and writes the site as plain HTML
   files, from the templates in `pages/`: one page per station, country and genre,
-  in English and in French under `/fr/`, with the sitemap and the `/v1/` data.
+  in each language (English at the root, `/fr/`, `/es/`, `/de/`, `/it/`, `/pt/`),
+  with the sitemap and the `/v1/` data.
   `npm run check-site` then checks links, hreflang, JSON-LD and the sitemap.
+- `pages/lang/` holds the texts of the site, one file per language, with its flag.
+  To add a language, copy `en.ts`, translate it, and list it in `index.ts`:
+  `npm run typecheck` tells what is missing.
 - `scripts/looks.ts` works out the main color of each logo at build time, for its
   tile and its halo.
 - `web/` holds the styles and the scripts: search, player and form. Pages can be

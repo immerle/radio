@@ -1,7 +1,8 @@
-import { parseFrequency, socialName, streamHost, type SiteLang, type StationDetails } from '../shared/station.ts';
+import { parseFrequency, socialName, streamHost, type ByLang, type Frequency, type StationDetails } from '../shared/station.ts';
 import { html, type Html } from './html.ts';
+import type { SiteLang } from './lang/index.ts';
 import { ORIGIN, REPO, SITE_NAME, localPath, type Page } from './layout.ts';
-import { genreText, pageText } from './text.ts';
+import { genreText, localeOf, pageText } from './texts.ts';
 
 /** A page about fewer stations than this says nothing more than theirs. */
 const MIN_INDEXED = 2;
@@ -17,12 +18,18 @@ const countryPath = (code: string) => `/country/${code}`;
 const genrePath = (genre: string) => `/genre/${genre}`;
 
 export function countryName(lang: SiteLang, code: string): string {
-  return code === 'int' ? pageText(lang)('international') : new Intl.DisplayNames([lang], { type: 'region' }).of(code.toUpperCase())!;
+  return code === 'int' ? pageText(lang)('international') : new Intl.DisplayNames([localeOf(lang)], { type: 'region' }).of(code.toUpperCase())!;
 }
 
 export function languageName(lang: SiteLang, code: string): string {
-  const name = new Intl.DisplayNames([lang], { type: 'language' }).of(code)!;
+  const name = new Intl.DisplayNames([localeOf(lang)], { type: 'language' }).of(code)!;
   return name[0]!.toUpperCase() + name.slice(1);
+}
+
+/** The text in the language of the page, else in English, else in any. */
+export function textIn(lang: string, texts: ByLang = {}): { lang: string; text: string } | undefined {
+  const found = [lang, 'en', ...Object.keys(texts)].find((l) => texts[l]);
+  return found ? { lang: found, text: texts[found]! } : undefined;
 }
 
 /** Cuts at a word, for a meta description. */
@@ -83,7 +90,7 @@ export const genresOf = (stations: Station[]) => groupBy(stations, (s) => s.genr
 /** The genres, or the countries, as pills with their size. */
 function pills(lang: SiteLang, title: string, groups: Map<string, Station[]>, name: (k: string) => string, path: (k: string) => string): Html | false {
   if (!groups.size) return false;
-  const entries = [...groups].map(([k, list]) => ({ name: name(k), path: path(k), n: list.length })).sort((a, b) => a.name.localeCompare(b.name, lang));
+  const entries = [...groups].map(([k, list]) => ({ name: name(k), path: path(k), n: list.length })).sort((a, b) => a.name.localeCompare(b.name, localeOf(lang)));
   return html`<nav class="pills" aria-label="${title}"><h2>${title}</h2>
 <ul>${entries.map((e) => html`<li><a href="${localPath(lang, e.path)}">${e.name} <small>${e.n}</small></a></li>`)}</ul></nav>`;
 }
@@ -153,7 +160,7 @@ export function homePage(lang: SiteLang, stations: Station[]): Page {
 <section class="deck" id="deck" aria-label="${t('player')}">
 <div class="light">${art(first)}</div>
 <div class="deck-now">${tile(first, { eager: true })}
-<div><p class="kicker" data-status role="status">${t('readyToPlay')}</p>
+<div><p class="kicker" data-status role="status">${t('idle')}</p>
 <p class="deck-name"><a href="${stationPath(lang, first)}" data-name>${first.name}</a></p>
 <p class="deck-sub" data-sub>${subtitle(lang, first)}</p></div></div>
 <div class="deck-keys"><button type="button" class="ghost needs-js" data-step="-1" aria-label="${t('previous')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h2v12H7zm3.5 6L18 18V6z"/></svg></button>
@@ -224,17 +231,16 @@ export function stationPage(lang: SiteLang, s: Station, stations: Station[]): Pa
   const path = slugPath(s);
   const url = ORIGIN + localPath(lang, path);
   const editPath = `${localPath(lang, '/contribute')}?id=${encodeURIComponent(s.id)}`;
-  // A description in the other language is better than none, and says so.
-  const textLang = s.description?.[lang] ? lang : lang === 'en' ? 'fr' : 'en';
-  const text = s.description?.[textLang];
+  const about = textIn(lang, s.description);
   const frequencies = (s.frequencies ?? []).map((f) => parseFrequency(f)!);
+  const frequencyValue = (f: Frequency) => (f.band === 'DAB+' ? f.value : Number(f.value).toLocaleString(localeOf(lang), { useGrouping: false }));
   const genres = s.genres.map((g) => genreText(lang, g));
   const wikis = Object.entries(s.wikipedia ?? {});
   const link = (href: string, label: string, hreflang?: string) => html`<a href="${href}" rel="noopener"${hreflang && html` hreflang="${hreflang}"`}>${label}</a>`;
   const fact = (label: string, value: Html | string | number | undefined | false) => value !== undefined && value !== false && value !== '' && html`<div><dt>${label}</dt><dd>${value}</dd></div>`;
   const joined = (items: Html[]) => items.length > 0 && html`${items.map((x, i) => html`${i > 0 && ', '}${x}`)}`;
 
-  const metaFacts = [place(lang, s), ...genres, s.owner, s.founded && `${t('founded').toLowerCase()} ${s.founded}`].filter(Boolean).join(', ');
+  const metaFacts = [place(lang, s), ...genres, s.owner, s.founded && t('since', { year: s.founded }).toLowerCase()].filter(Boolean).join(', ');
   const description = shorten(s.description?.[lang] ?? t('stationMeta', { name: s.name, facts: metaFacts }));
 
   const others = stations.filter((o) => o !== s);
@@ -273,7 +279,7 @@ ${thumbs(lang, list.slice(0, 5))}</section>`;
         '@id': `${ORIGIN}${path}#station`,
         name: s.name,
         broadcastDisplayName: s.name,
-        ...(text && textLang === lang && { description: text }),
+        ...(about?.lang === lang && { description: about.text }),
         ...(s.homepageUrl && { url: s.homepageUrl }),
         ...(s.cover && { logo: `${ORIGIN}/v1/${s.cover}` }),
         ...(s.languages && { inLanguage: s.languages }),
@@ -293,14 +299,14 @@ ${thumbs(lang, list.slice(0, 5))}</section>`;
     head: (crumbs) => html`<header class="bb"><div class="light">${art(s)}</div><div class="wrap">
 <div class="bb-text">${crumbs}<h1${s.name.length > 18 && html` class="long"`}>${s.name}</h1>
 <ul class="bb-meta"><li>${place(lang, s)}</li>${s.genres.map((g) => html`<li><a href="${localPath(lang, genrePath(g))}">${genreText(lang, g)}</a></li>`)}${s.founded && html`<li>${t('since', { year: s.founded })}</li>`}</ul>
-${text ? html`<p class="bb-lead"${textLang !== lang && html` lang="${textLang}"`}>${text}</p>` : html`<p class="bb-lead">${t('noText')} <a href="${editPath}">${t('writeIt')}</a></p>`}
+${about ? html`<p class="bb-lead"${about.lang !== lang && html` lang="${about.lang}" dir="auto"`}>${about.text}</p>` : html`<p class="bb-lead">${t('noText')} <a href="${editPath}">${t('writeIt')}</a></p>`}
 <div class="actions">${playLink(lang, s, 'button primary', html`<span>${t('listen')}</span>`)}<a class="button" href="${editPath}">${t('edit')}</a>${s.homepageUrl && html`<a class="button" href="${s.homepageUrl}" rel="noopener">${t('visit')}</a>`}</div></div>
 <div class="bb-aside ${s.look}">${tile(s, { alt: t('logoOf', { name: s.name }), eager: true })}</div>
 </div></header>`,
     main: html`<div class="columns">
 <div class="body">
 ${frequencies.length > 0 && html`<section aria-labelledby="frequencies"><h2 id="frequencies">${t('frequencies')}</h2>
-<table class="freq"><thead><tr><th scope="col">${t('freqArea')}</th><th scope="col">${t('freqValue')}</th></tr></thead><tbody>${frequencies.map((f) => html`<tr><td>${f.area || country}</td><td>${f.value} ${f.band}</td></tr>`)}</tbody></table></section>`}
+<table class="freq"><thead><tr><th scope="col">${t('freqArea')}</th><th scope="col">${t('freqValue')}</th></tr></thead><tbody>${frequencies.map((f) => html`<tr><td>${f.area || country}</td><td>${frequencyValue(f)} ${f.band}</td></tr>`)}</tbody></table></section>`}
 ${related('same-genre', t('sameGenre'), sameGenre, s.genres[0] ? { path: genrePath(s.genres[0]), name: t('seeAll') } : undefined)}
 ${related('same-country', t('sameCountry'), sameCountry, { path: countryPath(s.country), name: t('seeAll') })}
 ${s.sources && html`<section class="sources" aria-labelledby="sources"><h2 id="sources">${t('sources')}</h2>
@@ -320,7 +326,7 @@ ${fact('Wikidata', s.wikidata && link(`https://www.wikidata.org/wiki/${s.wikidat
 ${fact(t('elsewhere'), joined((s.social ?? []).map((u) => link(u, socialName(u)!))))}
 ${fact(t('stream'), link(s.streamUrl, streamHost(s.streamUrl)))}
 </dl>
-<p class="help">${s.updated && html`${t('updated')} <time datetime="${s.updated}">${new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(s.updated))}</time>. `}<a href="${REPO}/commits/main/stations/${s.country}/${s.slug}.json">${t('history')}</a></p>
+<p class="help">${s.updated && html`${t('updated')} <time datetime="${s.updated}">${new Intl.DateTimeFormat(localeOf(lang), { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(s.updated))}</time>. `}<a href="${REPO}/commits/main/stations/${s.country}/${s.slug}.json">${t('history')}</a></p>
 </aside>
 </div>`,
   };
