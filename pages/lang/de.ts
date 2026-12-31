@@ -38,6 +38,12 @@ export const de: Language = {
     world: 'Weltmusik',
   },
 
+  types: {
+    broadcast: 'Rundfunksender (UKW, MW, DAB+)',
+    webchannel: 'Webkanal eines Rundfunksenders',
+    web: 'Unabhängiges Webradio',
+  },
+
   page: {
     tagline: 'Das offene Verzeichnis für Internetradio.',
     skip: 'Zum Inhalt springen',
@@ -79,6 +85,7 @@ export const de: Language = {
     facts: 'Steckbrief',
     noText: 'Diese Seite hat noch keine Beschreibung.',
     writeIt: 'Jetzt schreiben',
+    type: 'Art',
     country: 'Land',
     city: 'Stadt',
     language: 'Sprache',
@@ -133,6 +140,9 @@ export const de: Language = {
     homepageUrl: 'Website (optional)',
     country: 'Land',
     pickCountry: 'Land auswählen',
+    type: 'Art des Senders',
+    unknownType: 'Keine Angabe',
+    typeHelp: 'Ein Webradio gibt es nur online. Manche gehören zu einem Rundfunksender, zum Beispiel FIP Jazz.',
     genres: 'Genres (bis zu 3)',
     cover: 'Logo (optional)',
     coverHelp: 'PNG, JPEG oder WebP, mindestens 64 Pixel breit. Es wird hier in deinem Browser verkleinert.',
@@ -182,6 +192,7 @@ export const de: Language = {
     'error.https_only': 'Gib eine Adresse an, die mit https:// beginnt.',
     'error.private_host': 'Gib eine öffentliche Adresse mit einem Domainnamen an.',
     'error.invalid_country': 'Wähle ein Land aus.',
+    'error.invalid_type': 'Wähle eine Art aus der Liste.',
     'error.invalid_genres': 'Wähle bis zu 3 Genres aus.',
     'error.invalid_year': 'Gib ein Jahr an, zum Beispiel 1981.',
     'error.invalid_frequency': 'Schreibe jede Zeile wie „100.3 FM Paris“.',

@@ -1,9 +1,9 @@
-import { COUNTRIES, GENRES, LANGUAGES, LIMITS, SOCIAL } from '../shared/station.ts';
+import { COUNTRIES, GENRES, LANGUAGES, LIMITS, SOCIAL, TYPES } from '../shared/station.ts';
 import { countryName, languageName } from './directory.ts';
 import { html, type Html } from './html.ts';
 import type { SiteLang } from './lang/index.ts';
 import type { Page } from './layout.ts';
-import { formText, genreText, localeOf } from './texts.ts';
+import { formText, genreText, localeOf, typeText } from './texts.ts';
 
 export function contributePage(lang: SiteLang): Page {
   const t = formText(lang);
@@ -52,6 +52,7 @@ ${field('name', t('name'), input('name', html`required maxlength="${LIMITS.name}
 <p class="help" id="streamUrl-help">${t('streamHelp')}</p><p class="help" id="test-result" role="status"></p></div>
 ${field('homepageUrl', t('homepageUrl'), input('homepageUrl', urlAttrs))}
 ${field('country', t('country'), html`<select id="country" name="country" required><option value="">${t('pickCountry')}</option>${options([['int', countryName(lang, 'int')], ...sorted(COUNTRIES.filter((c) => c !== 'int'), (c) => countryName(lang, c))])}</select>`)}
+${field('type', t('type'), html`<select id="type" name="type" aria-describedby="type-help"><option value="">${t('unknownType')}</option>${options(TYPES.map((x) => [x, typeText(lang, x)]))}</select>`, t('typeHelp'))}
 <fieldset class="field" id="genres" tabindex="-1"><legend>${t('genres')}</legend><div class="chips">${sorted(GENRES, (g) => genreText(lang, g)).map(([value, name]) => html`<label><input type="checkbox" value="${value}"><span>${name}</span></label>`)}</div></fieldset>
 <div class="field"><label for="cover">${t('cover')}</label>
 <div class="with-cover"><span class="cover" id="preview"></span><input id="cover" name="cover" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="cover-help"></div>

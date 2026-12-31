@@ -2,6 +2,7 @@
   "name": "Radio FG",
   "streamUrl": "https://radiofg.impek.com/fg",
   "homepageUrl": "https://www.radiofg.com/",
+  "type": "broadcast",
   "genres": [
     "electronic",
     "dance"

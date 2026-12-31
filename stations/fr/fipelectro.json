@@ -2,6 +2,7 @@
   "name": "FIP Electro",
   "streamUrl": "https://stream.radiofrance.fr/fipelectro/fipelectro_hifi.m3u8",
   "homepageUrl": "https://www.radiofrance.fr/fip",
+  "type": "webchannel",
   "genres": [
     "electronic"
   ],

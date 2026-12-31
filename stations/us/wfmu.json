@@ -2,6 +2,7 @@
   "name": "WFMU Freeform",
   "streamUrl": "https://stream0.wfmu.org/freeform-128k",
   "homepageUrl": "https://wfmu.org/",
+  "type": "broadcast",
   "genres": [
     "eclectic"
   ],

@@ -2,6 +2,7 @@
   "name": "BBC World Service",
   "streamUrl": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
   "homepageUrl": "https://www.bbc.co.uk/worldserviceradio",
+  "type": "broadcast",
   "genres": [
     "news",
     "talk"

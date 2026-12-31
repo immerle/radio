@@ -2,6 +2,7 @@
   "name": "BFM Business",
   "streamUrl": "https://audio.bfmtv.com/bfmbusiness_128.mp3",
   "homepageUrl": "https://www.bfmtv.com/economie/bfm-business/",
+  "type": "broadcast",
   "genres": [
     "news"
   ],

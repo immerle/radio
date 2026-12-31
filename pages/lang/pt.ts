@@ -38,6 +38,12 @@ export const pt: Language = {
     world: 'Músicas do mundo',
   },
 
+  types: {
+    broadcast: 'Rádio hertziana (FM, AM, DAB+)',
+    webchannel: 'Canal web de uma rádio hertziana',
+    web: 'Rádio web independente',
+  },
+
   page: {
     tagline: 'O diretório aberto das rádios online.',
     skip: 'Saltar para o conteúdo',
@@ -79,6 +85,7 @@ export const pt: Language = {
     facts: 'Ficha',
     noText: 'Esta ficha ainda não tem descrição.',
     writeIt: 'Escrevê-la',
+    type: 'Tipo',
     country: 'País',
     city: 'Cidade',
     language: 'Língua',
@@ -133,6 +140,9 @@ export const pt: Language = {
     homepageUrl: 'Site (opcional)',
     country: 'País',
     pickCountry: 'Escolha um país',
+    type: 'Tipo de rádio',
+    unknownType: 'Não especificado',
+    typeHelp: 'Uma rádio web só existe em linha. Algumas são canais de uma rádio hertziana, como a FIP Jazz.',
     genres: 'Géneros (até 3)',
     cover: 'Logótipo (opcional)',
     coverHelp: 'PNG, JPEG ou WebP, com pelo menos 64 píxeis de largura. É redimensionado aqui, no seu navegador.',
@@ -182,6 +192,7 @@ export const pt: Language = {
     'error.https_only': 'Indique um endereço que comece por https://.',
     'error.private_host': 'Indique um endereço público com um nome de domínio.',
     'error.invalid_country': 'Escolha um país.',
+    'error.invalid_type': 'Escolha um tipo da lista.',
     'error.invalid_genres': 'Escolha até 3 géneros.',
     'error.invalid_year': 'Indique um ano, como 1981.',
     'error.invalid_frequency': 'Escreva cada linha como "100.3 FM Paris".',

@@ -2,7 +2,7 @@ import { parseFrequency, socialName, streamHost, type ByLang, type Frequency, ty
 import { html, type Html } from './html.ts';
 import type { SiteLang } from './lang/index.ts';
 import { ORIGIN, REPO, SITE_NAME, localPath, type Page } from './layout.ts';
-import { genreText, localeOf, pageText } from './texts.ts';
+import { genreText, localeOf, pageText, typeText } from './texts.ts';
 
 /** A page about fewer stations than this says nothing more than theirs. */
 const MIN_INDEXED = 2;
@@ -240,7 +240,7 @@ export function stationPage(lang: SiteLang, s: Station, stations: Station[]): Pa
   const fact = (label: string, value: Html | string | number | undefined | false) => value !== undefined && value !== false && value !== '' && html`<div><dt>${label}</dt><dd>${value}</dd></div>`;
   const joined = (items: Html[]) => items.length > 0 && html`${items.map((x, i) => html`${i > 0 && ', '}${x}`)}`;
 
-  const metaFacts = [place(lang, s), ...genres, s.owner, s.founded && t('since', { year: s.founded }).toLowerCase()].filter(Boolean).join(', ');
+  const metaFacts = [s.type && typeText(lang, s.type), place(lang, s), ...genres, s.owner, s.founded && t('since', { year: s.founded }).toLowerCase()].filter(Boolean).join(', ');
   const description = shorten(s.description?.[lang] ?? t('stationMeta', { name: s.name, facts: metaFacts }));
 
   const others = stations.filter((o) => o !== s);
@@ -298,7 +298,7 @@ ${thumbs(lang, list.slice(0, 5))}</section>`;
     ],
     head: (crumbs) => html`<header class="bb"><div class="light">${art(s)}</div><div class="wrap">
 <div class="bb-text">${crumbs}<h1${s.name.length > 18 && html` class="long"`}>${s.name}</h1>
-<ul class="bb-meta"><li>${place(lang, s)}</li>${s.genres.map((g) => html`<li><a href="${localPath(lang, genrePath(g))}">${genreText(lang, g)}</a></li>`)}${s.founded && html`<li>${t('since', { year: s.founded })}</li>`}</ul>
+<ul class="bb-meta"><li>${place(lang, s)}</li>${s.type && html`<li>${typeText(lang, s.type)}</li>`}${s.genres.map((g) => html`<li><a href="${localPath(lang, genrePath(g))}">${genreText(lang, g)}</a></li>`)}${s.founded && html`<li>${t('since', { year: s.founded })}</li>`}</ul>
 ${about ? html`<p class="bb-lead"${about.lang !== lang && html` lang="${about.lang}" dir="auto"`}>${about.text}</p>` : html`<p class="bb-lead">${t('noText')} <a href="${editPath}">${t('writeIt')}</a></p>`}
 <div class="actions">${playLink(lang, s, 'button primary', html`<span>${t('listen')}</span>`)}<a class="button" href="${editPath}">${t('edit')}</a>${s.homepageUrl && html`<a class="button" href="${s.homepageUrl}" rel="noopener">${t('visit')}</a>`}</div></div>
 <div class="bb-aside ${s.look}">${tile(s, { alt: t('logoOf', { name: s.name }), eager: true })}</div>
@@ -314,6 +314,7 @@ ${s.sources && html`<section class="sources" aria-labelledby="sources"><h2 id="s
 </div>
 <aside class="facts" aria-labelledby="facts"><h2 id="facts">${t('facts')}</h2>
 <dl>
+${fact(t('type'), s.type && typeText(lang, s.type))}
 ${fact(t('country'), html`<a href="${localPath(lang, countryPath(s.country))}">${country}</a>`)}
 ${fact(t('city'), s.city)}
 ${fact(t('language'), s.languages?.map((l) => languageName(lang, l)).join(', '))}

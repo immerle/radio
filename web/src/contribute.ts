@@ -88,6 +88,7 @@ function read(): StationFile & { country: string } {
     name: textOf('name'),
     streamUrl: textOf('streamUrl'),
     homepageUrl: textOf('homepageUrl') || undefined,
+    type: textOf('type') || undefined,
     genres: genres.length ? genres : undefined,
     description: readTexts('description'),
     city: textOf('city') || undefined,
@@ -105,7 +106,7 @@ function read(): StationFile & { country: string } {
 }
 
 function fill(s: Partial<StationFile> & { country?: string }): void {
-  for (const name of ['name', 'streamUrl', 'homepageUrl', 'country', 'city', 'owner', 'wikidata'] as const) input(name).value = s[name] ?? '';
+  for (const name of ['name', 'streamUrl', 'homepageUrl', 'type', 'country', 'city', 'owner', 'wikidata'] as const) input(name).value = s[name] ?? '';
   for (const name of ['frequencies', 'social', 'sources'] as const) input(name).value = s[name]?.join('\n') ?? '';
   fillTexts({ description: s.description, wikipedia: s.wikipedia });
   input('founded').value = s.founded ? String(s.founded) : '';

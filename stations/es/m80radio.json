@@ -2,6 +2,7 @@
   "name": "LOS40 Classic",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/M80RADIO.mp3",
   "homepageUrl": "https://los40.com/los40_classic/",
+  "type": "broadcast",
   "genres": [
     "oldies"
   ],

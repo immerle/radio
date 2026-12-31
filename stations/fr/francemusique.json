@@ -2,6 +2,7 @@
   "name": "France Musique",
   "streamUrl": "https://icecast.radiofrance.fr/francemusique-midfi.mp3",
   "homepageUrl": "https://www.radiofrance.fr/francemusique",
+  "type": "broadcast",
   "genres": [
     "classical",
     "jazz"

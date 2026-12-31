@@ -2,6 +2,7 @@
   "name": "Radio Meuh",
   "streamUrl": "http://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3",
   "homepageUrl": "https://www.radiomeuh.com/",
+  "type": "web",
   "genres": [
     "eclectic"
   ],

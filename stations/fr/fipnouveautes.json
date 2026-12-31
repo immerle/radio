@@ -2,6 +2,7 @@
   "name": "FIP Nouveautés",
   "streamUrl": "https://stream.radiofrance.fr/fipnouveautes/fipnouveautes_hifi.m3u8",
   "homepageUrl": "https://www.radiofrance.fr/fip",
+  "type": "webchannel",
   "genres": [
     "eclectic"
   ],

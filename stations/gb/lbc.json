@@ -2,6 +2,7 @@
   "name": "LBC",
   "streamUrl": "https://media-ssl.musicradio.com/LBCLondonMP3",
   "homepageUrl": "https://www.lbc.co.uk/",
+  "type": "broadcast",
   "genres": [
     "talk",
     "news"

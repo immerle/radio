@@ -38,6 +38,12 @@ export const es: Language = {
     world: 'Músicas del mundo',
   },
 
+  types: {
+    broadcast: 'Emisora de radio (FM, AM, DAB+)',
+    webchannel: 'Canal web de una emisora',
+    web: 'Radio web independiente',
+  },
+
   page: {
     tagline: 'El directorio abierto de radios en línea.',
     skip: 'Saltar al contenido',
@@ -79,6 +85,7 @@ export const es: Language = {
     facts: 'Ficha',
     noText: 'Esta ficha aún no tiene descripción.',
     writeIt: 'Escribirla',
+    type: 'Tipo',
     country: 'País',
     city: 'Ciudad',
     language: 'Idioma',
@@ -133,6 +140,9 @@ export const es: Language = {
     homepageUrl: 'Sitio web (opcional)',
     country: 'País',
     pickCountry: 'Elige un país',
+    type: 'Tipo de radio',
+    unknownType: 'Sin especificar',
+    typeHelp: 'Una radio web solo existe en línea. Algunas son canales de una emisora, como FIP Jazz.',
     genres: 'Géneros (hasta 3)',
     cover: 'Logotipo (opcional)',
     coverHelp: 'PNG, JPEG o WebP, de al menos 64 píxeles de ancho. Se redimensiona aquí, en tu navegador.',
@@ -182,6 +192,7 @@ export const es: Language = {
     'error.https_only': 'Indica una dirección que empiece por https://.',
     'error.private_host': 'Indica una dirección pública con un nombre de dominio.',
     'error.invalid_country': 'Elige un país.',
+    'error.invalid_type': 'Elige un tipo de la lista.',
     'error.invalid_genres': 'Elige hasta 3 géneros.',
     'error.invalid_year': 'Indica un año, como 1981.',
     'error.invalid_frequency': 'Escribe cada línea como «100.3 FM Paris».',

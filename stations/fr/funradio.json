@@ -2,6 +2,7 @@
   "name": "Fun Radio",
   "streamUrl": "https://streaming.radio.funradio.fr/fun-1-44-128",
   "homepageUrl": "https://www.funradio.fr/",
+  "type": "broadcast",
   "genres": [
     "dance",
     "hits"

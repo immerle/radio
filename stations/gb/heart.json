@@ -2,6 +2,7 @@
   "name": "Heart",
   "streamUrl": "https://media-ssl.musicradio.com/HeartLondonMP3",
   "homepageUrl": "https://www.heart.co.uk/",
+  "type": "broadcast",
   "genres": [
     "pop"
   ],

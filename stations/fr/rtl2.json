@@ -2,6 +2,7 @@
   "name": "RTL2",
   "streamUrl": "https://streaming.radio.rtl.fr/rtl2-1-44-128",
   "homepageUrl": "https://www.rtl2.fr/",
+  "type": "broadcast",
   "genres": [
     "pop",
     "rock"
