@@ -1,0 +1,17 @@
+{
+  "name": "Afro House by Allzic",
+  "streamUrl": "https://allzic79.ice.infomaniak.ch/allzic79-128.mp3",
+  "homepageUrl": "https://www.allzicradio.com/player/listen/4345/afro-house-by-allzic",
+  "type": "web",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "owner": "Espace Développement",
+  "sources": [
+    "https://www.allzicradio.com/page/plus-infos"
+  ]
+}
