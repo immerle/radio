@@ -198,11 +198,14 @@ Then delete the `.pem` file. Changing `SESSION_SECRET` signs everyone out.
 
 ### 4. Deploy on merge
 
-Create a Cloudflare API token from the **Edit Cloudflare Workers** template,
-limited to the account and to the `immerle.com` zone. In **Settings >
-Environments**, create `production`, allow it for `main` only, and add the
-secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. The
-[Deploy](.github/workflows/deploy.yml) workflow does nothing until they exist.
+Cloudflare builds and deploys each push to `main` (Workers Builds). In the
+settings of the Worker, under **Build**, connect this repository with:
+
+- build command: `(git fetch --unshallow || true) && npm test && npm run build && npm run check-site`
+- deploy command: `npx wrangler deploy`
+- builds of other branches: off, as the CI already checks the pull requests
+
+The whole history is needed: the pages show when each station last changed.
 
 ### Block someone
 
