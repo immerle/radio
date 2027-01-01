@@ -1,0 +1,12 @@
+{
+  "name": "講台Talkonly",
+  "streamUrl": "https://live.talkonly.net:8443/talkonly.mp3",
+  "homepageUrl": "https://podcast.talkonly.net/",
+  "genres": [
+    "electronic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/51232ec5-c0e7-4741-a86d-a5881c04879f"
+  ],
+  "order": 104
+}

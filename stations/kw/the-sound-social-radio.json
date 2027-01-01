@@ -1,0 +1,12 @@
+{
+  "name": "The Sound Social Radio",
+  "streamUrl": "https://listen.radioking.com/radio/223414/stream/266851",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a9fa4a88-50f4-4d66-a3e2-25bda2b2607a"
+  ],
+  "order": 104
+}

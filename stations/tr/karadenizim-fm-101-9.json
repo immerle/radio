@@ -1,0 +1,16 @@
+{
+  "name": "Karadenizim FM 101.9",
+  "streamUrl": "https://karadenizimfm.kesintisizyayin.com/9990/stream",
+  "homepageUrl": "https://www.karadenizimfm.com/",
+  "genres": [
+    "folk",
+    "news"
+  ],
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b14b0a21-921a-4573-8b34-d20ba570ee8a"
+  ],
+  "order": 103
+}

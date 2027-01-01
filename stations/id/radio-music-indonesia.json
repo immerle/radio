@@ -1,0 +1,13 @@
+{
+  "name": "Radio Music Indonesia",
+  "streamUrl": "https://stream.zeno.fm/wvq442iwm6ztv",
+  "homepageUrl": "https://radiofm.novawap.com/",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5f708482-beb3-4a18-b2e2-e03e901f105a"
+  ],
+  "order": 106
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Star KSA 99.9 FM",
+  "streamUrl": "https://eu10.fastcast4u.com:6300/;?type=http&fbclid=IwY2xjawFqDntleHRuA2FlbQIxMQABHTTxwatDLaI3zkRXdSFYydXbOIRIvpABKZ_UJtqR3_vuCOvdsqzoeP80-Q_aem_slP_LtUYWwu6xNl3wmsesA",
+  "homepageUrl": "https://tuneyou.com/radio/Star-KSA-99-FM-sn14249/",
+  "genres": [
+    "dance",
+    "pop",
+    "hits"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a7d59f39-4ca5-48b6-a98b-52c171d3dd00"
+  ],
+  "order": 104
+}

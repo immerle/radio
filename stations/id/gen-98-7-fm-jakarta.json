@@ -1,0 +1,14 @@
+{
+  "name": "Gen 98.7 FM (Jakarta)",
+  "streamUrl": "https://ic2.mari.co.id:8443/genfm",
+  "homepageUrl": "https://www.gen987fm.com/",
+  "genres": [
+    "jazz",
+    "news",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/eb1d559c-dd70-4688-a6a2-48b2fd45f64d"
+  ],
+  "order": 103
+}

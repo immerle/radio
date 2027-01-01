@@ -1,0 +1,16 @@
+{
+  "name": "Free FM Top 100 India",
+  "streamUrl": "https://stream.zeno.fm/a5h7vfret68uv",
+  "homepageUrl": "http://www.freefmworld.com/",
+  "genres": [
+    "hits"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f1d7a979-b94d-4929-a4ca-758901029ecb"
+  ],
+  "order": 107
+}

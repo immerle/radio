@@ -1,0 +1,19 @@
+{
+  "name": "Wa3 Radio وع - Electronica",
+  "streamUrl": "https://stream.wa3.live/wa3.mp3",
+  "homepageUrl": "https://wa3.live/",
+  "genres": [
+    "ambient",
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "ar",
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b444dadd-28b2-4dcb-84f2-3e2b73094f24"
+  ],
+  "order": 112
+}

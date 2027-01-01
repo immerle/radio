@@ -1,0 +1,16 @@
+{
+  "name": "Radio Khushbu",
+  "streamUrl": "https://radio.pblab.in/radiokhushbu",
+  "homepageUrl": "https://pblab.in/radio",
+  "genres": [
+    "world",
+    "oldies"
+  ],
+  "languages": [
+    "bn",
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f8731902-2407-484f-8c28-df2945d82009"
+  ]
+}

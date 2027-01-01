@@ -1,0 +1,12 @@
+{
+  "name": "Life Style Radio",
+  "streamUrl": "https://cast6.asurahosting.com/proxy/lifestyleradio/stream",
+  "languages": [
+    "en",
+    "ur"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f948ab0b-dd1e-4240-ad87-30133aeea191"
+  ],
+  "order": 107
+}

@@ -1,0 +1,10 @@
+{
+  "name": "britishindiantamilradio",
+  "streamUrl": "https://hello.citrus3.com:2020/stream/britishindiantamilradio",
+  "languages": [
+    "ta"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5d3a0cc6-8537-43b4-8cca-e2f5e8c893f0"
+  ]
+}

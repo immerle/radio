@@ -1,0 +1,12 @@
+{
+  "name": "891线上音乐台 高清",
+  "streamUrl": "https://live.fm891.net/192k.aac",
+  "homepageUrl": "https://www.fm891.net/",
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dfdabc8c-8a41-4d62-889f-9757c39c5758"
+  ],
+  "order": 101
+}

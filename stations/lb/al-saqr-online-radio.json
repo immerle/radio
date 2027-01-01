@@ -1,0 +1,15 @@
+{
+  "name": "Al Saqr Online Radio",
+  "streamUrl": "https://stream.zeno.fm/28oiocehr1ytv",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/860e4b99-6ffe-4b2b-8a24-e103b7a95ace"
+  ],
+  "order": 114
+}

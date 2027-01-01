@@ -1,0 +1,12 @@
+{
+  "name": "Liberty Beats Radio",
+  "streamUrl": "https://cast5.my-control-panel.com/proxy/libertybeats/stream",
+  "languages": [
+    "en",
+    "ur"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/572ff59f-7a29-46e8-9443-c7ae6ad97369"
+  ],
+  "order": 105
+}

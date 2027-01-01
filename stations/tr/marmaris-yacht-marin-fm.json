@@ -1,0 +1,17 @@
+{
+  "name": "Marmaris Yacht Marin FM",
+  "streamUrl": "https://radio.guventechnology.com:7003//stream/radyomarin",
+  "homepageUrl": "https://yachtmarinfm.com/",
+  "genres": [
+    "jazz",
+    "oldies",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e678c1d2-e560-4e67-9ffe-dafe971e3ef1"
+  ],
+  "order": 114
+}

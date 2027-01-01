@@ -1,0 +1,15 @@
+{
+  "name": "i like radio",
+  "streamUrl": "https://n02-eu1.rcs.revma.com/s1zttsg3qtzuv",
+  "homepageUrl": "https://www.bcc.com.tw/news2_index.asp",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/02de7db3-406a-4d19-a3ac-2c5141ec60de"
+  ],
+  "order": 106
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Taleemul Quran Radio",
+  "streamUrl": "https://radio.hewadict.com/proxy/quranradio?mp=/stream",
+  "homepageUrl": "https://www.t-quran.com/",
+  "genres": [
+    "religious"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ece971f6-279b-4e6a-ad34-372d1c083099"
+  ],
+  "order": 106
+}

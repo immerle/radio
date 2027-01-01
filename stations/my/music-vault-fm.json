@@ -1,0 +1,18 @@
+{
+  "name": "Music Vault FM",
+  "streamUrl": "https://stream.zeno.fm/zqxbxkviipcvv",
+  "homepageUrl": "https://zeno.fm/radio/music-vault/",
+  "genres": [
+    "oldies",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "en",
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1b5d23b1-3102-4e32-a1a4-f4a40470a85d"
+  ],
+  "order": 109
+}

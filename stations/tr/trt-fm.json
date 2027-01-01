@@ -1,0 +1,9 @@
+{
+  "name": "TRT FM",
+  "streamUrl": "https://trt.radyotvonline.net/trtfm",
+  "homepageUrl": "https://radyo.trt.net.tr/kanallar/trt-fm",
+  "sources": [
+    "https://www.radio-browser.info/history/854b217a-2d13-466e-bbee-dcd24304c274"
+  ],
+  "order": 102
+}

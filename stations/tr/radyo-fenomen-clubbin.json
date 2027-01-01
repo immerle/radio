@@ -1,0 +1,18 @@
+{
+  "name": "Radyo Fenomen Clubbin",
+  "streamUrl": "https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio",
+  "homepageUrl": "https://radyofenomen.com/",
+  "genres": [
+    "dance",
+    "electronic",
+    "hits"
+  ],
+  "languages": [
+    "en",
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6f3d3422-9998-4079-8e1a-7d23cef150ea"
+  ],
+  "order": 109
+}

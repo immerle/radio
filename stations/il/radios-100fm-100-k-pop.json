@@ -1,0 +1,12 @@
+{
+  "name": "Radios 100FM - 100% K-pop",
+  "streamUrl": "https://gb25.streamgates.net/radios-audio/100kpop/icecast.audio",
+  "homepageUrl": "https://digital.100fm.co.il/#kpop",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/74aeee22-8186-4e4f-b1d7-36b635dad886"
+  ],
+  "order": 108
+}

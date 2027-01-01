@@ -1,0 +1,14 @@
+{
+  "name": "Radio JKKNIU",
+  "streamUrl": "https://stream.zeno.fm/risgdzpf1cxtv",
+  "homepageUrl": "https://radiojkkniu.vercel.app/",
+  "genres": [
+    "world",
+    "indie",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b174d5db-bfb0-4274-b284-96fc98e81311"
+  ],
+  "order": 103
+}

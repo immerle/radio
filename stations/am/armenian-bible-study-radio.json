@@ -1,0 +1,9 @@
+{
+  "name": "Armenian Bible Study Radio",
+  "streamUrl": "https://ssl.nexuscast.com:8082/stream?type=http&nocache=30722",
+  "homepageUrl": "https://armenianbiblestudy.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/019ad64d-5d88-4136-8581-3d2bd949ec73"
+  ],
+  "order": 105
+}

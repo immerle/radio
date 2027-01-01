@@ -1,0 +1,16 @@
+{
+  "name": "Exclusively Drake",
+  "streamUrl": "https://live.mystreaming.net/er/drake/icecast.audio",
+  "homepageUrl": "https://you.radio/station/exclusiveradio-drake",
+  "genres": [
+    "hiphop",
+    "rnb"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9814a893-cf5e-4554-8550-4ae13af50d08"
+  ],
+  "order": 110
+}

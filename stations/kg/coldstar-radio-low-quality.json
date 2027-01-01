@@ -1,0 +1,17 @@
+{
+  "name": "Coldstar Radio (low quality)",
+  "streamUrl": "https://ice.coldstar.online/low.mp3",
+  "homepageUrl": "https://coldstar.online/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4fea1367-c881-4e25-b50b-64591ba7b1b8"
+  ],
+  "order": 101
+}

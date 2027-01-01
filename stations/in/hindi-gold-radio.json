@@ -1,0 +1,11 @@
+{
+  "name": "Hindi Gold Radio",
+  "streamUrl": "https://azuracast.vibesounds.in:8010/radio.mp3",
+  "languages": [
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7dd71b85-139b-4362-81b1-4206133a517c"
+  ],
+  "order": 101
+}

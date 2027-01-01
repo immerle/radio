@@ -1,0 +1,9 @@
+{
+  "name": "One FM 91.3",
+  "streamUrl": "https://27223.live.streamtheworld.com/ONE_FM_913AAC_SC",
+  "homepageUrl": "https://www.onefm.sg/",
+  "sources": [
+    "https://www.radio-browser.info/history/ec714979-7130-483a-b25d-d2642b47e82c"
+  ],
+  "order": 110
+}

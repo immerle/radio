@@ -1,0 +1,9 @@
+{
+  "name": "Star FM Manila",
+  "streamUrl": "https://stream.zeno.fm/g1pmt17nz9duv",
+  "homepageUrl": "https://news.bomboradyo.com/live-stream/",
+  "sources": [
+    "https://www.radio-browser.info/history/2d10bb8c-aa98-48a3-824d-1d311cd73002"
+  ],
+  "order": 102
+}

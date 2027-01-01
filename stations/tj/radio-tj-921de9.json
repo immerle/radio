@@ -1,0 +1,13 @@
+{
+  "name": "Радио Азия Плюс",
+  "streamUrl": "https://eu.asiaplusradio.tj:8443/ap",
+  "homepageUrl": "https://eu.asiaplusradio.tj/",
+  "languages": [
+    "ru",
+    "tg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/921de98c-65c8-4af3-aa5e-a802e085ae7c"
+  ],
+  "order": 101
+}

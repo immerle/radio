@@ -1,0 +1,13 @@
+{
+  "name": "Radio24.ge",
+  "streamUrl": "https://usa14.fastcast4u.com/proxy/multimediaradio?mp=/1",
+  "homepageUrl": "https://radio24.ge/",
+  "languages": [
+    "en",
+    "ka"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e6d83860-95a1-4267-97f4-b6d2cf73d093"
+  ],
+  "order": 108
+}

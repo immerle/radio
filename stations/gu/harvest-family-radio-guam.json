@@ -1,0 +1,9 @@
+{
+  "name": "Harvest Family Radio Guam",
+  "streamUrl": "https://streaming.live365.com/a11295",
+  "homepageUrl": "https://khmg.org/",
+  "sources": [
+    "https://www.radio-browser.info/history/434df0ef-e8d3-4a6e-9634-c401cc100382"
+  ],
+  "order": 106
+}

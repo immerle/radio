@@ -1,0 +1,12 @@
+{
+  "name": "اذاعة الشمس - A-Shams",
+  "streamUrl": "https://cdna.streamgates.net/Ashams/Live/icecast.audio",
+  "homepageUrl": "https://www.ashams.com/",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3b20727f-de34-40b3-84ba-f7ba1ed9821b"
+  ],
+  "order": 104
+}

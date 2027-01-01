@@ -1,0 +1,17 @@
+{
+  "name": "RadioNev (24x Hits Music Station)",
+  "streamUrl": "https://a7.asurahosting.com:8140/radio.mp3",
+  "homepageUrl": "https://a7.asurahosting.com/public/radionev",
+  "genres": [
+    "oldies",
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0206f5d4-90d3-4cdf-9d04-a3ff0ec1a5da"
+  ]
+}

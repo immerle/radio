@@ -1,0 +1,12 @@
+{
+  "name": "OLI 968",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac",
+  "homepageUrl": "https://www.melisten.sg/radio/oli-968",
+  "languages": [
+    "ta"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ca8099de-1d34-424b-8a52-a1ee99ae6f4e"
+  ],
+  "order": 111
+}

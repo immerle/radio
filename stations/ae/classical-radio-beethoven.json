@@ -1,0 +1,15 @@
+{
+  "name": "Classical Radio - Beethoven",
+  "streamUrl": "https://drive.uber.radio/uber/crbeethoven/icecast.audio",
+  "homepageUrl": "https://www.classicalradio.com/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a3a70ee8-6dd5-4d23-aa22-29a671dfc239"
+  ],
+  "order": 113
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Power 98",
+  "streamUrl": "https://ice3.securenetsystems.net/KZGZ",
+  "homepageUrl": "https://ice3.securenetsystems.net/",
+  "languages": [
+    "ch",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/13d89fef-124c-421f-bc6c-8a022e3d1f52"
+  ],
+  "order": 101
+}

@@ -1,0 +1,16 @@
+{
+  "name": "101.6 VERTHI Global - Seoul English News & Indie",
+  "streamUrl": "https://radio.verthi.me/stream/en-news.aac",
+  "homepageUrl": "https://radio.verthi.me/?lang=en&channel=en-news",
+  "genres": [
+    "indie",
+    "news"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3965cbe4-e231-4ae3-b8ed-6e68fbfb33a2"
+  ],
+  "order": 109
+}

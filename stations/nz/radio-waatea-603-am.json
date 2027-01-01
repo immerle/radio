@@ -1,0 +1,18 @@
+{
+  "name": "Radio Waatea 603 AM",
+  "streamUrl": "https://icast1.streamcom.net/Waatea",
+  "homepageUrl": "https://waateanews.com/",
+  "genres": [
+    "eclectic",
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "en",
+    "mi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/289a62ea-b6a2-459f-a214-c595460fe11b"
+  ],
+  "order": 112
+}

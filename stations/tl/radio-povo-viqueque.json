@@ -1,0 +1,15 @@
+{
+  "name": "Rádio Povo Viqueque",
+  "streamUrl": "https://streaming.kalohan.net/proxy/viqueque?mp=/stream",
+  "homepageUrl": "https://www.facebook.com/p/Radio-Povo-Viqueque-979-MHz-100063536733891/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "te"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b22777b0-e1a9-43fe-8305-ac8d7ad66d1b"
+  ],
+  "order": 102
+}

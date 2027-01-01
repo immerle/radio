@@ -1,0 +1,16 @@
+{
+  "name": "JAG Music Radio",
+  "streamUrl": "https://radio.jagmusic.com/listen/romyaj_rom_radio/radio.mp3",
+  "homepageUrl": "https://www.jagmusic.com/",
+  "genres": [
+    "dance",
+    "country",
+    "folk"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9143d97f-47a9-4abd-94a7-c88c0180199c"
+  ]
+}

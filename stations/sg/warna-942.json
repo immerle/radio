@@ -1,0 +1,12 @@
+{
+  "name": "WARNA 942",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FM_PREM.aac",
+  "homepageUrl": "https://www.melisten.sg/radio/warna-942",
+  "languages": [
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f699e43f-b717-41d1-8d05-b5e07506a2d0"
+  ],
+  "order": 104
+}

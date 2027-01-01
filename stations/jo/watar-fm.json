@@ -1,0 +1,12 @@
+{
+  "name": "Watar FM",
+  "streamUrl": "https://securestreams2.autopo.st:1243/live",
+  "homepageUrl": "https://watar.fm/ar/",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/80342280-d3f9-4d61-8443-d3e415e89fb4"
+  ],
+  "order": 104
+}

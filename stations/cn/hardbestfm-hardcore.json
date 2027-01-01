@@ -1,0 +1,13 @@
+{
+  "name": "HardBestFM-Hardcore",
+  "streamUrl": "https://fm.hardbest.cn/listen/hardcore/radio.mp3",
+  "homepageUrl": "https://www.hardbest.cn/",
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/393397dc-d516-45ad-865a-a609dd6b1f3f"
+  ],
+  "order": 104
+}

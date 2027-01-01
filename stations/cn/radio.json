@@ -1,0 +1,16 @@
+{
+  "name": "中華衛視 Radio",
+  "streamUrl": "https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fstream.zeno.fm%2Fmqk26vrxshstv",
+  "homepageUrl": "https://zhwhtv.com/",
+  "genres": [
+    "classical",
+    "news"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3ce3a55b-9972-4e1f-be50-0c84123ce881"
+  ],
+  "order": 103
+}

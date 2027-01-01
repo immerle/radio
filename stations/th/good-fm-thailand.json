@@ -1,0 +1,13 @@
+{
+  "name": "Good fm Thailand",
+  "streamUrl": "https://a.hostpleng.cloud/8062/live.mp3",
+  "homepageUrl": "https://a.hostpleng.cloud/",
+  "languages": [
+    "en",
+    "th"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/adcf5ec2-ec86-4241-a5e6-085b77145a6c"
+  ],
+  "order": 102
+}

@@ -1,0 +1,9 @@
+{
+  "name": "NETH FM",
+  "streamUrl": "https://cp11.serverse.com/proxy/nethfm/stream",
+  "homepageUrl": "http://www.nethfm.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/b30adf4b-9acd-4e4e-ad08-f9335a1a9c46"
+  ],
+  "order": 108
+}

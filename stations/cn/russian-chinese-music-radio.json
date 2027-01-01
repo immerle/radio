@@ -1,0 +1,16 @@
+{
+  "name": "Russian Chinese Music Radio 俄中音乐台",
+  "streamUrl": "https://stream.zeno.fm/txtltqtgns3vv",
+  "homepageUrl": "https://zeno.fm/radio/ruschmusradio/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "ru",
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/be0fc56b-aff0-4724-8b1f-32e6f7161444"
+  ],
+  "order": 105
+}

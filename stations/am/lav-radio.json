@@ -1,0 +1,12 @@
+{
+  "name": "Lav Radio",
+  "streamUrl": "https://eu.stream4cast.com/proxy/lavradio/stream",
+  "homepageUrl": "https://www.lavradio.am/",
+  "languages": [
+    "hy"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/27effcfc-5821-437d-be8a-872b2b65f994"
+  ],
+  "order": 101
+}

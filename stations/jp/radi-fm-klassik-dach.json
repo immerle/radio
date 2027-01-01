@@ -1,0 +1,14 @@
+{
+  "name": "Radi.fm Klassik DACH",
+  "streamUrl": "https://live.radi.fm/stream/de.aac",
+  "homepageUrl": "https://radi.fm/KlassikDACH/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5808e2da-b25a-49e7-9ba3-7667499f2d00"
+  ]
+}

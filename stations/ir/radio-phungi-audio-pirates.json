@@ -1,0 +1,19 @@
+{
+  "name": "Radio Phungi - Audio Pirates",
+  "streamUrl": "https://radio.phungi.ir:8000/radio.mp3",
+  "homepageUrl": "https://radio.phungi.ir/",
+  "genres": [
+    "classical",
+    "electronic",
+    "folk"
+  ],
+  "languages": [
+    "ar",
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bfa658de-6647-49b6-8333-585f179252af"
+  ],
+  "order": 105
+}

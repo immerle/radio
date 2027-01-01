@@ -1,0 +1,12 @@
+{
+  "name": "良友电台同行频道",
+  "streamUrl": "https://c23.radioboss.fm/stream/194",
+  "homepageUrl": "https://r1.lyradio.net/ly-platforms",
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a34645cb-3c73-449b-9d3d-44db5570e8a2"
+  ],
+  "order": 101
+}

@@ -1,0 +1,15 @@
+{
+  "name": "九八新聞台",
+  "streamUrl": "https://n17a-eu.rcs.revma.com/pntx1639ntzuv",
+  "homepageUrl": "https://www.news98.com.tw/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/14cf2016-7ac7-482c-8573-49ceaf25c277"
+  ],
+  "order": 101
+}

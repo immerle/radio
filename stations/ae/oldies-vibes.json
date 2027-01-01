@@ -1,0 +1,15 @@
+{
+  "name": "Oldies Vibes",
+  "streamUrl": "https://oldies.streeemer.com/listen/oldies/radio.aac",
+  "homepageUrl": "https://mytuner-radio.com/es/emisora/oldies-vibes-500005/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b1b0d58c-318d-4cbb-bf82-b7c5aa1eb81e"
+  ],
+  "order": 105
+}

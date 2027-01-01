@@ -1,0 +1,12 @@
+{
+  "name": "Metalcore",
+  "streamUrl": "https://metalcore.stream.laut.fm/metalcore",
+  "homepageUrl": "https://radiostream.novawap.com/",
+  "genres": [
+    "metal"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3ac98fee-f280-4cb4-ad48-749879522383"
+  ],
+  "order": 116
+}

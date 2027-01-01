@@ -1,0 +1,13 @@
+{
+  "name": "Saptakoshi FM",
+  "streamUrl": "https://live.itech.host:4535/stream",
+  "homepageUrl": "https://itech.host/",
+  "languages": [
+    "en",
+    "ne"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/eadcbbeb-2cbd-4c62-870d-cc977f29c629"
+  ],
+  "order": 108
+}

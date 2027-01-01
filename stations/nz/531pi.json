@@ -1,0 +1,18 @@
+{
+  "name": "531pi",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/531PIAAC_SC",
+  "homepageUrl": "https://pmn.co.nz/radio-stations/531-pi",
+  "genres": [
+    "news",
+    "culture"
+  ],
+  "languages": [
+    "en",
+    "fj",
+    "mi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4de83f70-0ac9-4630-9786-cab9d4804540"
+  ],
+  "order": 113
+}

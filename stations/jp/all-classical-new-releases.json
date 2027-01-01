@@ -1,0 +1,15 @@
+{
+  "name": "All Classical New Releases",
+  "streamUrl": "https://mpc1.mediacp.eu:8038/stream",
+  "homepageUrl": "https://cdn.radoxo.com/images/japan/all-classical-piano-chamber-works-and-concertos.webp?v=1791194402",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f12f63d5-fe51-4515-b7bf-898bdc9b2dde"
+  ],
+  "order": 108
+}

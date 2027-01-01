@@ -1,0 +1,15 @@
+{
+  "name": "Trangkil FM",
+  "streamUrl": "https://i.klikhost.com/8228/;radio",
+  "homepageUrl": "https://trangkilfm.net/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "id",
+    "jv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6e3605b7-cc53-462c-83dd-4e8c58568e1e"
+  ]
+}

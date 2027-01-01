@@ -1,0 +1,15 @@
+{
+  "name": "Quran Radio راديو القرآن - Ali Alhuthaifi - علي الحذيفي",
+  "streamUrl": "https://radio.mp3islam.com/listen/alhuthaifi/radio.mp3",
+  "homepageUrl": "https://mp3islam.com/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dd1a2ef3-0136-4ed7-8215-3a7b3564d044"
+  ],
+  "order": 101
+}

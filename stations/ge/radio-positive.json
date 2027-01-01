@@ -1,0 +1,12 @@
+{
+  "name": "რადიო პოზიტივი (Radio Positive)",
+  "streamUrl": "https://stream.radiojar.com/sr4vzamzfnruv",
+  "homepageUrl": "https://www.positive.ge/",
+  "languages": [
+    "ka"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ef9f7a61-bb7d-43eb-8d66-1504895b5621"
+  ],
+  "order": 103
+}

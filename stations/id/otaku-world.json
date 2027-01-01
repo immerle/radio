@@ -1,0 +1,13 @@
+{
+  "name": "Otaku World",
+  "streamUrl": "https://otaku-world.stream.laut.fm/otaku-world",
+  "homepageUrl": "https://radiostream.novawap.com/",
+  "genres": [
+    "pop",
+    "rock",
+    "electronic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/10105123-121c-4b03-ab21-4ebfc487b18b"
+  ]
+}

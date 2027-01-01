@@ -1,0 +1,9 @@
+{
+  "name": "Radyo Alaturka",
+  "streamUrl": "https://yayin.jumboserver.net:9100/stream",
+  "homepageUrl": "https://radyoalaturka.com.tr/index?0",
+  "sources": [
+    "https://www.radio-browser.info/history/43b00f9a-efb4-42b2-adbd-aaa4fa2c9c6d"
+  ],
+  "order": 112
+}

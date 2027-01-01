@@ -1,0 +1,11 @@
+{
+  "name": "AFN Daegu",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_DGU_SC",
+  "languages": [
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1c684bdc-4595-409b-8899-9f438712e8e4"
+  ],
+  "order": 113
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radios 100FM רדיוס",
+  "streamUrl": "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio",
+  "homepageUrl": "https://www.100fm.co.il/",
+  "languages": [
+    "he"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5ae9af57-5254-44c7-8632-8d638468ca38"
+  ],
+  "order": 105
+}

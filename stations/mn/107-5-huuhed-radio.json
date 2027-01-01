@@ -1,0 +1,15 @@
+{
+  "name": "Хүүхэд радио 107.5 (Huuhed Radio)",
+  "streamUrl": "https://radio1075.online/stream",
+  "homepageUrl": "https://www.mglhuuhedradio.mn/",
+  "genres": [
+    "kids"
+  ],
+  "languages": [
+    "mn"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/09ba8910-6f04-40df-8301-4a3f8dc8d48e"
+  ],
+  "order": 103
+}

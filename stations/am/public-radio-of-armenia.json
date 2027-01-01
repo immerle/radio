@@ -1,0 +1,11 @@
+{
+  "name": "Public Radio of Armenia",
+  "streamUrl": "https://eu1.stream4cast.com/proxy/publicra/stream",
+  "languages": [
+    "hy"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d3ef9ebb-2439-415c-bb18-4ee6b615597b"
+  ],
+  "order": 102
+}

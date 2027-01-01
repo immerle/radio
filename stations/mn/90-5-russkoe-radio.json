@@ -1,0 +1,17 @@
+{
+  "name": "Русское радио Монголия 90.5 (Russkoe Radio)",
+  "streamUrl": "https://myradio24.org/45127",
+  "homepageUrl": "https://www.facebook.com/russkoeradiomongolia",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "mn",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ee178f79-e469-4d54-8468-daae1eda9737"
+  ],
+  "order": 102
+}

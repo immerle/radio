@@ -1,0 +1,9 @@
+{
+  "name": "Radios Nostalgia 96.3FM (רדיוס נוסטלגי)",
+  "streamUrl": "https://cdna.streamgates.net/radios-audio/Nostalgia_963fm/icecast.audio",
+  "homepageUrl": "https://www.963fm.co.il/",
+  "sources": [
+    "https://www.radio-browser.info/history/d60c0b3d-d41e-46c1-9bdd-593bd811881b"
+  ],
+  "order": 106
+}

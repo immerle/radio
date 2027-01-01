@@ -1,0 +1,15 @@
+{
+  "name": "إذاعة الأخبار كل 5 دقائق REPLAY NEWS - العربية",
+  "streamUrl": "https://replaynewsar.ice.infomaniak.ch/replaynewsar-128.mp3",
+  "homepageUrl": "https://www.replaynews.net/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a481fed1-b46b-44da-9f9b-cc5c4820189b"
+  ],
+  "order": 101
+}

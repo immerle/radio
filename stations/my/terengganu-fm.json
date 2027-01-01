@@ -1,0 +1,15 @@
+{
+  "name": "Terengganu FM",
+  "streamUrl": "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC",
+  "homepageUrl": "https://terengganufm.rtm.gov.my/",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "languages": [
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b1e6ee48-b9d9-4809-9111-d8a2555c75f1"
+  ]
+}

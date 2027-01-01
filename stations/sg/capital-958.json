@@ -1,0 +1,12 @@
+{
+  "name": "CAPITAL 958",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FM_PREM.aac",
+  "homepageUrl": "https://www.melisten.sg/radio/capital-958",
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/eef37dac-e2b2-4f37-bb86-81ac3fe65135"
+  ],
+  "order": 102
+}

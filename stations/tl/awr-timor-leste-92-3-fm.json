@@ -1,0 +1,16 @@
+{
+  "name": "AWR Timor Leste 92.3 FM",
+  "streamUrl": "https://mediacp-id1.arenastreaming.com:2020/stream/awrtimorleste",
+  "homepageUrl": "https://awrtimorleste.org/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "id",
+    "te"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/87c9950e-1445-46c2-85ad-55af2132d65f"
+  ],
+  "order": 101
+}

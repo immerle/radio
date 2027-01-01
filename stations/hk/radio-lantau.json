@@ -1,0 +1,17 @@
+{
+  "name": "大嶼山廣播電台 RADIO LANTAU",
+  "streamUrl": "https://radio.dripfeed.net/listen/radiolantau/radio.mp3",
+  "homepageUrl": "https://radiolantau.com/",
+  "genres": [
+    "indie",
+    "rock",
+    "soul"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/93b7ad6f-abdc-4a24-a947-f87dec018269"
+  ],
+  "order": 102
+}

@@ -1,0 +1,12 @@
+{
+  "name": "CNA938",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac",
+  "homepageUrl": "https://www.melisten.sg/radio/cna938",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7c4653df-6d49-466f-896f-db2de5a19608"
+  ],
+  "order": 112
+}

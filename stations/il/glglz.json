@@ -1,0 +1,12 @@
+{
+  "name": "Glglz",
+  "streamUrl": "https://api.bynetcdn.com/Redirector/glz/glglz/ICE-LIVE",
+  "homepageUrl": "https://glz.co.il/%D7%92%D7%9C%D7%92%D7%9C%D7%A6",
+  "languages": [
+    "he"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/29cd4b62-14e2-11e9-a80b-52543be04c81"
+  ],
+  "order": 101
+}

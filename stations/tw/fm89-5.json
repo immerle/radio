@@ -1,0 +1,15 @@
+{
+  "name": "飛揚調頻FM89.5",
+  "streamUrl": "https://n13.rcs.revma.com/e0tdah74hv8uv",
+  "homepageUrl": "https://www.flyradio.com.tw/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/35e17586-772d-4374-bac8-b39b90519918"
+  ],
+  "order": 102
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Almas FM / ألماس إف إم",
+  "streamUrl": "https://radio.almasfm.com/listen/almasfm/radio.mp3",
+  "homepageUrl": "https://almasfm.com/",
+  "genres": [
+    "jazz",
+    "ambient"
+  ],
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f7ba10d7-19a3-422a-b585-dfcc5b99e5f7"
+  ]
+}

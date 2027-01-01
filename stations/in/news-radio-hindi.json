@@ -1,0 +1,16 @@
+{
+  "name": "News Radio Hindi (न्यूज़ रेडियो हिंदी)",
+  "streamUrl": "https://a1.asurahosting.com/listen/news_radio_hindi/radio.mp3",
+  "homepageUrl": "https://newsradio.live/hi/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7d890611-7ce1-42a8-b94f-c00105e2a2d4"
+  ],
+  "order": 116
+}

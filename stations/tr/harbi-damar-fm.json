@@ -1,0 +1,12 @@
+{
+  "name": "Harbi Damar FM",
+  "streamUrl": "https://stream.zeno.fm/0mhfv2bgkf9uv",
+  "homepageUrl": "http://www.catamedya.com/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b0f0db7f-f1d8-4d2d-8cfa-73055bf3589a"
+  ],
+  "order": 105
+}

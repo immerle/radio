@@ -1,0 +1,15 @@
+{
+  "name": "J-Pop Christmas",
+  "streamUrl": "https://cast3.torontocast.com:1170/;",
+  "homepageUrl": "https://asiadreamradio.com/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "ja"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7ea8bc67-c0b9-4cc6-b1bd-f3e1770fad74"
+  ],
+  "order": 111
+}

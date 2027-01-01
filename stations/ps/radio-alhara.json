@@ -1,0 +1,17 @@
+{
+  "name": "Radio alHara",
+  "streamUrl": "https://stream.radioalhara.net/ra",
+  "homepageUrl": "https://radioalhara.net/",
+  "genres": [
+    "eclectic",
+    "culture"
+  ],
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cb9d0283-160c-40a6-8322-f59f90bc3975"
+  ],
+  "order": 101
+}

@@ -1,0 +1,12 @@
+{
+  "name": "AFO Radio English",
+  "streamUrl": "https://stream.rcs.revma.com/8150ezy4bshvv",
+  "homepageUrl": "https://aforadio.my/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/28709ea4-30b7-44f2-aaaa-d9fa3fcb1a58"
+  ],
+  "order": 105
+}

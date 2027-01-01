@@ -1,0 +1,12 @@
+{
+  "name": "Exclusively ABBA",
+  "streamUrl": "https://2.mystreaming.net/er/abba/icecast.audio",
+  "homepageUrl": "https://play.you.radio/station/37",
+  "genres": [
+    "dance"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/13a10fcb-2a7c-4e94-8dcb-a18f9b5e54bd"
+  ],
+  "order": 103
+}

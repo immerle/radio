@@ -1,0 +1,11 @@
+{
+  "name": "Damar Türk FM",
+  "streamUrl": "https://live.radyositesihazir.com:10997/stream.nsv",
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0409886e-e429-43b0-b7a1-a969cec9323e"
+  ],
+  "order": 108
+}

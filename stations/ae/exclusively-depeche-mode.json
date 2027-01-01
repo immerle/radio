@@ -1,0 +1,12 @@
+{
+  "name": "Exclusively Depeche Mode",
+  "streamUrl": "https://streaming.exclusive.radio/er/depechemode/icecast.audio",
+  "homepageUrl": "https://exclusive.radio/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a233d9b0-e7a9-4a46-a713-a31a5b3a3cf6"
+  ],
+  "order": 104
+}

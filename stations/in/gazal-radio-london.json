@@ -1,0 +1,10 @@
+{
+  "name": "Gazal Radio London",
+  "streamUrl": "https://streaming.webhostnepal.com/8018/stream",
+  "languages": [
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9534e371-74ca-454b-b945-1cfd551eb593"
+  ]
+}

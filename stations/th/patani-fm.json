@@ -1,0 +1,15 @@
+{
+  "name": "Patani FM",
+  "streamUrl": "https://radio.patani.cc/live",
+  "homepageUrl": "https://patani.cc/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9806396a-54a2-4134-a76f-c752b90304a7"
+  ],
+  "order": 108
+}

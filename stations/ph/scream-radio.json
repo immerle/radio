@@ -1,0 +1,13 @@
+{
+  "name": "Scream Radio",
+  "streamUrl": "https://stream.zeno.fm/us9zu5w8zxhvv",
+  "homepageUrl": "https://play.google.com/store/apps/details?id=com.lacolinares.ragemusicph",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cb4d6207-c66f-4d8f-ae93-778eea40ad36"
+  ],
+  "order": 109
+}

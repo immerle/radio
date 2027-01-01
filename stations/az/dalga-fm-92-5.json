@@ -1,0 +1,17 @@
+{
+  "name": "Dalga fm 92.5",
+  "streamUrl": "https://live.dinle.az/dalgafm",
+  "homepageUrl": "https://dalgafm.az/",
+  "genres": [
+    "folk",
+    "pop",
+    "oldies"
+  ],
+  "languages": [
+    "az"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ffb6ef8a-0cdb-4e91-8b7b-df7dda93aaf0"
+  ],
+  "order": 106
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Sawt El Ghad - Tarab",
+  "streamUrl": "https://sawtelghad.org:7007/;",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f27afa46-8650-4a88-a632-6f46e61427b2"
+  ],
+  "order": 102
+}

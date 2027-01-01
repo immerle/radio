@@ -1,0 +1,15 @@
+{
+  "name": "Classical Radio - Vivaldi",
+  "streamUrl": "https://drive.uber.radio/uber/crvivaldi/icecast.audio",
+  "homepageUrl": "https://www.classicalradio.com/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b9d4fc70-a132-4556-8cfb-919aeccaaa11"
+  ],
+  "order": 112
+}

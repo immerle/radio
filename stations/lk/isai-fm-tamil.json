@@ -1,0 +1,9 @@
+{
+  "name": "Isai FM Tamil",
+  "streamUrl": "https://stream.tamilocean.com/isailive/",
+  "homepageUrl": "https://tamilocean.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/80fe28ea-99aa-4ec8-8361-bddb2b889211"
+  ],
+  "order": 101
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Virgin",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIOAAC.aac",
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6d3876e2-51e5-476e-a329-3b532d08e443"
+  ]
+}

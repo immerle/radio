@@ -1,0 +1,13 @@
+{
+  "name": "Anime FM",
+  "streamUrl": "https://animefm.stream.laut.fm/animefm",
+  "homepageUrl": "https://radiostream.novawap.com/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/acfe5e71-7e9a-40bf-b12c-92a980e95fcb"
+  ],
+  "order": 105
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Radio Udugama",
+  "streamUrl": "https://radio-station.widhura.lk/listen/radio-udugama/radio.mp3",
+  "homepageUrl": "https://radio-udugama.saknada.lk/",
+  "genres": [
+    "eclectic",
+    "culture"
+  ],
+  "languages": [
+    "en",
+    "si",
+    "ta"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7f53b549-0764-4f17-9d5c-5a941202b8b2"
+  ],
+  "order": 109
+}

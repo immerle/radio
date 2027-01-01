@@ -1,0 +1,11 @@
+{
+  "name": "I Love Music - I♥TOP 100 CHARTS",
+  "streamUrl": "https://play.ilovemusic.de/ilm_ilovetop100charts/",
+  "homepageUrl": "https://radiostream.novawap.com/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ed60e524-9cbf-4dc3-bbf6-cb6b8618f1ea"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "김경진 AI RADIO (Kim Kyung-jin AI Radio)",
+  "streamUrl": "https://audio.kimkj.com/radio/live.mp3",
+  "homepageUrl": "https://kimkj.com/ai-radio/",
+  "genres": [
+    "news",
+    "talk",
+    "electronic"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3450b6f0-fad7-40b1-9be0-faedd36cb2c0"
+  ],
+  "order": 112
+}

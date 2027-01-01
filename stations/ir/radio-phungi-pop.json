@@ -1,0 +1,18 @@
+{
+  "name": "Radio Phungi - Pop",
+  "streamUrl": "https://radio.phungi.ir:8060/pop.mp3",
+  "homepageUrl": "https://radio.phungi.ir/public/pop_radio",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "ar",
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5aa97086-6b7f-4ae0-9a69-231fd0b09568"
+  ],
+  "order": 112
+}

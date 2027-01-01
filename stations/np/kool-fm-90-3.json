@@ -1,0 +1,9 @@
+{
+  "name": "KOOL FM 90.3",
+  "streamUrl": "https://streaming.softnep.net:10944/;stream.nsv&type=mp3&volume=70",
+  "homepageUrl": "https://www.kool903.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/36d94d0a-c866-4e06-bbc2-3cf6f7dddea3"
+  ],
+  "order": 101
+}

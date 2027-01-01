@@ -1,0 +1,15 @@
+{
+  "name": "JAZZ CAFE",
+  "streamUrl": "https://radio.wanderingsheep.net:8000/jazzcafe",
+  "homepageUrl": "https://wsradio.net/djs/jazz-cafe/",
+  "genres": [
+    "jazz"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6b0dee5f-2288-4b49-a1e2-497959078190"
+  ],
+  "order": 102
+}

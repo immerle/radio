@@ -1,0 +1,13 @@
+{
+  "name": "Virgin Radio Lebanon Stars",
+  "streamUrl": "https://stream.zeno.fm/h66yxnapga0uv",
+  "homepageUrl": "https://virginradiolb.com/stars",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/234b8531-a493-4f79-8837-f8f2ad9bbc6b"
+  ],
+  "order": 105
+}

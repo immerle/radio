@@ -1,0 +1,12 @@
+{
+  "name": "Nai FM 101.5",
+  "streamUrl": "https://naifm.radioca.st/;",
+  "homepageUrl": "https://www.radionai.fm/",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5b074abe-974b-4065-87ee-27dc8612edbe"
+  ],
+  "order": 103
+}

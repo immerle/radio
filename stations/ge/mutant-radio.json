@@ -1,0 +1,14 @@
+{
+  "name": "Mutant Radio",
+  "streamUrl": "https://listen.radioking.com/radio/282820/stream/328621",
+  "homepageUrl": "https://www.mutantradio.net/",
+  "genres": [
+    "eclectic",
+    "culture",
+    "talk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f040eba8-1cef-45e7-a20d-8134bb5ea7e8"
+  ],
+  "order": 104
+}

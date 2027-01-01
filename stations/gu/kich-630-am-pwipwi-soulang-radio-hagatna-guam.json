@@ -1,0 +1,16 @@
+{
+  "name": "KICH 630 AM \"Pwipwi Soulang Radio\" Hagatna, Guam",
+  "streamUrl": "https://ice25.securenetsystems.net/PWIPWI",
+  "homepageUrl": "https://pwipwi.net/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "ch",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/64a42b19-ae52-4167-b091-3e9373a507eb"
+  ],
+  "order": 103
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sezam FM",
+  "streamUrl": "https://stream.zeno.fm/70r1uhccrchvv",
+  "languages": [
+    "ru",
+    "uz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d8a49cdb-1fb0-47ed-b9f4-140e288c144a"
+  ],
+  "order": 102
+}

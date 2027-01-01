@@ -1,0 +1,9 @@
+{
+  "name": "GeGar Muzik FM",
+  "streamUrl": "https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1",
+  "homepageUrl": "http://gegarmuzikfm.blogspot.com/?m=1",
+  "sources": [
+    "https://www.radio-browser.info/history/61e807d9-2cce-4d1a-bf12-33f0fa2a36ef"
+  ],
+  "order": 103
+}

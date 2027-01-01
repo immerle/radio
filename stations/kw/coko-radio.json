@@ -1,0 +1,12 @@
+{
+  "name": "COKO Radio",
+  "streamUrl": "https://listen.radioking.com/radio/527335/stream/585745",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a75088c0-ffb7-499e-bd9f-dfc49ee36309"
+  ],
+  "order": 103
+}

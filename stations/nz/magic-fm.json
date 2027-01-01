@@ -1,0 +1,12 @@
+{
+  "name": "Magic FM",
+  "streamUrl": "https://mediaworks.streamguys1.com/magic_net_icy",
+  "homepageUrl": "https://rova.nz/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1bd2a096-3167-43b3-a030-69b43780577d"
+  ],
+  "order": 105
+}

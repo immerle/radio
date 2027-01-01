@@ -1,0 +1,16 @@
+{
+  "name": "Radio Phungi - Reggae",
+  "streamUrl": "https://radio.phungi.ir:8030/reggae.mp3",
+  "homepageUrl": "https://radio.phungi.ir/public/reggae_radio",
+  "genres": [
+    "reggae",
+    "dance"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/abc30c92-a400-428c-8d6b-216785902e6c"
+  ],
+  "order": 111
+}

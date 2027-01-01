@@ -1,0 +1,15 @@
+{
+  "name": "Prince FM",
+  "streamUrl": "https://radio-station.widhura.lk/listen/prince-fm/radio.mp3",
+  "homepageUrl": "https://prince-fm.saknada.lk/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "si"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/16b39cf3-a0fb-41d3-9116-776eeea5505f"
+  ],
+  "order": 107
+}

@@ -1,0 +1,18 @@
+{
+  "name": "96.6 SKY ABC RADIO",
+  "streamUrl": "https://cast.skyradio105.com/proxy/skyradio105/stream",
+  "homepageUrl": "https://www.facebook.com/SkyABCRadio",
+  "genres": [
+    "news",
+    "talk",
+    "eclectic"
+  ],
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7952740a-c6b3-4bd0-8db6-3728c1a94a2d"
+  ],
+  "order": 105
+}

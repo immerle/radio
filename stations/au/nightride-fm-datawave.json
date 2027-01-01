@@ -1,0 +1,12 @@
+{
+  "name": "Nightride FM Datawave",
+  "streamUrl": "https://stream.nightride.fm/datawave.mp3",
+  "homepageUrl": "https://nightride.fm/?station=datawave",
+  "genres": [
+    "oldies"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9e831aa4-192f-4e32-b1d0-fef1fd490de9"
+  ],
+  "order": 110
+}

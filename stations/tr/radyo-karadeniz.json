@@ -1,0 +1,12 @@
+{
+  "name": "Radyo Karadeniz",
+  "streamUrl": "https://radyomar.80.yayin.com.tr/;",
+  "homepageUrl": "https://www.radyokaradeniz.com/",
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/238b318c-0d7d-4f3b-98e6-b9f29bac7888"
+  ],
+  "order": 107
+}

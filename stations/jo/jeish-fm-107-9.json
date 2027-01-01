@@ -1,0 +1,16 @@
+{
+  "name": "Jeish FM 107.9",
+  "streamUrl": "https://jeishfm-alrayamedia.radioca.st/;",
+  "homepageUrl": "http://www.jeishfm.jo/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c19661d7-33a1-450e-ba92-95fa10485446"
+  ],
+  "order": 106
+}

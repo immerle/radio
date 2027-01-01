@@ -1,0 +1,15 @@
+{
+  "name": "987FM",
+  "streamUrl": "https://22393.live.streamtheworld.com/987FM_PREM.aac",
+  "homepageUrl": "https://www.melisten.sg/radio/987",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/82102b0e-68e9-411e-87b8-7cae36046096"
+  ],
+  "order": 105
+}

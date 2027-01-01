@@ -1,0 +1,17 @@
+{
+  "name": "Rafa FM 103.5 (Dili)",
+  "streamUrl": "https://radios.justweb.pt/8026/stream?",
+  "homepageUrl": "https://rafa.tl/",
+  "genres": [
+    "news",
+    "pop"
+  ],
+  "languages": [
+    "pt",
+    "te"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ac87c4f6-372f-4162-a196-9e6a37044a5d"
+  ],
+  "order": 105
+}

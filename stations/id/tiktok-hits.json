@@ -1,0 +1,13 @@
+{
+  "name": "TikTok Hits",
+  "streamUrl": "https://tiktokhits.funstream.net/listen/tiktokhits/radio.aac",
+  "homepageUrl": "https://radiostream.novawap.com/",
+  "genres": [
+    "hiphop",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a5cd721a-ddd3-4968-8965-6faee95f321c"
+  ],
+  "order": 102
+}

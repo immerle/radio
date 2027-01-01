@@ -1,0 +1,15 @@
+{
+  "name": "Rádio Comunidade Tokodede 92.3 FM",
+  "streamUrl": "https://streaming.kalohan.net/proxy/tokodede?mp=/stream",
+  "homepageUrl": "https://www.radiotokodede.tl/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "te"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e9aea85f-2d0e-4428-b887-44b5f34d7d58"
+  ],
+  "order": 106
+}

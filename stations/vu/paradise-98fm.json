@@ -1,0 +1,16 @@
+{
+  "name": "Paradise 98FM",
+  "streamUrl": "https://radio.vbtc.vu/paradisefm",
+  "homepageUrl": "https://vbtc.vu/radio-2",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "bi",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c5e9eb71-9b7d-44c0-9cdd-9a1c8a520a26"
+  ],
+  "order": 101
+}

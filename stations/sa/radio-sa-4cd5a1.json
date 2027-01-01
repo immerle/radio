@@ -1,0 +1,15 @@
+{
+  "name": "إذاعة ترتيل - ترتيل القرآن الكريم",
+  "streamUrl": "https://radio.trtel.vip/",
+  "homepageUrl": "https://trtel.vip/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4cd5a1cd-f418-4f22-bd0f-d40104cd55c1"
+  ],
+  "order": 102
+}

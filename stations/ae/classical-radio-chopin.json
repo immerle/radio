@@ -1,0 +1,14 @@
+{
+  "name": "Classical Radio - Chopin",
+  "streamUrl": "https://drive.uber.radio/uber/crchopin/icecast.audio",
+  "homepageUrl": "https://www.classicalradio.com/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ae29bf78-4b5f-41bf-ac3a-3ac3743d0885"
+  ]
+}

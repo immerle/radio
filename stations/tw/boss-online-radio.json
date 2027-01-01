@@ -1,0 +1,11 @@
+{
+  "name": "Boss Online Radio",
+  "streamUrl": "https://stream.radiojar.com/ehzvurp9tv8uv",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9ca3a4d5-51f7-46f7-9b8b-7ce7f3b4c655"
+  ],
+  "order": 105
+}

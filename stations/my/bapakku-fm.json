@@ -1,0 +1,13 @@
+{
+  "name": "Bapakku FM",
+  "streamUrl": "https://servidor30-2.brlogic.com:7048/live",
+  "homepageUrl": "https://servidor30-2.brlogic.com/",
+  "languages": [
+    "en",
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/adca037b-fce2-4acf-a65e-283e768922a2"
+  ],
+  "order": 104
+}

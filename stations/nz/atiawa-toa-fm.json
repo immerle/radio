@@ -1,0 +1,16 @@
+{
+  "name": "Atiawa Toa FM",
+  "streamUrl": "https://icast1.streamcom.net/Q_Atiawa_Toa.aac",
+  "homepageUrl": "https://www.iheart.com/live/atiawa-toa-fm-8387/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "en",
+    "mi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5860ee3f-9736-4353-9fca-dadec2a121f5"
+  ],
+  "order": 110
+}

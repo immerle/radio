@@ -1,0 +1,18 @@
+{
+  "name": "Japanimradio",
+  "streamUrl": "https://streams.create.radio/s16e1141774/listen",
+  "homepageUrl": "https://japanimradio.be/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "ja"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cef2fb88-40f2-4d3a-830e-41db64b79f80"
+  ],
+  "order": 105
+}

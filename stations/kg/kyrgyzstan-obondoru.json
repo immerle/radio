@@ -1,0 +1,9 @@
+{
+  "name": "Кыргызстан Обондору (Kyrgyzstan Obondoru)",
+  "streamUrl": "https://cdn.radioplayer.kg:8443/obondoru64",
+  "homepageUrl": "https://obondoru.kg/",
+  "sources": [
+    "https://www.radio-browser.info/history/01d60203-d360-4695-9496-97ee1300aead"
+  ],
+  "order": 102
+}

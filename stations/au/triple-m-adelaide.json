@@ -1,0 +1,16 @@
+{
+  "name": "Triple M Adelaide",
+  "streamUrl": "https://legacy.scahw.com.au/5mmm_32",
+  "homepageUrl": "https://www.triplem.com.au/adelaide",
+  "genres": [
+    "oldies",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8b23672d-9ac5-438f-bf1a-8e853ab69e29"
+  ],
+  "order": 109
+}

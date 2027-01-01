@@ -1,0 +1,12 @@
+{
+  "name": "Fox 101.9",
+  "streamUrl": "https://legacy.scahw.com.au/3fox_128",
+  "homepageUrl": "https://www.hit.com.au/fox",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3f048f57-51db-4954-88b2-740c8cbcb3c5"
+  ],
+  "order": 106
+}

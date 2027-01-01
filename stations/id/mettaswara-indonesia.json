@@ -1,0 +1,14 @@
+{
+  "name": "Mettaswara Indonesia",
+  "streamUrl": "https://mettaswara.com:8700/indo",
+  "homepageUrl": "https://radiostream.novawap.com/",
+  "genres": [
+    "dance",
+    "pop",
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/06feb250-6777-4a8a-8cdf-6e94fe48adc7"
+  ],
+  "order": 115
+}

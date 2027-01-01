@@ -1,0 +1,17 @@
+{
+  "name": "HIT FM Qazaqstan (Европа Плюс Казахстан)",
+  "streamUrl": "https://hitfmreg.hostingradio.ru/qazaqstan.hitfm128.mp3",
+  "homepageUrl": "https://www.instagram.com/hitfm.kz/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "kk",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7f1f97b2-e45d-4408-a096-42dde804fed8"
+  ],
+  "order": 105
+}

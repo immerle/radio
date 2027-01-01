@@ -1,0 +1,12 @@
+{
+  "name": "Koplo FM",
+  "streamUrl": "https://stream.zeno.fm/uvlmugvqrnkvv",
+  "homepageUrl": "https://www.radio-browser.info/add",
+  "languages": [
+    "id",
+    "jv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c79e90c1-d3e2-4a3a-89f1-4602cdf8f8ac"
+  ]
+}

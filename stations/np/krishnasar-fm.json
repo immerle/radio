@@ -1,0 +1,13 @@
+{
+  "name": "Krishnasar FM",
+  "streamUrl": "https://live.itech.host:8434/stream",
+  "homepageUrl": "https://itech.host/",
+  "languages": [
+    "en",
+    "ne"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3c99147c-2434-478c-aa10-c7b2229e3233"
+  ],
+  "order": 103
+}

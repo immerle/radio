@@ -1,0 +1,12 @@
+{
+  "name": "CLASS 95",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95_PREM.aac",
+  "homepageUrl": "https://www.melisten.sg/radio/class-95",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/aba522d0-e676-4098-b051-87e1db850716"
+  ],
+  "order": 106
+}

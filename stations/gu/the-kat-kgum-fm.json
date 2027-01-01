@@ -1,0 +1,13 @@
+{
+  "name": "The Kat - KGUM-FM",
+  "streamUrl": "https://ice2.securenetsystems.net/KGUMFM?ver=274640",
+  "homepageUrl": "https://ice2.securenetsystems.net/",
+  "languages": [
+    "ch",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/200b8173-70c4-4583-93b1-9bdb9e4b67b7"
+  ],
+  "order": 107
+}

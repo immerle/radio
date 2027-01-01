@@ -1,0 +1,14 @@
+{
+  "name": "Gaia FM (New Zealand)",
+  "streamUrl": "https://s2.stationplaylist.com:9000/gaiafm.aac",
+  "homepageUrl": "https://gaiafm.stationplaylist.com/",
+  "genres": [
+    "folk",
+    "jazz",
+    "world"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8fb48975-d64f-4d36-b2b8-d27b877cb317"
+  ],
+  "order": 103
+}

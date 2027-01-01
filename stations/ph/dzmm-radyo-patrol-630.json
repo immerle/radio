@@ -1,0 +1,13 @@
+{
+  "name": "DZMM Radyo Patrol 630",
+  "streamUrl": "https://us1.amfmph.com:8852/live",
+  "homepageUrl": "https://www.abs-cbn.com/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6c911289-a3d7-45df-901e-46ce9260c1ad"
+  ],
+  "order": 107
+}

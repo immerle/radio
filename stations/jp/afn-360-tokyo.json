@@ -1,0 +1,10 @@
+{
+  "name": "AFN 360 Tokyo",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_TKO_SC",
+  "languages": [
+    "ja"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0960c01a-3f9b-448e-837b-3727ba3cc66d"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Radio Hala",
+  "streamUrl": "https://hala-alrayamedia.radioca.st/;",
+  "homepageUrl": "http://www.hala.jo/",
+  "genres": [
+    "news",
+    "pop",
+    "hits"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f192a296-1fbc-4a7c-ab8f-d09221f4a3b6"
+  ],
+  "order": 101
+}

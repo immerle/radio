@@ -1,0 +1,9 @@
+{
+  "name": "988 FM",
+  "streamUrl": "https://28103.live.streamtheworld.com/988_FMAAC.aac",
+  "homepageUrl": "https://www.988.com.my/on-air/",
+  "sources": [
+    "https://www.radio-browser.info/history/6ee52ee9-95c0-4e19-95fd-d9a9c345b7b3"
+  ],
+  "order": 108
+}

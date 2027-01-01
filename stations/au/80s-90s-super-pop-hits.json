@@ -1,0 +1,16 @@
+{
+  "name": "80s 90s Super Pop Hits",
+  "streamUrl": "https://s4.myradiostream.com:7344/listen.mp3?",
+  "homepageUrl": "https://www.radio-australia.org/",
+  "genres": [
+    "oldies",
+    "hits"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0d9fefee-774a-469c-9610-af4cf2615a38"
+  ],
+  "order": 102
+}

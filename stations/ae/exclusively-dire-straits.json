@@ -1,0 +1,13 @@
+{
+  "name": "Exclusively Dire Straits",
+  "streamUrl": "https://2.mystreaming.net/er/direstraits/icecast.audio",
+  "homepageUrl": "https://play.you.radio/station/501",
+  "genres": [
+    "blues",
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/63e84e5a-7419-49c6-82e2-92934ada4938"
+  ],
+  "order": 109
+}

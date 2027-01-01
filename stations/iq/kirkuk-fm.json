@@ -1,0 +1,16 @@
+{
+  "name": "Kirkuk FM",
+  "streamUrl": "https://video1.getstreamhosting.com:8154/stream",
+  "homepageUrl": "https://www.kirkuktv.net/KU/Radio",
+  "genres": [
+    "oldies",
+    "hits"
+  ],
+  "languages": [
+    "ku"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/447e9ec5-b51a-4b33-bb03-4be842eb0f33"
+  ],
+  "order": 104
+}

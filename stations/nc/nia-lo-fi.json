@@ -1,0 +1,9 @@
+{
+  "name": "NIA Lo-Fi",
+  "streamUrl": "https://radio.nia.nc/radio/8020/lofi-hq-stream.aac?1734100301",
+  "homepageUrl": "https://nia.nc/",
+  "sources": [
+    "https://www.radio-browser.info/history/2b5a1e88-5f42-406c-9894-95f33534f05b"
+  ],
+  "order": 103
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Радио \"Тироз\"",
+  "streamUrl": "https://eu1.fastcast4u.com/proxy/khusrav/stream",
+  "languages": [
+    "ru",
+    "tg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b478e94e-6500-42b0-8995-ad7c430e891f"
+  ],
+  "order": 102
+}

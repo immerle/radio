@@ -1,0 +1,16 @@
+{
+  "name": "Offworld Radio",
+  "streamUrl": "https://a4.asurahosting.com:7310/radio.mp3",
+  "homepageUrl": "https://a4.asurahosting.com:7310/radio.mp3",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1d623d36-327c-4f45-b532-c83dcd4b3270"
+  ],
+  "order": 101
+}

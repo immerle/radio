@@ -1,0 +1,10 @@
+{
+  "name": "tamilaruvifm",
+  "streamUrl": "https://servidor18-4.brlogic.com:7740/live",
+  "languages": [
+    "ta"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1fc40ea8-d30f-467f-bdcb-7658650342fb"
+  ]
+}
