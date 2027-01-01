@@ -1,0 +1,17 @@
+{
+  "name": "PlixSend Andorre",
+  "streamUrl": "https://plixsend.eu/listen/andorre/stream",
+  "homepageUrl": "https://plixsend.com/",
+  "genres": [
+    "hits",
+    "pop",
+    "eclectic"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/da1e281b-9aa3-41f7-9d3b-cc95f9955008"
+  ],
+  "order": 104
+}

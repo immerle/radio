@@ -1,0 +1,16 @@
+{
+  "name": "Andorra1 Clàssics",
+  "streamUrl": "https://streaming.giraweb.com/8122/stream",
+  "homepageUrl": "https://flaixandorra.com/ca/streaming-classics/",
+  "genres": [
+    "hits",
+    "oldies"
+  ],
+  "languages": [
+    "ca"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b5875fce-ac69-42b3-8c9b-a600f1203cde"
+  ],
+  "order": 105
+}

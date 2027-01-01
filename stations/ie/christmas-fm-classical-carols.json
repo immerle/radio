@@ -1,0 +1,15 @@
+{
+  "name": "Christmas FM Classical & Carols",
+  "streamUrl": "https://christmasfm.cdnstream1.com/2549_64.aac",
+  "homepageUrl": "https://christmasfm.com/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c422abf3-929d-41bc-9d39-bffdf56b7a7e"
+  ],
+  "order": 102
+}

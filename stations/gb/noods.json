@@ -1,0 +1,11 @@
+{
+  "name": "Noods",
+  "streamUrl": "https://noods-radio.radiocult.fm/stream",
+  "homepageUrl": "https://noodsradio.com/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5dcf8a28-dc2f-47a1-9f18-ca70df4ac89d"
+  ]
+}

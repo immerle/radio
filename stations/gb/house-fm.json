@@ -1,0 +1,15 @@
+{
+  "name": "House FM",
+  "streamUrl": "https://uksoutha.streaming.broadcast.radio:19920/housefm",
+  "homepageUrl": "https://hse.fm/",
+  "genres": [
+    "dance",
+    "soul"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1a421361-eb9f-40e9-9ab1-1a4ca39b90dd"
+  ]
+}

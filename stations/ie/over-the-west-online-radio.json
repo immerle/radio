@@ -1,0 +1,18 @@
+{
+  "name": "Over the West Online Radio",
+  "streamUrl": "https://fast.citrus3.com:8302/stream",
+  "homepageUrl": "https://overthewestonlineradio.com/",
+  "genres": [
+    "country",
+    "folk",
+    "pop"
+  ],
+  "languages": [
+    "en",
+    "ga"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7eda14d6-f31e-4b32-b0ac-abafd2bc4d2d"
+  ],
+  "order": 111
+}

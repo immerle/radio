@@ -1,0 +1,17 @@
+{
+  "name": "TSCHAIKOWSKI by Epic Piano",
+  "streamUrl": "https://stream.epic-piano.com/tschaikowski?ref=radiobrowser",
+  "homepageUrl": "https://epic-piano.com/",
+  "genres": [
+    "classical",
+    "jazz"
+  ],
+  "languages": [
+    "de",
+    "en",
+    "nd"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fefcd817-c686-40d1-8027-0ee2fdc74d84"
+  ]
+}

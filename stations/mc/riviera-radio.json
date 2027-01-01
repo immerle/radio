@@ -1,0 +1,12 @@
+{
+  "name": "Riviera Radio",
+  "streamUrl": "https://media-ice.musicradio.com/RivieraRadio",
+  "homepageUrl": "https://www.rivieraradio.mc/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3f68c6ee-6b03-45e9-a3b7-0118518fd2db"
+  ],
+  "order": 101
+}

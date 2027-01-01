@@ -1,0 +1,18 @@
+{
+  "name": "Intense Radio - We love Dance",
+  "streamUrl": "https://secure.live-streams.nl/main",
+  "homepageUrl": "https://www.intenseradio.net/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "be",
+    "en",
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/af6f51b1-0ca9-11ea-a87e-52543be04c81"
+  ],
+  "order": 101
+}

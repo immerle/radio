@@ -1,0 +1,15 @@
+{
+  "name": "Radio Swiss Classic DE",
+  "streamUrl": "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192",
+  "homepageUrl": "https://www.radioswissclassic.ch/de",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8e026737-4219-4681-aba8-77db205024da"
+  ],
+  "order": 103
+}

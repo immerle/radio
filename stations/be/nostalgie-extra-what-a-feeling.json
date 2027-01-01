@@ -1,0 +1,15 @@
+{
+  "name": "Nostalgie Extra (What a Feeling)",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAFEXTRA.mp3",
+  "homepageUrl": "https://nl.nostalgie.be/radio-player/nostalgie-classics-top-2021",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2c968248-99eb-4d52-b2ef-75e62ed795ce"
+  ],
+  "order": 113
+}

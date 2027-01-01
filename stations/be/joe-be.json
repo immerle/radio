@@ -1,0 +1,16 @@
+{
+  "name": "JOE BE",
+  "streamUrl": "https://icecast-qmusicbe-cdp.triple-it.nl/joe.mp3",
+  "homepageUrl": "https://joe.be/",
+  "genres": [
+    "oldies",
+    "pop"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/eca42c69-afa8-427c-8ee0-604d474839a2"
+  ],
+  "order": 102
+}

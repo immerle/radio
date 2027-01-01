@@ -1,0 +1,16 @@
+{
+  "name": "Flaix FM Andorra",
+  "streamUrl": "https://streaming.giraweb.com/8020/stream",
+  "homepageUrl": "https://flaixfm.cat/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "ca"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b06e68ea-8a7f-44bd-b66d-7783b4252958"
+  ],
+  "order": 101
+}

@@ -1,0 +1,8 @@
+{
+  "name": "RadioSEGA",
+  "streamUrl": "https://icecast.radiosega.net/live",
+  "homepageUrl": "https://www.radiosega.net/",
+  "sources": [
+    "https://www.radio-browser.info/history/b9ee66ff-d196-4bfd-b4b2-2ad87657e2f9"
+  ]
+}

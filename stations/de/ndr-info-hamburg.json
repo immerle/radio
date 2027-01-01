@@ -1,0 +1,15 @@
+{
+  "name": "NDR Info Hamburg",
+  "streamUrl": "https://icecast.ndr.de/ndr/ndrinfo/hamburg/mp3/128/stream.mp3?1728425407515&aggregator=web",
+  "homepageUrl": "https://www.ndr.de/nachrichten/info",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bd4b6e6a-37eb-40fd-920c-64e836dc24af"
+  ]
+}

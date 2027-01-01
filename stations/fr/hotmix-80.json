@@ -1,0 +1,15 @@
+{
+  "name": "Hotmix 80",
+  "streamUrl": "https://streaming.hotmixradio.com/hotmix-80-fr-mp3",
+  "homepageUrl": "https://www.hotmixradio.com/",
+  "genres": [
+    "oldies",
+    "pop"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0e7af339-da8e-441a-a33b-a83284453968"
+  ]
+}

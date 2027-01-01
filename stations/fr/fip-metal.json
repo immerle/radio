@@ -1,0 +1,12 @@
+{
+  "name": "FIP Metal",
+  "streamUrl": "https://icecast.radiofrance.fr/fipmetal-hifi.aac?id=radiofrance",
+  "homepageUrl": "https://www.radiofrance.fr/fip/radio-metal",
+  "genres": [
+    "rock",
+    "metal"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/75b6b22f-f4b7-43ae-aa73-96a7b47eeb4f"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "The Lounge Channel",
+  "streamUrl": "https://stream.zeno.fm/h6mzt7ccvsbuv",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/79f12e4a-0765-442e-bb7b-8e6e8c97488b"
+  ],
+  "order": 103
+}

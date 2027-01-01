@@ -1,0 +1,17 @@
+{
+  "name": "SWR3",
+  "streamUrl": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
+  "homepageUrl": "https://swr3.de/",
+  "genres": [
+    "news",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/240d28b9-7858-48d2-a816-9cf8e1875fe8"
+  ],
+  "order": 101
+}

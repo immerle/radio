@@ -1,0 +1,16 @@
+{
+  "name": "Deutschlandfunk | DLF",
+  "streamUrl": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
+  "homepageUrl": "https://www.deutschlandfunk.de/",
+  "genres": [
+    "culture",
+    "news"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1c3e8be2-5b14-4933-bad3-87cbc227cba4"
+  ],
+  "order": 102
+}

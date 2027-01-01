@@ -1,0 +1,11 @@
+{
+  "name": "SWR1",
+  "streamUrl": "https://dispatcher.rndfnk.com/swr/swr1/bw/mp3/128/stream.mp3",
+  "homepageUrl": "https://www.swr.de/swr1/index.html",
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/287e1c64-b9d5-49b3-b47e-cf9f9e2503ac"
+  ]
+}

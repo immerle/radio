@@ -1,0 +1,9 @@
+{
+  "name": "Antenne Bayern",
+  "streamUrl": "https://stream.antenne.de/antenne/stream/mp3",
+  "homepageUrl": "https://www.antenne.de/programm/empfang/webradio",
+  "sources": [
+    "https://www.radio-browser.info/history/d45dff01-bb08-4703-992d-a679a0ba0b05"
+  ],
+  "order": 109
+}

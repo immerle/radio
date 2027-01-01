@@ -1,0 +1,16 @@
+{
+  "name": "Top Radio",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_RADIO.mp3",
+  "homepageUrl": "https://topradio.be/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/03612af0-486c-4127-b082-ff24c66fbdd7"
+  ],
+  "order": 111
+}

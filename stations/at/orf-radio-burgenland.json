@@ -1,0 +1,15 @@
+{
+  "name": "ORF Radio Burgenland",
+  "streamUrl": "https://orf-live.ors-shoutcast.at/bgl-q1a",
+  "homepageUrl": "https://burgenland.orf.at/player",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fa4463a4-cedf-490a-b941-3dc56b83d5b6"
+  ],
+  "order": 114
+}

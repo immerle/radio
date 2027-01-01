@@ -1,0 +1,14 @@
+{
+  "name": "Bristol Sound Webradio",
+  "streamUrl": "https://thebristolsoundwebradio.stream.laut.fm/thebristolsoundwebradio",
+  "homepageUrl": "https://bristol-sound-webradio.tumblr.com/LISTEN",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cdc4a71a-cb5f-4f05-8073-4ef3d72bfdf2"
+  ]
+}

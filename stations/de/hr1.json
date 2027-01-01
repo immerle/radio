@@ -1,0 +1,14 @@
+{
+  "name": "HR1",
+  "streamUrl": "https://dispatcher.rndfnk.com/hr/hr1/live/mp3/high",
+  "homepageUrl": "https://www.hr1.de/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ea4bc0ca-1cd0-43f0-b774-b7ae520a5615"
+  ]
+}

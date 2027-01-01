@@ -1,0 +1,15 @@
+{
+  "name": "NDR Schlager",
+  "streamUrl": "https://icecast.ndr.de/ndr/ndrschlager/live/mp3/128/stream.mp3?1728425971529&aggregator=web",
+  "homepageUrl": "https://www.ndr.de/ndrschlager",
+  "genres": [
+    "pop",
+    "folk"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8f37c5fe-76b0-435f-9701-b44b6904106b"
+  ]
+}

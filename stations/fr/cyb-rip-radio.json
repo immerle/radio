@@ -1,0 +1,15 @@
+{
+  "name": "cyb.rip radio",
+  "streamUrl": "https://cyb.rip/radio/stream",
+  "homepageUrl": "https://cyb.rip/radio/",
+  "genres": [
+    "electronic"
+  ],
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/10a0bd47-6b79-45ca-98d5-e9ec33c903d2"
+  ]
+}

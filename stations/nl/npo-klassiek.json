@@ -1,0 +1,12 @@
+{
+  "name": "NPO Klassiek",
+  "streamUrl": "https://icecast.omroep.nl/radio4-bb-mp3",
+  "homepageUrl": "https://www.npoklassiek.nl/",
+  "genres": [
+    "classical"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/383f2ed8-96ad-4820-be03-dd2880707831"
+  ],
+  "order": 103
+}

@@ -1,0 +1,16 @@
+{
+  "name": "TMM 2",
+  "streamUrl": "https://listen-msmn.sharp-stream.com/nme2.mp3",
+  "homepageUrl": "https://www.themusicmachine.co.uk/",
+  "genres": [
+    "indie",
+    "electronic",
+    "hiphop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9619e894-0601-11e8-ae97-52543be04c81"
+  ]
+}

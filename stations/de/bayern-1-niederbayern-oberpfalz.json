@@ -1,0 +1,14 @@
+{
+  "name": "Bayern 1 Niederbayern / Oberpfalz",
+  "streamUrl": "https://dispatcher.rndfnk.com/br/br1/nbopf/mp3/mid",
+  "homepageUrl": "https://www.br.de/radio/bayern1/index.html",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3d7eb0bd-1cfb-44c0-8424-2d6e3ad86a56"
+  ]
+}

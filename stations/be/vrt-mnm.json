@@ -1,0 +1,16 @@
+{
+  "name": "VRT MNM",
+  "streamUrl": "https://icecast.vrtcdn.be/mnm.aac",
+  "homepageUrl": "https://www.vrt.be/vrtmax/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1e61ab18-d9b4-43e4-8f2a-e0adefa93b59"
+  ],
+  "order": 108
+}

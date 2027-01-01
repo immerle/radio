@@ -1,0 +1,16 @@
+{
+  "name": "DEUTSCHRAP by rautemusik",
+  "streamUrl": "https://deutschrap-high.rautemusik.fm/?ref=radiobrowser",
+  "homepageUrl": "https://www.rm.fm/",
+  "genres": [
+    "hiphop",
+    "rnb"
+  ],
+  "languages": [
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/75d2c7f0-5499-4555-b738-50fc65d064a4"
+  ]
+}

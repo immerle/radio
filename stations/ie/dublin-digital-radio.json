@@ -1,0 +1,16 @@
+{
+  "name": "Dublin Digital Radio",
+  "streamUrl": "https://dublin-digital-radio.radiocult.fm/stream",
+  "homepageUrl": "https://listen.dublindigitalradio.com/home",
+  "genres": [
+    "indie",
+    "eclectic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/11e3be6e-1b64-4fe1-9245-f302ac938cf2"
+  ],
+  "order": 107
+}

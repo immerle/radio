@@ -1,0 +1,14 @@
+{
+  "name": "Intamixx 80s 90s Radio UK",
+  "streamUrl": "https://radio.intamixx.uk:8443/radio2",
+  "homepageUrl": "https://80s.intamixx.uk/",
+  "genres": [
+    "oldies",
+    "dance",
+    "electronic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8c45fcc8-a9fe-4e07-9a53-67b6a2a1fc76"
+  ],
+  "order": 115
+}

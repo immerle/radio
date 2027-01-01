@@ -1,0 +1,13 @@
+{
+  "name": "OLDIE ANTENNE",
+  "streamUrl": "https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer",
+  "homepageUrl": "https://www.oldie-antenne.de/",
+  "genres": [
+    "oldies",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/87906f1e-5f82-4b86-9865-69e8eab8a69a"
+  ],
+  "order": 107
+}

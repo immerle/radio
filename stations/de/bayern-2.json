@@ -1,0 +1,14 @@
+{
+  "name": "Bayern 2",
+  "streamUrl": "https://dispatcher.rndfnk.com/br/br2/live/mp3/mid",
+  "homepageUrl": "https://www.br.de/radio/bayern2/index.html",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1f3700b5-4875-4bdf-986d-1dcaa4e8dfbe"
+  ]
+}

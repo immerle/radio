@@ -1,0 +1,16 @@
+{
+  "name": "Crooner Radio Luxembourg",
+  "streamUrl": "https://croonerradioluxembourg.ice.infomaniak.ch/croonerradio-lu-midfi.mp3",
+  "homepageUrl": "https://www.croonerradio.lu/",
+  "genres": [
+    "jazz",
+    "soul"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/693cae89-483b-4c7f-a4cc-9a748a66d01e"
+  ],
+  "order": 102
+}

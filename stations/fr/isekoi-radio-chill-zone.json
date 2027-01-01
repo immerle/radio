@@ -1,0 +1,17 @@
+{
+  "name": "ISEKOI Radio | Chill Zone",
+  "streamUrl": "https://public.isekoi-radio.com/listen/chill/radio.mp3",
+  "homepageUrl": "https://isekoi-radio.com/",
+  "genres": [
+    "ambient",
+    "electronic",
+    "dance"
+  ],
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9467b580-dd8b-44d6-b99a-6ac688a50786"
+  ]
+}

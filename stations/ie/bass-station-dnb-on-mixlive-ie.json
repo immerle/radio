@@ -1,0 +1,12 @@
+{
+  "name": "Bass Station DnB on MixLive.ie",
+  "streamUrl": "https://listen.openstream.co/6518/audio",
+  "languages": [
+    "en",
+    "ga"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/db15dcd6-0b6d-45a8-b241-4e1ea1141b9d"
+  ],
+  "order": 110
+}

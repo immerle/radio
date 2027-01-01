@@ -1,0 +1,18 @@
+{
+  "name": "Le Bon Mix HiFi",
+  "streamUrl": "https://stream10.xdevel.com/audio17s976748-2218/stream/icecast.audio",
+  "homepageUrl": "https://www.lebonmix.radio/hifi",
+  "genres": [
+    "eclectic",
+    "electronic",
+    "jazz"
+  ],
+  "languages": [
+    "en",
+    "es",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ee24e264-06fd-46cb-8f92-798aadde0aef"
+  ]
+}

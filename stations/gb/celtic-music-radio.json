@@ -1,0 +1,16 @@
+{
+  "name": "Celtic Music Radio",
+  "streamUrl": "https://uksoutha.streaming.broadcast.radio/celtic",
+  "homepageUrl": "https://www.celticmusicradio.net/",
+  "genres": [
+    "country",
+    "folk",
+    "eclectic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/39e5d255-c3ad-4f81-9957-a1ceb59a3488"
+  ]
+}

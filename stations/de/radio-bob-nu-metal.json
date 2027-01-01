@@ -1,0 +1,14 @@
+{
+  "name": "Radio BOB - Nu Metal",
+  "streamUrl": "https://streams.radiobob.de/numetal/mp3-192/",
+  "homepageUrl": "https://www.radiobob.de/nu-metal-stream",
+  "genres": [
+    "metal"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c2a05b77-3a27-48cb-9e39-6139c3045fd0"
+  ]
+}

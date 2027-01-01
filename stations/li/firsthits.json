@@ -1,0 +1,12 @@
+{
+  "name": "FirstHits",
+  "streamUrl": "https://stream.laut.fm/firsthits",
+  "homepageUrl": "https://laut.fm/",
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/52e7de58-0b37-42d3-9a63-b75b33e62372"
+  ],
+  "order": 101
+}

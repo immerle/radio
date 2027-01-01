@@ -1,0 +1,16 @@
+{
+  "name": "TMM 1",
+  "streamUrl": "https://listen-msmn.sharp-stream.com/nme1.mp3",
+  "homepageUrl": "https://www.themusicmachine.co.uk/",
+  "genres": [
+    "indie",
+    "rock",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9619e7d7-0601-11e8-ae97-52543be04c81"
+  ]
+}

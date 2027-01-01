@@ -1,0 +1,17 @@
+{
+  "name": "VRT Studio Brussel",
+  "streamUrl": "https://icecast.vrtcdn.be/stubru.aac",
+  "homepageUrl": "https://www.vrt.be/vrtmax/livestream/audio/studio-brussel/",
+  "genres": [
+    "indie",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/77c8c400-f516-4960-99bb-037ca80452c5"
+  ],
+  "order": 103
+}

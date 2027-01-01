@@ -1,0 +1,9 @@
+{
+  "name": "Ambi Nature Radio",
+  "streamUrl": "https://nature-rex.radioca.st/stream",
+  "homepageUrl": "https://www.ambinature.xyz/",
+  "sources": [
+    "https://www.radio-browser.info/history/fb1add5d-4b7b-45cf-9be4-a1e8df712553"
+  ],
+  "order": 107
+}

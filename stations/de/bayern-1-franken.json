@@ -1,0 +1,14 @@
+{
+  "name": "Bayern 1 Franken",
+  "streamUrl": "https://dispatcher.rndfnk.com/br/br1/franken/mp3/mid",
+  "homepageUrl": "https://www.br.de/radio/bayern1/index.html",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3a0985e9-788d-11e8-83fa-52543be04c81"
+  ]
+}

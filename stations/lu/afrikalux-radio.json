@@ -1,0 +1,17 @@
+{
+  "name": "AfrikaLux Radio",
+  "streamUrl": "https://s11.citrus3.com:8742/stream",
+  "homepageUrl": "https://afrikaluxradio.com/",
+  "genres": [
+    "world",
+    "eclectic",
+    "culture"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/703323d5-7551-4904-a2fd-b6149c2a200a"
+  ],
+  "order": 108
+}

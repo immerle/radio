@@ -1,0 +1,15 @@
+{
+  "name": "NDR 2 Hamburg",
+  "streamUrl": "https://icecast.ndr.de/ndr/ndr2/hamburg/mp3/128/stream.mp3?1728423809880&aggregator=web",
+  "homepageUrl": "https://www.ndr.de/ndr2/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9e535cb5-1bfd-4f83-9c3f-13571d01a487"
+  ]
+}

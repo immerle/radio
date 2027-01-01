@@ -1,0 +1,16 @@
+{
+  "name": "Crescent Radio 97FM",
+  "streamUrl": "https://radio.canstream.co.uk:8152/live.mp3",
+  "homepageUrl": "https://www.crescentradio.net/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "en",
+    "pa",
+    "ur"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/094f5bfd-ca4f-4439-ae95-0359b17a811a"
+  ]
+}

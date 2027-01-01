@@ -1,0 +1,16 @@
+{
+  "name": "Chillhouse Live",
+  "streamUrl": "https://stream.chillhouse-live.com/live",
+  "homepageUrl": "https://chillhouse-live.com/",
+  "genres": [
+    "ambient",
+    "dance"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c6c669a7-6db3-42e2-a38d-02405e882699"
+  ],
+  "order": 104
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Antenne Niedersachsen",
+  "streamUrl": "https://stream.antenne.com/antenne-nds/mp3-192",
+  "homepageUrl": "https://antenne.com/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1e73d859-be59-450f-a27e-23556760519e"
+  ]
+}

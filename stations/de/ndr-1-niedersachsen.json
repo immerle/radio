@@ -1,0 +1,15 @@
+{
+  "name": "NDR 1 Niedersachsen",
+  "streamUrl": "https://icecast.ndr.de/ndr/ndr1niedersachsen/hannover/mp3/128/stream.mp3?1728424471708&aggregator=web",
+  "homepageUrl": "https://www.ndr.de/ndr1niedersachsen",
+  "genres": [
+    "oldies",
+    "rock"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b6240170-f81f-4fc7-9183-5f9ebbe8b8d8"
+  ]
+}

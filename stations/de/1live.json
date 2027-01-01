@@ -1,0 +1,16 @@
+{
+  "name": "1LIVE",
+  "streamUrl": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
+  "homepageUrl": "https://einslive.de/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b2cbd1fd-275d-432a-8b20-37dcb3572315"
+  ],
+  "order": 103
+}

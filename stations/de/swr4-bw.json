@@ -1,0 +1,16 @@
+{
+  "name": "SWR4 BW",
+  "streamUrl": "https://liveradio.swr.de/sw890cl/swr4bw/",
+  "homepageUrl": "https://www.swr.de/swr4/index.html",
+  "genres": [
+    "classical",
+    "folk",
+    "oldies"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/54e4b1de-0156-4972-a14e-580111522b44"
+  ]
+}

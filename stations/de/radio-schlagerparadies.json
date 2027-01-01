@@ -1,0 +1,8 @@
+{
+  "name": "Radio Schlagerparadies",
+  "streamUrl": "https://webstream.schlagerparadies.de/schlagerparadies128.mp3",
+  "homepageUrl": "https://schlagerparadies.de/player/webplayer",
+  "sources": [
+    "https://www.radio-browser.info/history/f65fa9c0-d36a-414e-917f-2532bdc144ab"
+  ]
+}

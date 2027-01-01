@@ -1,0 +1,17 @@
+{
+  "name": "Radio La Belle Aventure",
+  "streamUrl": "https://flux.radiolabelleaventure.com/listen/radio_la_belle_aventure/radio.mp3",
+  "homepageUrl": "https://www.radiolabelleaventure.com/",
+  "genres": [
+    "eclectic",
+    "oldies",
+    "pop"
+  ],
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c2bad206-b3ca-49a8-bfd6-a3b1ea275b09"
+  ]
+}

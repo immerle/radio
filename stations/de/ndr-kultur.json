@@ -1,0 +1,15 @@
+{
+  "name": "NDR Kultur",
+  "streamUrl": "https://icecast.ndr.de/ndr/ndrkultur/live/mp3/128/stream.mp3?1728425224079&aggregator=web",
+  "homepageUrl": "https://www.ndr.de/kultur",
+  "genres": [
+    "classical",
+    "culture"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/aa673098-04d9-468d-98e7-97b694964f64"
+  ]
+}

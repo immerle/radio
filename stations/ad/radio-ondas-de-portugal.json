@@ -1,0 +1,14 @@
+{
+  "name": "Rádio Ondas de Portugal",
+  "streamUrl": "https://ssl.ndvendas.eu:9538/stream.mp3/;",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dab0a369-d2b8-473c-a896-e2e1c80426b4"
+  ],
+  "order": 102
+}

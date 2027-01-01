@@ -1,0 +1,17 @@
+{
+  "name": "Manx Radio AM",
+  "streamUrl": "https://listen-manxradio.sharp-stream.com/manxradioam.aac",
+  "homepageUrl": "https://www.manxradio.com/",
+  "genres": [
+    "news",
+    "sports",
+    "talk"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b1b83d7e-841f-4ee1-a382-b2ff80198bb0"
+  ],
+  "order": 102
+}

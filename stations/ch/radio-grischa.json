@@ -1,0 +1,17 @@
+{
+  "name": "Radio Grischa",
+  "streamUrl": "https://somedia-4.streaming.deliver.media/radiogrischa_mp3_128",
+  "homepageUrl": "https://www.radiogrischa.ch/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "de",
+    "it",
+    "rm"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/db6893f4-cead-4749-83e6-a1b1dfb6f61b"
+  ],
+  "order": 114
+}

@@ -1,0 +1,16 @@
+{
+  "name": "JOE 80's & 90's",
+  "streamUrl": "https://icecast-qmusicbe-cdp.triple-it.nl/joe_80s_90s.mp3",
+  "homepageUrl": "https://joe.be/",
+  "genres": [
+    "oldies",
+    "hits"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2456c34c-527e-430e-9ce0-d29f78af2d63"
+  ],
+  "order": 105
+}

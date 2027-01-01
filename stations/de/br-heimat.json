@@ -1,0 +1,14 @@
+{
+  "name": "BR Heimat",
+  "streamUrl": "https://dispatcher.rndfnk.com/br/brheimat/live/mp3/mid",
+  "homepageUrl": "https://www.br.de/radio/br-heimat/index.html",
+  "genres": [
+    "folk"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a1dbd7d6-d0c7-4479-b91e-e44b64718d65"
+  ]
+}

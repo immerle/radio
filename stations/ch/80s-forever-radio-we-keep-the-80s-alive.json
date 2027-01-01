@@ -1,0 +1,17 @@
+{
+  "name": "80s Forever Radio - We Keep The 80s Alive",
+  "streamUrl": "https://s2.ssl-stream.com/listen/80s_forever/64.aac",
+  "homepageUrl": "https://www.80sforever.radio/",
+  "genres": [
+    "oldies",
+    "pop",
+    "hits"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5fdf099d-a885-4671-af0c-e0ebf0cb8233"
+  ],
+  "order": 110
+}

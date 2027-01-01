@@ -1,0 +1,15 @@
+{
+  "name": "Groot Nieuws Radio",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/GNR.mp3",
+  "homepageUrl": "https://www.grootnieuwsradio.nl/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ead62101-c57c-4841-9677-8500f9097091"
+  ],
+  "order": 111
+}

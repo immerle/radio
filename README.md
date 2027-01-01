@@ -49,6 +49,9 @@ A page shows the description in its own language, else in English, else in any
 other. Leave out what you cannot verify. Write descriptions in your own words: the text
 of Wikipedia and of the stations' sites is not free to copy here.
 
+Many stations come from [Radio Browser](https://www.radio-browser.info), a
+community database: their `sources` link to their entry there.
+
 `order` places a station before the others of its country, and is up to the
 maintainers. `npm run validate` checks everything, with nothing to install.
 

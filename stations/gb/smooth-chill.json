@@ -1,0 +1,16 @@
+{
+  "name": "Smooth Chill",
+  "streamUrl": "https://media-ssl.musicradio.com/ChillMP3",
+  "homepageUrl": "https://www.smoothradio.com/chill/",
+  "genres": [
+    "ambient",
+    "eclectic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/478fd7f4-dc36-11e9-a8ba-52543be04c81"
+  ],
+  "order": 107
+}

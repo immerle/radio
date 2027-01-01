@@ -1,0 +1,16 @@
+{
+  "name": "Môn FM",
+  "streamUrl": "https://monfm.streammachine.co.uk/stream/monfm1",
+  "homepageUrl": "https://www.monfm.co.uk/",
+  "genres": [
+    "eclectic",
+    "pop"
+  ],
+  "languages": [
+    "cy",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e0678595-328c-477d-a7d3-5e78a84ebe8b"
+  ]
+}

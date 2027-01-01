@@ -1,0 +1,17 @@
+{
+  "name": "Gold",
+  "streamUrl": "https://media-ssl.musicradio.com/GoldMP3",
+  "homepageUrl": "https://www.mygoldmusic.co.uk/",
+  "genres": [
+    "hits",
+    "oldies",
+    "eclectic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0a1e0bb0-dc37-11e9-a8ba-52543be04c81"
+  ],
+  "order": 108
+}

@@ -1,0 +1,12 @@
+{
+  "name": "The Maestro Radio - Classical",
+  "streamUrl": "https://radio.themaestroradio.com/listen/maestro_classical/radio.mp3",
+  "homepageUrl": "https://themaestroradio.com/station/maestro-classical",
+  "genres": [
+    "classical"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d34dabb7-3272-4990-aec0-17c84a0c0798"
+  ],
+  "order": 104
+}

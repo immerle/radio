@@ -1,0 +1,15 @@
+{
+  "name": "0 N - 70s on Radio",
+  "streamUrl": "https://0n-70s.radionetz.de/0n-70s.mp3",
+  "homepageUrl": "http://www.0nradio.com/",
+  "genres": [
+    "oldies",
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6cddaca1-f2c1-11e8-a471-52543be04c81"
+  ]
+}

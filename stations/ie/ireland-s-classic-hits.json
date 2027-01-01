@@ -1,0 +1,13 @@
+{
+  "name": "Ireland's Classic Hits",
+  "streamUrl": "https://stream.audioxi.com/CLASSIC",
+  "homepageUrl": "https://audioxi.com/",
+  "languages": [
+    "en",
+    "ga"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2b33f0f8-5728-43c8-85b6-fa68dbc8ee30"
+  ],
+  "order": 109
+}

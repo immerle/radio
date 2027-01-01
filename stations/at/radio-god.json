@@ -1,0 +1,16 @@
+{
+  "name": "Radio GÖD",
+  "streamUrl": "https://radiogoed.securestream.kapper.net/stream",
+  "homepageUrl": "https://www.goed.at/radio",
+  "genres": [
+    "oldies",
+    "rock"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4f1fb5fa-8a10-4d72-b247-21d831272373"
+  ],
+  "order": 106
+}

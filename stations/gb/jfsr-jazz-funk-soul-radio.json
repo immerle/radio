@@ -1,0 +1,16 @@
+{
+  "name": "JFSR - Jazz Funk Soul Radio",
+  "streamUrl": "https://s2.radio.co/s22ae5a8a6/listen",
+  "homepageUrl": "https://jfsr.co.uk/",
+  "genres": [
+    "soul",
+    "jazz"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e392aeac-2fb8-4f34-9543-6f4c8209d3a7"
+  ],
+  "order": 112
+}

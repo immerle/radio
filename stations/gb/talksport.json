@@ -1,0 +1,15 @@
+{
+  "name": "talkSPORT",
+  "streamUrl": "https://radio.talksport.com/stream",
+  "homepageUrl": "https://talksport.com/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9f5d0645-ae1e-4e9f-9b2f-91fa63d5b1fa"
+  ],
+  "order": 109
+}

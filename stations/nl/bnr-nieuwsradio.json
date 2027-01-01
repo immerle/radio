@@ -1,0 +1,16 @@
+{
+  "name": "BNR Nieuwsradio",
+  "streamUrl": "https://stream.bnr.nl/bnr_mp3_128_20",
+  "homepageUrl": "https://www.bnr.nl/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/da5d71d1-d8cc-4301-9f86-b6abaa1201bd"
+  ],
+  "order": 106
+}

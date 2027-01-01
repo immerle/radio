@@ -1,0 +1,8 @@
+{
+  "name": "Boom Radio UK",
+  "streamUrl": "https://listen-boomradio.sharp-stream.com/65_boom_radio_live_192",
+  "homepageUrl": "https://www.boomradiouk.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/5ed77642-9f68-484a-8bbc-af00a4acc629"
+  ]
+}

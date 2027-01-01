@@ -1,0 +1,14 @@
+{
+  "name": "Radio X Classic Rock",
+  "streamUrl": "https://media-ice.musicradio.com/RadioXClassicRockMP3",
+  "homepageUrl": "https://www.radiox.co.uk/",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/83bb028f-9cd6-489d-a9e0-6dc0821a071b"
+  ]
+}

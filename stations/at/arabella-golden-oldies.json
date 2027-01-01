@@ -1,0 +1,12 @@
+{
+  "name": "Arabella Golden oldies",
+  "streamUrl": "https://frontend.streams.arabella.at/arabella-goldenoldies/stream/mp3?aggregator=arabella-playlistfile",
+  "homepageUrl": "https://arabella.at/",
+  "genres": [
+    "oldies"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2ce5de5b-01c0-4359-91d7-891f7c0d6bcc"
+  ],
+  "order": 111
+}

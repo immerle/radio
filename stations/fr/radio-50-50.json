@@ -1,0 +1,11 @@
+{
+  "name": "Radio 50/50",
+  "streamUrl": "https://stream.radio5050.com/",
+  "homepageUrl": "https://www.radio5050.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0efe7505-f1e6-11e9-a96c-52543be04c81"
+  ]
+}

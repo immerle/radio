@@ -1,0 +1,11 @@
+{
+  "name": "Radio Monaco",
+  "streamUrl": "https://radiomonaco.ice.infomaniak.ch/radiomonaco-128.mp3",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dc6d7b62-7712-4f3a-bd6e-2051434c4d6f"
+  ],
+  "order": 104
+}

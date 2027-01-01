@@ -1,0 +1,16 @@
+{
+  "name": "Alternative Rock Radio",
+  "streamUrl": "https://25243.live.streamtheworld.com/KINK_SC",
+  "homepageUrl": "https://kink.nl/",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/69e80c6d-8a40-4138-8946-20a7b0a0460c"
+  ],
+  "order": 113
+}

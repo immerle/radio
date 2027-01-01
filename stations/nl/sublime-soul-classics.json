@@ -1,0 +1,15 @@
+{
+  "name": "Sublime Soul Classics",
+  "streamUrl": "https://stream.sublime.nl/web22_mp3",
+  "homepageUrl": "https://www.sublime.nl/",
+  "genres": [
+    "soul"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/735c02c5-461d-4a6e-95cd-06ac47e4af05"
+  ],
+  "order": 110
+}

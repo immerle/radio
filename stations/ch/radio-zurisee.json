@@ -1,0 +1,17 @@
+{
+  "name": "Radio Zürisee",
+  "streamUrl": "https://mp3.radio.ch/radiozuerisee256k",
+  "homepageUrl": "https://www.radiozuerisee.ch/",
+  "genres": [
+    "hits",
+    "rock",
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/495a3710-7aae-4122-83b5-a49757c0a812"
+  ],
+  "order": 108
+}

@@ -1,0 +1,15 @@
+{
+  "name": "0 N - 80s on Radio",
+  "streamUrl": "https://0n-80s.radionetz.de/0n-80s.aac",
+  "homepageUrl": "http://www.0nradio.com/",
+  "genres": [
+    "oldies",
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f3842846-f2c0-11e8-a471-52543be04c81"
+  ]
+}

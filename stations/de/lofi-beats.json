@@ -1,0 +1,16 @@
+{
+  "name": "LOFI BEATS",
+  "streamUrl": "https://lofi-beats.stream.laut.fm/lofi-beats",
+  "homepageUrl": "https://laut.fm/lofi-beats",
+  "genres": [
+    "ambient",
+    "hiphop"
+  ],
+  "languages": [
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/93bc647b-4641-48ff-962e-6e43783f2679"
+  ]
+}

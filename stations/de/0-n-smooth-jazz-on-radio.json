@@ -1,0 +1,15 @@
+{
+  "name": "0 N - Smooth Jazz on Radio",
+  "streamUrl": "https://0n-smoothjazz.radionetz.de/0n-smoothjazz.aac",
+  "homepageUrl": "http://www.0nradio.com/",
+  "genres": [
+    "ambient",
+    "jazz"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/389011a1-3a96-11e9-9b4e-52543be04c81"
+  ]
+}

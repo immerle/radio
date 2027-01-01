@@ -1,0 +1,12 @@
+{
+  "name": "One World Radio",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIONAL_ADP.aac",
+  "homepageUrl": "https://www.tomorrowland.com/home/radio",
+  "genres": [
+    "dance"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c69d5d10-7028-4713-ba7c-3172e2adba06"
+  ],
+  "order": 114
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radio Swiss Pop",
+  "streamUrl": "https://stream.srg-ssr.ch/srgssr/rsp/aac/192",
+  "homepageUrl": "https://www.radioswisspop.ch/de",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ac676dcb-934d-44c1-ad0d-f06d0222208a"
+  ],
+  "order": 105
+}

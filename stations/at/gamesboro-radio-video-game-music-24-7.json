@@ -1,0 +1,12 @@
+{
+  "name": "Gamesboro Radio - Video Game Music 24/7",
+  "streamUrl": "https://radio.gamesboro.org/listen/gamesboro_radio/radio.mp3",
+  "homepageUrl": "https://radio.gamesboro.org/public/gamesboro_radio",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4a76321b-05a7-4d25-b412-2c7312d91f1c"
+  ],
+  "order": 112
+}
