@@ -432,8 +432,12 @@ input::file-selector-button { margin-right: 0.8rem; padding: 0.55rem 1rem; borde
 #done:focus { outline: none; }
 #done p { margin-top: 0.5rem; }
 #done .actions { margin-top: 1.25rem; }
-#mine { margin-top: 2.5rem; }
-.pulls li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.8rem; border-bottom: 1px solid var(--border); }
+.pulls li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.8rem; min-height: 3.6rem; padding-block: 0.5rem; border-bottom: 1px solid var(--border); }
+.pulls li:last-child { border-bottom: 0; }
+.pulls .button { min-height: 0; padding: 0.35rem 0.9rem; font-size: 0.9rem; }
+.pulls li > :first-child { flex: 1 1 14rem; min-width: 0; overflow-wrap: anywhere; }
+#mine details { margin-top: 0.6rem; }
+#mine summary { color: var(--muted); font-size: 0.9rem; cursor: pointer; }
 .status { flex: none; padding: 0.15rem 0.7rem; border-radius: 99px; background: var(--surface-alt); font-size: 0.82rem; font-weight: 600; }
 .status.merged { background: var(--accent); color: var(--on-accent); }
 

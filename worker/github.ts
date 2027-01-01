@@ -31,7 +31,18 @@ export interface Pull {
   state: 'open' | 'closed';
   merged_at: string | null;
   created_at: string;
-  head: { ref: string };
+  /** No repository when the fork it came from is gone. */
+  head: { ref: string; repo: { full_name: string } | null };
+}
+
+/** A commit, and what its pull request says. */
+export interface Change {
+  parent: string;
+  branch: string;
+  entries: TreeEntry[];
+  title: string;
+  body: string;
+  author: User;
 }
 
 export class GitHubError extends Error {
@@ -159,23 +170,29 @@ export class GitHub {
     return this.repo('pull requests', `pulls?state=${state}&sort=created&direction=desc&per_page=100`);
   }
 
-  async main(): Promise<{ commit: string; files: Map<string, string> }> {
-    const ref = await this.repo<{ object: { sha: string } }>('main', 'git/ref/heads/main');
+  pull(number: number): Promise<Pull> {
+    return this.repo('pull request', `pulls/${number}`);
+  }
+
+  async branch(name: string): Promise<{ commit: string; files: Map<string, string> }> {
+    const ref = await this.repo<{ object: { sha: string } }>('branch', `git/ref/heads/${name}`);
     const tree = await this.repo<{ tree: { path: string; sha: string; type: string }[] }>('tree', `git/trees/${ref.object.sha}?recursive=1`);
     return { commit: ref.object.sha, files: new Map(tree.tree.filter((e) => e.type === 'blob').map((e) => [e.path, e.sha])) };
   }
 
   async readText(sha: string): Promise<string> {
-    const blob = await this.repo<{ content: string }>('blob', `git/blobs/${sha}`);
-    return new TextDecoder().decode(Uint8Array.from(atob(blob.content.replace(/\s/g, '')), (c) => c.charCodeAt(0)));
+    return new TextDecoder().decode(Uint8Array.from(atob(await this.readBase64(sha)), (c) => c.charCodeAt(0)));
+  }
+
+  async readBase64(sha: string): Promise<string> {
+    return (await this.repo<{ content: string }>('blob', `git/blobs/${sha}`)).content.replace(/\s/g, '');
   }
 
   async createBlob(base64: string): Promise<string> {
     return (await this.repo<{ sha: string }>('blob', 'git/blobs', 'POST', { content: base64, encoding: 'base64' })).sha;
   }
 
-  /** Commits on a new branch from parent, as the contributor, and opens the PR. */
-  async propose(p: { parent: string; branch: string; entries: TreeEntry[]; title: string; body: string; author: User }): Promise<Pull> {
+  private async commit(p: Change): Promise<string> {
     const tree = await this.repo<{ sha: string }>('tree', 'git/trees', 'POST', { base_tree: p.parent, tree: p.entries });
     const commit = await this.repo<{ sha: string }>('commit', 'git/commits', 'POST', {
       message: p.title,
@@ -183,12 +200,23 @@ export class GitHub {
       parents: [p.parent],
       author: { name: p.author.login, email: `${p.author.id}+${p.author.login}@users.noreply.github.com` },
     });
-    await this.repo('branch', 'git/refs', 'POST', { ref: `refs/heads/${p.branch}`, sha: commit.sha });
+    return commit.sha;
+  }
+
+  /** Commits on a new branch from parent, as the contributor, and opens the PR. */
+  async propose(p: Change): Promise<Pull> {
+    await this.repo('branch', 'git/refs', 'POST', { ref: `refs/heads/${p.branch}`, sha: await this.commit(p) });
     try {
       return await this.repo<Pull>('pull request', 'pulls', 'POST', { title: p.title, body: p.body, head: p.branch, base: 'main' });
     } catch (e) {
       await this.repo('branch', `git/refs/heads/${p.branch}`, 'DELETE').catch(() => {}); // no orphan branch
       throw e;
     }
+  }
+
+  /** Commits on top of the branch of an open PR, never over what was pushed meanwhile. */
+  async update(p: Change & { number: number }): Promise<Pull> {
+    await this.repo('branch', `git/refs/heads/${p.branch}`, 'PATCH', { sha: await this.commit(p), force: false });
+    return this.repo<Pull>('pull request', `pulls/${p.number}`, 'PATCH', { title: p.title, body: p.body });
   }
 }

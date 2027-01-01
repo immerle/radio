@@ -25,6 +25,11 @@ interface Call {
   auth: string;
   body: any;
 }
+const BRANCH = 'contrib/42/ouest-0123abcd';
+const ours = { full_name: 'immerle/radio' };
+const ouest = { name: 'Radio Ouest', streamUrl: 'https://ouest.example.org/live' };
+/** Pull request 9, by alice and in review. */
+let suggestion: any;
 let calls: Call[] = [];
 let pulls: unknown[] = [];
 let failPull = false;
@@ -60,6 +65,14 @@ globalThis.fetch = async (input, init) => {
     'POST git/trees': () => Response.json({ sha: 'new-tree' }),
     'POST git/commits': () => Response.json({ sha: 'new-commit' }),
     'POST git/refs': () => Response.json({}),
+    'GET pulls/9': () => Response.json(suggestion),
+    [`GET git/ref/heads/${BRANCH}`]: () => Response.json({ object: { sha: 'branch-sha' } }),
+    'GET git/trees/branch-sha?recursive=1': () =>
+      Response.json({ tree: [['stations/fr/nrj.json', 'nrj-json'], ['stations/fr/ouest.json', 'ouest-json'], ['stations/fr/ouest.webp', 'ouest-cover']].map(([path, sha]) => ({ path, sha, type: 'blob' })) }),
+    'GET git/blobs/ouest-json': () => Response.json({ content: Buffer.from(serializeStation(ouest)).toString('base64') }),
+    'GET git/blobs/ouest-cover': () => Response.json({ content: nrjCover.toString('base64') }),
+    [`PATCH git/refs/heads/${BRANCH}`]: () => Response.json({}),
+    'PATCH pulls/9': () => Response.json({ ...suggestion, title: body.title }),
     'POST pulls': () =>
       failPull
         ? new Response('{}', { status: 422 })
@@ -76,6 +89,7 @@ beforeEach(() => {
   failPull = false;
   allowed = true;
   installation = 200;
+  suggestion = { number: 9, html_url: 'u', title: 'feat(stations): add Radio Ouest (fr)', state: 'open', merged_at: null, created_at: '', head: { ref: BRANCH, repo: ours } };
   nrjFile = { ...nrj, order: 1 };
   deployed = { ...published[0], ...nrj };
 });
@@ -86,9 +100,9 @@ const valid = { name: 'FIP Reggae', streamUrl: 'https://fip.example.org/reggae.m
 const writes = () => calls.filter((c) => c.method !== 'GET' && !c.path.startsWith('/'));
 const sent = (path: string) => calls.find((c) => c.method === 'POST' && c.path === path)?.body;
 
-async function submit(body: unknown, headers: Record<string, string> = {}, e: Env = env) {
+async function submit(body: unknown, headers: Record<string, string> = {}, e: Env = env, path = '') {
   const res = await worker.fetch(
-    new Request(`${ORIGIN}/api/submissions`, {
+    new Request(`${ORIGIN}/api/submissions${path}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Origin: ORIGIN, Cookie: await session(), ...headers },
       body: typeof body === 'string' ? body : JSON.stringify(body),
@@ -210,9 +224,9 @@ test('limits: per minute, per user, in total, and blocked users', async () => {
   allowed = false;
   assert.equal((await submit(valid)).body.error.code, 'too_fast');
   allowed = true;
-  pulls = Array.from({ length: 5 }, () => ({ head: { ref: 'contrib/42/x' } }));
+  pulls = Array.from({ length: 20 }, () => ({ head: { ref: 'contrib/42/x', repo: ours } }));
   assert.equal((await submit(valid)).body.error.code, 'too_many_open');
-  pulls = Array.from({ length: 100 }, () => ({ head: { ref: 'contrib/421/x' } }));
+  pulls = Array.from({ length: 100 }, () => ({ head: { ref: 'contrib/421/x', repo: ours } }));
   assert.equal((await submit(valid)).body.error.code, 'queue_full');
   pulls = [];
   assert.equal((await submit(valid, {}, { ...env, BLOCKED_USER_IDS: '1, 42' })).body.error.code, 'blocked');
@@ -267,11 +281,52 @@ test('signing in: state is checked, no scope is asked, and the way back stays on
 });
 
 test('only the pull requests of the user are listed', async () => {
-  const pull = (ref: string, over: object) => ({ number: 1, html_url: 'u', title: 't', state: 'closed', merged_at: null, created_at: '', head: { ref }, ...over });
-  pulls = [pull('contrib/42/a', { merged_at: 'x' }), pull('contrib/42/b', {}), pull('contrib/421/c', {}), pull('fix/ci', {})];
+  const pull = (ref: string, over: object) => ({ number: 1, html_url: 'u', title: 't', state: 'closed', merged_at: null, created_at: '', head: { ref, repo: ours }, ...over });
+  const fork = { head: { ref: 'contrib/42/d', repo: { full_name: 'mallory/radio' } } };
+  pulls = [pull('', fork), pull('contrib/42/a', { merged_at: 'x' }), pull('contrib/42/b', {}), pull('contrib/421/c', {}), pull('fix/ci', {})];
   const res = await worker.fetch(new Request(`${ORIGIN}/api/submissions`, { headers: { Cookie: await session() } }), env);
   const { submissions } = (await res.json()) as any;
   assert.deepEqual(submissions.map((s: any) => s.status), ['merged', 'closed']);
+});
+
+test('the author of a suggestion in review can read and change it', async () => {
+  const res = await worker.fetch(new Request(`${ORIGIN}/api/submissions/9`, { headers: { Cookie: await session() } }), env);
+  const read = (await res.json()) as any;
+  assert.deepEqual(read.station, { ...ouest, country: 'fr' });
+  assert.equal(read.cover, `data:image/webp;base64,${nrjCover.toString('base64')}`);
+
+  assert.equal((await submit({ ...ouest, country: 'fr' }, {}, env, '/9')).body.error.code, 'no_change');
+  assert.deepEqual(writes(), []);
+  const sentBack = await submit({ ...ouest, city: 'Nantes', country: 'ch' }, {}, env, '/9');
+  assert.equal(sentBack.body.submission.title, 'feat(stations): add Radio Ouest (ch)');
+  assert.deepEqual(new Map(sent('git/trees').tree.map((e: any) => [e.path, e.sha === undefined ? JSON.parse(e.content).city : e.sha])), new Map<string, unknown>([
+    ['stations/ch/ouest.json', 'Nantes'],
+    ['stations/ch/ouest.webp', 'ouest-cover'],
+    ['stations/fr/ouest.json', null],
+    ['stations/fr/ouest.webp', null],
+  ]));
+  assert.deepEqual(sent('git/commits').parents, ['branch-sha']);
+  assert.deepEqual(calls.find((c) => c.path === `git/refs/heads/${BRANCH}`)!.body, { sha: 'new-commit', force: false });
+  assert.equal(sent('pulls'), undefined);
+});
+
+test('a suggestion of someone else, from a fork or already reviewed stays closed', async () => {
+  const open = suggestion;
+  for (const other of [
+    { ...open, head: { ref: 'contrib/421/ouest-0123abcd', repo: ours } },
+    { ...open, head: { ref: BRANCH, repo: { full_name: 'mallory/radio' } } },
+    { ...open, head: { ref: BRANCH, repo: null } },
+    { ...open, head: { ref: 'main', repo: ours } },
+    { ...open, state: 'closed' },
+  ]) {
+    suggestion = other;
+    const read = await worker.fetch(new Request(`${ORIGIN}/api/submissions/9`, { headers: { Cookie: await session() } }), env);
+    assert.equal(read.status, 404);
+    assert.equal((await submit({ ...ouest, city: 'Nantes', country: 'fr' }, {}, env, '/9')).body.error.code, 'not_editable');
+  }
+  assert.equal((await submit({ ...ouest, country: 'fr' }, { Origin: 'https://evil.example' }, env, '/9')).status, 403);
+  assert.equal((await submit({ ...ouest, country: 'fr' }, { Cookie: '' }, env, '/9')).status, 401);
+  assert.deepEqual(writes(), []);
 });
 
 test('without its secrets the site says that contributing is off', async () => {
