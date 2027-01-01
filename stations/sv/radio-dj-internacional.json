@@ -1,0 +1,12 @@
+{
+  "name": "Radio DJ Internacional",
+  "streamUrl": "https://stream.zenolive.com/nr952x4w9s5tv",
+  "homepageUrl": "https://zenolive.com/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7bb5aa8a-ddb3-4623-9ae2-4e190ffec32f"
+  ],
+  "order": 108
+}

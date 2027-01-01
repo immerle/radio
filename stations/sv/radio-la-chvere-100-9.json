@@ -1,0 +1,9 @@
+{
+  "name": "Radio la Chvere 100.9",
+  "streamUrl": "https://streaming.rcs.com.sv/proxy/chevere/stream",
+  "homepageUrl": "https://radiocorporacionelsalvador.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/59e87d93-9780-4875-ada5-8667b9e73655"
+  ],
+  "order": 103
+}

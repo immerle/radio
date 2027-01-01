@@ -1,0 +1,15 @@
+{
+  "name": "MUSIQUERA",
+  "streamUrl": "https://securestreams7.autopo.st/?uri=http://s4.voscast.com:9320/stream",
+  "homepageUrl": "https://musiquera.com/?=GT",
+  "genres": [
+    "folk"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/21a1ba2b-f479-4354-83cf-740d32337625"
+  ],
+  "order": 108
+}

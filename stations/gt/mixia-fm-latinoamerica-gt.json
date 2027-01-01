@@ -1,0 +1,17 @@
+{
+  "name": "MIXIA FM Latinoamérica",
+  "streamUrl": "https://www.mixiafm.com/_api/radio/mp3?ed=gt",
+  "homepageUrl": "https://www.mixiafm.com/radio/guatemala",
+  "genres": [
+    "dance",
+    "hits",
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/37a4c4ba-8eb4-4937-8fbc-934a32fc40c2"
+  ],
+  "order": 104
+}

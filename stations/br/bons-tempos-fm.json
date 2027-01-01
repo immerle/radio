@@ -1,0 +1,16 @@
+{
+  "name": "Bons Tempos FM",
+  "streamUrl": "https://server02.ouvir.radio.br:8050/stream?1609720768800",
+  "homepageUrl": "https://www.radios.com.br/aovivo/bons-tempos-fm/37027",
+  "genres": [
+    "oldies",
+    "rock"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/345cc08c-a5e3-43d9-9543-0626f2081177"
+  ],
+  "order": 108
+}

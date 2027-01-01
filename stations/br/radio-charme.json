@@ -1,0 +1,13 @@
+{
+  "name": "Rádio Charme",
+  "streamUrl": "https://stm1.stmsrv.com:8546/;",
+  "homepageUrl": "https://radiocharme.com/",
+  "genres": [
+    "hiphop",
+    "soul",
+    "rnb"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3b58536e-8c1c-4f8a-b944-27dd4400a1a3"
+  ]
+}

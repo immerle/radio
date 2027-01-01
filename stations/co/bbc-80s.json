@@ -1,0 +1,14 @@
+{
+  "name": "BBC 80s",
+  "streamUrl": "https://18093.live.streamtheworld.com/SAM03AAC226_SC?Bravo?Bogota?Colombia&80s",
+  "homepageUrl": "https://zeno.fm/radio/bbc-80s-radio/",
+  "genres": [
+    "oldies",
+    "electronic",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5c5fe2c0-cc96-48b0-b5ce-addbcd5dce5c"
+  ],
+  "order": 111
+}

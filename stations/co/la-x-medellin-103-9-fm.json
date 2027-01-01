@@ -1,0 +1,16 @@
+{
+  "name": "La X Medellín 103.9 FM",
+  "streamUrl": "https://tupanel.info:8000/stream",
+  "homepageUrl": "https://laxmedellin.com/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cfa786ac-cd53-4576-9283-574440ffab71"
+  ],
+  "order": 108
+}

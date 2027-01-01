@@ -1,0 +1,15 @@
+{
+  "name": "Radio Alegría 98.5FM",
+  "streamUrl": "https://dattavolt.com/8316/;/stream",
+  "homepageUrl": "https://radioalegriafm.com/",
+  "genres": [
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/318ac78c-5fe7-4ff8-add2-29ddf2801af8"
+  ],
+  "order": 105
+}

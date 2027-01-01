@@ -1,0 +1,17 @@
+{
+  "name": "Radio Retro",
+  "streamUrl": "https://stream.zeno.fm/07brb24epkhvv",
+  "homepageUrl": "https://radio-retro8.webnode.com.ve/",
+  "genres": [
+    "oldies",
+    "hits"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/db55d207-3c09-49df-bbe4-f5a483ca5bde"
+  ],
+  "order": 101
+}

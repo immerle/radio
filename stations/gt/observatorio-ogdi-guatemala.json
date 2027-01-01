@@ -1,0 +1,16 @@
+{
+  "name": "Observatorio OGDI Guatemala",
+  "streamUrl": "https://radio.forensedigital.gt:8000/stream",
+  "homepageUrl": "https://ogdi.org/",
+  "genres": [
+    "oldies",
+    "electronic"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c94ad96a-be86-4f2d-9b99-cfb5f709a1fc"
+  ],
+  "order": 101
+}

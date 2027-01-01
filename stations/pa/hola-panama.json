@@ -1,0 +1,11 @@
+{
+  "name": "Hola Panama",
+  "streamUrl": "https://www.streaming507.net:8124/stream",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7fc80386-67dc-4b47-a1a6-f6089e63b921"
+  ],
+  "order": 108
+}

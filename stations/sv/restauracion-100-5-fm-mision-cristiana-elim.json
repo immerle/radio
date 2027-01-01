@@ -1,0 +1,9 @@
+{
+  "name": "Restauracion / 100.5 FM - Mision Cristiana Elim",
+  "streamUrl": "https://ssl.rockhost.com/proxy/restauracion?mp=/mp3_320",
+  "homepageUrl": "https://www.elim.org.sv/restauracion/",
+  "sources": [
+    "https://www.radio-browser.info/history/d982090b-b0e6-449b-9973-c8d427727591"
+  ],
+  "order": 105
+}

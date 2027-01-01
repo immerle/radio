@@ -1,0 +1,16 @@
+{
+  "name": "Radio Tropical 990 AM",
+  "streamUrl": "https://stream.zeno.fm/ykvgcdko19btv",
+  "homepageUrl": "https://radiotropical990.com/",
+  "genres": [
+    "oldies",
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/80c33553-4d99-45e5-be7e-8909ad190e68"
+  ],
+  "order": 113
+}

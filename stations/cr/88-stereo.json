@@ -1,0 +1,17 @@
+{
+  "name": "88 Stereo",
+  "streamUrl": "https://stream4.305stream.com:9146/stream/;",
+  "homepageUrl": "https://www.88stereo.com/",
+  "genres": [
+    "latin",
+    "pop",
+    "talk"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/aab2b18c-0154-4d37-b63b-a5011cfa296d"
+  ],
+  "order": 107
+}

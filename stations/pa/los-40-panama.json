@@ -1,0 +1,11 @@
+{
+  "name": "Los 40 Panamá",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_PANAAC_SC",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e0ae509e-fc31-40fa-9db9-167d590b2a08"
+  ],
+  "order": 102
+}

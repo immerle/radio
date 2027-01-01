@@ -1,0 +1,15 @@
+{
+  "name": "Radio Onda Cero",
+  "streamUrl": "https://mdstrm.com/audio/5fada54116646e098d97e6a5/icecast.audio",
+  "homepageUrl": "https://www.ondacero.com.pe/",
+  "genres": [
+    "hiphop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8d0aec80-3705-4068-b982-866e5a3a3a3b"
+  ],
+  "order": 116
+}

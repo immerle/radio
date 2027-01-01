@@ -1,0 +1,17 @@
+{
+  "name": "Radio San Gabriel AM 620",
+  "streamUrl": "https://usa3.fastcast4u.com/proxy/sangabrielam/stream;",
+  "homepageUrl": "https://radiosangabriel.org.bo/?id=am",
+  "genres": [
+    "folk",
+    "news"
+  ],
+  "languages": [
+    "ay",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ca8f85c2-464c-411a-a8b1-8507da3f6558"
+  ],
+  "order": 110
+}

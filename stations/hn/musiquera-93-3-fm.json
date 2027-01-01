@@ -1,0 +1,16 @@
+{
+  "name": "Musiquera 93.3 FM",
+  "streamUrl": "https://stream.zeno.fm/83h238tqsceuv",
+  "homepageUrl": "http://musiquera.com/",
+  "genres": [
+    "latin",
+    "folk"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cc803992-19b4-48fc-a85e-d4e2e2b17201"
+  ],
+  "order": 103
+}

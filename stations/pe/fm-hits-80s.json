@@ -1,0 +1,17 @@
+{
+  "name": "Fm Hits 80s",
+  "streamUrl": "https://cast.fmhits80s.net.pe/listen/fm_hits_80s/stream128",
+  "homepageUrl": "https://fmhits80s.net.pe/",
+  "genres": [
+    "oldies",
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9d00b694-e8b3-4464-956c-42cd8afa3bc4"
+  ],
+  "order": 108
+}

@@ -1,0 +1,15 @@
+{
+  "name": "La Retro 80s Chile",
+  "streamUrl": "https://s2.radio.co:80/s9ecef4f68/listen",
+  "homepageUrl": "https://www.laretro.cl/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b669063c-05f3-4386-91f4-cb9ffc722be9"
+  ],
+  "order": 103
+}

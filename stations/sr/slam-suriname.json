@@ -1,0 +1,17 @@
+{
+  "name": "SLAM! Suriname",
+  "streamUrl": "https://mais-tuner-replay-production.up.railway.app/live/slam",
+  "homepageUrl": "https://radios.rmaisbr.com/radio/slam-suriname/",
+  "genres": [
+    "dance",
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0ad39d4f-6277-497f-a294-2836c09efc57"
+  ],
+  "order": 103
+}

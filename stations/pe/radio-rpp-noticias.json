@@ -1,0 +1,9 @@
+{
+  "name": "Radio RPP Noticias",
+  "streamUrl": "https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio",
+  "homepageUrl": "https://rpp.pe/audio/",
+  "sources": [
+    "https://www.radio-browser.info/history/320f8ba3-2d7b-422c-af88-09b0b526eca5"
+  ],
+  "order": 102
+}

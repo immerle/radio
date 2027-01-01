@@ -1,0 +1,11 @@
+{
+  "name": "La Ky 92.5 FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LAKY_PANAMAAAC_SC",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a834460c-ff28-4d6d-89f3-c7fe58961123"
+  ],
+  "order": 105
+}

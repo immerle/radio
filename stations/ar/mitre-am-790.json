@@ -1,0 +1,9 @@
+{
+  "name": "Mitre AM 790.",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM790_56AAC.aac",
+  "homepageUrl": "https://radiomitre.cienradios.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/f006d4dc-9771-4109-bf35-eb09291320da"
+  ],
+  "order": 104
+}

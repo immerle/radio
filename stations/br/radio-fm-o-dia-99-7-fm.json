@@ -1,0 +1,9 @@
+{
+  "name": "Rádio FM O Dia 99.7 FM",
+  "streamUrl": "https://wz7.servidoresbrasil.com:8274/stream",
+  "homepageUrl": "https://macae.fmodia.com.br/",
+  "sources": [
+    "https://www.radio-browser.info/history/4317dca3-9e67-4226-82a8-8f650ba50219"
+  ],
+  "order": 107
+}

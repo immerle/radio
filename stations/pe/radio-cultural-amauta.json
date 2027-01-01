@@ -1,0 +1,15 @@
+{
+  "name": "Radio cultural Amauta",
+  "streamUrl": "https://cast5.asurahosting.com/proxy/radioamuta/stream",
+  "homepageUrl": "https://radioamautaperu.com/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "es",
+    "qu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dd6f72d1-5ef2-4cbb-94e4-2993852a76b5"
+  ]
+}

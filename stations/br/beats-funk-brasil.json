@@ -1,0 +1,15 @@
+{
+  "name": "Beats Funk Brasil",
+  "streamUrl": "https://stm30.xcast.com.br:7606/stream",
+  "homepageUrl": "https://beatsfm.com.br/radio/funk",
+  "genres": [
+    "soul"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/12faa638-eef9-4a6b-9125-f51e184116c5"
+  ],
+  "order": 115
+}

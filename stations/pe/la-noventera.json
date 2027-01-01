@@ -1,0 +1,17 @@
+{
+  "name": "La Noventera",
+  "streamUrl": "https://host.gometri.com/proxy/lanoventera/stream/",
+  "homepageUrl": "https://www.facebook.com/radiolanoventera/",
+  "genres": [
+    "oldies",
+    "rock",
+    "pop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fb96f767-c155-41f5-b25f-1b6628d772e1"
+  ],
+  "order": 101
+}

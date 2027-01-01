@@ -1,0 +1,12 @@
+{
+  "name": "Metal Zone Radio",
+  "streamUrl": "https://srv8.ipstm.net:32224/stream",
+  "homepageUrl": "https://metalzone.radio.br/",
+  "genres": [
+    "metal"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4340f942-c877-4b60-9d2e-e628db62f761"
+  ],
+  "order": 112
+}

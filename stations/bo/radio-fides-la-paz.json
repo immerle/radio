@@ -1,0 +1,15 @@
+{
+  "name": "Radio Fides La Paz",
+  "streamUrl": "https://usa13.fastcast4u.com/proxy/fideslapaz?mp=/1",
+  "homepageUrl": "https://www.radiofides.com/radio-online",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cb1fb8a2-99eb-457a-9628-04f7cba06958"
+  ],
+  "order": 101
+}

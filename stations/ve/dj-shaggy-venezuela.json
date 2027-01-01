@@ -1,0 +1,9 @@
+{
+  "name": "Dj Shaggy Venezuela",
+  "streamUrl": "https://radio.mipanel.stream:7000/stream",
+  "homepageUrl": "https://djshaggyradio.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/cff8e384-a8d7-4b76-aa97-51870a499e07"
+  ],
+  "order": 114
+}

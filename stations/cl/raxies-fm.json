@@ -1,0 +1,18 @@
+{
+  "name": "Raxies FM",
+  "streamUrl": "https://stream.zeno.fm/annpmyskb4jtv",
+  "homepageUrl": "https://raxiesfm.neocities.org/",
+  "genres": [
+    "electronic",
+    "dance",
+    "news"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c0206ab4-0bfd-401c-8248-62016ac010b0"
+  ],
+  "order": 105
+}

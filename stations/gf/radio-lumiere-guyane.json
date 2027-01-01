@@ -1,0 +1,15 @@
+{
+  "name": "Radio Lumiere Guyane",
+  "streamUrl": "https://listen.radioking.com/radio/762866/stream/829913",
+  "homepageUrl": "https://radiolumiereguyane.fr/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fba440b0-c368-4051-bb6b-08a5eb5a4fe6"
+  ],
+  "order": 101
+}

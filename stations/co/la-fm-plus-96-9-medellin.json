@@ -1,0 +1,17 @@
+{
+  "name": "La FM Plus 96.9 - Medellín",
+  "streamUrl": "https://co-e1-p-e-aa1-audio.cdn.mdstrm.com/live-audio-aw/632cb5dd08346a0889655d9d",
+  "homepageUrl": "https://lafmplus.com/",
+  "genres": [
+    "oldies",
+    "rock",
+    "dance"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/155ac288-14c4-49bc-aa91-d8b930e624fa"
+  ],
+  "order": 110
+}

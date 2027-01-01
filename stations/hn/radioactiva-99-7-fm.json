@@ -1,0 +1,17 @@
+{
+  "name": "Radioactiva 99.7 FM",
+  "streamUrl": "https://stream.zeno.fm/6n7fp9t2pceuv/",
+  "homepageUrl": "https://radioactiva997.com/",
+  "genres": [
+    "hiphop",
+    "reggae",
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d6d379f0-dae0-4827-bdd8-d823bb0fafaa"
+  ],
+  "order": 101
+}

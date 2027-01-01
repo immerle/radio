@@ -1,0 +1,15 @@
+{
+  "name": "FolkloreUY",
+  "streamUrl": "https://radio.folkloreuy.com/folkloreuy",
+  "homepageUrl": "https://www.folkloreuy.com/",
+  "genres": [
+    "folk"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0e67e90d-e9e9-42c0-9207-9e17bc3f15c8"
+  ],
+  "order": 106
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radio nacional del Ecuador",
+  "streamUrl": "https://sonicpanel.zonaradio.net/8190/stream",
+  "homepageUrl": "https://sonicpanel.zonaradio.net/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2e30f8e3-ebe9-49a5-9688-e7b425a0fbb8"
+  ],
+  "order": 102
+}

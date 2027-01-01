@@ -1,0 +1,12 @@
+{
+  "name": "80 Hits Brasil",
+  "streamUrl": "https://stm5.painelcast.com:7662/stream",
+  "homepageUrl": "https://80hitsbrasil.weebly.com/",
+  "genres": [
+    "oldies"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4c66701a-2486-421e-87c7-a53879b069c1"
+  ],
+  "order": 104
+}

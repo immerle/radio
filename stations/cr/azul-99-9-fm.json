@@ -1,0 +1,15 @@
+{
+  "name": "Azul 99.9 FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_999AAC.aac",
+  "homepageUrl": "https://www.crc.cr/crc999/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b774859a-ba7a-42ac-b0cb-0cea6e53ce26"
+  ],
+  "order": 104
+}

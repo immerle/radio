@@ -1,0 +1,17 @@
+{
+  "name": "Radio Moda 97.3 FM",
+  "streamUrl": "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd",
+  "homepageUrl": "https://www.moda.com.pe/",
+  "genres": [
+    "latin",
+    "reggae",
+    "hiphop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cd917b43-a65d-4f09-a08f-699284125550"
+  ],
+  "order": 103
+}

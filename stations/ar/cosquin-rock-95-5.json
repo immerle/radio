@@ -1,0 +1,12 @@
+{
+  "name": "Cosquín Rock 95.5",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/cosquinrock.mp3",
+  "homepageUrl": "https://cosquinrock.net/cosquin-rock-radio/",
+  "genres": [
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f7077337-59d4-4b30-b95e-77d2b1295ba3"
+  ],
+  "order": 111
+}

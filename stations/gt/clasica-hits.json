@@ -1,0 +1,16 @@
+{
+  "name": "Clásica Hits",
+  "streamUrl": "https://r1.comcities.com/proxy/ipowqfpm/stream",
+  "homepageUrl": "https://clasicahits.com/",
+  "genres": [
+    "oldies",
+    "hits"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/47fc5fd2-813d-431f-a28d-0bde2c2bd403"
+  ],
+  "order": 105
+}

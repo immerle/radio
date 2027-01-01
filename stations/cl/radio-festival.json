@@ -1,0 +1,9 @@
+{
+  "name": "Radio Festival",
+  "streamUrl": "https://stream.festival.cl/1",
+  "homepageUrl": "https://www.radiofestival.cl/",
+  "sources": [
+    "https://www.radio-browser.info/history/cf49f127-eaf1-41b4-a56c-8323be81e051"
+  ],
+  "order": 106
+}

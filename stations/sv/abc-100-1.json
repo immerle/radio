@@ -1,0 +1,9 @@
+{
+  "name": "ABC 100.1",
+  "streamUrl": "https://streaming.rcs.com.sv/proxy/abc/stream",
+  "homepageUrl": "https://radiocorporacionelsalvador.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/411ec18e-d33c-4be6-a10d-656fcdc494ec"
+  ],
+  "order": 102
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Voice of Guyana",
+  "streamUrl": "https://cast4.my-control-panel.com/proxy/ncn1025/stream",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/53555725-2811-4840-a1b4-2d756dac1c69"
+  ],
+  "order": 101
+}

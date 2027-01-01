@@ -1,0 +1,9 @@
+{
+  "name": "La Urbana 94.9",
+  "streamUrl": "https://streaming.rcs.com.sv/proxy/urbana/stream",
+  "homepageUrl": "https://radiocorporacionelsalvador.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/41d210f1-76a0-4950-a382-f3a2393f7077"
+  ],
+  "order": 104
+}

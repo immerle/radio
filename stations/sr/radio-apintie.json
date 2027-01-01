@@ -1,0 +1,9 @@
+{
+  "name": "Radio Apintie",
+  "streamUrl": "https://surilive.com:8000/;",
+  "homepageUrl": "https://www.apintie.sr/radio",
+  "sources": [
+    "https://www.radio-browser.info/history/dae53e9d-c541-4a13-9f89-1676a07f1bb7"
+  ],
+  "order": 104
+}

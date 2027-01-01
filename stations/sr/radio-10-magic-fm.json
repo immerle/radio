@@ -1,0 +1,9 @@
+{
+  "name": "Radio 10 Magic FM",
+  "streamUrl": "https://s5.radio.co/s85a633f73/listen",
+  "homepageUrl": "https://www.radio10.sr/",
+  "sources": [
+    "https://www.radio-browser.info/history/95a9b1b1-548c-41ce-8001-bc4e5be30ddc"
+  ],
+  "order": 102
+}

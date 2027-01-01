@@ -1,0 +1,9 @@
+{
+  "name": "Falklands Radio",
+  "streamUrl": "https://streaming.broadcastradio.com:8332/flklnd?1721893143541=",
+  "homepageUrl": "https://radio.co.fk/",
+  "sources": [
+    "https://www.radio-browser.info/history/c7571d24-b6b2-43f4-b9ba-2e42a1cbc45e"
+  ],
+  "order": 101
+}

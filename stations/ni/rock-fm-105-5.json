@@ -1,0 +1,16 @@
+{
+  "name": "Rock FM 105.5",
+  "streamUrl": "https://securestream.us/radio/8050/radio.mp3",
+  "homepageUrl": "https://rockfm.com.ni/",
+  "genres": [
+    "rock",
+    "metal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/70751ca9-f2b9-4c32-8c0d-98c3356eb6f9"
+  ],
+  "order": 102
+}

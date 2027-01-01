@@ -1,0 +1,17 @@
+{
+  "name": "Planeta 105.3 Caracas FM",
+  "streamUrl": "https://cast10.plugstreaming.com:2020/stream/planetafm/;",
+  "homepageUrl": "https://rumbavenezuela.fm/",
+  "genres": [
+    "pop",
+    "reggae",
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/23ba8ca4-e08b-41d3-a824-bc7688613434"
+  ],
+  "order": 116
+}

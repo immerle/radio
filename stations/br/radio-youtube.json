@@ -1,0 +1,12 @@
+{
+  "name": "Rádio Youtube",
+  "streamUrl": "https://stream.zeno.fm/ye9x2rd5huhvv",
+  "homepageUrl": "http://www.radiojobs.com.br/",
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/691356b0-9319-4400-8ee8-1c3698201c14"
+  ],
+  "order": 114
+}
