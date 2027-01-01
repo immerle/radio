@@ -1,0 +1,11 @@
+{
+  "name": "Wakala Radio",
+  "streamUrl": "https://wakalaradio.radioca.st/stream",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/09709479-ed19-4d0c-b9dd-13ac8f28dc8b"
+  ],
+  "order": 107
+}

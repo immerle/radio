@@ -1,0 +1,11 @@
+{
+  "name": "Radio Romántica Panamá",
+  "streamUrl": "https://stream.zeno.fm/q84q9ffcswzuv",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fbeb5b7e-7427-43ca-8221-4e852616cbda"
+  ],
+  "order": 101
+}

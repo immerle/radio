@@ -1,0 +1,16 @@
+{
+  "name": "103 (FM 103.1)",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_103_1AAC.aac",
+  "homepageUrl": "https://www.crc.cr/crc103-1/",
+  "genres": [
+    "hits",
+    "hiphop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f91f863e-6518-4da9-8f27-4571f8a5f877"
+  ],
+  "order": 101
+}

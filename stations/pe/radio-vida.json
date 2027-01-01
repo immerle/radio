@@ -1,0 +1,12 @@
+{
+  "name": "Radio Vida",
+  "streamUrl": "https://dattavolt.com:7134/stream",
+  "homepageUrl": "https://radiovidadehuanta.com/",
+  "languages": [
+    "es",
+    "qu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6ff081a3-67ee-401a-b3d1-693d24de7941"
+  ]
+}

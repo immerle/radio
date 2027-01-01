@@ -1,0 +1,15 @@
+{
+  "name": "Rádio Grenal 95.9 FM",
+  "streamUrl": "https://grenal.audiostream.com.br:20000/aac?1771934582309",
+  "homepageUrl": "http://www.radiogrenal.com.br/",
+  "genres": [
+    "sports",
+    "news"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8914d51f-6458-4dee-9fe8-c2993fe1ec0e"
+  ]
+}

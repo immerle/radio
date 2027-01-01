@@ -1,0 +1,9 @@
+{
+  "name": "Medellin 104.9 - Olimpica Stereo",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MEDELLINAAC.aac?1707017722",
+  "homepageUrl": "http://www.olimpicastereo.com.co/",
+  "sources": [
+    "https://www.radio-browser.info/history/bc6840d8-645e-4ba0-ab6c-76f37808d2c7"
+  ],
+  "order": 114
+}

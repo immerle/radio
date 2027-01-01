@@ -1,0 +1,11 @@
+{
+  "name": "CW33 La Nueva 1200 AM Radio Florida",
+  "streamUrl": "https://streaming1.hostingmontevideo.com:7017/stream.mp3",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3ef80205-1af5-4225-8154-c116fa05109b"
+  ],
+  "order": 108
+}

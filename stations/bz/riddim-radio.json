@@ -1,0 +1,12 @@
+{
+  "name": "Riddim Radio",
+  "streamUrl": "https://stream.zeno.fm/nw7xmuzasyduv",
+  "homepageUrl": "https://riddimradio.com/",
+  "genres": [
+    "reggae"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1c49165c-70f5-4ef7-8743-633a0cdc6b5d"
+  ],
+  "order": 102
+}

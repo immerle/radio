@@ -1,0 +1,13 @@
+{
+  "name": "Rock And Pop FM 95.9 (Rock & Pop) Ciudad de Buenos Aires",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOPAAC.aac",
+  "homepageUrl": "https://fmrockandpop.com/",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bcb3b03a-f0ec-4ceb-b22f-922138858800"
+  ],
+  "order": 102
+}

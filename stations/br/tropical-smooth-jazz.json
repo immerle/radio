@@ -1,0 +1,12 @@
+{
+  "name": "Tropical Smooth Jazz",
+  "streamUrl": "https://servidor32-3.brlogic.com:8230/live",
+  "homepageUrl": "https://tropicalsmoothjazz.com/",
+  "genres": [
+    "jazz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c7d6315c-3bcd-40f6-a1b5-4bc1c8efecee"
+  ],
+  "order": 111
+}

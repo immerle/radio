@@ -1,0 +1,11 @@
+{
+  "name": "Instrumental Radio",
+  "streamUrl": "https://stream.zeno.fm/3hhp1s4z8zhvv",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1175871f-b770-40ad-b200-2d7ad9ac8180"
+  ],
+  "order": 105
+}

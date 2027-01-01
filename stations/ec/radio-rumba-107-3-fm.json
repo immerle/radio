@@ -1,0 +1,9 @@
+{
+  "name": "Radio Rumba 107.3 FM",
+  "streamUrl": "https://streamingecuador.net:8078/RadioRumba",
+  "homepageUrl": "https://radiorumba.fm/",
+  "sources": [
+    "https://www.radio-browser.info/history/eccc2afb-931b-4f3c-bc96-08d61d180150"
+  ],
+  "order": 103
+}

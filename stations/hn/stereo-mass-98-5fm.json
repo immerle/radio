@@ -1,0 +1,15 @@
+{
+  "name": "Stereo Mass - 98.5fm",
+  "streamUrl": "https://radio.fiberstreams.com:2000/stream/8432",
+  "homepageUrl": "https://www.stereomass.com/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c30d3519-88df-4e02-9d08-beb57d3c3c04"
+  ],
+  "order": 108
+}

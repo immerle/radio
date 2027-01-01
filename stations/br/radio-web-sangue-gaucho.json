@@ -1,0 +1,11 @@
+{
+  "name": "Rádio Web Sangue Gaúcho",
+  "streamUrl": "https://stm8.srvvox.com.br:7200/stream",
+  "homepageUrl": "https://sites.google.com/view/radiowebsanguegaucho?pli=1&authuser=0",
+  "languages": [
+    "br"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ac9c0013-04d2-4ddc-9845-ac1db4172ad5"
+  ]
+}

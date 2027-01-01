@@ -1,0 +1,12 @@
+{
+  "name": "Radio La Romantica",
+  "streamUrl": "https://stream.zeno.fm/28hgnyp8568uv",
+  "homepageUrl": "https://zeno.fm/radio/radiolaromantica/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/73fc2a69-f1a0-41c0-a2ea-fc5405e4476d"
+  ],
+  "order": 102
+}

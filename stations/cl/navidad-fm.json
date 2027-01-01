@@ -1,0 +1,11 @@
+{
+  "name": "NAVIDAD FM",
+  "streamUrl": "https://stream.zeno.fm/devwh0tx5rhvv",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c500ede6-60c5-43ad-9b1f-47c3ae45566e"
+  ],
+  "order": 107
+}

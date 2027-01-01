@@ -1,0 +1,11 @@
+{
+  "name": "Antena 8",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8AAC_SC",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4cc058c9-d6ea-4258-ab64-b1fe33052ee1"
+  ],
+  "order": 104
+}

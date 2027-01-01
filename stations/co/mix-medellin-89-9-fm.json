@@ -1,0 +1,17 @@
+{
+  "name": "Mix (Medellín) 89.9 FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_MEDELLINAAC.aac",
+  "homepageUrl": "https://mixradio.co/",
+  "genres": [
+    "latin",
+    "reggae",
+    "hiphop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0c6bfd10-3912-4ef0-babc-e2ca4dd16881"
+  ],
+  "order": 105
+}

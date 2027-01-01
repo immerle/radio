@@ -1,0 +1,11 @@
+{
+  "name": "Harmony Christian Radio",
+  "streamUrl": "https://stream.zeno.fm/v8nzntvdqw2tv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e8f286d8-f27f-41e1-b39d-add1491497f4"
+  ],
+  "order": 101
+}

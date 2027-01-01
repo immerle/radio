@@ -1,0 +1,9 @@
+{
+  "name": "La Tribu FM",
+  "streamUrl": "https://streamer.radio.co/s3a3c12873/listen",
+  "homepageUrl": "https://latribu.fm/",
+  "sources": [
+    "https://www.radio-browser.info/history/a0fa6a9b-cd73-41f7-ae5b-611d87b82d98"
+  ],
+  "order": 107
+}

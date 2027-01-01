@@ -1,0 +1,17 @@
+{
+  "name": "rock and pop 89.7 FM",
+  "streamUrl": "https://streamlky.alsolnet.com/rockandpop_128k",
+  "homepageUrl": "https://www.rockandpopmdp.com.ar/",
+  "genres": [
+    "oldies",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c606eb70-801c-420a-aa4e-ccaccd2505a1"
+  ],
+  "order": 116
+}

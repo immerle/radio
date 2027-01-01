@@ -1,0 +1,16 @@
+{
+  "name": "ROCK & METAL",
+  "streamUrl": "https://cesarradio.realserver.es/listen/rock_y_metal/radio.mp3",
+  "homepageUrl": "https://rock-metal-web.vercel.app/",
+  "genres": [
+    "rock",
+    "metal"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f4df535d-d65b-46ad-8498-df5b56a011c7"
+  ],
+  "order": 105
+}

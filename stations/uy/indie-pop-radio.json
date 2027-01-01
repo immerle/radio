@@ -1,0 +1,17 @@
+{
+  "name": "Indie Pop Radio",
+  "streamUrl": "https://indiepopradio.com.uy/stream",
+  "homepageUrl": "https://indiepopradio.com.uy/",
+  "genres": [
+    "indie",
+    "latin",
+    "pop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/74edcfcc-af0f-45d8-a0e0-02346053f092"
+  ],
+  "order": 104
+}

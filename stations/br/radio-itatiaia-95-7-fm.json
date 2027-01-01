@@ -1,0 +1,16 @@
+{
+  "name": "Rádio Itatiaia 95.7 FM",
+  "streamUrl": "https://8903.brasilstream.com.br/stream",
+  "homepageUrl": "https://www.itatiaia.com.br/",
+  "genres": [
+    "news",
+    "sports"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e5844d74-ce83-4e37-9b01-006b07c649e0"
+  ],
+  "order": 116
+}

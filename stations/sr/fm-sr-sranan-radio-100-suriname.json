@@ -1,0 +1,12 @@
+{
+  "name": "FM.sr Sranan Radio - 100% Suriname",
+  "streamUrl": "https://my.surilive.com/listen/sr/stream",
+  "homepageUrl": "https://my.surilive.com/",
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bf7d3ba9-4e78-4879-9442-da76f7989f8d"
+  ],
+  "order": 108
+}

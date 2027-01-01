@@ -1,0 +1,17 @@
+{
+  "name": "LOS40 Colombia",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_COLOMBIAAAC.aac",
+  "homepageUrl": "https://los40.com.co/",
+  "genres": [
+    "latin",
+    "pop",
+    "hiphop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bb03737b-2116-42c3-ae23-81de72bbf729"
+  ],
+  "order": 106
+}

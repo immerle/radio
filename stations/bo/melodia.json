@@ -1,0 +1,12 @@
+{
+  "name": "Melodía",
+  "streamUrl": "https://stream.consultoradas.com/8244/stream",
+  "homepageUrl": "https://radiomelodia.fm/",
+  "genres": [
+    "eclectic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6fce0a09-e859-40d1-9cf0-7db0046dc708"
+  ],
+  "order": 103
+}

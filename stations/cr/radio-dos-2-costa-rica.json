@@ -1,0 +1,17 @@
+{
+  "name": "Radio Dos (2) Costa Rica",
+  "streamUrl": "https://s5.radio.co/sd515b7b34/listen",
+  "homepageUrl": "https://radiodos.com/",
+  "genres": [
+    "oldies",
+    "blues",
+    "rock"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cad28be0-3d75-4b8a-aef4-a951ff362706"
+  ],
+  "order": 102
+}

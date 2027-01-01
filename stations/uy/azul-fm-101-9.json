@@ -1,0 +1,9 @@
+{
+  "name": "Azul FM 101.9",
+  "streamUrl": "https://azul-2.nty.uy/",
+  "homepageUrl": "https://azulfm.com.uy/",
+  "sources": [
+    "https://www.radio-browser.info/history/f1b99f20-97cf-410a-8167-2378742a83a7"
+  ],
+  "order": 101
+}

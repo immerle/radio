@@ -1,0 +1,14 @@
+{
+  "name": "BH FM 102,1 MHz ZYC690 (Belo Horizonte - MG)",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac",
+  "homepageUrl": "https://bhfm.globo.com/",
+  "genres": [
+    "soul",
+    "pop",
+    "folk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3998f9ae-ed80-4319-8109-0acb29efb256"
+  ],
+  "order": 110
+}

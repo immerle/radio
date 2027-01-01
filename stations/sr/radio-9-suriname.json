@@ -1,0 +1,12 @@
+{
+  "name": "Radio 9 Suriname",
+  "streamUrl": "https://rs.suricloud.com/radio/8060/radio.mp3",
+  "homepageUrl": "https://rs.suricloud.com/",
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/350820c4-5922-492f-bfdf-0f8a0a8ac3a1"
+  ],
+  "order": 106
+}

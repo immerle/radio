@@ -1,0 +1,12 @@
+{
+  "name": "100% Reggaeton Radio",
+  "streamUrl": "https://stream.zeno.fm/8wup8yd9dm0uv",
+  "languages": [
+    "es",
+    "gn"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e46a380b-657f-402c-8271-78660217d90c"
+  ],
+  "order": 105
+}

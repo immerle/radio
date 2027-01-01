@@ -1,0 +1,12 @@
+{
+  "name": "Techno Live Sets",
+  "streamUrl": "https://streamlive1.hearthis.at:8000/1329668.ogg?time=1783357004",
+  "homepageUrl": "https://www.techno-livesets.com/radio/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2f7feb09-8e0e-4aae-ad68-d1856aa1ba5d"
+  ],
+  "order": 115
+}

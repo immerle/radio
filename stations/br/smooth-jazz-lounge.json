@@ -1,0 +1,16 @@
+{
+  "name": "Smooth Jazz Lounge",
+  "streamUrl": "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge",
+  "homepageUrl": "https://www.vip-radios.fm/station/smooth-jazz-lounge",
+  "genres": [
+    "jazz",
+    "ambient"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ef07dbb2-1176-4b09-bb87-9e841300c3cf"
+  ],
+  "order": 101
+}

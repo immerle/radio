@@ -1,0 +1,12 @@
+{
+  "name": "96.1 Voice FM",
+  "streamUrl": "https://s4.radio.co/s75af666f2/listen",
+  "homepageUrl": "https://s4.radio.co/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3dbc56f6-4334-47c7-9556-4fe63e00757b"
+  ],
+  "order": 105
+}

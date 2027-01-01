@@ -1,0 +1,15 @@
+{
+  "name": "Cosquin Rock Radio Uruguay",
+  "streamUrl": "https://icecast15.innovanexo.com:9000/radiocero.mp3",
+  "homepageUrl": "https://cosquinrockuy.net/",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2571cb2c-ef3c-4c9b-b475-ff308df9d29f"
+  ],
+  "order": 102
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Boom FM",
+  "streamUrl": "https://stream.zeno.fm/mzbqdeylbxfuv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b7f3b093-0b4b-4a5f-b7f1-2a223323c6fb"
+  ],
+  "order": 104
+}

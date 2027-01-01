@@ -1,0 +1,17 @@
+{
+  "name": "Gaiteros de Guatemala",
+  "streamUrl": "https://radio.forensedigital.gt:8030/stream",
+  "homepageUrl": "https://venezuela.gt/",
+  "genres": [
+    "folk",
+    "country",
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/81cbbe74-985e-41c5-b6af-6ee9ce8bbd94"
+  ],
+  "order": 106
+}

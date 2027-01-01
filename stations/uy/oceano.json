@@ -1,0 +1,9 @@
+{
+  "name": "OCEANO",
+  "streamUrl": "https://oceano-2.nty.uy/netradio/listen.mp3",
+  "homepageUrl": "https://oceanofm.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/92b09dc8-3f1b-4575-b2b4-dd8343b86dcd"
+  ],
+  "order": 103
+}

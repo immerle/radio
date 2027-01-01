@@ -1,0 +1,13 @@
+{
+  "name": "Stereo97",
+  "streamUrl": "https://stream.consultoradas.com/8340/stream",
+  "homepageUrl": "https://stereo97.fm/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2567fbb2-5ae5-469b-95cb-dcabb90f2fef"
+  ],
+  "order": 102
+}

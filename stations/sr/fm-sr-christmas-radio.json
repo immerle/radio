@@ -1,0 +1,12 @@
+{
+  "name": "FM.sr Christmas Radio",
+  "streamUrl": "https://surilive.com/xmas/stream",
+  "homepageUrl": "https://surilive.com/",
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/64eca2bc-f34a-4dca-8892-7e97578e7ba8"
+  ],
+  "order": 105
+}

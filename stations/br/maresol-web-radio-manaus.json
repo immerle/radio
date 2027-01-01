@@ -1,0 +1,17 @@
+{
+  "name": "maresol web radio - Manaus",
+  "streamUrl": "https://stream.zeno.fm/pxbrdor4opmvv",
+  "homepageUrl": "https://www.radiomaresol.com.br/",
+  "genres": [
+    "jazz",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "en",
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1711620a-b6bd-4b9b-bc07-297e0f0649d7"
+  ]
+}

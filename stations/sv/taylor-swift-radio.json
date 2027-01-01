@@ -1,0 +1,9 @@
+{
+  "name": "Taylor Swift Radio",
+  "streamUrl": "https://stream.zeno.fm/xiothj9jrxfvv",
+  "homepageUrl": "https://zeno.fm/radio/taylor-swift-radio/",
+  "sources": [
+    "https://www.radio-browser.info/history/b62b1cdc-37d1-486a-b72a-c647953cf49d"
+  ],
+  "order": 101
+}

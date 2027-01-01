@@ -1,0 +1,12 @@
+{
+  "name": "Rádio JB FM 99.9",
+  "streamUrl": "https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401",
+  "homepageUrl": "https://jb.fm/",
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bf97c7e7-a960-4ddc-8832-0def9e6d603f"
+  ],
+  "order": 106
+}

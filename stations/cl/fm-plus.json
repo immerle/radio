@@ -1,0 +1,17 @@
+{
+  "name": "FM Plus",
+  "streamUrl": "https://conectapp.misradios.cl/radio/fmplus.mp3",
+  "homepageUrl": "https://www.fmplus.cl/",
+  "genres": [
+    "oldies",
+    "dance",
+    "pop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e9eb8dcc-dc9e-4e7d-93f5-1f287e881240"
+  ],
+  "order": 104
+}

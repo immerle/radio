@@ -1,0 +1,12 @@
+{
+  "name": "Olímpica Stereo(Bogotá)",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTAAAC.aac",
+  "homepageUrl": "https://olimpicastereo.com.co/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c6d59222-e9e0-4c0e-a1b0-1b6372e21131"
+  ],
+  "order": 103
+}

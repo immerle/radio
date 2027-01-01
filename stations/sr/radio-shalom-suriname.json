@@ -1,0 +1,12 @@
+{
+  "name": "Radio Shalom Suriname",
+  "streamUrl": "https://worldstreaminglive.com/proxy/radioshalom/stream",
+  "homepageUrl": "https://worldstreaminglive.com/",
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/984b41aa-7620-4f0f-af96-978310e127f2"
+  ],
+  "order": 101
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radio Corazón (94.3 FM Lima)",
+  "streamUrl": "https://mdstrm.com/audio/5fada514fc16c006bd63370f/icecast.audio",
+  "homepageUrl": "https://audioplayer.pe/corazon",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4ff4033a-7ce3-463e-89ea-d7e6fa78b7a2"
+  ],
+  "order": 114
+}

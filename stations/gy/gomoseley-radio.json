@@ -1,0 +1,9 @@
+{
+  "name": "GoMoseley Radio",
+  "streamUrl": "https://a2.asurahosting.com:8010/radio.mp3",
+  "homepageUrl": "https://gomoseleyradio.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/c887d2ed-419b-40f9-a741-e6574f8c6715"
+  ],
+  "order": 102
+}

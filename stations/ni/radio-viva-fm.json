@@ -1,0 +1,11 @@
+{
+  "name": "Radio Viva FM",
+  "streamUrl": "https://stream.zeno.fm/78a5h5mfgg8uv",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2e27c0fc-3b6b-4bba-abb3-b0a4181ce44f"
+  ],
+  "order": 106
+}

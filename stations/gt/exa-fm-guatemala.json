@@ -1,0 +1,12 @@
+{
+  "name": "Exa FM Guatemala",
+  "streamUrl": "https://stream.zeno.fm/czdkk32qduhvv",
+  "homepageUrl": "https://exafm.com/guatemala/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d140f8b2-0316-44e0-8988-6290cda26345"
+  ],
+  "order": 103
+}

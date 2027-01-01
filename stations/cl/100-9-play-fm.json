@@ -1,0 +1,17 @@
+{
+  "name": "100.9 Play FM",
+  "streamUrl": "https://mdstrm.com/audio/5c8d6406f98fbf269f57c82c/icecast.audio",
+  "homepageUrl": "https://playfm.cl/",
+  "genres": [
+    "hits",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c73f6fd5-1f1b-47db-a20d-eda9af36e4b9"
+  ],
+  "order": 101
+}

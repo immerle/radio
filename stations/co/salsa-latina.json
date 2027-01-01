@@ -1,0 +1,13 @@
+{
+  "name": "Salsa Latina",
+  "streamUrl": "https://play10.tikast.com/proxy/zsalsalatina?mp=/stream",
+  "homepageUrl": "https://www.emisorascolombianas.co/salsa-latina",
+  "genres": [
+    "jazz",
+    "latin"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4ca5a484-12d9-4e9f-8f72-1d6c6af73a35"
+  ],
+  "order": 102
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radio Boing 97.3 Rosario",
+  "streamUrl": "https://streaming.redboing.com/radio/8000/radio.aac",
+  "homepageUrl": "https://www.redboing.com/radio-boing-en-vivo-rosario/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/af9246d1-84fc-4f27-bf65-d805bd1d6a70"
+  ],
+  "order": 108
+}

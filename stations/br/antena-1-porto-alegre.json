@@ -1,0 +1,11 @@
+{
+  "name": "Antena 1 - Porto Alegre",
+  "streamUrl": "https://antenaone.crossradio.com.br/stream/1",
+  "homepageUrl": "https://www.antena1.com.br/",
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b8999692-0fba-4660-8934-c74167efc9e0"
+  ]
+}

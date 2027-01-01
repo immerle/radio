@@ -1,0 +1,16 @@
+{
+  "name": "yanasalam",
+  "streamUrl": "https://listen.radioking.com/radio/213058/stream/256153",
+  "homepageUrl": "https://yanasalam.fr/",
+  "genres": [
+    "culture",
+    "news"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9d3b3508-a452-4ae7-8b4d-cb1881143e01"
+  ],
+  "order": 102
+}

@@ -1,0 +1,12 @@
+{
+  "name": "BLU Radio Bogotá",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BLURADIO_ADP_SC",
+  "homepageUrl": "https://www.bluradio.com/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4a7dbaeb-13fb-4a1f-86d8-962990a5a874"
+  ],
+  "order": 109
+}

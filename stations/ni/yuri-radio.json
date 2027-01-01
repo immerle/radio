@@ -1,0 +1,11 @@
+{
+  "name": "Yuri Radio",
+  "streamUrl": "https://stream.zeno.fm/w33uk30exzzuv",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/730503e1-9bfc-4d83-96bc-9e7fb8c8041d"
+  ],
+  "order": 108
+}

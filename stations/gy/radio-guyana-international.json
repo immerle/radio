@@ -1,0 +1,12 @@
+{
+  "name": "Radio Guyana International",
+  "streamUrl": "https://a6.asurahosting.com:7940/radio.mp3",
+  "homepageUrl": "https://a6.asurahosting.com/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/df37c264-e86a-47e3-b07c-0ab5754ab9eb"
+  ],
+  "order": 103
+}

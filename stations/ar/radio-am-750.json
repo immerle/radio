@@ -1,0 +1,9 @@
+{
+  "name": "Radio AM 750",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM750AAC.aac",
+  "homepageUrl": "https://radioarg.net/am-750",
+  "sources": [
+    "https://www.radio-browser.info/history/5feb97a1-5324-4478-8094-f55f81d80090"
+  ],
+  "order": 107
+}

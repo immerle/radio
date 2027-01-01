@@ -1,0 +1,17 @@
+{
+  "name": "Radio Ritmo 97.3 FM",
+  "streamUrl": "https://azura1.bitstreaming.net/listen/radio_ritmo/radio.aac",
+  "homepageUrl": "https://radioritmobolivia.com/",
+  "genres": [
+    "oldies",
+    "hits",
+    "rock"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3eeaaae7-3a58-44ad-8fe5-fe3c120965fd"
+  ],
+  "order": 108
+}

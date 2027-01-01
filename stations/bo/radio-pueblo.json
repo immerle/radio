@@ -1,0 +1,12 @@
+{
+  "name": "Radio Pueblo",
+  "streamUrl": "https://stream.zeno.fm/dinhdjwdjeltv",
+  "homepageUrl": "https://rtvpueblo.blogspot.com/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f4fe76fa-2470-4fe6-a116-385623b576a3"
+  ],
+  "order": 105
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Conce Radio",
+  "streamUrl": "https://stream.zeno.fm/zy5b0ryp97zuv",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/caa1fa59-2c82-4b88-a691-ecb3d0b93c8b"
+  ],
+  "order": 108
+}

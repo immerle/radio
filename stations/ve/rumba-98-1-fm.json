@@ -1,0 +1,16 @@
+{
+  "name": "Rumba 98.1 FM",
+  "streamUrl": "https://cast20.plugstreaming.com:2020/stream/r981/;",
+  "homepageUrl": "https://rumbavenezuela.fm/",
+  "genres": [
+    "pop",
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d97e2054-1835-4e45-a088-608a65e063c6"
+  ],
+  "order": 110
+}

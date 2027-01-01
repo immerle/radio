@@ -1,0 +1,9 @@
+{
+  "name": "Rivadavia AM 630",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIAAAC.aac",
+  "homepageUrl": "https://rivadavia.com.ar/",
+  "sources": [
+    "https://www.radio-browser.info/history/7624ad5c-a8f6-4339-99e1-6a2adcb5360c"
+  ],
+  "order": 110
+}

@@ -1,0 +1,12 @@
+{
+  "name": "La Mega 107.3",
+  "streamUrl": "https://acp4.lorini.net:2050/stream",
+  "homepageUrl": "https://mundour.com/live-mega/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a70922c7-45ea-4c6f-9e64-fd4ceffd1762"
+  ],
+  "order": 105
+}

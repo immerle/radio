@@ -1,0 +1,11 @@
+{
+  "name": "Full Metal City Radio",
+  "streamUrl": "https://stream.zeno.fm/rizy824qnlutv",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3e6798ea-7a1f-4d59-9570-52685719d3a8"
+  ],
+  "order": 105
+}

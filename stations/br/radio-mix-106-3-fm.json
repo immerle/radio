@@ -1,0 +1,16 @@
+{
+  "name": "Rádio Mix 106.3 FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac",
+  "homepageUrl": "https://aovivo.radiomixfm.com.br/",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3453d39d-ddc7-4995-a1a3-a0668d6da794"
+  ],
+  "order": 103
+}

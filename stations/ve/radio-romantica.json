@@ -1,0 +1,12 @@
+{
+  "name": "Radio Romántica",
+  "streamUrl": "https://stream.zeno.fm/cploshirboutv",
+  "homepageUrl": "https://zeno.fm/radio/radio-romantica-pqgv/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cab99b2b-ace9-4f4f-b44c-b550e04a84cf"
+  ],
+  "order": 107
+}

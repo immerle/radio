@@ -1,0 +1,12 @@
+{
+  "name": "Retro Hits Bolivia",
+  "streamUrl": "https://sc10.conectarhosting.com/proxy/retrohits3/stream",
+  "homepageUrl": "https://sc10.conectarhosting.com/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/84ee924b-dde7-4842-afcf-6c4879d4af24"
+  ],
+  "order": 104
+}

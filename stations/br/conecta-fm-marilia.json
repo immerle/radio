@@ -1,0 +1,13 @@
+{
+  "name": "Conecta FM - Marília",
+  "streamUrl": "https://paineldj.com.br:20184/stream",
+  "homepageUrl": "https://fmconecta.com.br/",
+  "genres": [
+    "oldies",
+    "indie",
+    "hits"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0701f59f-69da-43c1-9ef2-3152eee11619"
+  ]
+}

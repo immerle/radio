@@ -1,0 +1,9 @@
+{
+  "name": "Rock&Pop Paraguay",
+  "streamUrl": "https://cp9.serverse.com/proxy/rockandpop/stream",
+  "homepageUrl": "https://rockandpop.com.py/",
+  "sources": [
+    "https://www.radio-browser.info/history/98073eff-a00a-42ce-b855-715770e5cd87"
+  ],
+  "order": 108
+}

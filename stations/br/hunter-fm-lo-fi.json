@@ -1,0 +1,11 @@
+{
+  "name": "Hunter.FM Lo-Fi",
+  "streamUrl": "https://live.hunter.fm/lofi_normal",
+  "homepageUrl": "https://hunter.fm/lofi/",
+  "genres": [
+    "ambient"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e44b3091-c21e-435a-aaef-88bbbe2a6ce5"
+  ]
+}
