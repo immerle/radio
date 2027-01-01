@@ -1,0 +1,13 @@
+{
+  "name": "1 French HIT by Allzic",
+  "streamUrl": "https://allzic060.ice.infomaniak.ch/allzic060.mp3",
+  "homepageUrl": "https://www.allzicradio.com/player/listen/4348/1-french-hit-by-allzic",
+  "type": "web",
+  "genres": [
+    "hits"
+  ],
+  "owner": "Espace Développement",
+  "sources": [
+    "https://www.allzicradio.com/page/plus-infos"
+  ]
+}
