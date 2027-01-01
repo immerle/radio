@@ -1,0 +1,16 @@
+{
+  "name": "Exclusively Green Day",
+  "streamUrl": "https://streaming.exclusive.radio/er-app/greenday/icecast.audio",
+  "homepageUrl": "https://play.you.radio/",
+  "genres": [
+    "oldies",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ef65c41c-fabc-49ae-b0cd-48b9c7a3db8e"
+  ],
+  "order": 114
+}

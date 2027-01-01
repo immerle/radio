@@ -1,0 +1,12 @@
+{
+  "name": "Bahamianor Nuttin 92.5 FM",
+  "streamUrl": "https://s2.reliastream.com/proxy/rumcayme?mp=/stream",
+  "homepageUrl": "https://www.bahamianornuttin.com/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/50d40505-0930-4068-b96a-4cf5cf0444bc"
+  ],
+  "order": 102
+}

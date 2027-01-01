@@ -1,0 +1,15 @@
+{
+  "name": "Fuego 90.1",
+  "streamUrl": "https://radiordomi.com/8390/stream",
+  "homepageUrl": "https://www.rdmusica.com/",
+  "genres": [
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0ffc31c4-fe63-4f5d-a955-0c6c51afe8f4"
+  ],
+  "order": 104
+}

@@ -1,0 +1,17 @@
+{
+  "name": "WALM 2 HD",
+  "streamUrl": "https://icecast.walmradio.com:8443/walm2",
+  "homepageUrl": "https://walmradio.com/walm2",
+  "genres": [
+    "religious",
+    "classical",
+    "talk"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/64bb1467-2585-4454-a96f-34cfbc864d41"
+  ],
+  "order": 107
+}

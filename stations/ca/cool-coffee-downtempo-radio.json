@@ -1,0 +1,16 @@
+{
+  "name": "Cool Coffee - Downtempo.Radio",
+  "streamUrl": "https://coffee.coolmusicradio.com/",
+  "homepageUrl": "https://downtempo.radio/",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "de",
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c41f0330-ca0c-48f9-90b7-8c5670f7e995"
+  ]
+}

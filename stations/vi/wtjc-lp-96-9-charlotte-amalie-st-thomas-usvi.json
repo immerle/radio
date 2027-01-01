@@ -1,0 +1,15 @@
+{
+  "name": "WTJC-LP 96.9 Charlotte Amalie, St. Thomas, USVI",
+  "streamUrl": "https://s9.viastreaming.net:7820/;",
+  "homepageUrl": "https://wtjclpfm.com/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/77e78c54-a7f3-4eeb-a45d-e30af9d416bf"
+  ],
+  "order": 101
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Bobo 103.1 FM",
+  "streamUrl": "https://ice23.securenetsystems.net/BOBO891",
+  "homepageUrl": "https://stingraymediaradio.com/",
+  "genres": [
+    "eclectic",
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8154d460-7fc1-4a43-bd69-3d585fa4cc93"
+  ],
+  "order": 101
+}

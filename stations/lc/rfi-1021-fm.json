@@ -1,0 +1,17 @@
+{
+  "name": "RFI 1021 FM",
+  "streamUrl": "https://usa3.fastcast4u.com/proxy/vaoctave?mp=/1",
+  "homepageUrl": "https://www.rfi1021fm.com/",
+  "genres": [
+    "country",
+    "religious",
+    "reggae"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7d3634f5-95a7-4761-9ac0-18a04e28afbb"
+  ],
+  "order": 103
+}

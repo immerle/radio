@@ -1,0 +1,9 @@
+{
+  "name": "Caraibes FM",
+  "streamUrl": "https://stream.zeno.fm/54k0v7x14neuv",
+  "homepageUrl": "https://www.radiotelecaraibes.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/9a2c072e-fda1-4b31-ae42-599fd6eb2902"
+  ],
+  "order": 101
+}

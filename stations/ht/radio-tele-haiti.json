@@ -1,0 +1,13 @@
+{
+  "name": "Radio Tele Haiti",
+  "streamUrl": "https://stream.radio.co/sae6a62d28/listen",
+  "homepageUrl": "https://radio.co/",
+  "languages": [
+    "fr",
+    "ht"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/eb350787-ea12-41b4-a8f8-1a1c753996c8"
+  ],
+  "order": 105
+}

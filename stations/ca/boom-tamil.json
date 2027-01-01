@@ -1,0 +1,16 @@
+{
+  "name": "Boom Tamil",
+  "streamUrl": "https://streaming.boomtamil.com/Toronto",
+  "homepageUrl": "https://www.boomtamil.com/",
+  "genres": [
+    "pop",
+    "hits"
+  ],
+  "languages": [
+    "ta"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3b12d92f-0e75-481c-ba7a-eec5fb8aea52"
+  ],
+  "order": 105
+}

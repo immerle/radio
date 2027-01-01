@@ -1,0 +1,12 @@
+{
+  "name": "Radio Progreso 90.3 FM",
+  "streamUrl": "https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/XjfW7qWN",
+  "homepageUrl": "https://www.radioprogreso.icrt.cu/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4e5e51e7-9fae-4467-9e84-9c71027f491d"
+  ],
+  "order": 107
+}

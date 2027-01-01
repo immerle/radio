@@ -1,0 +1,16 @@
+{
+  "name": "Radio Reloj Cuba 950 AM",
+  "streamUrl": "https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/b3jbfThq",
+  "homepageUrl": "https://www.radiocubana.cu/nacionales/radio-reloj-audio-en-vivo/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1e52cbd5-ab20-4f17-9096-caa715db1ba1"
+  ],
+  "order": 102
+}

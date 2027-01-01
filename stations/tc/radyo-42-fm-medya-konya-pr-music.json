@@ -1,0 +1,9 @@
+{
+  "name": "RADYO 42 FM Medya Konya Pr Music",
+  "streamUrl": "https://a8.asurahosting.com:8270/radio.mp3",
+  "homepageUrl": "https://radyo42fm.com.tr/",
+  "sources": [
+    "https://www.radio-browser.info/history/18827b28-7e25-44c3-9529-30d1c4b347e2"
+  ],
+  "order": 101
+}

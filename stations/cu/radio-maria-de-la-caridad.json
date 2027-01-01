@@ -1,0 +1,15 @@
+{
+  "name": "Radio María de la Caridad",
+  "streamUrl": "https://usa6.fastcast4u.com/proxy/aserranog/stream",
+  "homepageUrl": "https://soloist.ai/radiomariadelacaridad",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/71059ace-8f77-482a-973d-202e99881295"
+  ],
+  "order": 109
+}

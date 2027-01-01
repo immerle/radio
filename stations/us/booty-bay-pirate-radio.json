@@ -1,0 +1,16 @@
+{
+  "name": "Booty Bay Pirate Radio",
+  "streamUrl": "https://radio.octowow.st/listen/booty_bay_pirate_radio/radio.mp3",
+  "homepageUrl": "https://radio.octowow.st/public/booty_bay_pirate_radio",
+  "genres": [
+    "country",
+    "electronic",
+    "metal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1914384c-d876-46c7-a6cf-a4ec4853bb2f"
+  ]
+}

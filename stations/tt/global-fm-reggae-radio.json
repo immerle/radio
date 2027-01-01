@@ -1,0 +1,15 @@
+{
+  "name": "Global Fm Reggae Radio",
+  "streamUrl": "https://servidor39-5.brlogic.com:7190/live?source=website",
+  "homepageUrl": "https://globalfmreggaeradio.webradiosite.com/",
+  "genres": [
+    "reggae"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cb5a94c0-b66e-4ce3-ac08-8e1825e5b77b"
+  ],
+  "order": 106
+}

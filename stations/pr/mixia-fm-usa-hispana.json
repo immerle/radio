@@ -1,0 +1,17 @@
+{
+  "name": "MIXIA FM USA Hispana",
+  "streamUrl": "https://www.mixiafm.com/_api/radio/mp3?ed=us&pais=pr",
+  "homepageUrl": "https://www.mixiafm.com/radio/puerto-rico",
+  "genres": [
+    "dance",
+    "hits",
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0ad4174f-2aa3-4f40-81b8-d182fc4cf35e"
+  ],
+  "order": 108
+}

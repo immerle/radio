@@ -1,0 +1,16 @@
+{
+  "name": "730 CKNW",
+  "streamUrl": "https://corus.leanstream.co/CKNWAM-MP3?type=.mp3&playertype=dplayer",
+  "homepageUrl": "https://globalnews.ca/pages/contact-cknw/?utm_source=chatgpt.com",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cf28b06b-dc39-4846-82cf-8c8f7d62bc24"
+  ],
+  "order": 115
+}

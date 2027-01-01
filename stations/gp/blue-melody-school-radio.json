@@ -1,0 +1,12 @@
+{
+  "name": "Blue Melody School Radio",
+  "streamUrl": "https://listen.radioking.com/radio/593/stream/2162",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/46afb7df-0c2f-4dfb-8816-5653dfd1f3a8"
+  ],
+  "order": 107
+}

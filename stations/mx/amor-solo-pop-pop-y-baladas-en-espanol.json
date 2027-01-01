@@ -1,0 +1,16 @@
+{
+  "name": "AMOR SOLO POP: Pop y baladas en español",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR03_s01AAC.aac",
+  "homepageUrl": "https://www.iheart.com/live/amor-solo-pop-8044/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/290a6027-3ced-449c-9a55-1c7fa392d7b5"
+  ],
+  "order": 106
+}

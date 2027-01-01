@@ -1,0 +1,14 @@
+{
+  "name": "Bloomberg Radio Boston",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/WRCAAMAAC.aac",
+  "homepageUrl": "https://www.bloombergradio.com/",
+  "genres": [
+    "talk"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/da3527f7-b71e-49e0-a9d5-57102350ffc5"
+  ]
+}

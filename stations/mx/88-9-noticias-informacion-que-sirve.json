@@ -1,0 +1,17 @@
+{
+  "name": "88.9 NOTICIAS: Información Que Sirve",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMFMAAC.aac",
+  "homepageUrl": "https://889noticias.mx/",
+  "genres": [
+    "news",
+    "rock",
+    "latin"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b228e384-481f-4d73-9bf2-4d5d7a618cf4"
+  ],
+  "order": 104
+}

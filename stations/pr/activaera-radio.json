@@ -1,0 +1,17 @@
+{
+  "name": "Activaera Radio",
+  "streamUrl": "https://onell.radioca.st/;",
+  "homepageUrl": "https://activaeraradio.com/",
+  "genres": [
+    "latin",
+    "pop",
+    "reggae"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1d7f37f0-c58e-45ee-946c-839cdaf9e2d6"
+  ],
+  "order": 107
+}

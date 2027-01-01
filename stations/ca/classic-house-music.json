@@ -1,0 +1,12 @@
+{
+  "name": "Classic House Music",
+  "streamUrl": "https://classichousemusic.ca/listen/classic_house_music/radio.mp3",
+  "homepageUrl": "https://classichousemusic.ca/",
+  "genres": [
+    "dance"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fd3c673c-ffe1-4621-8f83-d827b26dc0bc"
+  ],
+  "order": 112
+}

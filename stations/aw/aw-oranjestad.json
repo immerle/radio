@@ -1,0 +1,13 @@
+{
+  "name": "AW Oranjestad",
+  "streamUrl": "https://aruba.radioantennaweb.com/Oranjestad",
+  "homepageUrl": "https://aruba.radioantennaweb.com/",
+  "languages": [
+    "en",
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/63ad7d01-298c-4297-9ebd-d4924cb83000"
+  ],
+  "order": 103
+}

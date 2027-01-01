@@ -1,0 +1,16 @@
+{
+  "name": "THE PARTY - Denver Internet Radio",
+  "streamUrl": "https://servidor36-1.brlogic.com:7182/live",
+  "homepageUrl": "https://thepartydenver.com/",
+  "genres": [
+    "oldies",
+    "rnb",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3d5e5654-c127-4bcd-9d8e-d51f440019d0"
+  ]
+}

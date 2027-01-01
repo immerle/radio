@@ -1,0 +1,14 @@
+{
+  "name": "KVTO AM1400 FM93.7 旧金山湾区中文电台",
+  "streamUrl": "https://us2.maindigitalstream.com/ssl/KVTO",
+  "homepageUrl": "https://kvto.net/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1442c526-4b68-423e-a14d-76f7fe16f7d7"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Hot 97.1 FM SVG",
+  "streamUrl": "https://usa7.fastcast4u.com/proxy/hot97svg?mp=/1",
+  "homepageUrl": "http://www.hot97svg.com/",
+  "genres": [
+    "hits"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d82e6d9b-ff59-462e-957e-49fa6df1d521"
+  ],
+  "order": 101
+}

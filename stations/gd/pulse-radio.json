@@ -1,0 +1,11 @@
+{
+  "name": "Pulse Radio",
+  "streamUrl": "https://stream.zeno.fm/s3s0z4qv4f0uv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6c349dd4-b02e-44c3-b771-cb2b076b48c3"
+  ],
+  "order": 105
+}

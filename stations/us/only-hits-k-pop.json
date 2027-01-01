@@ -1,0 +1,16 @@
+{
+  "name": "Only Hits K-Pop",
+  "streamUrl": "https://kpop.onlyhit.us/play",
+  "homepageUrl": "https://onlyhit.us/en/radio/kpop",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2e53ff8e-1d21-4e04-b0e9-f68257c4e7e9"
+  ],
+  "order": 112
+}

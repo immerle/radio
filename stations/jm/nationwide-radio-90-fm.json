@@ -1,0 +1,12 @@
+{
+  "name": "Nationwide Radio 90 FM",
+  "streamUrl": "https://stream.zeno.fm/sx58ugee4s5tv",
+  "homepageUrl": "https://nationwideradiojm.com/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e6f1a44e-9735-44af-8665-7ef383da7e82"
+  ],
+  "order": 106
+}

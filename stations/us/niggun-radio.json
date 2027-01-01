@@ -1,0 +1,12 @@
+{
+  "name": "Niggun Radio",
+  "streamUrl": "https://niggunim.live/stream.mp3",
+  "homepageUrl": "https://niggunim.live/",
+  "languages": [
+    "he",
+    "yi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/478c0f45-73e0-4c6d-80d0-b5e00296e60f"
+  ]
+}

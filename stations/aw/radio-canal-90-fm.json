@@ -1,0 +1,13 @@
+{
+  "name": "Radio Canal 90 FM",
+  "streamUrl": "https://c25.radioboss.fm:8187/live",
+  "homepageUrl": "https://c25.radioboss.fm/",
+  "languages": [
+    "en",
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cccb2f8c-8cf7-4e29-a6e5-e8ffd9ec301b"
+  ],
+  "order": 104
+}

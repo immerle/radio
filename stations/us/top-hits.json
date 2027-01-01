@@ -1,0 +1,16 @@
+{
+  "name": "Top Hits",
+  "streamUrl": "https://api.onlyhit.us/tophits",
+  "homepageUrl": "https://onlyhit.us/en/radio/tophits",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/01042cd5-5fa0-4667-a023-283cb8aafc92"
+  ],
+  "order": 109
+}

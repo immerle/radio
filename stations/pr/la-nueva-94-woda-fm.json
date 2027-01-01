@@ -1,0 +1,9 @@
+{
+  "name": "La Nueva 94 (WODA FM)",
+  "streamUrl": "https://liveaudio.lamusica.com/PR_WODA_icy",
+  "homepageUrl": "https://www.lamusica.com/en/stations/woda",
+  "sources": [
+    "https://www.radio-browser.info/history/56802a60-6436-44cd-8078-4881f344fe01"
+  ],
+  "order": 102
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SomaFM Christmas Lounge",
+  "streamUrl": "https://ice6.somafm.com/christmas-256-mp3",
+  "homepageUrl": "https://somafm.com/christmas/",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c0c02d01-f94e-11e8-a97a-52543be04c81"
+  ],
+  "order": 113
+}

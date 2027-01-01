@@ -1,0 +1,12 @@
+{
+  "name": "Radio Caribe 101.7 MHz",
+  "streamUrl": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/dXhtHs4P",
+  "homepageUrl": "https://www.radiocaribe.icrt.cu/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/20a75d8f-691c-478d-82e9-a72ac9026db8"
+  ],
+  "order": 105
+}

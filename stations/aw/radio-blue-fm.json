@@ -1,0 +1,12 @@
+{
+  "name": "Radio Blue FM",
+  "streamUrl": "https://s31.myradiostream.com/:7384/listen.mp3",
+  "languages": [
+    "en",
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9a1a61af-cfcd-4e56-813d-084729164cc8"
+  ],
+  "order": 105
+}

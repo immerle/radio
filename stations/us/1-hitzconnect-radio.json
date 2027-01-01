@@ -1,0 +1,18 @@
+{
+  "name": "1 HitzConnect Radio",
+  "streamUrl": "https://listen.openstream.co/7416/audio",
+  "homepageUrl": "https://www.hitzconnect.com/",
+  "genres": [
+    "reggae",
+    "dance",
+    "hiphop"
+  ],
+  "languages": [
+    "af",
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/51be338f-3e72-484e-8c67-948f63302dcc"
+  ]
+}

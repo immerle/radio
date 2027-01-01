@@ -1,0 +1,12 @@
+{
+  "name": "Fox News Radio",
+  "streamUrl": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+  "homepageUrl": "https://radio.foxnews.com/",
+  "genres": [
+    "news"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/510aeeac-e7a0-41c2-aea2-e572e811ffe7"
+  ],
+  "order": 104
+}

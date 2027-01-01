@@ -1,0 +1,13 @@
+{
+  "name": "Nanoq FM",
+  "streamUrl": "https://getnanoq.retro-radio.dk/Nanoq-TX-1",
+  "homepageUrl": "https://nanoqmedia.gl/da/radio/",
+  "languages": [
+    "da",
+    "kl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6f8cd75b-b97f-481b-a194-9fec9deaee29"
+  ],
+  "order": 102
+}

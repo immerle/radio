@@ -1,0 +1,9 @@
+{
+  "name": "Solid FM 93.1",
+  "streamUrl": "https://caribspy.com/proxy/solidfm/stream/;?type=http&amp;nocache=107036",
+  "homepageUrl": "https://solidfm.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/b04fd5c7-8f94-406f-b9ff-1c1fea28e3da"
+  ],
+  "order": 101
+}

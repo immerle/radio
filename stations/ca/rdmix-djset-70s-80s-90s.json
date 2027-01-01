@@ -1,0 +1,17 @@
+{
+  "name": "RdMix DJSET 70s 80s 90s",
+  "streamUrl": "https://cast1.torontocast.com:4560/stream",
+  "homepageUrl": "https://radiodimensionemix.torontocast.stream/",
+  "genres": [
+    "oldies",
+    "dance",
+    "hiphop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6cb69b95-72d9-4ea6-859f-52546a85c1fe"
+  ],
+  "order": 103
+}

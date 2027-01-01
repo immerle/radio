@@ -1,0 +1,19 @@
+{
+  "name": "Mole FM",
+  "streamUrl": "https://molefm-radio-stream.molefm.workers.dev/radio/stream.mp3",
+  "homepageUrl": "https://molefm.com/radio",
+  "genres": [
+    "eclectic",
+    "religious",
+    "pop"
+  ],
+  "languages": [
+    "en",
+    "es",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7c0cefe6-19f6-4c77-a414-9f00089bfd2a"
+  ],
+  "order": 103
+}

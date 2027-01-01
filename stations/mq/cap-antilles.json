@@ -1,0 +1,16 @@
+{
+  "name": "Cap Antilles",
+  "streamUrl": "https://listen.radioking.com/radio/969101/stream/1041716",
+  "homepageUrl": "https://cap-antilles.netlify.app/",
+  "genres": [
+    "news",
+    "eclectic"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e65fc55d-ac70-444f-83ef-435a7fc07d6e"
+  ],
+  "order": 106
+}

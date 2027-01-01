@@ -1,0 +1,17 @@
+{
+  "name": "PA BAILAR: Banda y grupera para la fiesta",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR08_s01AAC.aac",
+  "homepageUrl": "https://www.iheart.com/live/pa-bailar-8049/",
+  "genres": [
+    "latin",
+    "oldies",
+    "folk"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/39f1d2f1-524c-43c0-a3a0-0621f6a8a0b6"
+  ],
+  "order": 108
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Acoustic Worship Radio",
+  "streamUrl": "https://stream.zeno.fm/8zju2lrepndvv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/779e95ac-f144-4565-b9ef-922dfe4e85b5"
+  ],
+  "order": 102
+}

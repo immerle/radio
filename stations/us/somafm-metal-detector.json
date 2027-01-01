@@ -1,0 +1,15 @@
+{
+  "name": "SomaFM Metal Detector",
+  "streamUrl": "https://ice6.somafm.com/metal-128-aac",
+  "homepageUrl": "https://somafm.com/metal/",
+  "genres": [
+    "metal",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/960de41d-0601-11e8-ae97-52543be04c81"
+  ]
+}

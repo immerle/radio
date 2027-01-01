@@ -1,0 +1,17 @@
+{
+  "name": "Alofoke FM 99.3 (antes Sonido Suave)",
+  "streamUrl": "https://radiordomi.com:8566/stream",
+  "homepageUrl": "https://www.alofoke.fm/",
+  "genres": [
+    "reggae",
+    "latin",
+    "talk"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/de7699f0-3b2d-44e4-ae78-953e99decd9b"
+  ],
+  "order": 103
+}

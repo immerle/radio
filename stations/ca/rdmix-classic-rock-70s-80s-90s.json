@@ -1,0 +1,17 @@
+{
+  "name": "RdMix Classic Rock 70s 80s 90s",
+  "streamUrl": "https://cast1.torontocast.com:4610/stream",
+  "homepageUrl": "https://radiodimensionemix.torontocast.stream/",
+  "genres": [
+    "oldies",
+    "blues",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7afae7e3-8d06-42f5-b59e-a52d6e09e60e"
+  ],
+  "order": 101
+}

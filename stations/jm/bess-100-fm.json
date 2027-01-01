@@ -1,0 +1,14 @@
+{
+  "name": "Bess 100 FM",
+  "streamUrl": "https://stream-281.surfernetwork.com/vphgsxfrwcduv",
+  "homepageUrl": "https://www.bessfm.com/",
+  "genres": [
+    "religious",
+    "reggae",
+    "talk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d41d1424-5704-42f4-9252-fda2ae622b4d"
+  ],
+  "order": 105
+}

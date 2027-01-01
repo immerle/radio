@@ -1,0 +1,15 @@
+{
+  "name": "SomaFM PopTron",
+  "streamUrl": "https://ice6.somafm.com/poptron-128-mp3",
+  "homepageUrl": "https://somafm.com/poptron/",
+  "genres": [
+    "electronic",
+    "indie"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/960e0117-0601-11e8-ae97-52543be04c81"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Onda CW",
+  "streamUrl": "https://sonic.mediacp.eu/8042/stream",
+  "homepageUrl": "https://cwradio.avandhub.com/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/045ca231-b22f-44de-9d2d-571d48964e8e"
+  ],
+  "order": 103
+}

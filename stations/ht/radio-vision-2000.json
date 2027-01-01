@@ -1,0 +1,13 @@
+{
+  "name": "Radio Vision 2000",
+  "streamUrl": "https://studio.sitegenial.com:7004/stream",
+  "homepageUrl": "https://studio.sitegenial.com/",
+  "languages": [
+    "fr",
+    "ht"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b338d10d-ed68-4a4f-8a29-89295a930cf7"
+  ],
+  "order": 107
+}

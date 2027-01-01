@@ -1,0 +1,13 @@
+{
+  "name": "Top FM",
+  "streamUrl": "https://c11.radioboss.fm:8437/topfm",
+  "homepageUrl": "https://c11.radioboss.fm/",
+  "languages": [
+    "en",
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/516c6cc7-068c-4de3-936c-9cdafd5961c9"
+  ],
+  "order": 106
+}

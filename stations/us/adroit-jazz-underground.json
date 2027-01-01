@@ -1,0 +1,14 @@
+{
+  "name": "Adroit Jazz Underground",
+  "streamUrl": "https://icecast.walmradio.com:8443/jazz",
+  "homepageUrl": "https://walmradio.com/jazz",
+  "genres": [
+    "jazz"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d963c52c-25a4-4813-ac29-eabed22fe5b6"
+  ]
+}

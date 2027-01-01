@@ -1,0 +1,19 @@
+{
+  "name": "Dead Moon Radio",
+  "streamUrl": "https://stream.deadmoonradio.com/listen/live/DeadMoonRadio.mp3",
+  "homepageUrl": "https://deadmoonradio.com/",
+  "genres": [
+    "ambient",
+    "hiphop",
+    "electronic"
+  ],
+  "languages": [
+    "en",
+    "es",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bab4b5d8-b7c0-4fea-bef8-39f57e1b0e9e"
+  ],
+  "order": 108
+}

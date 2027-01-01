@@ -1,0 +1,15 @@
+{
+  "name": "KNWG-LP \"Diné Adventist Radio\" - St. Michaels, Arizona",
+  "streamUrl": "https://ice25.securenetsystems.net/DAR",
+  "homepageUrl": "https://www.dineadventistradio.org/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "en",
+    "nv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/aaa68fec-f2d3-4f68-84c9-1474a586a4f5"
+  ]
+}

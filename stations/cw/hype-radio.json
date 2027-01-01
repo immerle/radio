@@ -1,0 +1,12 @@
+{
+  "name": "Hype Radio",
+  "streamUrl": "https://stream.hyperadio.nl/radio.mp3",
+  "homepageUrl": "https://hyperadio.nl/",
+  "genres": [
+    "hiphop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1584cdc3-7e41-4468-982f-11942404f54d"
+  ],
+  "order": 102
+}

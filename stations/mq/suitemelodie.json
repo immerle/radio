@@ -1,0 +1,12 @@
+{
+  "name": "SuiteMélodie",
+  "streamUrl": "https://listen.radioking.com/radio/558710/stream/618227",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8d9cd799-cc5d-4e3e-b2f9-0631410bea57"
+  ],
+  "order": 107
+}

@@ -1,0 +1,9 @@
+{
+  "name": "80s New Wave Radio",
+  "streamUrl": "https://puma.streemlion.com:2910/stream",
+  "homepageUrl": "https://newwaveradio.org/",
+  "sources": [
+    "https://www.radio-browser.info/history/a2fa1a45-616d-48cd-8fe2-a866b205c4f8"
+  ],
+  "order": 106
+}

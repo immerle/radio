@@ -1,0 +1,11 @@
+{
+  "name": "Power 95 FM",
+  "streamUrl": "https://stream.zeno.fm/1d022fxdvreuv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5b1eff00-d967-4bfd-aa72-bf4b201068f9"
+  ],
+  "order": 107
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Gospel FM Jamaica",
+  "streamUrl": "https://stream-37.zeno.fm/zpksre88rm0uv",
+  "homepageUrl": "https://www.gospelfmjamaica.com/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5283ecd5-d4b6-4487-82ce-9d64dd086089"
+  ],
+  "order": 102
+}

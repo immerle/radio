@@ -1,0 +1,14 @@
+{
+  "name": "The Maestro Radio - Reggae",
+  "streamUrl": "https://radio.themaestroradio.com/listen/maestro_reggae/radio.mp3",
+  "homepageUrl": "https://themaestroradio.com/station/maestro-reggae",
+  "genres": [
+    "reggae",
+    "dance",
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/66f64a35-acf9-49cb-b246-2b04b0fe2e20"
+  ],
+  "order": 108
+}

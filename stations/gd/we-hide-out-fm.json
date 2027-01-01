@@ -1,0 +1,11 @@
+{
+  "name": "We Hide Out FM",
+  "streamUrl": "https://s19.myradiostream.com/:18234/listen.mp3",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d4a13234-8327-4f4b-901f-d251cb35cf2d"
+  ],
+  "order": 108
+}

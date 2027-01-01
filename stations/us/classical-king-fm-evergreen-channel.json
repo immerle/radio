@@ -1,0 +1,14 @@
+{
+  "name": "Classical King FM - Evergreen Channel",
+  "streamUrl": "https://classicalking.streamguys1.com/evergreen-aac-128k",
+  "homepageUrl": "https://www.king.org/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a2bdf19f-b5b8-4ab6-b12b-591d415897d6"
+  ]
+}

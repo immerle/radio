@@ -1,0 +1,17 @@
+{
+  "name": "EL FONÓGRAFO: Música las 24 Horas",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_AMAAC.aac",
+  "homepageUrl": "https://elfonografo.mx/",
+  "genres": [
+    "pop",
+    "latin",
+    "oldies"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/377f5932-431b-4a06-b21a-2c85d9e0d26b"
+  ],
+  "order": 107
+}

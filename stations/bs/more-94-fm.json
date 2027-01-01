@@ -1,0 +1,11 @@
+{
+  "name": "MORE 94 FM",
+  "streamUrl": "https://morefmbahamas.radioca.st/stream",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6c158a03-c978-49d8-b7cc-eaa45fa7b2e3"
+  ],
+  "order": 101
+}

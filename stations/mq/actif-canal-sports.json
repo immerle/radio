@@ -1,0 +1,12 @@
+{
+  "name": "Actif Canal Sports",
+  "streamUrl": "https://centova12.instainternet.com/proxy/acs?mp=%2Fstream",
+  "homepageUrl": "https://centova12.instainternet.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/39ed74fe-d15e-4ee7-bb01-29c52edef533"
+  ],
+  "order": 108
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radio Cadena Agramonte 105.3 MHz",
+  "streamUrl": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/j99xztkT",
+  "homepageUrl": "https://www.cadenagramonte.cu/",
+  "genres": [
+    "news"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/869f7609-c8bf-4785-9b7f-64ab09908999"
+  ],
+  "order": 110
+}

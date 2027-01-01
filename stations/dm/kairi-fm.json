@@ -1,0 +1,11 @@
+{
+  "name": "Kairi FM",
+  "streamUrl": "https://stream.zeno.fm/ych5ixtx51ktv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c3fbcae9-a836-416f-9a84-30641f3ab2fa"
+  ],
+  "order": 101
+}

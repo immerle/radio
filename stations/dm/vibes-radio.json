@@ -1,0 +1,12 @@
+{
+  "name": "Vibes Radio",
+  "streamUrl": "https://vibesradio.dm/stream",
+  "homepageUrl": "https://vibesradio.dm/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9a7b2ebb-4ad4-4e2f-a096-30a72d71ad31"
+  ],
+  "order": 107
+}
