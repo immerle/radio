@@ -1,0 +1,11 @@
+{
+  "name": "3FM",
+  "streamUrl": "https://3fm-atunwadigital.streamguys1.com/3fm",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/70640095-d3e4-44e8-a90b-a45af8f0944c"
+  ],
+  "order": 107
+}

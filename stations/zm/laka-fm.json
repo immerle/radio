@@ -1,0 +1,12 @@
+{
+  "name": "Laka FM",
+  "streamUrl": "https://stream.zeno.fm/zgvj3sab3hztv",
+  "homepageUrl": "https://lakafm.com/",
+  "genres": [
+    "news"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d7a44dec-0230-4d61-8b3f-f669c7b90548"
+  ],
+  "order": 104
+}

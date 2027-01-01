@@ -1,0 +1,12 @@
+{
+  "name": "Boulundala FM",
+  "streamUrl": "https://listen.radioking.com/radio/594/stream/2165",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/77286cf4-6e4b-4b05-9e8b-9feb166b6793"
+  ],
+  "order": 101
+}

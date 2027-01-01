@@ -1,0 +1,9 @@
+{
+  "name": "Radio 9090",
+  "streamUrl": "https://9090streaming.mobtada.com/9090FMEGYPT",
+  "homepageUrl": "https://www.9090.fm/",
+  "sources": [
+    "https://www.radio-browser.info/history/006d7922-ffce-4c74-85ab-55ff2ed60fcc"
+  ],
+  "order": 105
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Constantine قسنطينة",
+  "streamUrl": "https://webradio3.tda.dz:8001/Constantine_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/constantine",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d1c087ac-267a-425e-8dc5-6ba4644e5249"
+  ],
+  "order": 110
+}

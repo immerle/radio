@@ -1,0 +1,14 @@
+{
+  "name": "Radio Misk",
+  "streamUrl": "https://live.misk.art/stream",
+  "homepageUrl": "https://www.misk.art/",
+  "languages": [
+    "ar",
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/89a65395-9af4-4c9d-9300-d765029785e8"
+  ],
+  "order": 102
+}

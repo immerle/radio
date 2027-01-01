@@ -1,0 +1,9 @@
+{
+  "name": "Groove100 FM",
+  "streamUrl": "https://a9.asurahosting.com/listen/groove100_fm/radio.mp3",
+  "homepageUrl": "https://groove100.mw/",
+  "sources": [
+    "https://www.radio-browser.info/history/bb34c088-e61e-45a7-a9c2-5655000b9c90"
+  ],
+  "order": 107
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Chaine 2 القناة الثانية",
+  "streamUrl": "https://webradio2.tda.dz:8001/Chaine2_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/chaine2",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3a2be197-6831-4db2-9e4e-0208b714e738"
+  ],
+  "order": 111
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Egesa FM",
+  "streamUrl": "https://egesafm-atunwadigital.streamguys1.com/egesafm",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c34f4296-ec88-4fd7-a55b-f2c85f758c73"
+  ],
+  "order": 107
+}

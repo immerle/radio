@@ -1,0 +1,12 @@
+{
+  "name": "Hero Radio (Liberia)",
+  "streamUrl": "https://a2.asurahosting.com:6790/liberia.mp3",
+  "homepageUrl": "https://a2.asurahosting.com/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6b2eb0de-2724-43ac-afd9-190ded29afe7"
+  ],
+  "order": 103
+}

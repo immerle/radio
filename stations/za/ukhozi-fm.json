@@ -1,0 +1,13 @@
+{
+  "name": "Ukhozi FM",
+  "streamUrl": "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac",
+  "languages": [
+    "af",
+    "en",
+    "zu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/14c9c6fb-c776-4079-ac4e-8d6c3f3e0fd1"
+  ],
+  "order": 101
+}

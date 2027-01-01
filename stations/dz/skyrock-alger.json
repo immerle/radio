@@ -1,0 +1,11 @@
+{
+  "name": "Skyrock Alger",
+  "streamUrl": "https://icecast.skyrock.net/s/alger_aac_64k",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/222ee4bc-aee9-46b6-ba6d-eb53a53b4307"
+  ]
+}

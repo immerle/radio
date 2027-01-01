@@ -1,0 +1,12 @@
+{
+  "name": "Radio Victoire 96.3 Lomé",
+  "streamUrl": "https://stream.zeno.fm/vkhv6gl43g5tv",
+  "homepageUrl": "https://victoirefm.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/257d9018-727c-4253-af99-639879e4d99c"
+  ],
+  "order": 101
+}

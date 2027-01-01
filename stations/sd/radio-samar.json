@@ -1,0 +1,13 @@
+{
+  "name": "RADIO SAMAR",
+  "streamUrl": "https://radio.radiosamar.org/samar_64",
+  "homepageUrl": "https://radio.radiosamar.org/",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ee4b8b15-8d7a-4946-a97b-59bc5c588853"
+  ],
+  "order": 106
+}

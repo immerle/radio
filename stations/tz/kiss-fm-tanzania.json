@@ -1,0 +1,13 @@
+{
+  "name": "Kiss FM Tanzania",
+  "streamUrl": "https://s3.radio.co/sbe50ddddb/listen",
+  "homepageUrl": "https://s3.radio.co/",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e83b42b2-23da-406b-89a4-4b600fc38db2"
+  ],
+  "order": 103
+}

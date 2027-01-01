@@ -1,0 +1,9 @@
+{
+  "name": "5FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/5FMAAC.aac",
+  "homepageUrl": "https://www.5fm.co.za/5fm/",
+  "sources": [
+    "https://www.radio-browser.info/history/e9167f0a-5551-4952-b9ec-e2fb66879fc9"
+  ],
+  "order": 105
+}

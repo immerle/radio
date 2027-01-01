@@ -1,0 +1,12 @@
+{
+  "name": "KAJI FM \"Paixão & Música\"",
+  "streamUrl": "https://servidor13-1.brlogic.com:7010/live",
+  "homepageUrl": "https://servidor13-1.brlogic.com/",
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/70813bcf-a9e7-4359-853e-48382a33b84d"
+  ],
+  "order": 103
+}

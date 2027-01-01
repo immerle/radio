@@ -1,0 +1,13 @@
+{
+  "name": "Radio DeeShaK!- Sudan",
+  "streamUrl": "https://s7.reliastream.com/proxy/osmmal01?mp=%2Fstream",
+  "homepageUrl": "https://s7.reliastream.com/",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/df068616-d29b-43c6-ab9e-fc50610eaf6e"
+  ],
+  "order": 104
+}

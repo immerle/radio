@@ -1,0 +1,17 @@
+{
+  "name": "Afrik Motiv Radio",
+  "streamUrl": "https://stream.zeno.fm/saphn63q35kvv",
+  "homepageUrl": "https://afrikmotiv.com/",
+  "genres": [
+    "news",
+    "sports",
+    "talk"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c75695e3-b8e8-4ad1-a97e-af5395ff762f"
+  ],
+  "order": 105
+}

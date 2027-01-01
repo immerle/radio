@@ -1,0 +1,9 @@
+{
+  "name": "HIT RADIO",
+  "streamUrl": "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3",
+  "homepageUrl": "https://www.hitradio.ma/",
+  "sources": [
+    "https://www.radio-browser.info/history/5a23e61f-3313-469d-9346-b07b63ca5b2b"
+  ],
+  "order": 103
+}

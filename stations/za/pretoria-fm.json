@@ -1,0 +1,12 @@
+{
+  "name": "Pretoria FM",
+  "streamUrl": "https://edge.iono.fm/xice/362_medium.aac?ref=https%3A%2F%2Fwww.pretoriafm.co.za%2F",
+  "homepageUrl": "https://www.pretoriafm.co.za/",
+  "languages": [
+    "af"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c1cb378c-014e-4835-a0e8-a6fc0cb40cb6"
+  ],
+  "order": 104
+}

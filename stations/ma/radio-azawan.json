@@ -1,0 +1,11 @@
+{
+  "name": "Radio Azawan",
+  "streamUrl": "https://az-maroc.ice.infomaniak.ch/az-maroc-64.aac",
+  "homepageUrl": "https://radioazawan.ma/",
+  "genres": [
+    "world"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/13f7e33d-2b28-4c73-9634-e49ee2c0ae99"
+  ]
+}

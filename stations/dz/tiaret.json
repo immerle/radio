@@ -1,0 +1,15 @@
+{
+  "name": "Tiaret تيارت",
+  "streamUrl": "https://webradio2.tda.dz:8001/Tiaret_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/tiaret",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/60044cf2-2d50-40e8-a4c6-be956bc3e74a"
+  ]
+}

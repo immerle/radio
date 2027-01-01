@@ -1,0 +1,9 @@
+{
+  "name": "Star FM 89.7",
+  "streamUrl": "https://edge.iono.fm/xice/159_medium.aac",
+  "homepageUrl": "https://www.starfm.co.zw/#&panel1-9",
+  "sources": [
+    "https://www.radio-browser.info/history/7ebca806-72d8-41e1-9510-92cb1791c062"
+  ],
+  "order": 101
+}

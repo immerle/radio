@@ -1,0 +1,16 @@
+{
+  "name": "Rainbow FM",
+  "streamUrl": "https://edge.iono.fm/xice/237_low.aac",
+  "homepageUrl": "https://rainbowfm.co.za/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "af",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/23606a1e-a4a2-472f-90dc-775d4b2dbbe3"
+  ],
+  "order": 110
+}

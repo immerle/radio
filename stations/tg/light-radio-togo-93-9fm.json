@@ -1,0 +1,12 @@
+{
+  "name": "Light Radio Togo 93.9fm",
+  "streamUrl": "https://a9.asurahosting.com/listen/light_radio_93.9fm/radio.mp3",
+  "homepageUrl": "https://lightradiotogo.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/645dcd9f-131f-4cc2-baf7-0479cf2d3ded"
+  ],
+  "order": 106
+}

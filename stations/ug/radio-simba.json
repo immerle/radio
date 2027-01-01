@@ -1,0 +1,13 @@
+{
+  "name": "Radio Simba",
+  "streamUrl": "https://radiosimba-atunwadigital.streamguys1.com/radiosimba",
+  "homepageUrl": "https://www.radiosimba.ug/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1af1c327-1872-462a-8b7b-d5aea5700e43"
+  ],
+  "order": 102
+}

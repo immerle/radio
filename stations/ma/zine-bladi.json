@@ -1,0 +1,12 @@
+{
+  "name": "ZINE BLADI",
+  "streamUrl": "https://asmaki.ma:8000/radio.mp3",
+  "homepageUrl": "https://radiolive.ma/station/zine-bladi",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e68ac2a4-9abc-4eea-a390-b0426864e503"
+  ],
+  "order": 112
+}

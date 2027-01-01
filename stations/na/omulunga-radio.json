@@ -1,0 +1,9 @@
+{
+  "name": "Omulunga Radio",
+  "streamUrl": "https://edge.iono.fm/xice/193_high.aac",
+  "homepageUrl": "https://omulunga.com.na/",
+  "sources": [
+    "https://www.radio-browser.info/history/ff300f11-31f8-4b26-963b-13cffd77d7f0"
+  ],
+  "order": 102
+}

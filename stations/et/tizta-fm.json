@@ -1,0 +1,15 @@
+{
+  "name": "Tizta ትዝታ FM",
+  "streamUrl": "https://stream.zeno.fm/55nlq5yzqlftv",
+  "homepageUrl": "https://zeno.fm/radio/tizita-fm/",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "am"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1711b4da-1e44-49c1-98be-a690d8decacb"
+  ],
+  "order": 105
+}

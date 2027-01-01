@@ -1,0 +1,11 @@
+{
+  "name": "Radio Peace FM",
+  "streamUrl": "https://stream.zeno.fm/s0244utefg8uv",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1037fcbb-8e41-4fd4-85ec-5edbbb19def3"
+  ],
+  "order": 103
+}

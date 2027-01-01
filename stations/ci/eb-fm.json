@@ -1,0 +1,12 @@
+{
+  "name": "EB FM",
+  "streamUrl": "https://stream.zeno.fm/oy1uo8lwuy9uv",
+  "homepageUrl": "https://ebfm.live/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0006e4de-a9f3-403d-8a1e-caafcb28059c"
+  ],
+  "order": 104
+}

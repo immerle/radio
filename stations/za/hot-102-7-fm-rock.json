@@ -1,0 +1,13 @@
+{
+  "name": "Hot 102.7 FM Rock",
+  "streamUrl": "https://edge.iono.fm/xice/303_high.aac",
+  "homepageUrl": "https://hot1027.co.za/hot-rock-stream/",
+  "genres": [
+    "rock",
+    "hits"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/510d8a58-3270-4aa6-b996-57436cc507ba"
+  ],
+  "order": 107
+}

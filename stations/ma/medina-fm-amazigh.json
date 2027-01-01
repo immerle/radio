@@ -1,0 +1,13 @@
+{
+  "name": "Medina FM Amazigh",
+  "streamUrl": "https://medinaamazigh.ice.infomaniak.ch/medinaamazigh-128.mp3",
+  "homepageUrl": "https://medinafm.ma/",
+  "genres": [
+    "folk",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5c9aa341-31f9-4c76-a5b8-aea612006ff9"
+  ],
+  "order": 111
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radio Fulbe Internationale",
+  "streamUrl": "https://listen.radioking.com/radio/20674/stream/53398",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/14e3ed96-e80a-45f1-a2d0-04c02a93f606"
+  ],
+  "order": 104
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tiako be... La radio",
+  "streamUrl": "https://tiakobe.ice.infomaniak.ch/tiakobe-64.aac",
+  "languages": [
+    "fr",
+    "mg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d3c1e06a-306c-4392-abc5-bb51326dee6b"
+  ],
+  "order": 108
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Radio Rwanda",
+  "streamUrl": "https://listen.rba.co.rw:8008/rwanda/",
+  "homepageUrl": "https://rba.co.rw/",
+  "sources": [
+    "https://www.radio-browser.info/history/d05521ae-0b07-4c1e-ac57-939dc30771f0"
+  ],
+  "order": 101
+}

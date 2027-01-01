@@ -1,0 +1,15 @@
+{
+  "name": "Medina FM Tarab",
+  "streamUrl": "https://medinatarab.ice.infomaniak.ch/medinatarab-128.mp3",
+  "homepageUrl": "https://medinafm.ma/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9e88f54e-7a06-4225-a01e-9644a48d8499"
+  ],
+  "order": 108
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radio Bénin",
+  "streamUrl": "https://listen.radioking.com/radio/47608/stream/84424",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fcb9cc96-c642-416a-9071-f2a93d5adf41"
+  ],
+  "order": 106
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Cape Winelands FM",
+  "streamUrl": "https://stream.zeno.fm/x265y658k0quv",
+  "languages": [
+    "af",
+    "en",
+    "zu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8a798920-3df1-464e-8f39-200ee39d518b"
+  ],
+  "order": 109
+}

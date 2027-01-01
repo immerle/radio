@@ -1,0 +1,17 @@
+{
+  "name": "Coran القرآن الكريم",
+  "streamUrl": "https://webradio1.tda.dz:8001/Coran_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/coran",
+  "genres": [
+    "news",
+    "religious"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f07420b2-244c-45fd-aa5a-321f4dbf8df6"
+  ],
+  "order": 105
+}

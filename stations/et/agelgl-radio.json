@@ -1,0 +1,13 @@
+{
+  "name": "Agelgl Radio",
+  "streamUrl": "https://stream.zeno.fm/bcvugxneddmtv",
+  "languages": [
+    "am",
+    "en",
+    "om"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5aa5f282-7346-4c61-af25-dbc61118df36"
+  ],
+  "order": 113
+}

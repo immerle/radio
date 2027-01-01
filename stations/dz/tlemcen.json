@@ -1,0 +1,16 @@
+{
+  "name": "Tlemcen تلمسان",
+  "streamUrl": "https://webradio1.tda.dz:8001/Tlemcen_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/tlemcen",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/279b39aa-6e80-4e2a-bb3f-f68f8cf9b6c8"
+  ],
+  "order": 115
+}

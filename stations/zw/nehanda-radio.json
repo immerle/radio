@@ -1,0 +1,9 @@
+{
+  "name": "Nehanda Radio",
+  "streamUrl": "https://eu4.fastcast4u.com/proxy/lancguma?mp=/1",
+  "homepageUrl": "https://nehandaradio.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/1657e161-f098-4549-b2f4-40493e3d9be6"
+  ],
+  "order": 103
+}

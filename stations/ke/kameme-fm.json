@@ -1,0 +1,9 @@
+{
+  "name": "Kameme FM",
+  "streamUrl": "https://kamemefm-atunwadigital.streamguys1.com/kamemefm",
+  "homepageUrl": "https://www.mediamax.app/kameme-fm",
+  "sources": [
+    "https://www.radio-browser.info/history/ac15c045-6f16-4021-b35c-00b265b7201d"
+  ],
+  "order": 101
+}

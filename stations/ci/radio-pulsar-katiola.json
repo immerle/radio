@@ -1,0 +1,12 @@
+{
+  "name": "Radio Pulsar Katiola",
+  "streamUrl": "https://stream10.vestaradio.com/RADIO-PULSAR-KATIOLA",
+  "homepageUrl": "https://radiopulsarkatiola.vestaradio.eu/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f806ae92-e1f3-4d4c-ac4e-31024b62b078"
+  ],
+  "order": 103
+}

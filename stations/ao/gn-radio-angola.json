@@ -1,0 +1,12 @@
+{
+  "name": "Gn Radio - Angola",
+  "streamUrl": "https://a11.asurahosting.com:7360/angola.mp3",
+  "homepageUrl": "https://a11.asurahosting.com/",
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c9c29bf6-3f0b-4478-8604-3f3c47076cc6"
+  ],
+  "order": 102
+}

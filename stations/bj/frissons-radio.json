@@ -1,0 +1,11 @@
+{
+  "name": "Frissons Radio",
+  "streamUrl": "https://frissonsradio.ice.infomaniak.ch/frissonsradio-128.mp3",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/25a4a321-0c9e-49fa-86c9-3ac6f497e1cd"
+  ],
+  "order": 101
+}

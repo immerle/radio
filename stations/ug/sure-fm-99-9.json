@@ -1,0 +1,12 @@
+{
+  "name": "Sure Fm 99.9",
+  "streamUrl": "https://surefm.radioca.st/stream",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3cd56439-d6b0-46fe-bb4b-559d0698b9d6"
+  ],
+  "order": 108
+}

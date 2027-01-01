@@ -1,0 +1,9 @@
+{
+  "name": "Praia FM",
+  "streamUrl": "https://mpc1.mediacp.eu:8030/stream",
+  "homepageUrl": "https://praiafm.biz/",
+  "sources": [
+    "https://www.radio-browser.info/history/3c04378f-7271-4f4c-80ed-3900752c525f"
+  ],
+  "order": 103
+}

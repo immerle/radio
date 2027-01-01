@@ -1,0 +1,12 @@
+{
+  "name": "Radio Universelle",
+  "streamUrl": "https://listen.radioking.com/radio/437315/stream/491360",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8dfba425-b058-4448-861a-07df86f877da"
+  ],
+  "order": 103
+}

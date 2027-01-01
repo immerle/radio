@@ -1,0 +1,9 @@
+{
+  "name": "Dabanga Radio",
+  "streamUrl": "https://stream.dabangasudan.org/",
+  "homepageUrl": "https://www.dabangasudan.org/en",
+  "sources": [
+    "https://www.radio-browser.info/history/8d0e2e24-22c4-4544-8eb9-5f9fba1c441d"
+  ],
+  "order": 101
+}

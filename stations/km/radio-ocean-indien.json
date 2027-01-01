@@ -1,0 +1,13 @@
+{
+  "name": "Radio Océan Indien",
+  "streamUrl": "https://stream.vestaradio.com/RadioMRV",
+  "homepageUrl": "https://vestaradio.com/",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/49962924-7cac-4b85-9eb0-b61afd5a1ead"
+  ],
+  "order": 101
+}

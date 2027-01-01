@@ -1,0 +1,13 @@
+{
+  "name": "Radio 078",
+  "streamUrl": "https://cc6.beheerstream.com/proxy/radio078?mp=%2Fstream",
+  "homepageUrl": "https://cc6.beheerstream.com/",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/835aa5f2-d4f4-481c-b029-7787aecd7748"
+  ],
+  "order": 101
+}

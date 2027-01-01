@@ -1,0 +1,17 @@
+{
+  "name": "Radio Plus Mauritius",
+  "streamUrl": "https://stream.radioplus.mu:8000/radio.mp3",
+  "homepageUrl": "https://live.radioplus.mu/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "mk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/961a681b-0601-11e8-ae97-52543be04c81"
+  ],
+  "order": 101
+}

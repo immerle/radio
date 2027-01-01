@@ -1,0 +1,16 @@
+{
+  "name": "Radio Elyssa - راديو عليسة",
+  "streamUrl": "https://tv.elyssatv.com/radio/live.mp3",
+  "homepageUrl": "https://elyssatv.com/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/06236334-a972-436b-bb36-7f0c91765520"
+  ],
+  "order": 104
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Medina FM Andalou",
+  "streamUrl": "https://medinaandalou.ice.infomaniak.ch/medinaandalou-128.mp3",
+  "homepageUrl": "https://medinafm.ma/",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3194ab53-148e-482c-b392-6b33ad40d9b1"
+  ]
+}

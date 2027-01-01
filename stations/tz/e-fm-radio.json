@@ -1,0 +1,12 @@
+{
+  "name": "E-FM Radio",
+  "streamUrl": "https://efmradio-atunwadigital.streamguys1.com/efmradio",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7b69e05c-85fb-49d2-a21b-7f185c8a7596"
+  ],
+  "order": 106
+}

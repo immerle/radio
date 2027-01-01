@@ -1,0 +1,16 @@
+{
+  "name": "Rádio Cacuaco (RNA)",
+  "streamUrl": "https://paineldj5.com.br:20090/stream",
+  "homepageUrl": "https://rna.ao/rna.ao/radiochanels/radio-cacuaco/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c46c828d-aafa-492b-99da-bbe631bfc3b3"
+  ],
+  "order": 104
+}

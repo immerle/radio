@@ -1,0 +1,12 @@
+{
+  "name": "Hits Radio",
+  "streamUrl": "https://s4.radio.co/sada156669/listen",
+  "homepageUrl": "https://s4.radio.co/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ca32d651-6ab1-4c16-b34c-e5866d6d0f7f"
+  ],
+  "order": 101
+}

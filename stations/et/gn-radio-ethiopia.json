@@ -1,0 +1,14 @@
+{
+  "name": "Gn Radio - Ethiopia",
+  "streamUrl": "https://a11.asurahosting.com:7360/ethiopia.mp3",
+  "homepageUrl": "https://a11.asurahosting.com/",
+  "languages": [
+    "am",
+    "en",
+    "om"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/adec1b62-9987-4e0c-94a0-8704dba2f9d7"
+  ],
+  "order": 111
+}

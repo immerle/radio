@@ -1,0 +1,16 @@
+{
+  "name": "Rádio Mais Luanda 99.1 FM",
+  "streamUrl": "https://radios2.justweb.pt/8024/stream",
+  "homepageUrl": "https://radiomais.ao/luanda/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/149ac53c-6ec4-4d23-89cf-8d471fc83414"
+  ],
+  "order": 108
+}

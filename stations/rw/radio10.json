@@ -1,0 +1,13 @@
+{
+  "name": "Radio10",
+  "streamUrl": "https://radio10rwanda-atunwadigital.streamguys1.com/Radio10Rwanda",
+  "languages": [
+    "en",
+    "fr",
+    "rw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c9630cb1-939c-4289-a035-fdcf1baf37ca"
+  ],
+  "order": 102
+}

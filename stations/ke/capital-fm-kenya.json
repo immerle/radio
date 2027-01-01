@@ -1,0 +1,12 @@
+{
+  "name": "Capital Fm Kenya",
+  "streamUrl": "https://capitalfm-atunwadigital.streamguys1.com/capitalfm",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9235dec6-d990-4f71-bc9e-576873893c1f"
+  ],
+  "order": 106
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Annaba عنابة",
+  "streamUrl": "https://webradio1.tda.dz:8001/Annaba_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/annaba",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4caa43a0-ed29-44f4-bb5d-47042a46c6c4"
+  ],
+  "order": 112
+}

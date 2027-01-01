@@ -1,0 +1,12 @@
+{
+  "name": "Radio Plus - Indiz",
+  "streamUrl": "https://streamer.radio.co/sed5c5a375/listen",
+  "homepageUrl": "https://live.radioplus.mu/webradio/indiz.html",
+  "genres": [
+    "world"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3447ded9-0b52-4f59-ad6b-d1a7259fdf28"
+  ],
+  "order": 102
+}

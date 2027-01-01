@@ -1,0 +1,11 @@
+{
+  "name": "Radio Mali Infos",
+  "streamUrl": "https://stream.zeno.fm/0t2nbk252k8uv",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1237441b-40ed-42a0-9832-53dcabeecf5d"
+  ],
+  "order": 102
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Jambo FM",
+  "streamUrl": "https://cast3.asurahosting.com/proxy/jambocom/stream",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/20043556-4ff4-45e4-be60-34854ee570a2"
+  ],
+  "order": 108
+}

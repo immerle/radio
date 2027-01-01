@@ -1,0 +1,13 @@
+{
+  "name": "CNM Station",
+  "streamUrl": "https://stream.zeno.fm/ewcnhntrbq8uv",
+  "languages": [
+    "en",
+    "fr",
+    "rw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0267fe10-446d-487c-9f73-9e33f3ddf21a"
+  ],
+  "order": 108
+}

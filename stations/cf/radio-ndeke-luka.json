@@ -1,0 +1,9 @@
+{
+  "name": "Radio Ndeke Luka",
+  "streamUrl": "https://stream.radiondekeluka.org/ndekeluka",
+  "homepageUrl": "https://www.radiondekeluka.org/",
+  "sources": [
+    "https://www.radio-browser.info/history/fc8196f6-4b51-4c00-891a-6ddde79b2a60"
+  ],
+  "order": 101
+}

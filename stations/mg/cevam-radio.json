@@ -1,0 +1,13 @@
+{
+  "name": "Cevam Radio",
+  "streamUrl": "https://listen.radioking.com/radio/331132/stream/379453",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr",
+    "mg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fd5ff0a1-cb72-4e36-9c4e-736586d65774"
+  ],
+  "order": 106
+}

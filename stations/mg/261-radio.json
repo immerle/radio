@@ -1,0 +1,18 @@
+{
+  "name": "261 Radio",
+  "streamUrl": "https://stream.zeno.fm/iwura2h6sx9tv",
+  "homepageUrl": "https://zeno.fm/radio/261-radio/",
+  "genres": [
+    "electronic",
+    "hiphop",
+    "indie"
+  ],
+  "languages": [
+    "fr",
+    "mg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3851018f-7b3f-44a6-80c6-4480dd730e9b"
+  ],
+  "order": 107
+}

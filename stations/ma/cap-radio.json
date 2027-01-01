@@ -1,0 +1,16 @@
+{
+  "name": "CAP RADIO",
+  "streamUrl": "https://listen.radioking.com/radio/710810/stream/776366",
+  "homepageUrl": "https://radiolive.ma/station/cap-radio",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ee24e505-e4e1-4a52-b036-544358008808"
+  ],
+  "order": 110
+}

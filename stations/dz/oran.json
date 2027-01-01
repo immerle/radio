@@ -1,0 +1,16 @@
+{
+  "name": "Oran وهران",
+  "streamUrl": "https://webradio2.tda.dz:8001/Oran_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/oran",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/38ba2533-565e-4ebf-a76b-4498d6ce1203"
+  ],
+  "order": 109
+}

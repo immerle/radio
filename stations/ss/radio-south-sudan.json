@@ -1,0 +1,15 @@
+{
+  "name": "Radio south sudan",
+  "streamUrl": "https://stream2.svrdedicado.org/8056/stream",
+  "homepageUrl": "https://radiosouthsudan.com/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b121c00e-3a2c-4f87-bc40-1dfed61210fe"
+  ],
+  "order": 102
+}

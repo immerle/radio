@@ -1,0 +1,13 @@
+{
+  "name": "Hero Radio (Sudan)",
+  "streamUrl": "https://a2.asurahosting.com:6790/sudan.mp3",
+  "homepageUrl": "https://a2.asurahosting.com/",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/57de9e48-20d7-48c7-94bd-8450ce48103a"
+  ],
+  "order": 103
+}

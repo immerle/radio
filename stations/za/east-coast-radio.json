@@ -1,0 +1,9 @@
+{
+  "name": "East Coast Radio",
+  "streamUrl": "https://live.ecr.co.za/ecrhigh.mp3?aw_0_pinpoll=1,2,9&listenerid=94d1ac3bf877b65e4e17cd7e9bfec132&awparams=companionAds%3Atrue&aw_0_1st.ri=iono",
+  "homepageUrl": "https://www.ecr.co.za/",
+  "sources": [
+    "https://www.radio-browser.info/history/7881d719-bae9-407d-912c-f75174c43403"
+  ],
+  "order": 102
+}

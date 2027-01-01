@@ -1,0 +1,16 @@
+{
+  "name": "MEDINA FM",
+  "streamUrl": "https://medinafm.ice.infomaniak.ch/medinafm-64.mp3",
+  "homepageUrl": "https://radiolive.ma/station/medina-fm",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0502df2d-a93e-4d8a-8547-ae9d341a1128"
+  ],
+  "order": 113
+}

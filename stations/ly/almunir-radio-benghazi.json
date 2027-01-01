@@ -1,0 +1,15 @@
+{
+  "name": "Almunir Radio - Benghazi",
+  "streamUrl": "https://live.munir.ly/proxy/almunir/stream",
+  "homepageUrl": "https://munir.ly/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2b1ad85e-2a5b-4c83-9a98-62e84d188cd8"
+  ],
+  "order": 102
+}

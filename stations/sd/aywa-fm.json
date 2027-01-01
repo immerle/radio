@@ -1,0 +1,12 @@
+{
+  "name": "AYWA FM",
+  "streamUrl": "https://cast4.asurahosting.com/proxy/aywafm/stream",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f8cd8c0b-b9cb-4cca-aa4c-16244a0abb03"
+  ],
+  "order": 107
+}

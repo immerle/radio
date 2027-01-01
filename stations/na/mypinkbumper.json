@@ -1,0 +1,9 @@
+{
+  "name": "Mypinkbumper",
+  "streamUrl": "https://mypinkbumper.stream.laut.fm/mypinkbumper",
+  "homepageUrl": "https://laut.fm/mypinkbumper",
+  "sources": [
+    "https://www.radio-browser.info/history/71ecb3ac-659b-470b-892c-0a45a12ce045"
+  ],
+  "order": 107
+}

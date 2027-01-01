@@ -1,0 +1,12 @@
+{
+  "name": "zim NET radio Gospel Channel",
+  "streamUrl": "https://zimnetradio.net/gcstream/radio.mp3/;stream.mp3",
+  "homepageUrl": "https://zimnetradio.net/gospelchannel/",
+  "genres": [
+    "religious"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4951bb3b-5ca1-478f-a0a2-0f461196e9d7"
+  ],
+  "order": 104
+}

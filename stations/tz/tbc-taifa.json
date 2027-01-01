@@ -1,0 +1,13 @@
+{
+  "name": "TBC Taifa",
+  "streamUrl": "https://a4.asurahosting.com:8210/radio.mp3",
+  "homepageUrl": "https://a4.asurahosting.com/",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b9443d40-ce88-41ba-8a78-20f4a8326729"
+  ],
+  "order": 101
+}

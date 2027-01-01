@@ -1,0 +1,12 @@
+{
+  "name": "Zero Alpha Radio",
+  "streamUrl": "https://26343.live.streamtheworld.com/SAM10AAC079_SC",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/88db9fd5-6f86-4811-86cc-00dd1be1dd62"
+  ],
+  "order": 106
+}

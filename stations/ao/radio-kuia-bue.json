@@ -1,0 +1,13 @@
+{
+  "name": "Radio Kuia Bue",
+  "streamUrl": "https://a11.asurahosting.com:7400/radio.aac",
+  "homepageUrl": "https://radiokuiabue.us/",
+  "genres": [
+    "world",
+    "latin"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/41eace33-d750-446d-8fff-05e041146ae5"
+  ],
+  "order": 101
+}

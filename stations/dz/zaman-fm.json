@@ -1,0 +1,16 @@
+{
+  "name": "Zaman FM زمان",
+  "streamUrl": "https://webradio2.tda.dz:8001/Zamen_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/zamanfm",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5f344328-0823-42fa-b2c5-39375543bbee"
+  ],
+  "order": 107
+}

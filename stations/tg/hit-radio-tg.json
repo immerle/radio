@@ -1,0 +1,11 @@
+{
+  "name": "Hit Radio",
+  "streamUrl": "https://hr-togo.ice.infomaniak.ch/hr-togo-64.aac",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9b44a777-d168-4600-9073-303053b363e2"
+  ],
+  "order": 104
+}

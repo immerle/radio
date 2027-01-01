@@ -1,0 +1,15 @@
+{
+  "name": "Hopefy Radio MG",
+  "streamUrl": "https://hopefy.fanantenanahoanao.org/listen/hopefy_radio_mg/radio.mp3",
+  "homepageUrl": "https://radio.fanantenanahoanao.org/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "mg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/14e39ca9-6bf4-4273-96c2-dd00ee862828"
+  ],
+  "order": 102
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Fumba Town Radio",
+  "streamUrl": "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3",
+  "homepageUrl": "https://radio.fumbatown.agency/",
+  "genres": [
+    "eclectic",
+    "news",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e67315b3-c82d-4bf4-b158-fa9022d7743a"
+  ],
+  "order": 105
+}

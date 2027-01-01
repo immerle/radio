@@ -1,0 +1,15 @@
+{
+  "name": "Batna باتنة",
+  "streamUrl": "https://webradio2.tda.dz:8001/Batna_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/batna",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ff3ddca4-d217-43ba-b8b9-7231e797f79a"
+  ]
+}

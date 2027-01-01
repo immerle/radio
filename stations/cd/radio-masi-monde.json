@@ -1,0 +1,15 @@
+{
+  "name": "Radio Masi Monde",
+  "streamUrl": "https://radiomasimonde.stream.laut.fm/radiomasimonde",
+  "homepageUrl": "https://laut.fm/radiomasimonde",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/de837acd-f83c-434c-a9d9-f668aa9db5f6"
+  ],
+  "order": 108
+}

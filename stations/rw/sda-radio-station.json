@@ -1,0 +1,13 @@
+{
+  "name": "SDA Radio station",
+  "streamUrl": "https://stream.zeno.fm/tx5ktvnp4ehvv",
+  "languages": [
+    "en",
+    "fr",
+    "rw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5b4b4a06-6235-4b49-99dd-a12aa1050916"
+  ],
+  "order": 104
+}

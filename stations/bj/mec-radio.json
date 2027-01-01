@@ -1,0 +1,12 @@
+{
+  "name": "MEC-Radio",
+  "streamUrl": "https://listen.radioking.com/radio/404350/stream/456556",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8291c086-d140-49ed-a66f-e70e53c598f5"
+  ],
+  "order": 107
+}

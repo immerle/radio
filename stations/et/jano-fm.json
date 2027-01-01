@@ -1,0 +1,15 @@
+{
+  "name": "Jano FM",
+  "streamUrl": "https://stream-54.zeno.fm/1cyn1as4v68uv?zs=6ALEcBPQR5Wq6_T-zr8TDw",
+  "homepageUrl": "https://zeno.fm/radio/jano-fm/",
+  "genres": [
+    "world"
+  ],
+  "languages": [
+    "am"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/448a7bdc-29b1-4953-b134-1e8ae5a087c6"
+  ],
+  "order": 107
+}

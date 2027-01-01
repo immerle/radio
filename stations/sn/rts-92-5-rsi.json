@@ -1,0 +1,12 @@
+{
+  "name": "RTS 92.5 RSI",
+  "streamUrl": "https://10gb1.acangroup.org:8000/rsi",
+  "homepageUrl": "https://www.rts.sn/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4ba828bb-ec19-4285-b46d-1a534cddd8a9"
+  ],
+  "order": 101
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ZiFM",
+  "streamUrl": "https://edge.iono.fm/xice/134_medium.aac",
+  "languages": [
+    "en",
+    "sn"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/88eac7a0-8a2a-439c-8299-485ec46bd18a"
+  ],
+  "order": 102
+}

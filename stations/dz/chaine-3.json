@@ -1,0 +1,16 @@
+{
+  "name": "Chaine 3 القناة الثالثة",
+  "streamUrl": "https://webradio1.tda.dz:8001/Chaine3_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/chaine3",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/29e75334-77df-4a21-bce3-258197bfbb18"
+  ],
+  "order": 104
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Ouargla ورقلة",
+  "streamUrl": "https://webradio1.tda.dz:8001/Ouargla_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/ouargla",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c49800f2-d0d6-4d58-b4d9-4672415f0bd9"
+  ]
+}

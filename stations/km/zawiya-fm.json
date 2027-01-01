@@ -1,0 +1,13 @@
+{
+  "name": "ZAWIYA FM",
+  "streamUrl": "https://listen.radioking.com/radio/400576/stream/452719",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/abd944ed-126f-48c7-a917-dd58dde7e793"
+  ],
+  "order": 102
+}

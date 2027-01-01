@@ -1,0 +1,12 @@
+{
+  "name": "Taem Radio ጣዕም ሬድዮ",
+  "streamUrl": "https://stream.zeno.fm/ffg8htkh1k0uv",
+  "homepageUrl": "https://www.taemmedia.com/",
+  "languages": [
+    "am"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9192cd80-b402-4b63-b265-066d065b8659"
+  ],
+  "order": 106
+}
