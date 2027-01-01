@@ -1,0 +1,17 @@
+{
+  "name": "Radio ROCKS Новий Рок 103.6FM HD",
+  "streamUrl": "https://online.radioroks.ua/RadioROKS_NewRock_HD",
+  "homepageUrl": "https://play.tavr.media/radioroks/newrock/",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "languages": [
+    "en",
+    "uk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9c418a38-41fa-4079-91c8-5b01d4c3a505"
+  ],
+  "order": 113
+}

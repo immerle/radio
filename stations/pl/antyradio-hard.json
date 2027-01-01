@@ -1,0 +1,14 @@
+{
+  "name": "Antyradio Hard",
+  "streamUrl": "https://an05.cdn.eurozet.pl/ANTHAR.mp3",
+  "homepageUrl": "https://player.antyradio.pl/Kanaly-muzyczne/Antyradio-Hard",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9245e3a5-bf69-4a08-8fac-3903a55043bf"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Rádio Melody",
+  "streamUrl": "https://stream.bauermedia.sk/melody-hi.mp3",
+  "homepageUrl": "https://www.radiomelody.sk/",
+  "sources": [
+    "https://www.radio-browser.info/history/dfb09fd4-9844-46ef-8905-906e6b1e62eb"
+  ],
+  "order": 102
+}

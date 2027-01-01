@@ -1,0 +1,13 @@
+{
+  "name": "Radio Relax - Jazz & Blues",
+  "streamUrl": "https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac",
+  "homepageUrl": "https://radiorelax.md/",
+  "genres": [
+    "blues",
+    "jazz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f09eef4e-bcca-416b-9280-f69e6280fd02"
+  ],
+  "order": 102
+}

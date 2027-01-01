@@ -1,0 +1,15 @@
+{
+  "name": "Коммерсантъ FM 93.6",
+  "streamUrl": "https://kommersant77.hostingradio.ru:8085/kommersant128.mp3",
+  "homepageUrl": "https://www.kommersant.ru/fm",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/756183e3-cc68-4195-b2c7-531a6cbc2f5a"
+  ]
+}

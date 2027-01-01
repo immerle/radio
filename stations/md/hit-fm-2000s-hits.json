@@ -1,0 +1,18 @@
+{
+  "name": "Hit FM 2000s HITS",
+  "streamUrl": "https://radio3.dixi.md/listen/hit_fm_2000s_hits/hitfm2000hit128.aac",
+  "homepageUrl": "https://hitfm.md/",
+  "genres": [
+    "dance",
+    "oldies",
+    "hits"
+  ],
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e45b77ad-3e75-4b16-bdb4-75cd6aa5baff"
+  ],
+  "order": 103
+}

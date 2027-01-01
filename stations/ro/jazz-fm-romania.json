@@ -1,0 +1,11 @@
+{
+  "name": "Jazz FM Romania",
+  "streamUrl": "https://s4.radio.co/s1e25bf273/listen",
+  "homepageUrl": "https://jazzfm.ro/",
+  "genres": [
+    "jazz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a9a91426-0679-44a0-8791-d67f847dfe23"
+  ]
+}

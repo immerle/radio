@@ -1,0 +1,16 @@
+{
+  "name": "Útvarp Saga",
+  "streamUrl": "https://stream.utvarpsaga.is/Hljodver",
+  "homepageUrl": "https://utvarpsaga.is/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "is"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4123d652-36c9-41fd-b780-238cd3717f43"
+  ],
+  "order": 103
+}

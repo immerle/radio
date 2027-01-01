@@ -1,0 +1,16 @@
+{
+  "name": "Retro FM Moldova",
+  "streamUrl": "https://efir.retrofm.md:8000/retro",
+  "homepageUrl": "https://retrofm.md/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "ro",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/91900e91-4864-4ff0-b782-50817669c4ac"
+  ],
+  "order": 105
+}

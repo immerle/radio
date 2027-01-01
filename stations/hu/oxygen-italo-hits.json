@@ -1,0 +1,13 @@
+{
+  "name": "Oxygen Italo Hits",
+  "streamUrl": "https://oxygenmusic.hu:8443/oxygenitalohits",
+  "homepageUrl": "https://oxygenmusic.hu/",
+  "genres": [
+    "hits",
+    "dance",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/079b15e6-da25-4102-92f1-ca6e56b3d31f"
+  ]
+}

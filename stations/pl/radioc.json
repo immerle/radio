@@ -1,0 +1,16 @@
+{
+  "name": "RadioC",
+  "streamUrl": "https://s.radiocmp3.eu/edm256",
+  "homepageUrl": "https://radiocmp3.eu/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/300acc15-a817-46d4-91f9-a6d68238e175"
+  ],
+  "order": 106
+}

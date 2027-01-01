@@ -1,0 +1,11 @@
+{
+  "name": "NRK P2",
+  "streamUrl": "https://lyd.nrk.no/nrk_radio_p2_mp3_h",
+  "languages": [
+    "no"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f92ff5a4-e4f0-4918-a394-a95494ec162e"
+  ],
+  "order": 109
+}

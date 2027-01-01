@@ -1,0 +1,15 @@
+{
+  "name": "Disco Radio - zawsze w rytmie!",
+  "streamUrl": "https://stream.rcs.revma.com/cvswvmyewzzuv",
+  "homepageUrl": "https://www.radiodisco.pl/",
+  "genres": [
+    "dance"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e897baf8-00b4-4621-8b46-d4af935de45c"
+  ],
+  "order": 108
+}

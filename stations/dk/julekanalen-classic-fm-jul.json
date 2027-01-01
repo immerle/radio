@@ -1,0 +1,12 @@
+{
+  "name": "Julekanalen (Classic FM Jul)",
+  "streamUrl": "https://netradio.julekanalen.dk/julekanalen",
+  "homepageUrl": "https://julekanalen.dk/",
+  "languages": [
+    "da"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d181c551-b869-4cf8-b50c-682c34dc0272"
+  ],
+  "order": 103
+}

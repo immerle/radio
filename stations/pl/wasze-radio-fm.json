@@ -1,0 +1,11 @@
+{
+  "name": "Wasze Radio FM",
+  "streamUrl": "https://sluchaj.link:5443/wasze",
+  "homepageUrl": "https://www.waszeradiofm.pl/",
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/21a59f6d-a10c-45cb-8dcb-ab20bd5e4f9e"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Palanga Street Radio",
+  "streamUrl": "https://stream.palanga.live:8443/palanga128.mp3",
+  "homepageUrl": "https://palanga.live/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7ac3bf7f-d2c4-4f5c-afe8-a222d773eaea"
+  ],
+  "order": 105
+}

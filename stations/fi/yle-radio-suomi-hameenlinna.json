@@ -1,0 +1,12 @@
+{
+  "name": "YLE Radio Suomi Hämeenlinna",
+  "streamUrl": "https://icecast.live.yle.fi/radio/YleHameenlinna/icecast.audio",
+  "homepageUrl": "https://areena.yle.fi/podcastit/ohjelmat/yle-radio-suomi?_c=yle-radio-suomi-hameenlinna",
+  "languages": [
+    "fi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9d79fe27-142d-43b1-a723-0718482f6e09"
+  ],
+  "order": 104
+}

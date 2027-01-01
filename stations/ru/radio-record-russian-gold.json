@@ -1,0 +1,14 @@
+{
+  "name": "Radio Record - Russian Gold",
+  "streamUrl": "https://radiorecord.hostingradio.ru/russiangold96.aacp",
+  "homepageUrl": "https://www.radiorecord.ru/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/02614f2f-994a-4bfa-a48e-52f94040390e"
+  ]
+}

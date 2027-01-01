@@ -1,0 +1,11 @@
+{
+  "name": "80s BYLGJAN",
+  "streamUrl": "https://icecast.visir.is/orb80s.aac",
+  "languages": [
+    "is"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a097072d-85eb-41a3-80ff-1775bb648457"
+  ],
+  "order": 105
+}

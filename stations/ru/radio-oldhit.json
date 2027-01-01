@@ -1,0 +1,17 @@
+{
+  "name": "Radio OldHit",
+  "streamUrl": "https://oldhit.org:8000/",
+  "homepageUrl": "https://oldhit.org/",
+  "genres": [
+    "oldies",
+    "dance",
+    "hits"
+  ],
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9a957869-dfa5-4e62-9b5e-974fcda884ed"
+  ]
+}

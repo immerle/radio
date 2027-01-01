@@ -1,0 +1,11 @@
+{
+  "name": "NRJ Russia",
+  "streamUrl": "https://srv02.gpmradio.ru:8443/stream/air/aac/64/99",
+  "homepageUrl": "http://energyfm.ru/",
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e0cdd6a5-8772-408a-894b-d66a2f65a20a"
+  ]
+}

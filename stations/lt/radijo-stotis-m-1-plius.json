@@ -1,0 +1,12 @@
+{
+  "name": "Radijo stotis M-1 Plius",
+  "streamUrl": "https://radio.m-1.fm/m1plius/mp3",
+  "homepageUrl": "https://radio.m-1.fm/",
+  "languages": [
+    "lt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f48eabd4-3c71-4297-9fb5-b3193db7c807"
+  ],
+  "order": 106
+}

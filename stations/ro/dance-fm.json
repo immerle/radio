@@ -1,0 +1,12 @@
+{
+  "name": "Dance FM",
+  "streamUrl": "https://edge126.rcs-rds.ro/profm/dancefm.mp3",
+  "homepageUrl": "https://www.dancefm.ro/",
+  "languages": [
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/da7c8174-3e94-4fa7-966a-cf9907a4b0d1"
+  ],
+  "order": 102
+}

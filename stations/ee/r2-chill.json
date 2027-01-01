@@ -1,0 +1,15 @@
+{
+  "name": "R2 Chill",
+  "streamUrl": "https://icecast.err.ee/r2chillkorge.mp3",
+  "homepageUrl": "https://eestiraadio.err.ee/r2chill",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "et"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/82e4c171-cbbf-4937-a73a-3f5bd61fda13"
+  ],
+  "order": 109
+}

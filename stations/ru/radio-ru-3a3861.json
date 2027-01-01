@@ -1,0 +1,16 @@
+{
+  "name": "Комсомольская правда",
+  "streamUrl": "https://kpradio.hostingradio.ru:8000/64",
+  "homepageUrl": "https://radiokp.ru/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3a386176-7b44-46eb-9461-75fc96121c99"
+  ],
+  "order": 107
+}

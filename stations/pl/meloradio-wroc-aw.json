@@ -1,0 +1,15 @@
+{
+  "name": "Meloradio Wrocław",
+  "streamUrl": "https://ml02.cdn.eurozet.pl/mel-wro.mp3",
+  "homepageUrl": "https://www.meloradio.pl/",
+  "genres": [
+    "dance",
+    "pop"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4dbb2cc1-3d4a-48e6-9519-7067b87df160"
+  ]
+}

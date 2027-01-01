@@ -1,0 +1,17 @@
+{
+  "name": "ProFM",
+  "streamUrl": "https://edge126.rcs-rds.ro/profm/profm.mp3",
+  "homepageUrl": "https://www.profm.ro/",
+  "genres": [
+    "news",
+    "talk",
+    "hits"
+  ],
+  "languages": [
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2d892886-0602-46f3-9fea-5732b7aac20e"
+  ],
+  "order": 112
+}

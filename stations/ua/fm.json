@@ -1,0 +1,15 @@
+{
+  "name": "Хіт FM",
+  "streamUrl": "https://online.hitfm.ua/HitFM_HD",
+  "homepageUrl": "https://www.hitfm.ua/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "uk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e75c8795-d8e6-456e-a0b2-6f5992966969"
+  ],
+  "order": 101
+}

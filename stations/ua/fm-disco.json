@@ -1,0 +1,17 @@
+{
+  "name": "Мелодія FM Disco",
+  "streamUrl": "https://tavr.tvstitch.com/MelodiaFM_Disco",
+  "homepageUrl": "https://www.melodiafm.ua/music/",
+  "genres": [
+    "dance",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "uk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/250cc9ba-b1e4-4938-a073-f6bcea3102bc"
+  ],
+  "order": 106
+}

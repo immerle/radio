@@ -1,0 +1,12 @@
+{
+  "name": "Oxygen Music",
+  "streamUrl": "https://oxygenmusic.hu:8443/oxygenmusic_192",
+  "homepageUrl": "https://oxygenmusic.hu/",
+  "genres": [
+    "hits"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/69fa2999-e208-42eb-9a4a-d40bc9b2efef"
+  ],
+  "order": 110
+}

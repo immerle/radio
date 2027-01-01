@@ -1,0 +1,15 @@
+{
+  "name": "NRK Nyheter",
+  "streamUrl": "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h",
+  "homepageUrl": "https://radio.nrk.no/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "no"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/534cdc5e-70a3-469c-a0c8-1da1643432d4"
+  ],
+  "order": 104
+}

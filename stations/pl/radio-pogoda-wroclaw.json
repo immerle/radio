@@ -1,0 +1,15 @@
+{
+  "name": "Radio Pogoda Wroclaw",
+  "streamUrl": "https://radiostream.pl/tuba142-1.mp3",
+  "homepageUrl": "https://radiopogoda.pl/",
+  "genres": [
+    "news",
+    "oldies"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0678ba8b-e190-4be0-ba69-578ad271c0d9"
+  ]
+}

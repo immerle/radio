@@ -1,0 +1,15 @@
+{
+  "name": "Nostalgia",
+  "streamUrl": "https://stream-redirect.bauermedia.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein",
+  "homepageUrl": "https://radioplay.fi/radio-nostalgia",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "fi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dfecd929-2688-4107-90b4-766a0e0cb663"
+  ],
+  "order": 103
+}

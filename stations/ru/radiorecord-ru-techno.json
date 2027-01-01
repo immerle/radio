@@ -1,0 +1,14 @@
+{
+  "name": "Radiorecord.RU /techno",
+  "streamUrl": "https://radiorecord.hostingradio.ru/techno96.aacp",
+  "homepageUrl": "https://www.radiorecord.ru/",
+  "genres": [
+    "electronic"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7c1ac933-86fa-45f9-a48f-3f5b9de19944"
+  ]
+}

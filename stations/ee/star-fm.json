@@ -1,0 +1,12 @@
+{
+  "name": "Star Fm",
+  "streamUrl": "https://ice.leviracloud.eu/star96-aac",
+  "homepageUrl": "https://starfm.tv3.ee/",
+  "languages": [
+    "et"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/619c88a6-f858-4c39-861e-da47fcd77b85"
+  ],
+  "order": 102
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Radio Rock (NO)",
+  "streamUrl": "https://live-bauerno.sharp-stream.com/radiorock_no_mp3",
+  "homepageUrl": "https://radioplay.no/radio-rock/",
+  "genres": [
+    "rock",
+    "metal",
+    "pop"
+  ],
+  "languages": [
+    "no"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bb38c058-7757-48e7-a73e-ccdc4fad7d2e"
+  ],
+  "order": 102
+}

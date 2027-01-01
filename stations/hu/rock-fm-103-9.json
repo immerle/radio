@@ -1,0 +1,12 @@
+{
+  "name": "ROCK FM: 103.9",
+  "streamUrl": "https://icast.connectmedia.hu/5301/live.mp3/",
+  "homepageUrl": "https://rockradio.hu/",
+  "genres": [
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0924da3a-c8ae-4dfb-a24d-7f48b9f0b7ba"
+  ],
+  "order": 112
+}

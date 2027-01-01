@@ -1,0 +1,8 @@
+{
+  "name": "Flashback 60s",
+  "streamUrl": "https://ice-11.spilarinn.is/60flashback",
+  "sources": [
+    "https://www.radio-browser.info/history/365a410b-cd82-4410-b351-6f443c3e8c1e"
+  ],
+  "order": 107
+}

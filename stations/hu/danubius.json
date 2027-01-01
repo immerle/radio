@@ -1,0 +1,9 @@
+{
+  "name": "Danubius",
+  "streamUrl": "https://stream.danubiusradio.hu/danubius_320k",
+  "homepageUrl": "https://danubiusradio.hu/",
+  "sources": [
+    "https://www.radio-browser.info/history/964a4b64-ea9c-486f-a1b5-84ad484d7996"
+  ],
+  "order": 114
+}

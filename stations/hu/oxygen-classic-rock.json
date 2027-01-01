@@ -1,0 +1,12 @@
+{
+  "name": "Oxygen Classic Rock",
+  "streamUrl": "https://oxygenmusic.hu:8443/oxygenclassicrock",
+  "homepageUrl": "https://oxygenmusic.hu/",
+  "genres": [
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c240655a-c086-49d7-a0c6-a1baf886c99f"
+  ],
+  "order": 109
+}

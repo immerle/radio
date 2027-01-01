@@ -1,0 +1,16 @@
+{
+  "name": "Groove Cafe",
+  "streamUrl": "https://www.radiogroove.hu/cafe.mp3",
+  "homepageUrl": "https://www.radiogroove.hu/",
+  "genres": [
+    "ambient",
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "hu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a0c00725-84d9-403b-9fb4-6ea05cb12912"
+  ]
+}

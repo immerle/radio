@@ -1,0 +1,9 @@
+{
+  "name": "AlterZaRock",
+  "streamUrl": "https://alterzarock.stream.laut.fm/alterzarock",
+  "homepageUrl": "https://laut.fm/alterzarock",
+  "sources": [
+    "https://www.radio-browser.info/history/0bedac02-9876-4650-a180-0f0f08272b8a"
+  ],
+  "order": 107
+}

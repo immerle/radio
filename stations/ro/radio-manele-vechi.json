@@ -1,0 +1,12 @@
+{
+  "name": "Radio Manele Vechi",
+  "streamUrl": "https://mars.streamerr.co/radiomanelevechi",
+  "homepageUrl": "https://radiomanelevechi.com/",
+  "languages": [
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8ee0a50f-7043-477a-b859-7c10fbb2da7d"
+  ],
+  "order": 105
+}

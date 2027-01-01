@@ -1,0 +1,13 @@
+{
+  "name": "Bandit Metal",
+  "streamUrl": "https://wr03-ice.stream.khz.se/wr03_mp3",
+  "homepageUrl": "https://www.viaplayradio.se/banditmetal/",
+  "genres": [
+    "metal",
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/78563d75-79f2-4c67-a80d-291891e2fb88"
+  ],
+  "order": 103
+}

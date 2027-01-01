@@ -1,0 +1,13 @@
+{
+  "name": "Raadio Kidzone",
+  "streamUrl": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kidzone.aac",
+  "homepageUrl": "https://raadioduo.pleier.ee/uudised/raadio-kidzone-eesti-esimene-lasteraadio",
+  "languages": [
+    "en",
+    "et"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/99dba6ec-5162-498b-a7f6-4f9d67a1eae2"
+  ],
+  "order": 107
+}

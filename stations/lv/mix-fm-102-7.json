@@ -1,0 +1,17 @@
+{
+  "name": "Mix FM 102,7",
+  "streamUrl": "https://live.relaxfm.lv/07",
+  "homepageUrl": "https://mixfm.lv/",
+  "genres": [
+    "dance",
+    "pop"
+  ],
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/12735a70-367d-4c9c-b222-0870869ba1d6"
+  ],
+  "order": 108
+}

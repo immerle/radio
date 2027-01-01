@@ -1,0 +1,15 @@
+{
+  "name": "Klubrádió 95,3",
+  "streamUrl": "https://a7.asurahosting.com:8160/radio.mp3",
+  "homepageUrl": "https://www.klubradio.hu/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "hu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9e077bed-f46f-4506-8237-c26be0538fdc"
+  ],
+  "order": 104
+}

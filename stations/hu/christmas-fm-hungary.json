@@ -1,0 +1,12 @@
+{
+  "name": "Christmas FM Hungary",
+  "streamUrl": "https://stream1.christmasfm.hu/live.mp3",
+  "homepageUrl": "https://christmasfm.hu/",
+  "languages": [
+    "hu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/884b0c91-9c97-465a-ad0e-f73ad99179c6"
+  ],
+  "order": 106
+}

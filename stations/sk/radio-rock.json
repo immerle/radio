@@ -1,0 +1,9 @@
+{
+  "name": "Rádio Rock",
+  "streamUrl": "https://stream.bauermedia.sk/rock-hi.mp3?aw_0_req.gdpr=false",
+  "homepageUrl": "https://radiorock.sk/",
+  "sources": [
+    "https://www.radio-browser.info/history/9c57e5ad-5d3a-4fea-bdd2-880de93a60fe"
+  ],
+  "order": 105
+}

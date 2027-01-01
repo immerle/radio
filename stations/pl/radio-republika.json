@@ -1,0 +1,16 @@
+{
+  "name": "Radio Republika",
+  "streamUrl": "https://ssl-1.radiotvrepublika.pl:12698/stream",
+  "homepageUrl": "https://radiotvrepublika.pl/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f837704e-40df-4302-b546-c8401348e51c"
+  ],
+  "order": 103
+}

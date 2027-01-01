@@ -1,0 +1,9 @@
+{
+  "name": "Europa 2",
+  "streamUrl": "https://stream.bauermedia.sk/europa2.mp3",
+  "homepageUrl": "https://www.europa2.sk/",
+  "sources": [
+    "https://www.radio-browser.info/history/5d4051ee-246c-429f-9fa2-651d9f043659"
+  ],
+  "order": 103
+}

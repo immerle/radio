@@ -1,0 +1,13 @@
+{
+  "name": "Новое Радио",
+  "streamUrl": "https://stream.newradio.md/stream",
+  "homepageUrl": "https://newradio.md/",
+  "languages": [
+    "ro",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d50affa9-3feb-4d4e-8b8c-68edd727ad40"
+  ],
+  "order": 104
+}

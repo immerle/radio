@@ -1,0 +1,16 @@
+{
+  "name": "SKONTO hiti",
+  "streamUrl": "https://streams.radioskonto.lv:8443/skonto-hiti",
+  "homepageUrl": "https://radioskonto.lv/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "lv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/24296c8e-4568-41a8-9c24-39b056fd6010"
+  ],
+  "order": 112
+}

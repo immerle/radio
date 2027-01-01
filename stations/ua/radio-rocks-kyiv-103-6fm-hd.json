@@ -1,0 +1,17 @@
+{
+  "name": "Radio ROCKS Kyiv 103.6FM HD",
+  "streamUrl": "https://online.radioroks.ua/RadioROKS_HD",
+  "homepageUrl": "https://play.tavr.media/radioroks/",
+  "genres": [
+    "rock",
+    "metal"
+  ],
+  "languages": [
+    "en",
+    "uk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4748a2a9-2f27-4e4d-a15f-a91448a75830"
+  ],
+  "order": 104
+}

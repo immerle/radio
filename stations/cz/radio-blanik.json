@@ -1,0 +1,9 @@
+{
+  "name": "Rádio BLANÍK",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_BLANIK.aac?gdpr=0",
+  "homepageUrl": "https://radioblanik.cz/",
+  "sources": [
+    "https://www.radio-browser.info/history/eac6a047-c06e-42bf-a504-09ace8f810a3"
+  ],
+  "order": 102
+}

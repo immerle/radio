@@ -1,0 +1,16 @@
+{
+  "name": "Radio Party - Kanał Główny",
+  "streamUrl": "https://s2.radioparty.pl:8015/stream?nocache=4171",
+  "homepageUrl": "https://radioparty.pl/ramowka/glowny",
+  "genres": [
+    "electronic",
+    "hiphop"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/68c4dc06-824c-4a00-9f76-a13e181c6f2d"
+  ],
+  "order": 102
+}

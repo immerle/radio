@@ -1,0 +1,15 @@
+{
+  "name": "NRJ",
+  "streamUrl": "https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein",
+  "homepageUrl": "https://radioplay.fi/nrj",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "fi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1917621f-352f-4589-8e4d-74c0402cd11b"
+  ],
+  "order": 102
+}

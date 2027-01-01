@@ -1,0 +1,9 @@
+{
+  "name": "Gamla Favoritter",
+  "streamUrl": "https://wr09-ice.stream.khz.se/wr09_mp3",
+  "homepageUrl": "https://www.ilikeradio.se/gamlafavoriter/",
+  "sources": [
+    "https://www.radio-browser.info/history/e79af81b-db6d-4f60-9ce1-39ff9b5874ab"
+  ],
+  "order": 105
+}

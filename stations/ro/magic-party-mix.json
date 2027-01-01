@@ -1,0 +1,16 @@
+{
+  "name": "Magic Party Mix",
+  "streamUrl": "https://live.magicfm.ro/magic.party.mix",
+  "homepageUrl": "https://www.magicfm.ro/",
+  "genres": [
+    "oldies",
+    "dance"
+  ],
+  "languages": [
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0ae51e4d-6c87-467f-b630-85548b428310"
+  ],
+  "order": 101
+}

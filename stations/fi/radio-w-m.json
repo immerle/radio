@@ -1,0 +1,17 @@
+{
+  "name": "Radio W&M",
+  "streamUrl": "https://stream.zeno.fm/qgeotx9vzpluv",
+  "homepageUrl": "https://catskinrex.net/radio-wm/",
+  "genres": [
+    "country",
+    "blues",
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5fa5e2f9-c8fd-4100-9bd3-447a768edd70"
+  ],
+  "order": 106
+}

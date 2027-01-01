@@ -1,0 +1,15 @@
+{
+  "name": "RMF Classic Rock",
+  "streamUrl": "https://rs201-krk.rmfstream.pl/rmf_classic_rock",
+  "homepageUrl": "https://www.rmfon.pl/play,2#p",
+  "genres": [
+    "rock",
+    "metal"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/33e0d018-39ac-4776-a288-20ec4fdc0a15"
+  ]
+}

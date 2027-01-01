@@ -1,0 +1,17 @@
+{
+  "name": "Retro Rádió",
+  "streamUrl": "https://icast.connectmedia.hu/5001/live.mp3",
+  "homepageUrl": "http://www.retroradio.hu/",
+  "genres": [
+    "oldies",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "hu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/98b22cd2-0ec8-4bb1-a5f6-f168de7548b5"
+  ],
+  "order": 101
+}

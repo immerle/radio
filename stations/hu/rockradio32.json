@@ -1,0 +1,12 @@
+{
+  "name": "RockRadio32",
+  "streamUrl": "https://rockradio32.com/listen/rockradio32/radio.mp3",
+  "homepageUrl": "https://rockradio32.com/",
+  "genres": [
+    "rock",
+    "metal"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/80747ce9-cb13-44f5-9691-b68d03cdd05e"
+  ]
+}

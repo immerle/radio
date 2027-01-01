@@ -1,0 +1,17 @@
+{
+  "name": "HOP RADIO - House of Poland",
+  "streamUrl": "https://radio.houseofpoland.org/listen/hop/radio.mp3",
+  "homepageUrl": "https://houseofpoland.org/",
+  "genres": [
+    "latin",
+    "dance",
+    "hiphop"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c054d862-c7b2-401a-912f-d1692657feb3"
+  ],
+  "order": 111
+}

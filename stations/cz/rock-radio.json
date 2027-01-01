@@ -1,0 +1,15 @@
+{
+  "name": "Rock Radio",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_RADIO_128.mp3",
+  "homepageUrl": "https://rockovyradio.cz/",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "cs"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c15295f4-561f-47a5-8c4f-9bdb40210582"
+  ],
+  "order": 104
+}

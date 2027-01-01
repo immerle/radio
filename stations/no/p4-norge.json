@@ -1,0 +1,17 @@
+{
+  "name": "P4 Norge",
+  "streamUrl": "https://p4.p4groupaudio.com/P04_AH",
+  "homepageUrl": "https://www.p4.no/",
+  "genres": [
+    "hits",
+    "news",
+    "pop"
+  ],
+  "languages": [
+    "no"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8ea65019-e270-4737-868c-b4fc754cb4f1"
+  ],
+  "order": 101
+}

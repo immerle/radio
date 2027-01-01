@@ -1,0 +1,15 @@
+{
+  "name": "Lounge Fm Chill Out",
+  "streamUrl": "https://cast.mediaonline.net.ua/chillout",
+  "homepageUrl": "https://loungefm.com.ua/chill",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/866138d6-d407-4763-ac75-ecfa6d0352fc"
+  ],
+  "order": 109
+}

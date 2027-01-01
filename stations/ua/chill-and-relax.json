@@ -1,0 +1,15 @@
+{
+  "name": "Люкс ФМ - Chill and Relax",
+  "streamUrl": "https://lux.radio.tvstitch.com/chill-sd",
+  "homepageUrl": "https://lux.fm/",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "uk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/99a2654f-97ae-45d9-a5c9-60f1ba914192"
+  ],
+  "order": 108
+}

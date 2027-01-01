@@ -1,0 +1,14 @@
+{
+  "name": "Радио Забытая Кассета",
+  "streamUrl": "https://casseta-disco.ru:6275/stream?x=1711899723831",
+  "homepageUrl": "https://radio-casseta.ru/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1cc2f669-e64b-4ac5-ac6e-944ccf4be460"
+  ]
+}

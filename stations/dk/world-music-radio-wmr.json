@@ -1,0 +1,19 @@
+{
+  "name": "World Music Radio (WMR)",
+  "streamUrl": "https://radioserver.dk/wmr",
+  "homepageUrl": "https://www.wmr.dk/",
+  "genres": [
+    "world",
+    "reggae",
+    "latin"
+  ],
+  "languages": [
+    "ar",
+    "da",
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/740dffe2-1faf-4235-94cb-8f5eed09f518"
+  ],
+  "order": 109
+}

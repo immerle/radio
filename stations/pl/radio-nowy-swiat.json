@@ -1,0 +1,12 @@
+{
+  "name": "Radio Nowy Świat",
+  "streamUrl": "https://stream.nowyswiat.online/mp3",
+  "homepageUrl": "https://nowyswiat.online/",
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/049663e5-b85c-4ae6-93cd-53224d44779c"
+  ],
+  "order": 105
+}

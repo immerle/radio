@@ -1,0 +1,15 @@
+{
+  "name": "Chillax FM",
+  "streamUrl": "https://streams.chillaxfm.lv/chillaxfm",
+  "homepageUrl": "https://chillaxfm.lv/",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "lv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/23cc41c2-3667-474f-a247-2da5092d786b"
+  ],
+  "order": 105
+}

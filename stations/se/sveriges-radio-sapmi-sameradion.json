@@ -1,0 +1,16 @@
+{
+  "name": "Sveriges Radio Sápmi (Sameradion)",
+  "streamUrl": "https://live1.sr.se/sameradion-aac-320",
+  "homepageUrl": "https://www.sverigesradio.se/sameradion",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "se",
+    "sv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cf22784a-031a-45d0-8b06-55980a5002fe"
+  ],
+  "order": 109
+}

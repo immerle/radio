@@ -1,0 +1,16 @@
+{
+  "name": "City HipHop R&B",
+  "streamUrl": "https://play.global.audio/cityrabhi.aac",
+  "homepageUrl": "https://radioplay.bg/",
+  "genres": [
+    "hiphop",
+    "rnb"
+  ],
+  "languages": [
+    "bg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9f5946d9-301f-4cf7-a1e8-7bdf7280d924"
+  ],
+  "order": 102
+}

@@ -1,0 +1,9 @@
+{
+  "name": "NRK P2 aac_h",
+  "streamUrl": "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p2_aac_h",
+  "homepageUrl": "https://radio.nrk.no/",
+  "sources": [
+    "https://www.radio-browser.info/history/cb065d86-e365-4c6a-9c36-99746a6e705d"
+  ],
+  "order": 103
+}

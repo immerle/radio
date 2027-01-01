@@ -1,0 +1,9 @@
+{
+  "name": "Radio R",
+  "streamUrl": "https://radio.rossard.eu/listen/radio_r/radio.aac",
+  "homepageUrl": "https://rossard.eu/",
+  "sources": [
+    "https://www.radio-browser.info/history/e994e638-ec90-47fc-8386-4e7af513b614"
+  ],
+  "order": 108
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Antyradio Made In Poland",
+  "streamUrl": "https://an04.cdn.eurozet.pl/ANTPOL.mp3?t=1668748669557?redirected=04",
+  "homepageUrl": "https://player.antyradio.pl/Kanaly-muzyczne/Antyradio-Made-In-Poland",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0bab6889-05ad-4a31-ba44-3ed5d7c6a85d"
+  ],
+  "order": 109
+}

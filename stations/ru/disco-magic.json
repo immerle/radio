@@ -1,0 +1,16 @@
+{
+  "name": "Disco Magic - Новогоднее",
+  "streamUrl": "https://radio.discomagic.ru/mood-novogodnee",
+  "homepageUrl": "https://discomagic.ru/radio",
+  "genres": [
+    "dance",
+    "pop"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1ef2e85e-7179-423f-9cf4-4eca982caf58"
+  ],
+  "order": 101
+}

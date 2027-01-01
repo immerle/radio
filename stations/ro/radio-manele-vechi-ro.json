@@ -1,0 +1,12 @@
+{
+  "name": "Radio Manele Vechi RO",
+  "streamUrl": "https://live.radiomanelevechi.ro/9000/stream",
+  "homepageUrl": "https://radiomanelevechi.ro/",
+  "languages": [
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1b247f4f-2caa-4cfc-896f-9c4f0f9045c3"
+  ],
+  "order": 106
+}

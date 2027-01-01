@@ -1,0 +1,15 @@
+{
+  "name": "Радио Советская эстрада",
+  "streamUrl": "https://evcast.mediacp.eu:2075/stream",
+  "homepageUrl": "https://disco-radio.ru/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d2a47a10-8a98-4786-9a96-30d6b9bc0a3a"
+  ],
+  "order": 114
+}

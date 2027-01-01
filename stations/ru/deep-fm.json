@@ -1,0 +1,15 @@
+{
+  "name": "Deep FM",
+  "streamUrl": "https://dirxiph.amgradio.ru/DeepFM?dirxiph",
+  "homepageUrl": "https://deep-fm.ru/",
+  "genres": [
+    "dance"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2e54641f-9bab-4dcd-b56c-a66c71fbc3ff"
+  ],
+  "order": 108
+}

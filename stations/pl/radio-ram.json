@@ -1,0 +1,16 @@
+{
+  "name": "Radio RAM",
+  "streamUrl": "https://stream2.prw.pl:8001/radioram",
+  "homepageUrl": "https://radioram.pl/",
+  "genres": [
+    "indie",
+    "pop",
+    "latin"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/60a339f4-951f-4137-814f-b95cd96eb67a"
+  ]
+}

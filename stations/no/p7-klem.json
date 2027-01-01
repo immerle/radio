@@ -1,0 +1,16 @@
+{
+  "name": "P7 Klem",
+  "streamUrl": "https://p7.p4groupaudio.com/P07_AH",
+  "homepageUrl": "https://www.p7klem.no/",
+  "genres": [
+    "oldies",
+    "pop"
+  ],
+  "languages": [
+    "no"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d915596f-84e2-499f-9844-ed7e60c03a93"
+  ],
+  "order": 107
+}

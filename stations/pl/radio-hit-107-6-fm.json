@@ -1,0 +1,13 @@
+{
+  "name": "Radio HIT 107.6 FM",
+  "streamUrl": "https://mpc.my-control-panel.eu/stream/radiohit",
+  "homepageUrl": "https://www.radiohit.net.pl/",
+  "genres": [
+    "dance",
+    "hits",
+    "news"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e6372fb6-d871-443a-a387-61b751a0a269"
+  ]
+}

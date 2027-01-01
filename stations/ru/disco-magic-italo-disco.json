@@ -1,0 +1,14 @@
+{
+  "name": "Disco Magic - Italo Disco",
+  "streamUrl": "https://radio.discomagic.ru/genre-italo-disco",
+  "homepageUrl": "https://discomagic.ru/radio",
+  "genres": [
+    "dance"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f3323e04-34cf-4843-bf02-bf005e4d2dab"
+  ]
+}

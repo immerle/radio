@@ -1,0 +1,16 @@
+{
+  "name": "Magic FM 90s Hits",
+  "streamUrl": "https://live.kissfm.ro/Magic-90s",
+  "homepageUrl": "https://www.magicfm.ro/magic-90s-hits",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "en",
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a1616faa-dab5-40a6-a4a7-7ee9644fc38d"
+  ],
+  "order": 104
+}

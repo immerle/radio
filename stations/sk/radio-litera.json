@@ -1,0 +1,16 @@
+{
+  "name": "Rádio Litera",
+  "streamUrl": "https://icecast.stv.livebox.sk/litera_128.mp3",
+  "homepageUrl": "https://litera.rtvs.sk/",
+  "genres": [
+    "culture",
+    "talk"
+  ],
+  "languages": [
+    "sk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9085bd94-5e3d-4d15-a223-0588c235e11e"
+  ],
+  "order": 107
+}

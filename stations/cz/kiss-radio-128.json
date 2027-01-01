@@ -1,0 +1,12 @@
+{
+  "name": "Kiss Radio - 128",
+  "streamUrl": "https://icecast1.play.cz/kissdelta128.mp3",
+  "homepageUrl": "https://kiss.cz/",
+  "languages": [
+    "cs"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fac2e54e-c199-46fb-afd9-e47b6f7ee5d4"
+  ],
+  "order": 101
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Chilli ZET",
+  "streamUrl": "https://n-4-1.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx",
+  "homepageUrl": "https://www.chillizet.pl/",
+  "sources": [
+    "https://www.radio-browser.info/history/40114c00-90ca-4c7d-a5b2-2f91616cacae"
+  ],
+  "order": 107
+}

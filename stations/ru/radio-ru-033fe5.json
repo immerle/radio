@@ -1,0 +1,15 @@
+{
+  "name": "Русское Радио",
+  "streamUrl": "https://rusradio.hostingradio.ru/rusradio96.aacp",
+  "homepageUrl": "https://rusradio.ru/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/033fe547-b71c-4ea0-8274-e6522444629c"
+  ],
+  "order": 102
+}

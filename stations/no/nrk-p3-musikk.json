@@ -1,0 +1,12 @@
+{
+  "name": "NRK P3 Musikk",
+  "streamUrl": "https://lyd.nrk.no/icecast/mp3/high/bkaen3z6bl/p3musikk?1768728185",
+  "homepageUrl": "https://radio.nrk.no/direkte/p3",
+  "genres": [
+    "indie"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7b68e53c-f30e-4fbc-902e-cfdcd98ad9f5"
+  ],
+  "order": 106
+}

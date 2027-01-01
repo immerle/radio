@@ -1,0 +1,9 @@
+{
+  "name": "Radio1",
+  "streamUrl": "https://icast.connectmedia.hu/5202/live.mp3",
+  "homepageUrl": "https://radio1.hu/",
+  "sources": [
+    "https://www.radio-browser.info/history/a7789334-2f1d-4f95-9a64-b169a963e99c"
+  ],
+  "order": 102
+}
