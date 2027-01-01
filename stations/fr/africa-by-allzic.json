@@ -1,0 +1,13 @@
+{
+  "name": "Africa by Allzic",
+  "streamUrl": "https://allzic51.ice.infomaniak.ch/allzic51.mp3",
+  "homepageUrl": "https://www.allzicradio.com/player/listen/3108/africa-by-allzic",
+  "type": "web",
+  "genres": [
+    "world"
+  ],
+  "owner": "Espace Développement",
+  "sources": [
+    "https://www.allzicradio.com/page/plus-infos"
+  ]
+}
