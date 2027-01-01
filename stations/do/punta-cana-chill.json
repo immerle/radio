@@ -1,0 +1,17 @@
+{
+  "name": "Punta Cana Chill",
+  "streamUrl": "https://radio.thebest.fm:8443/puntacanachill",
+  "homepageUrl": "https://puntacanachill.com/",
+  "genres": [
+    "ambient",
+    "dance"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/43e4c889-b6f4-40ad-9f1d-01a26757ac96"
+  ],
+  "order": 107
+}

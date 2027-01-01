@@ -1,0 +1,15 @@
+{
+  "name": "Caribbean Radio Lighthouse",
+  "streamUrl": "https://ice25.securenetsystems.net/CRL",
+  "homepageUrl": "https://radiolighthouse.org/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3b0e45eb-e188-4038-b20d-47788389012e"
+  ],
+  "order": 101
+}

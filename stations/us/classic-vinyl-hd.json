@@ -1,0 +1,17 @@
+{
+  "name": "Classic Vinyl HD",
+  "streamUrl": "https://icecast.walmradio.com:8443/classic",
+  "homepageUrl": "https://walmradio.com/classic",
+  "genres": [
+    "hits",
+    "jazz",
+    "ambient"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d1a54d2e-623e-4970-ab11-35f7b56c5ec3"
+  ],
+  "order": 108
+}

@@ -1,0 +1,17 @@
+{
+  "name": "RdMix Italo Disco 80s",
+  "streamUrl": "https://cast1.torontocast.com:2130/stream",
+  "homepageUrl": "https://radiodimensionemix.torontocast.stream/",
+  "genres": [
+    "oldies",
+    "hits",
+    "dance"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e9577c10-e299-4bb8-9313-c6cc2070c1f3"
+  ],
+  "order": 104
+}

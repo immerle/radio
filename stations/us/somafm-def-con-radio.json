@@ -1,0 +1,15 @@
+{
+  "name": "SomaFM DEF CON Radio",
+  "streamUrl": "https://ice6.somafm.com/defcon-128-aac",
+  "homepageUrl": "https://somafm.com/defcon/",
+  "genres": [
+    "ambient",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5b59ea80-6ce9-11e8-b15b-52543be04c81"
+  ]
+}

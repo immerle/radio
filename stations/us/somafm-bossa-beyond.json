@@ -1,0 +1,11 @@
+{
+  "name": "SomaFM Bossa Beyond",
+  "streamUrl": "https://ice5.somafm.com/bossa-256-mp3",
+  "homepageUrl": "https://somafm.com/bossa/",
+  "genres": [
+    "jazz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c7f4c43d-a40c-485c-b29c-542ae8a5259d"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "WJPR 1640 AM - The Jhper - Edison, New Jersey",
+  "streamUrl": "https://ice41.securenetsystems.net:80/WJPRAM",
+  "homepageUrl": "https://www.1640wjpr.com/",
+  "genres": [
+    "eclectic",
+    "oldies"
+  ],
+  "languages": [
+    "en",
+    "he",
+    "yi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9c5413aa-508b-41b2-9c6b-d7ce38bd152c"
+  ]
+}

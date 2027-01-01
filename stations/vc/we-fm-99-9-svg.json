@@ -1,0 +1,16 @@
+{
+  "name": "WE FM 99.9 SVG",
+  "streamUrl": "https://video1.getstreamhosting.com:2000/stream/8260",
+  "homepageUrl": "https://999wefm.com/",
+  "genres": [
+    "eclectic",
+    "news"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c90dfa45-c8bb-4994-9ca8-45afd01ea737"
+  ],
+  "order": 106
+}

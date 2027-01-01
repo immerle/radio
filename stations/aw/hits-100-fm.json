@@ -1,0 +1,13 @@
+{
+  "name": "Hits 100 FM",
+  "streamUrl": "https://streams.radiomast.io/f4b2dcfb-399c-4650-a64a-e4fb5b32717e?referer=onlinetingfm",
+  "homepageUrl": "https://radiomast.io/",
+  "languages": [
+    "en",
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/179e1229-97f9-482f-af2e-467437030144"
+  ],
+  "order": 107
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tamil.radio",
+  "streamUrl": "https://stream.tamil.radio/live.mp3",
+  "homepageUrl": "https://tamil.radio/",
+  "languages": [
+    "ta"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/205f4518-062d-428d-be25-54b256f7cd0b"
+  ],
+  "order": 116
+}

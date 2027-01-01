@@ -1,0 +1,12 @@
+{
+  "name": "BSOFM",
+  "streamUrl": "https://listen.radioking.com/radio/643261/stream/706360",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4a366932-079b-484b-b783-3a49fe4a3a17"
+  ],
+  "order": 104
+}

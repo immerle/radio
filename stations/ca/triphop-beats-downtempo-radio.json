@@ -1,0 +1,18 @@
+{
+  "name": "TripHop Beats - Downtempo.Radio",
+  "streamUrl": "https://live.triphop.radio/",
+  "homepageUrl": "https://downtempo.radio/",
+  "genres": [
+    "ambient",
+    "electronic"
+  ],
+  "languages": [
+    "de",
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/72612036-9d94-46a7-b0ff-7a1061a62867"
+  ],
+  "order": 109
+}

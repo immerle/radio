@@ -1,0 +1,12 @@
+{
+  "name": "Radio Panic",
+  "streamUrl": "https://stream.zeno.fm/e4v9em4ef7duv",
+  "languages": [
+    "fr",
+    "ht"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4f6438dc-72ab-47ff-8769-85ce3f5c7907"
+  ],
+  "order": 104
+}

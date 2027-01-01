@@ -1,0 +1,16 @@
+{
+  "name": "The Indie Beat Radio - Jazz Channel",
+  "streamUrl": "https://azura.theindiebeat.fm/listen/the_indie_beat_radio_-_jazz/radio.mp3",
+  "homepageUrl": "https://theindiebeat.fm/jazz/",
+  "genres": [
+    "jazz"
+  ],
+  "languages": [
+    "de",
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/aeecf83b-05cd-482b-9b35-d8e5bd22a698"
+  ]
+}

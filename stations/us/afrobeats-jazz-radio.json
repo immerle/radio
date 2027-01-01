@@ -1,0 +1,12 @@
+{
+  "name": "Afrobeats Jazz Radio",
+  "streamUrl": "https://radio.nitro-server.uk/listen/frobeatsazzadio/radio.mp3",
+  "homepageUrl": "https://www.afrobeatsjazz.com/",
+  "genres": [
+    "world",
+    "jazz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8782cfd5-d363-41b4-83ad-5abc673fea35"
+  ]
+}

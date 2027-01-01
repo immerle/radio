@@ -1,0 +1,12 @@
+{
+  "name": "Steevy FM - Guadeloupe",
+  "streamUrl": "https://listen.radioking.com/radio/561305/stream/620924",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8817d645-3518-44e5-9cf9-576f51ecfa06"
+  ],
+  "order": 105
+}

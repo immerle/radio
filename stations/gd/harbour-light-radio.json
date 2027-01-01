@@ -1,0 +1,11 @@
+{
+  "name": "Harbour Light Radio",
+  "streamUrl": "https://stream.zeno.fm/8pbaase2w2quv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ba817e06-4d5d-4de8-96bb-fe658943d7ed"
+  ],
+  "order": 103
+}

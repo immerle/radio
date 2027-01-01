@@ -1,0 +1,12 @@
+{
+  "name": "Caribbean Love Radio",
+  "streamUrl": "https://radio.sttreams.cc/listen/cariloveradio/radio.mp3",
+  "homepageUrl": "https://cariloveradio.weebly.com/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f0163433-5872-4244-81e9-0d4d51cef913"
+  ],
+  "order": 107
+}

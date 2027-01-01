@@ -1,0 +1,9 @@
+{
+  "name": "Antilles Média - Kompa Gold",
+  "streamUrl": "https://antillesmedia.pro-fhi.net/antillesmediakompa",
+  "homepageUrl": "https://ca.radio.net/s/antillesmediakompa",
+  "sources": [
+    "https://www.radio-browser.info/history/7e9e4c3f-9692-4c62-af52-6437ad9cbbc1"
+  ],
+  "order": 101
+}

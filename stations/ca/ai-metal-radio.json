@@ -1,0 +1,15 @@
+{
+  "name": "AI Metal Radio",
+  "streamUrl": "https://radio.aimetalradio.com/stream.mp3?src=radiobrowser",
+  "homepageUrl": "https://aimetalradio.com/",
+  "genres": [
+    "metal"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/75561fa6-d7b7-4055-a3d2-77902a776cf3"
+  ],
+  "order": 114
+}

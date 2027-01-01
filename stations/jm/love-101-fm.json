@@ -1,0 +1,15 @@
+{
+  "name": "Love 101 FM",
+  "streamUrl": "https://stream.zeno.fm/webzstrtpy5tv",
+  "homepageUrl": "https://love101.org/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/76c8b817-c100-4030-a6d8-2f1d5ebb6701"
+  ],
+  "order": 107
+}

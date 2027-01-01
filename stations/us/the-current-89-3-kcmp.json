@@ -1,0 +1,12 @@
+{
+  "name": "The Current (89.3 KCMP)",
+  "streamUrl": "https://current.stream.publicradio.org/current.aac",
+  "homepageUrl": "https://www.thecurrent.org/",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a2eaae1f-2471-49ef-9e9c-0fc303f5c4b7"
+  ]
+}

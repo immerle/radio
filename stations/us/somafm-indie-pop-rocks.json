@@ -1,0 +1,17 @@
+{
+  "name": "SomaFM Indie Pop Rocks!",
+  "streamUrl": "https://ice6.somafm.com/indiepop-128-aac",
+  "homepageUrl": "https://somafm.com/indiepop/",
+  "genres": [
+    "indie",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/96394224-0601-11e8-ae97-52543be04c81"
+  ],
+  "order": 114
+}

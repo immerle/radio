@@ -1,0 +1,16 @@
+{
+  "name": "Canopy Radio",
+  "streamUrl": "https://s2.radio.co/saa8aeb242/listen",
+  "homepageUrl": "http://www.canopyradio.com/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/439e8ddd-9aa1-44b3-9f08-c23e48352c2d"
+  ],
+  "order": 105
+}

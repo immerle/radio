@@ -1,0 +1,17 @@
+{
+  "name": "MAXXI Guadeloupe",
+  "streamUrl": "https://maxxi.studio/listen/maxxigp/radio.mp3",
+  "homepageUrl": "https://maxxi.fm/",
+  "genres": [
+    "hits",
+    "news",
+    "sports"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d887c971-8e8f-4818-8128-639f93b6cd14"
+  ],
+  "order": 103
+}

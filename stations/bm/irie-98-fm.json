@@ -1,0 +1,9 @@
+{
+  "name": "Irie 98 FM",
+  "streamUrl": "https://usa19.fastcast4u.com:7430/;?type=http&nocache=1711133099",
+  "homepageUrl": "https://www.irie98.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/a6b1cd92-1d80-406c-bb3a-7bd2f8dc65e7"
+  ],
+  "order": 103
+}

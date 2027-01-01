@@ -1,0 +1,15 @@
+{
+  "name": "SomaFM Deep Space One",
+  "streamUrl": "https://ice4.somafm.com/deepspaceone-128-mp3",
+  "homepageUrl": "https://somafm.com/deepspaceone/",
+  "genres": [
+    "ambient",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a807ecc5-8410-4704-bac4-aed64ba76742"
+  ]
+}

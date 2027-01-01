@@ -1,0 +1,13 @@
+{
+  "name": "Radio Tele Melodi K",
+  "streamUrl": "https://streams.radio.co/sbd5d07da5/listen",
+  "homepageUrl": "https://radio.co/",
+  "languages": [
+    "fr",
+    "ht"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f98b79f9-d085-42fd-88c3-db48225e3e08"
+  ],
+  "order": 106
+}

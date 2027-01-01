@@ -1,0 +1,15 @@
+{
+  "name": "MSNBC",
+  "streamUrl": "https://tunein.cdnstream1.com/3511_96.mp3",
+  "homepageUrl": "https://www.msnbc.com/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0b2c57db-885d-46d8-bbee-0651449759f1"
+  ],
+  "order": 111
+}

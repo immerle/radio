@@ -1,0 +1,17 @@
+{
+  "name": "ROCK EN ESPAÑOL: Rock de México, España y Argentina",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR20_s01AAC.aac",
+  "homepageUrl": "https://www.iheart.com/live/rock-en-espanol-8061/",
+  "genres": [
+    "oldies",
+    "rock",
+    "pop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0f5f1741-70a5-4075-8995-836d059fff8e"
+  ],
+  "order": 101
+}

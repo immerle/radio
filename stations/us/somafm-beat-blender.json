@@ -1,0 +1,16 @@
+{
+  "name": "SomaFM Beat Blender",
+  "streamUrl": "https://ice6.somafm.com/beatblender-128-mp3",
+  "homepageUrl": "https://somafm.com/beatblender/",
+  "genres": [
+    "ambient",
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/960eb232-0601-11e8-ae97-52543be04c81"
+  ]
+}

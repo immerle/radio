@@ -1,0 +1,16 @@
+{
+  "name": "SomaFM Fluid",
+  "streamUrl": "https://ice4.somafm.com/fluid-128-mp3",
+  "homepageUrl": "https://somafm.com/fluid/",
+  "genres": [
+    "hiphop",
+    "ambient",
+    "soul"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9614e0a1-0601-11e8-ae97-52543be04c81"
+  ]
+}

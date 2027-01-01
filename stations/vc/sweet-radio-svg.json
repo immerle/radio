@@ -1,0 +1,17 @@
+{
+  "name": "Sweet Radio SVG",
+  "streamUrl": "https://streaming.radio.co/sdf4651481/listen",
+  "homepageUrl": "https://sweetradiosvg.com/",
+  "genres": [
+    "country",
+    "reggae",
+    "dance"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/824710e9-db6b-4370-9ed5-50ce5ecffb1c"
+  ],
+  "order": 108
+}

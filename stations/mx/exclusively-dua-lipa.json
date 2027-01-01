@@ -1,0 +1,16 @@
+{
+  "name": "Exclusively Dua Lipa",
+  "streamUrl": "https://streaming.exclusive.radio/er-app/dualipa/icecast.audio",
+  "homepageUrl": "https://play.you.radio/station/32",
+  "genres": [
+    "pop",
+    "dance"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a1c12682-93d0-4fd8-9f3b-a6c3265f0234"
+  ],
+  "order": 105
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Voice Of Life Radio",
+  "streamUrl": "https://cdn.comeseetv.com:8000/vol",
+  "homepageUrl": "https://voiceofliferadio.dm/#",
+  "sources": [
+    "https://www.radio-browser.info/history/89aa7d92-3d94-4c07-85b7-e68b3f9979a8"
+  ],
+  "order": 104
+}

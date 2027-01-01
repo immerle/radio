@@ -1,0 +1,15 @@
+{
+  "name": "SomaFM The Trip",
+  "streamUrl": "https://ice4.somafm.com/thetrip-128-aac",
+  "homepageUrl": "https://somafm.com/thetrip/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/828dd71a-f952-11e8-a97a-52543be04c81"
+  ]
+}

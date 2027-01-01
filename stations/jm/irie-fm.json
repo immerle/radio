@@ -1,0 +1,13 @@
+{
+  "name": "Irie FM",
+  "streamUrl": "https://stream.iriefm.net:8008/stream",
+  "homepageUrl": "https://iriefm.net/",
+  "genres": [
+    "reggae",
+    "talk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/78525119-ac0d-48ad-bd5d-bae5ed512dba"
+  ],
+  "order": 101
+}

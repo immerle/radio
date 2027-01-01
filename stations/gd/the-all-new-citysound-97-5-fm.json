@@ -1,0 +1,17 @@
+{
+  "name": "The All New Citysound 97.5 FM",
+  "streamUrl": "https://auds1.intacs.com/citysoundfm",
+  "homepageUrl": "https://citysoundfm.com/",
+  "genres": [
+    "reggae",
+    "dance",
+    "rnb"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/39bcd4a3-0ed4-44d0-a5b3-7843e3bc4588"
+  ],
+  "order": 101
+}

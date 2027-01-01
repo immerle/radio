@@ -1,0 +1,12 @@
+{
+  "name": "SVG West Radio",
+  "streamUrl": "https://stream.zeno.fm/5ugy5k31qf9uv",
+  "homepageUrl": "https://www.facebook.com/100076421744059/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/805561cb-0ce5-4905-ab01-a9298529ed43"
+  ],
+  "order": 105
+}

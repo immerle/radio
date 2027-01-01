@@ -1,0 +1,16 @@
+{
+  "name": "WEFUNK",
+  "streamUrl": "https://s-17.wefunkradio.com:8443/wefunk64.mp3",
+  "homepageUrl": "http://www.wefunkradio.com/",
+  "genres": [
+    "soul",
+    "hiphop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9034682c-5121-11e8-a4d1-52543be04c81"
+  ],
+  "order": 110
+}

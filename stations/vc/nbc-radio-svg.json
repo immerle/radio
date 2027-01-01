@@ -1,0 +1,17 @@
+{
+  "name": "NBC Radio SVG",
+  "streamUrl": "https://us1.carihost.com:2020/stream/NBCSVG/",
+  "homepageUrl": "https://www.nbcsvg.com/",
+  "genres": [
+    "hiphop",
+    "news",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0a1a6a32-2597-4c29-a3b3-93a50e060d72"
+  ],
+  "order": 102
+}

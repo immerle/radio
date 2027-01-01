@@ -1,0 +1,15 @@
+{
+  "name": "Christian Rock Dot Net",
+  "streamUrl": "https://listen.christianrock.net/stream/11/",
+  "homepageUrl": "https://www.christianrock.net/",
+  "genres": [
+    "religious",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/960cfee5-0601-11e8-ae97-52543be04c81"
+  ]
+}

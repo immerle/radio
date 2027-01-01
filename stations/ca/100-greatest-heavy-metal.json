@@ -1,0 +1,17 @@
+{
+  "name": "100 GREATEST HEAVY METAL",
+  "streamUrl": "https://cast1.torontocast.com:4660/stream",
+  "homepageUrl": "https://100-greatest-network.torontocast.stream/",
+  "genres": [
+    "oldies",
+    "metal",
+    "hits"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d0df2a51-9cd3-4f3e-977d-aab92ddef7a3"
+  ],
+  "order": 102
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Soggy Dollar Radio",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAM06AAC287_SC",
+  "homepageUrl": "https://www.soggydollar.com/radio",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f85f92b5-7a8b-4d1b-a907-5ebce693507d"
+  ],
+  "order": 101
+}

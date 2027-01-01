@@ -1,0 +1,9 @@
+{
+  "name": "DKFM Shoegaze Radio",
+  "streamUrl": "https://kathy.torontocast.com:2005/stream",
+  "homepageUrl": "https://decayfm.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/7c84ac30-1a0f-42f7-8b0d-40b5c6548abf"
+  ],
+  "order": 107
+}

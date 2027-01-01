@@ -1,0 +1,16 @@
+{
+  "name": "Exclusively Lana Del Rey",
+  "streamUrl": "https://streaming.exclusive.radio/er/lanadelrey/icecast.audio",
+  "homepageUrl": "https://play.exclusive.radio/",
+  "genres": [
+    "country",
+    "ambient",
+    "jazz"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/85817f91-210b-4ab8-b03c-b9b333b39874"
+  ]
+}

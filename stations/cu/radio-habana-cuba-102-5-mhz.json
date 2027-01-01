@@ -1,0 +1,17 @@
+{
+  "name": "Radio Habana Cuba 102.5 MHz",
+  "streamUrl": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/McW3fLhs",
+  "homepageUrl": "https://radiohc.cu/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "en",
+    "eo",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/23f98d74-519d-4f3b-8d69-5e5a652070ef"
+  ],
+  "order": 101
+}

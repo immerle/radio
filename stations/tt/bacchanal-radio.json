@@ -1,0 +1,9 @@
+{
+  "name": "Bacchanal Radio",
+  "streamUrl": "https://c13.radioboss.fm:18470/stream",
+  "homepageUrl": "https://bacchanal-radio.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/6b8f5271-cd87-40eb-97e9-06790435af4f"
+  ],
+  "order": 104
+}

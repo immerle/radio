@@ -1,0 +1,15 @@
+{
+  "name": "Exclusively Adele",
+  "streamUrl": "https://streaming.exclusive.radio/er-app/adele/icecast.audio",
+  "homepageUrl": "https://play.you.radio/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/299d8b04-3df9-431f-83f5-2033b30eae94"
+  ],
+  "order": 115
+}

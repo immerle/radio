@@ -1,0 +1,12 @@
+{
+  "name": "Vibe 103 FM",
+  "streamUrl": "https://cp11.serverse.com/proxy/fwincknq/stream",
+  "homepageUrl": "https://cp11.serverse.com/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5d8e3ea5-f710-418c-ac35-12653e9108c3"
+  ],
+  "order": 104
+}

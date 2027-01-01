@@ -1,0 +1,12 @@
+{
+  "name": "Radio Bimshire 106.1 FM",
+  "streamUrl": "https://listen.radioking.com/radio/635914/stream/700051",
+  "homepageUrl": "https://welove.radio/radio/radio-bimshire/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f37dd2b0-9c70-4079-a6b9-275256dc4b6b"
+  ],
+  "order": 102
+}

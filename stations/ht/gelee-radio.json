@@ -1,0 +1,13 @@
+{
+  "name": "Gelée Radio",
+  "streamUrl": "https://s138.radiolize.com/radio/8010/radio.mp3",
+  "homepageUrl": "https://s138.radiolize.com/",
+  "languages": [
+    "fr",
+    "ht"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e9bca7ae-2c9c-4d92-b4fd-269f763512dd"
+  ],
+  "order": 108
+}

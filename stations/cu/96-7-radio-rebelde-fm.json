@@ -1,0 +1,16 @@
+{
+  "name": "96.7 Radio Rebelde FM",
+  "streamUrl": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F",
+  "homepageUrl": "https://radiorebelde.cu/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fe653321-02bc-47ed-9102-f50e1abc5479"
+  ],
+  "order": 103
+}

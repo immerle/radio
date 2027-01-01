@@ -1,0 +1,12 @@
+{
+  "name": "Mouv FM",
+  "streamUrl": "https://play.radioking.io/mouvfm/300106",
+  "homepageUrl": "https://play.radioking.io/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e5f06ded-24b8-4a47-953d-85383e0879ca"
+  ],
+  "order": 102
+}
