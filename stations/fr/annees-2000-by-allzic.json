@@ -1,0 +1,13 @@
+{
+  "name": "Années 2000 by Allzic",
+  "streamUrl": "https://allzic49.ice.infomaniak.ch/allzic49.mp3",
+  "homepageUrl": "https://www.allzicradio.com/player/listen/3106/annees-2000-by-allzic",
+  "type": "web",
+  "genres": [
+    "hits"
+  ],
+  "owner": "Espace Développement",
+  "sources": [
+    "https://www.allzicradio.com/page/plus-infos"
+  ]
+}
