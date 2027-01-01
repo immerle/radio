@@ -1,0 +1,12 @@
+{
+  "name": "Cope Madrid FM",
+  "streamUrl": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3",
+  "homepageUrl": "https://cope.es/",
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/00526b4f-47a3-432d-baca-f914c1273f0b"
+  ],
+  "order": 105
+}

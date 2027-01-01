@@ -1,0 +1,11 @@
+{
+  "name": "Radio Lola",
+  "streamUrl": "https://streaming.tdiradio.com/radiololame.mp3",
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f7ffb656-e66a-4778-bfd9-551125090a37"
+  ],
+  "order": 102
+}

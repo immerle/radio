@@ -1,0 +1,12 @@
+{
+  "name": "COPE Bilbao",
+  "streamUrl": "https://wecast-bl01.flumotion.com/copesedes/bilbao.mp3",
+  "homepageUrl": "https://www.cope.es/directos/bilbao",
+  "languages": [
+    "es",
+    "eu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/de0b82eb-251f-453d-8053-d510820d946d"
+  ]
+}

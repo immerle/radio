@@ -1,0 +1,17 @@
+{
+  "name": "Toti Radio",
+  "streamUrl": "https://live.radio.si/Toti",
+  "homepageUrl": "https://totiradio.si/",
+  "genres": [
+    "sports",
+    "news",
+    "pop"
+  ],
+  "languages": [
+    "sl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cd38e3f6-038d-4a22-8661-2d20108f5235"
+  ],
+  "order": 102
+}

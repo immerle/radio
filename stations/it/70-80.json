@@ -1,0 +1,17 @@
+{
+  "name": "70 80",
+  "streamUrl": "https://onair18.xdevel.com/proxy/7080it?mp=/stream",
+  "homepageUrl": "https://www.70-80.it/",
+  "genres": [
+    "oldies",
+    "hits",
+    "dance"
+  ],
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d2f8ffd6-48ff-48da-a1c2-bd3fabd5f61d"
+  ],
+  "order": 104
+}

@@ -1,0 +1,12 @@
+{
+  "name": "COPE Lugo",
+  "streamUrl": "https://wecast-bl01.flumotion.com/copesedes/lugo.mp3",
+  "homepageUrl": "https://www.cope.es/directos/lugo",
+  "languages": [
+    "es",
+    "gl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/30b01309-71f0-4f7b-a805-76ba8d3288aa"
+  ]
+}

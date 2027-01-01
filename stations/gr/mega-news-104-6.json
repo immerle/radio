@@ -1,0 +1,16 @@
+{
+  "name": "Mega News 104.6",
+  "streamUrl": "https://nmcdn-ea00263bf2fa4959b1207c5b169d1517.msvdn.net/icecastRelay/S92303783/lih0S0uubyJi/icecast",
+  "homepageUrl": "https://www.meganews1046.gr/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "el"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1ccb237c-a634-402d-b85e-064b1014f62e"
+  ],
+  "order": 108
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radio M plus",
+  "streamUrl": "https://team-data.ba:10000/stream",
+  "homepageUrl": "https://radiom.ba/bs/radio-m-plus",
+  "languages": [
+    "bs"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/42dad1c8-cbd2-4fea-85da-451f8da17bfd"
+  ],
+  "order": 101
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Radio S1 Crna Gora",
+  "streamUrl": "https://stream.radios.rs:9008/;",
+  "homepageUrl": "https://www.radios.rs/",
+  "sources": [
+    "https://www.radio-browser.info/history/edf8f62c-4d8f-47fa-a220-48ef8f4ab3ee"
+  ],
+  "order": 106
+}

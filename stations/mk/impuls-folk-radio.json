@@ -1,0 +1,15 @@
+{
+  "name": "Impuls Folk Radio",
+  "streamUrl": "https://media.radioexs.com/stream/impulsfolkradio",
+  "homepageUrl": "https://impulsradio.mk/",
+  "genres": [
+    "folk"
+  ],
+  "languages": [
+    "mk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d695d16f-f0ed-4bbc-8c1a-dc1f4d442453"
+  ],
+  "order": 107
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Radio Freccia",
+  "streamUrl": "https://streamingv2.shoutcast.com/radiofreccia",
+  "homepageUrl": "https://radiofreccia.rtl.it/",
+  "genres": [
+    "indie",
+    "rock",
+    "pop"
+  ],
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/06a73bd2-d95d-4292-b54c-129b12cbda6c"
+  ]
+}

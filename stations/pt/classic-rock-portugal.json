@@ -1,0 +1,15 @@
+{
+  "name": "Classic Rock Portugal",
+  "streamUrl": "https://online.classicrock.pt/stream",
+  "homepageUrl": "https://www.classicrock.pt/",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/481282ec-88c1-4636-8b50-11455052a152"
+  ],
+  "order": 108
+}

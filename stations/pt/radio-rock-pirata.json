@@ -1,0 +1,16 @@
+{
+  "name": "Radio Rock Pirata",
+  "streamUrl": "https://radio.softshell-octatonic.ts.net/stream",
+  "homepageUrl": "https://radio.softshell-octatonic.ts.net/",
+  "genres": [
+    "metal",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fd104e84-66e4-456d-b58c-45ffcb589d41"
+  ],
+  "order": 104
+}

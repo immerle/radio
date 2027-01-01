@@ -1,0 +1,12 @@
+{
+  "name": "NRG Türkçe Rap",
+  "streamUrl": "https://live.nrgplay.com/stream/turkcerap",
+  "languages": [
+    "el",
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9cba86e7-e0f7-4d05-bf66-76ccc02dfa1d"
+  ],
+  "order": 101
+}

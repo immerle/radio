@@ -1,0 +1,12 @@
+{
+  "name": "RADIO Patata",
+  "streamUrl": "https://radiopatata.stream.laut.fm/radiopatata",
+  "languages": [
+    "en",
+    "mt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c067f4f5-dd35-48e9-98db-8ae38db03073"
+  ],
+  "order": 108
+}

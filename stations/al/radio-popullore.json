@@ -1,0 +1,15 @@
+{
+  "name": "Radio Popullore",
+  "streamUrl": "https://cp1.sednastream.com/proxy/shqipfolk/stream",
+  "homepageUrl": "https://radiopopullore.al/",
+  "genres": [
+    "folk"
+  ],
+  "languages": [
+    "sq"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/57191e9d-ba42-4a45-9104-3964b27275d3"
+  ],
+  "order": 103
+}

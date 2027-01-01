@@ -1,0 +1,17 @@
+{
+  "name": "Radio Exterior de España",
+  "streamUrl": "https://dispatcher.rndfnk.com/crtve/rneree/main/mp3/high",
+  "homepageUrl": "https://www.rtve.es/radio/radio-exterior/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c9802580-7f04-46ea-be34-d8d0b98e8710"
+  ],
+  "order": 108
+}

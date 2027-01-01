@@ -1,0 +1,12 @@
+{
+  "name": "Zeppelin",
+  "streamUrl": "https://radiostreaming.ert.gr/ert-zeppelin",
+  "homepageUrl": "https://www.ertecho.gr/",
+  "genres": [
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1d7a2ef5-4cf7-475a-a24e-79c3af605486"
+  ],
+  "order": 103
+}

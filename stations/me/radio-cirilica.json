@@ -1,0 +1,12 @@
+{
+  "name": "Radio Ćirilica",
+  "streamUrl": "https://halo.streamerr.co/listen/cirilica/radio.mp3",
+  "homepageUrl": "https://halo.streamerr.co/",
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c4b77295-6fa9-4171-9711-c4930c863492"
+  ],
+  "order": 103
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Radio Bobar",
+  "streamUrl": "https://stream.radios.rs:9082/stream",
+  "homepageUrl": "https://radiobobar.com/",
+  "genres": [
+    "folk",
+    "pop"
+  ],
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a4115a29-3a4d-43d0-a5bd-a1e72ca3d028"
+  ],
+  "order": 107
+}

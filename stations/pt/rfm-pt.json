@@ -1,0 +1,12 @@
+{
+  "name": "RFM",
+  "streamUrl": "https://23603.live.streamtheworld.com/RFMAAC.aac",
+  "homepageUrl": "https://rfm.sapo.pt/",
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/856155ee-f434-4a45-9225-391c0e618b8b"
+  ],
+  "order": 101
+}

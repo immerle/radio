@@ -1,0 +1,9 @@
+{
+  "name": "Cidade FM",
+  "streamUrl": "https://stream-icy.bauermedia.pt/cidade.mp3",
+  "homepageUrl": "https://cidade.fm/",
+  "sources": [
+    "https://www.radio-browser.info/history/d1c00267-9915-4854-8f28-3e486f1c0591"
+  ],
+  "order": 103
+}

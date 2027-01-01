@@ -1,0 +1,8 @@
+{
+  "name": "Radio Flaixbac",
+  "streamUrl": "https://stream.flaixbac.cat/icecast",
+  "homepageUrl": "https://flaixbac.cat/",
+  "sources": [
+    "https://www.radio-browser.info/history/136f974e-9aa4-47f4-b4b7-44d7709ef078"
+  ]
+}

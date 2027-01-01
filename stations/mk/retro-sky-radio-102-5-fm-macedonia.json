@@ -1,0 +1,9 @@
+{
+  "name": "Retro Sky Radio 102.5 FM Macedonia",
+  "streamUrl": "https://s1.skyradio.com.mk/retro.mp3",
+  "homepageUrl": "http://skyradio.com.mk/",
+  "sources": [
+    "https://www.radio-browser.info/history/a0aed8e2-f3e1-4bfb-9430-b64d2ba26182"
+  ],
+  "order": 103
+}

@@ -1,0 +1,17 @@
+{
+  "name": "RAC1 +1",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3",
+  "homepageUrl": "https://www.rac1.cat/rac-mes-1/directe",
+  "genres": [
+    "culture",
+    "sports",
+    "news"
+  ],
+  "languages": [
+    "ca"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6e36299b-6a91-4022-9db4-f72a2c8e9fef"
+  ],
+  "order": 107
+}

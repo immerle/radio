@@ -1,0 +1,15 @@
+{
+  "name": "Cadena SER - Ràdio Barcelona",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3",
+  "homepageUrl": "https://play.cadenaser.com/emisora/radio_barcelona/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ca"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/04e50d31-07d9-4e6a-927a-b22fb034eb3c"
+  ],
+  "order": 112
+}

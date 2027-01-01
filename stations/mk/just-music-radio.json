@@ -1,0 +1,18 @@
+{
+  "name": "Just Music Radio",
+  "streamUrl": "https://radiostream.neotel.mk/justmusicradio",
+  "homepageUrl": "https://justmusicradio.mk/",
+  "genres": [
+    "blues",
+    "dance",
+    "soul"
+  ],
+  "languages": [
+    "en",
+    "mk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/24075e72-a24c-4baf-a9e2-eaf6c788a4e1"
+  ],
+  "order": 104
+}

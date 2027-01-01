@@ -1,0 +1,16 @@
+{
+  "name": "Radio Vaticana Polska",
+  "streamUrl": "https://radio.vaticannews.va/stream-pl",
+  "homepageUrl": "https://www.vaticannews.va/pl.html",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "la",
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/718b6d99-4aba-4ccb-8c29-a5992fd57853"
+  ],
+  "order": 106
+}

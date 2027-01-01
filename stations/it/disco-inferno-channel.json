@@ -1,0 +1,13 @@
+{
+  "name": "Disco Inferno Channel",
+  "streamUrl": "https://stream.rcs.revma.com/7akzxppp81uvv.xspf",
+  "homepageUrl": "https://www.rmc2.net/webradio/mc2_disco_inferno/",
+  "genres": [
+    "oldies",
+    "dance",
+    "soul"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9a7eb296-f4a2-435a-9715-f5fe40137f9f"
+  ]
+}

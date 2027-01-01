@@ -1,0 +1,16 @@
+{
+  "name": "Greek Laika Nonstop Radio",
+  "streamUrl": "https://radio.greeklaika.com/listen/greek_laika_nonstop_radio/radio.mp3",
+  "homepageUrl": "https://greeklaika.com/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "el"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7e738aa1-e7af-4e4f-81f4-c1bcd0668e22"
+  ],
+  "order": 102
+}

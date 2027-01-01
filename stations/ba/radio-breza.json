@@ -1,0 +1,12 @@
+{
+  "name": "Radio Breza",
+  "streamUrl": "https://sonicpanel.vmakerhost.com/8192/stream",
+  "homepageUrl": "https://www.radiobreza.com.ba/",
+  "languages": [
+    "bs"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b813c53b-c1d0-4daf-9071-66e5eead0c85"
+  ],
+  "order": 106
+}

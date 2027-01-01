@@ -1,0 +1,12 @@
+{
+  "name": "BIG Radio 2 Banja Luka",
+  "streamUrl": "https://big2.bigportal.ba:8080/big2",
+  "homepageUrl": "https://bigportal.ba/",
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dcce94cd-b61b-4f15-be79-2f2aacf6fef9"
+  ],
+  "order": 102
+}

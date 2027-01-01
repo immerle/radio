@@ -1,0 +1,15 @@
+{
+  "name": "Spa 105",
+  "streamUrl": "https://stream.it4radio.com/listen/spa105/radio.mp3",
+  "homepageUrl": "https://spa.105.rs/",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4fb07744-2b1e-4a0c-88fd-073684b4cd71"
+  ],
+  "order": 104
+}

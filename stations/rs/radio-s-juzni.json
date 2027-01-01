@@ -1,0 +1,12 @@
+{
+  "name": "Radio S Južni",
+  "streamUrl": "https://stream.radios.rs:9038/stream",
+  "homepageUrl": "https://www.radios.rs/digitalni-radio/20/juzni",
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/88c46a95-c022-425d-a44b-398dfc8785d4"
+  ],
+  "order": 107
+}

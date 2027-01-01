@@ -1,0 +1,9 @@
+{
+  "name": "Antenna 5",
+  "streamUrl": "https://fms.off.net.mk:8000/antenna5.stream",
+  "homepageUrl": "https://www.antenna5.com.mk/Default.aspx",
+  "sources": [
+    "https://www.radio-browser.info/history/b2d22616-8eda-40eb-a776-0190b92e6978"
+  ],
+  "order": 101
+}

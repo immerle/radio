@@ -1,0 +1,12 @@
+{
+  "name": "ΕΡΤ Kosmos",
+  "streamUrl": "https://radiostreaming.ert.gr/ert-kosmos",
+  "homepageUrl": "https://www.ertecho.gr/",
+  "genres": [
+    "world"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/158d78c7-c1fc-4de1-b1c8-cd8365e7e4b8"
+  ],
+  "order": 109
+}

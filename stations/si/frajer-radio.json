@@ -1,0 +1,9 @@
+{
+  "name": "FRAJER RADIO",
+  "streamUrl": "https://stream.nextmedia.si/proxy/frajer_1?mp=/frajer?uid=frjweb;",
+  "homepageUrl": "https://radiofrajer.si/",
+  "sources": [
+    "https://www.radio-browser.info/history/99ad873a-eea6-4462-8694-b0bff5e76fa4"
+  ],
+  "order": 103
+}

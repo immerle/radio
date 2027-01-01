@@ -1,0 +1,12 @@
+{
+  "name": "Elmag Radio",
+  "streamUrl": "https://radio.elmag.me/elmag.mp3",
+  "homepageUrl": "https://radio.elmag.me/",
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8e8e13a5-bdd6-446f-a9cc-1986712caab5"
+  ],
+  "order": 105
+}

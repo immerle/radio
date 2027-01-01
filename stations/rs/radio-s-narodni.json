@@ -1,0 +1,16 @@
+{
+  "name": "Radio S Narodni",
+  "streamUrl": "https://stream.radios.rs:9016/stream",
+  "homepageUrl": "https://www.radios.rs/digitalni-radio/18/narodni",
+  "genres": [
+    "folk",
+    "pop"
+  ],
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/620141bb-e39d-4466-b1b2-466f2098cb17"
+  ],
+  "order": 106
+}

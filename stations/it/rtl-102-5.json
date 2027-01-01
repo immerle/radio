@@ -1,0 +1,17 @@
+{
+  "name": "RTL 102.5",
+  "streamUrl": "https://streamingv2.shoutcast.com/rtl-1025",
+  "homepageUrl": "https://www.rtl.it/radio/",
+  "genres": [
+    "news",
+    "pop",
+    "talk"
+  ],
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/42b36b0b-0768-445c-977e-0d05ea43cbf6"
+  ],
+  "order": 106
+}

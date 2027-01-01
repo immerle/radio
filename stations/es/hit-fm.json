@@ -1,0 +1,15 @@
+{
+  "name": "Hit FM",
+  "streamUrl": "https://hitfm.kissfmradio.cires21.com/hitfm.mp3",
+  "homepageUrl": "https://www.hitfm.es/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/288c2c9f-2e85-450e-83b7-b7d7b27f62e9"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ΣΚΑΪ 100.3",
+  "streamUrl": "https://skai.live24.gr/skai1003",
+  "homepageUrl": "https://www.skai.gr/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "el"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2097a4c7-9886-4557-be56-e1c344341689"
+  ],
+  "order": 107
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Radio Bianconera",
+  "streamUrl": "https://stream.tmwradio.com/bianconera.aac",
+  "homepageUrl": "http://www.radiobianconera.com/",
+  "genres": [
+    "sports",
+    "talk"
+  ],
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/69aff725-522c-11e9-a4d7-52543be04c81"
+  ]
+}

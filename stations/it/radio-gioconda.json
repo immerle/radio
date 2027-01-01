@@ -1,0 +1,15 @@
+{
+  "name": "Radio Gioconda",
+  "streamUrl": "https://eu7.fastcast4u.com/proxy/radiofvg?mp=/;",
+  "homepageUrl": "https://radiogioconda.it/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a7d6d855-2843-4af9-b283-c5f6d5d0b596"
+  ]
+}

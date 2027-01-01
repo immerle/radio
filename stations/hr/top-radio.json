@@ -1,0 +1,9 @@
+{
+  "name": "Top Radio",
+  "streamUrl": "https://c5.hostingcentar.com/streams/topradio/",
+  "homepageUrl": "https://topradio.hr/",
+  "sources": [
+    "https://www.radio-browser.info/history/82214351-bd2f-4826-9b4c-c8bc5459c789"
+  ],
+  "order": 102
+}

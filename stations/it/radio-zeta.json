@@ -1,0 +1,12 @@
+{
+  "name": "Radio Zeta",
+  "streamUrl": "https://streamingv2.shoutcast.com/radio-zeta_48.aac",
+  "homepageUrl": "https://radiozeta.rtl.it/",
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a6732a49-cd93-4211-8d2a-2f502ae57d91"
+  ],
+  "order": 115
+}

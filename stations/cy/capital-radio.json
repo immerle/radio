@@ -1,0 +1,12 @@
+{
+  "name": "Capital Radio",
+  "streamUrl": "https://radyo1.radyo-dinle.tc/8256/stream",
+  "homepageUrl": "https://www.nrgplay.com/radyolar",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5410588b-6614-48e6-9b88-8f372f8512f8"
+  ],
+  "order": 106
+}

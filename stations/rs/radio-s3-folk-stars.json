@@ -1,0 +1,12 @@
+{
+  "name": "Radio S3 Folk stars",
+  "streamUrl": "https://stream.radios.rs:9024/;",
+  "homepageUrl": "https://www.radios.rs/",
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d330d0b5-cd47-448b-a31a-6beba8523f02"
+  ],
+  "order": 108
+}

@@ -1,0 +1,12 @@
+{
+  "name": "AW Malta",
+  "streamUrl": "https://malta.radioantennaweb.com/Valletta",
+  "languages": [
+    "en",
+    "mt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f3143aef-d033-42a3-a416-64aa51bfb2a3"
+  ],
+  "order": 106
+}

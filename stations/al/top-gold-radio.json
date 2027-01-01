@@ -1,0 +1,9 @@
+{
+  "name": "Top Gold Radio",
+  "streamUrl": "https://live.topgold.al/topgold",
+  "homepageUrl": "https://www.topalbaniaradio.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/ef1bc7cb-cc36-4bbd-a78b-4223f58c50e7"
+  ],
+  "order": 106
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Radyo Sim",
+  "streamUrl": "https://live.enerjiplay.com/stream/radyosim",
+  "homepageUrl": "https://www.nrgplay.com/radyolar",
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1ed3fcdb-1931-49c2-b99b-012e82bdc0b5"
+  ],
+  "order": 107
+}

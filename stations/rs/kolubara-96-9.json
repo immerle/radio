@@ -1,0 +1,15 @@
+{
+  "name": "Kolubara 96.9",
+  "streamUrl": "https://kolubara.name.ba:8000/stream/1/",
+  "homepageUrl": "https://radiokolubara.rs/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1262ce65-aafd-4097-b508-fb3cf4e75a97"
+  ],
+  "order": 109
+}

@@ -1,0 +1,12 @@
+{
+  "name": "OK radio",
+  "streamUrl": "https://sslstream.okradio.net/;?type=http&nocache=8804",
+  "homepageUrl": "https://www.okradio.net/",
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c97e2821-9f9e-4ee3-b043-25823e459832"
+  ],
+  "order": 101
+}

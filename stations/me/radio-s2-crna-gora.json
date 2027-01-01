@@ -1,0 +1,12 @@
+{
+  "name": "Radio S2 Crna Gora",
+  "streamUrl": "https://stream.radios.rs:9010/;",
+  "homepageUrl": "https://www.radios.rs/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2baf5673-911f-4d34-840c-a3872991523d"
+  ],
+  "order": 107
+}

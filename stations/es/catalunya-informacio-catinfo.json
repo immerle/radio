@@ -1,0 +1,16 @@
+{
+  "name": "Catalunya Informació (Catinfo)",
+  "streamUrl": "https://shoutcast.ccma.cat/ccma/catalunyainformacioHD.mp3",
+  "homepageUrl": "https://www.catradio.cat/catinfo",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "ca"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/69bc7084-523c-11ea-be63-52543be04c81"
+  ],
+  "order": 111
+}

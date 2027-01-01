@@ -1,0 +1,14 @@
+{
+  "name": "Remember Radio",
+  "streamUrl": "https://sm1.streamingmovil.com:2199/proxy/webrr?mp=/WEB",
+  "homepageUrl": "https://radioremember.es/",
+  "genres": [
+    "dance"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/32becdea-e73a-4d1a-bb5f-587d403fe15b"
+  ]
+}

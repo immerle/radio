@@ -1,0 +1,9 @@
+{
+  "name": "Vanilla Radio Smooth Flavors",
+  "streamUrl": "https://smooth.vanillaradio.com:8032/live",
+  "homepageUrl": "https://www.vanillaradio.com/listen-smooth-flavors/",
+  "sources": [
+    "https://www.radio-browser.info/history/1e59df64-fe9a-4f40-924b-0659391dbec6"
+  ],
+  "order": 102
+}

@@ -1,0 +1,16 @@
+{
+  "name": "TSF Rádio Notícias",
+  "streamUrl": "https://directo.tsf.pt/tsfdirecto.mp3",
+  "homepageUrl": "https://www.tsf.pt/",
+  "genres": [
+    "sports",
+    "talk"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cc461784-3150-4a34-81c5-2116fe024740"
+  ],
+  "order": 102
+}
