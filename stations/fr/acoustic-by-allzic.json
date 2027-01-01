@@ -1,0 +1,16 @@
+{
+  "name": "Acoustic by Allzic",
+  "streamUrl": "https://allzic67.ice.infomaniak.ch/allzic67-128.mp3",
+  "homepageUrl": "https://www.allzicradio.com/player/listen/4333/acoustic-by-allzic",
+  "type": "web",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "owner": "Espace Développement",
+  "sources": [
+    "https://www.allzicradio.com/page/plus-infos"
+  ]
+}
