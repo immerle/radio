@@ -2,6 +2,7 @@
   "name": "Old School 94.1 FM",
   "streamUrl": "https://ec3.yesstreaming.net:4245/stream",
   "homepageUrl": "https://oldschoolfm784.wixsite.com/live",
+  "type": "broadcast",
   "genres": [
     "oldies",
     "dance",
@@ -10,8 +11,15 @@
   "languages": [
     "en"
   ],
+  "frequencies": [
+    "94.1 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/Oldschoolfm784"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/76025416-742b-443e-bf73-10fb5201b411"
+    "https://www.radio-browser.info/history/76025416-742b-443e-bf73-10fb5201b411",
+    "https://oldschoolfm784.wixsite.com/live"
   ],
   "order": 103
 }

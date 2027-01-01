@@ -9,8 +9,16 @@
   "languages": [
     "el"
   ],
+  "social": [
+    "https://www.facebook.com/skaigr",
+    "https://x.com/skaigr",
+    "https://www.instagram.com/skaigr",
+    "https://www.tiktok.com/@skai.greece",
+    "https://www.youtube.com/channel/UCmHgxU394HiIAsN1fMegqzw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2097a4c7-9886-4557-be56-e1c344341689"
+    "https://www.radio-browser.info/history/2097a4c7-9886-4557-be56-e1c344341689",
+    "https://www.skai.gr/"
   ],
   "order": 107
 }

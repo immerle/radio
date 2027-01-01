@@ -2,11 +2,22 @@
   "name": "Ethio FM 107.8",
   "streamUrl": "https://stream.zeno.fm/72y045deqeruv",
   "homepageUrl": "https://zeno.fm/radio/ethiofm107_8/",
+  "type": "broadcast",
   "languages": [
     "am"
   ],
+  "frequencies": [
+    "107.8 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/onelovebroadcast",
+    "https://x.com/EthioFM",
+    "https://www.instagram.com/ethiofmradio",
+    "https://www.youtube.com/channel/UCn4D20GPsAtNqN5bIC1BhFA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4cc6b1aa-5bf4-4fa6-87d2-9c687a854f8a"
+    "https://www.radio-browser.info/history/4cc6b1aa-5bf4-4fa6-87d2-9c687a854f8a",
+    "https://zeno.fm/radio/ethiofm107_8/"
   ],
   "order": 101
 }

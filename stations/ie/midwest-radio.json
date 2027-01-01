@@ -5,8 +5,21 @@
   "languages": [
     "en"
   ],
+  "wikidata": "Q6840914",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/MidWest_Radio",
+    "ga": "https://ga.wikipedia.org/wiki/Mid-West_Radio"
+  },
+  "social": [
+    "https://x.com/radiomidwest",
+    "https://www.youtube.com/@midwestradio9001",
+    "https://www.instagram.com/radiomidwest",
+    "https://www.tiktok.com/@midwestradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f72d4ff1-2da7-457b-a50b-6a41facab783"
+    "https://www.radio-browser.info/history/f72d4ff1-2da7-457b-a50b-6a41facab783",
+    "https://www.wikidata.org/wiki/Q6840914",
+    "https://www.midwestradio.ie/"
   ],
   "order": 106
 }

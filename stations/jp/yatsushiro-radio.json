@@ -8,7 +8,14 @@
   "languages": [
     "ja"
   ],
+  "social": [
+    "https://www.youtube.com/channel/UCXsClLB-lj-ULN2sPXYLEtw",
+    "https://x.com/GoodAIRradio",
+    "https://www.instagram.com/goodair_ken",
+    "https://www.facebook.com/ketanon"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/484cd5b8-d0d3-47cb-88e9-de96f723082e"
+    "https://www.radio-browser.info/history/484cd5b8-d0d3-47cb-88e9-de96f723082e",
+    "https://good-air.com/radiochannel/good-air-yatsushiro/"
   ]
 }

@@ -2,6 +2,7 @@
   "name": "101.4 HATAY TEMPO FM",
   "streamUrl": "https://sslyayin.netyayin.net:1215/stream",
   "homepageUrl": "http://hatayradyosu.com/tempo.html",
+  "type": "broadcast",
   "genres": [
     "rock",
     "folk"
@@ -9,6 +10,9 @@
   "languages": [
     "ar",
     "tr"
+  ],
+  "frequencies": [
+    "101.4 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/0730a3ce-73e4-4f39-b60c-ffeaa6ee1f1b"

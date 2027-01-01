@@ -2,8 +2,12 @@
   "name": "Mix 90.1 FM",
   "streamUrl": "https://streams.radiomast.io/aa758625-6c37-4a31-8262-b2bf84bbe17f?referer=onlinetingfm",
   "homepageUrl": "https://radiomast.io/",
+  "type": "broadcast",
   "languages": [
     "en"
+  ],
+  "frequencies": [
+    "90.1 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/620280be-9ec3-454e-9c04-aaf982313141"

@@ -5,8 +5,13 @@
   "genres": [
     "folk"
   ],
+  "social": [
+    "https://x.com/elclubdelapluma",
+    "https://www.facebook.com/elclubdelaplumaradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/96b0d68b-a57d-46e0-a33d-29b9238b07ae"
+    "https://www.radio-browser.info/history/96b0d68b-a57d-46e0-a33d-29b9238b07ae",
+    "https://elclubdelapluma.wordpress.com/"
   ],
   "order": 106
 }

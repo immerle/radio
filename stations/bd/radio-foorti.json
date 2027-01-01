@@ -8,8 +8,20 @@
   "languages": [
     "bn"
   ],
+  "wikidata": "Q3346865",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Foorti",
+    "bn": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%93_%E0%A6%AB%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF",
+    "id": "https://id.wikipedia.org/wiki/Radio_Foorti"
+  },
+  "social": [
+    "https://www.facebook.com/Radio.Foorti",
+    "https://www.instagram.com/radiofoorti"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/79faaa2b-9edb-44c6-a265-09cd7758306f"
+    "https://www.radio-browser.info/history/79faaa2b-9edb-44c6-a265-09cd7758306f",
+    "https://www.wikidata.org/wiki/Q3346865",
+    "https://radiofoorti.fm/"
   ],
   "order": 101
 }

@@ -2,12 +2,16 @@
   "name": "Win Radio 101.1 FM",
   "streamUrl": "https://stream.radio.co/s9f46a9bb1/listen?ver=319331",
   "homepageUrl": "http://www.winradio101.com/",
+  "type": "broadcast",
   "genres": [
     "world",
     "news"
   ],
   "languages": [
     "en"
+  ],
+  "frequencies": [
+    "101.1 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/c1f71573-d0d4-4edb-b174-310af2e5fa34"

@@ -2,7 +2,15 @@
   "name": "Movie Soundtracks Hits Radio @ 1.fm",
   "streamUrl": "https://strm112.1.fm/moviesoundtracks_mobile_mp3",
   "homepageUrl": "https://www.1.fm/station/moviesoundtracks",
+  "genres": [
+    "hits"
+  ],
+  "social": [
+    "https://www.facebook.com/1DotFM",
+    "https://www.instagram.com/onedotfmradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/df8ca5a9-0a2b-4bfc-a5dd-b9af4b2b4ebf"
+    "https://www.radio-browser.info/history/df8ca5a9-0a2b-4bfc-a5dd-b9af4b2b4ebf",
+    "https://www.1.fm/station/moviesoundtracks"
   ]
 }

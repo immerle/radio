@@ -5,8 +5,14 @@
   "genres": [
     "pop"
   ],
+  "social": [
+    "https://www.instagram.com/soggydollarbar",
+    "https://www.tiktok.com/@soggydollarbar",
+    "https://www.youtube.com/channel/UC-CrxJnHPaM4tm2haTibUZA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f85f92b5-7a8b-4d1b-a907-5ebce693507d"
+    "https://www.radio-browser.info/history/f85f92b5-7a8b-4d1b-a907-5ebce693507d",
+    "https://www.soggydollar.com/radio"
   ],
   "order": 101
 }

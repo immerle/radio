@@ -5,10 +5,25 @@
   "genres": [
     "news"
   ],
+  "city": "Ajaccio",
   "languages": [
     "co"
   ],
+  "wikidata": "Q2840273",
+  "wikipedia": {
+    "co": "https://co.wikipedia.org/wiki/Alta_Frequenza",
+    "it": "https://it.wikipedia.org/wiki/Alta_Frequenza"
+  },
+  "social": [
+    "https://x.com/alta_frequenza",
+    "https://www.facebook.com/altafrequenzacorsica",
+    "https://www.instagram.com/alta.frequenza",
+    "https://www.youtube.com/channel/UCu3rX9SQhasZZSQM4gOdP3A",
+    "https://www.tiktok.com/@altafrequenza1"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3664c748-7d47-4079-aa4f-21ea035b2931"
+    "https://www.radio-browser.info/history/3664c748-7d47-4079-aa4f-21ea035b2931",
+    "https://www.wikidata.org/wiki/Q2840273",
+    "https://www.alta-frequenza.corsica/"
   ]
 }

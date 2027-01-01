@@ -5,8 +5,20 @@
   "languages": [
     "es"
   ],
+  "wikidata": "Q19883954",
+  "wikipedia": {
+    "es": "https://es.wikipedia.org/wiki/Techno_Live_Sets"
+  },
+  "social": [
+    "https://x.com/technolivesets",
+    "https://www.facebook.com/technolivesets",
+    "https://www.instagram.com/technolivesets",
+    "https://www.youtube.com/channel/UCMhr1bik6Z8TJKZDk9jt7wQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2f7feb09-8e0e-4aae-ad68-d1856aa1ba5d"
+    "https://www.radio-browser.info/history/2f7feb09-8e0e-4aae-ad68-d1856aa1ba5d",
+    "https://www.wikidata.org/wiki/Q19883954",
+    "https://www.techno-livesets.com/radio/"
   ],
   "order": 115
 }

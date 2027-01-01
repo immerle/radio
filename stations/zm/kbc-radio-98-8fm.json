@@ -5,8 +5,12 @@
   "genres": [
     "religious"
   ],
+  "social": [
+    "https://www.youtube.com/@kbcfmradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b5e3ca72-0f59-4fe0-b730-95a2ce6da572"
+    "https://www.radio-browser.info/history/b5e3ca72-0f59-4fe0-b730-95a2ce6da572",
+    "https://kbcfm.co.zm/"
   ],
   "order": 105
 }

@@ -10,7 +10,11 @@
     "es",
     "eu"
   ],
+  "social": [
+    "https://mastodon.social/@punkirratia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/06abe7de-1aec-4e81-a130-7714925ce316"
+    "https://www.radio-browser.info/history/06abe7de-1aec-4e81-a130-7714925ce316",
+    "https://punkirratia.net/"
   ]
 }

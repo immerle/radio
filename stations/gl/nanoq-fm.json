@@ -6,8 +6,13 @@
     "da",
     "kl"
   ],
+  "social": [
+    "https://www.facebook.com/NanoqMedia",
+    "https://www.instagram.com/nanoqmedia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6f8cd75b-b97f-481b-a194-9fec9deaee29"
+    "https://www.radio-browser.info/history/6f8cd75b-b97f-481b-a194-9fec9deaee29",
+    "https://nanoqmedia.gl/da/radio/"
   ],
   "order": 102
 }

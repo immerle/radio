@@ -1,6 +1,9 @@
 {
   "name": "Haitian Hit Promo HHP",
   "streamUrl": "https://stream.zeno.fm/qv9i2wer35muv",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "fr",
     "ht"

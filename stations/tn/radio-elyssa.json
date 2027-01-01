@@ -9,8 +9,16 @@
   "languages": [
     "ar"
   ],
+  "social": [
+    "https://www.youtube.com/@elyssatunisia",
+    "https://www.facebook.com/ElyssaTunisia",
+    "https://www.instagram.com/elyssatunisia",
+    "https://www.tiktok.com/@elyssatunisia",
+    "https://x.com/elyssatunisia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/06236334-a972-436b-bb36-7f0c91765520"
+    "https://www.radio-browser.info/history/06236334-a972-436b-bb36-7f0c91765520",
+    "https://elyssatv.com/"
   ],
   "order": 104
 }

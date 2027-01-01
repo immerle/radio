@@ -8,7 +8,20 @@
   "languages": [
     "de"
   ],
+  "founded": 1949,
+  "wikidata": "Q1632263",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Hr1",
+    "de": "https://de.wikipedia.org/wiki/Hr1",
+    "fr": "https://fr.wikipedia.org/wiki/Hr1",
+    "ru": "https://ru.wikipedia.org/wiki/Hr1"
+  },
+  "social": [
+    "https://www.facebook.com/hr1"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ea4bc0ca-1cd0-43f0-b774-b7ae520a5615"
+    "https://www.radio-browser.info/history/ea4bc0ca-1cd0-43f0-b774-b7ae520a5615",
+    "https://www.wikidata.org/wiki/Q1632263",
+    "https://www.hr1.de/"
   ]
 }

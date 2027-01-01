@@ -2,7 +2,49 @@
   "name": "Tok FM",
   "streamUrl": "https://radiostream.pl/tuba10-2.mp3",
   "homepageUrl": "https://www.tokfm.pl/",
+  "type": "broadcast",
+  "description": {
+    "en": "Tok FM is a radio station based in Warsaw (Poland), created in 1998.",
+    "fr": "Tok FM est une station de radio basée à Warsaw (Pologne), créée en 1998."
+  },
+  "city": "Warsaw",
+  "founded": 1998,
+  "frequencies": [
+    "93.9 FM",
+    "98.5 FM",
+    "95.8 FM",
+    "89.2 FM",
+    "97.8 FM",
+    "95.2 FM",
+    "87.9 FM",
+    "97.4 FM",
+    "94.9 FM",
+    "102.9 FM",
+    "93.8 FM",
+    "96.9 FM",
+    "101.2 FM",
+    "97.7 FM",
+    "104 FM",
+    "93.6 FM",
+    "99.3 FM",
+    "88.2 FM",
+    "105.4 FM"
+  ],
+  "wikidata": "Q7831359",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Tok_FM",
+    "pl": "https://pl.wikipedia.org/wiki/Tok_FM"
+  },
+  "social": [
+    "https://www.facebook.com/tokfm",
+    "https://bsky.app/profile/tokfm.bsky.social",
+    "https://www.instagram.com/radiotokfm",
+    "https://www.tiktok.com/@radio_tok_fm",
+    "https://x.com/Radio_TOK_FM"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/00dc9649-868b-43a8-9119-28a9b4d962e2"
+    "https://www.radio-browser.info/history/00dc9649-868b-43a8-9119-28a9b4d962e2",
+    "https://www.wikidata.org/wiki/Q7831359",
+    "https://www.tokfm.pl/"
   ]
 }

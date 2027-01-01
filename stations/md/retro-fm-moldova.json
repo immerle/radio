@@ -9,8 +9,12 @@
     "ro",
     "ru"
   ],
+  "social": [
+    "https://www.facebook.com/retrofmmd"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/91900e91-4864-4ff0-b782-50817669c4ac"
+    "https://www.radio-browser.info/history/91900e91-4864-4ff0-b782-50817669c4ac",
+    "https://retrofm.md/"
   ],
   "order": 105
 }

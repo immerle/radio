@@ -5,8 +5,14 @@
   "genres": [
     "religious"
   ],
+  "social": [
+    "https://x.com/zimNETradioTeam",
+    "https://www.facebook.com/zimbabwegospelchannel",
+    "https://www.youtube.com/channel/UC_AsCW-xCjNVPE1bWqg19VA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4951bb3b-5ca1-478f-a0a2-0f461196e9d7"
+    "https://www.radio-browser.info/history/4951bb3b-5ca1-478f-a0a2-0f461196e9d7",
+    "https://zimnetradio.net/gospelchannel/"
   ],
   "order": 104
 }

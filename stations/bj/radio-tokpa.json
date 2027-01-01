@@ -6,11 +6,27 @@
     "news",
     "talk"
   ],
+  "description": {
+    "en": "Radio Tokpa is a radio station based in Cotonou (Benin), created in 1999. On air: news, talk.",
+    "fr": "Radio Tokpa est une station de radio basée à Cotonou (Bénin), créée en 1999. À l’antenne : info, débats."
+  },
+  "city": "Cotonou",
   "languages": [
     "fr"
   ],
+  "founded": 1999,
+  "wikidata": "Q108117905",
+  "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Tokpa"
+  },
+  "social": [
+    "https://x.com/radiotokpa",
+    "https://www.facebook.com/www.radiotokpa.info"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/77bf6ec1-82f4-4ffe-acf7-6d1928f97751"
+    "https://www.radio-browser.info/history/77bf6ec1-82f4-4ffe-acf7-6d1928f97751",
+    "https://www.wikidata.org/wiki/Q108117905",
+    "https://radiotokpa.info/"
   ],
   "order": 108
 }

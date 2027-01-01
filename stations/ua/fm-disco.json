@@ -10,8 +10,22 @@
   "languages": [
     "uk"
   ],
+  "wikidata": "Q12146743",
+  "wikipedia": {
+    "uk": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BB%D0%BE%D0%B4%D1%96%D1%8F_FM"
+  },
+  "social": [
+    "https://x.com/MelodiaFM_ua",
+    "https://www.facebook.com/melodiafm.ua",
+    "https://www.instagram.com/melodiafm.ua",
+    "https://www.tiktok.com/@melodiafm.ua",
+    "https://www.youtube.com/channel/UCFUlN0eB2thG8GND0ouW_vA",
+    "https://www.threads.net/@melodiafm.ua"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/250cc9ba-b1e4-4938-a073-f6bcea3102bc"
+    "https://www.radio-browser.info/history/250cc9ba-b1e4-4938-a073-f6bcea3102bc",
+    "https://www.wikidata.org/wiki/Q12146743",
+    "https://www.melodiafm.ua/music/"
   ],
   "order": 106
 }

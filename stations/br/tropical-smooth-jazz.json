@@ -5,8 +5,14 @@
   "genres": [
     "jazz"
   ],
+  "social": [
+    "https://x.com/@JazzTropic68475",
+    "https://www.instagram.com/tropicalsmoothjazz",
+    "https://www.facebook.com/tropicalsmoothjazz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c7d6315c-3bcd-40f6-a1b5-4bc1c8efecee"
+    "https://www.radio-browser.info/history/c7d6315c-3bcd-40f6-a1b5-4bc1c8efecee",
+    "https://tropicalsmoothjazz.com/"
   ],
   "order": 111
 }

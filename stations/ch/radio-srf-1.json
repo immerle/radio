@@ -6,11 +6,29 @@
     "news",
     "pop"
   ],
+  "description": {
+    "en": "Radio SRF 1 is a radio station based in Zurich (Switzerland), created in 1931. Owner: Schweizer Radio und Fernsehen. On air: news, pop.",
+    "fr": "Radio SRF 1 est une station de radio basée à Zurich (Suisse), créée en 1931. Propriétaire : Schweizer Radio und Fernsehen. À l’antenne : info, pop."
+  },
+  "city": "Zurich",
   "languages": [
     "de"
   ],
+  "founded": 1931,
+  "owner": "Schweizer Radio und Fernsehen",
+  "wikidata": "Q577689",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_SRF_1",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88_%D8%A3%D8%B3_%D8%A2%D8%B1_%D8%A3%D9%81_1",
+    "de": "https://de.wikipedia.org/wiki/Radio_SRF_1",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_SRF_1",
+    "it": "https://it.wikipedia.org/wiki/Radio_SRF_1",
+    "pl": "https://pl.wikipedia.org/wiki/Radio_SRF_1",
+    "tr": "https://tr.wikipedia.org/wiki/Radio_SRF_1"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/8f076a3b-5b85-4fc4-8989-a629caf2d912"
+    "https://www.radio-browser.info/history/8f076a3b-5b85-4fc4-8989-a629caf2d912",
+    "https://www.wikidata.org/wiki/Q577689"
   ],
   "order": 113
 }

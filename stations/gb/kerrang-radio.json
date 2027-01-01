@@ -7,10 +7,27 @@
     "metal",
     "rock"
   ],
+  "description": {
+    "en": "Kerrang! Radio is a radio station from the United Kingdom, created in 2004. Owner: Bauer Media Audio UK. On air: indie, metal, rock.",
+    "fr": "Kerrang! Radio est une station de radio (Royaume-Uni), créée en 2004. Propriétaire : Bauer Media Audio UK. À l’antenne : indé, metal, rock."
+  },
   "languages": [
     "en"
   ],
+  "founded": 2004,
+  "owner": "Bauer Media Audio UK",
+  "wikidata": "Q6394349",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Kerrang!_Radio"
+  },
+  "social": [
+    "https://www.facebook.com/kerrangradio",
+    "https://x.com/kerrangradio",
+    "https://www.instagram.com/kerrangradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/147cfb7b-2442-4c23-887f-8092d24791a8"
+    "https://www.radio-browser.info/history/147cfb7b-2442-4c23-887f-8092d24791a8",
+    "https://www.wikidata.org/wiki/Q6394349",
+    "https://www.hellorayo.co.uk/kerrang"
   ]
 }

@@ -2,6 +2,7 @@
   "name": "L'essentiel",
   "streamUrl": "https://n08-eu1.rcs.revma.com/rfwscbz9tepwv",
   "homepageUrl": "https://www.lessentielradio.lu/",
+  "type": "broadcast",
   "genres": [
     "pop",
     "rock"
@@ -9,8 +10,27 @@
   "languages": [
     "fr"
   ],
+  "frequencies": [
+    "94.3 FM",
+    "95.6 FM",
+    "97.5 FM",
+    "103.4 FM",
+    "104.2 FM",
+    "105.6 FM"
+  ],
+  "wikidata": "Q20572940",
+  "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/L%27Essentiel_(Luxembourg)",
+    "lb": "https://lb.wikipedia.org/wiki/L%27essentiel_Radio"
+  },
+  "social": [
+    "https://www.facebook.com/lessentielradio",
+    "https://www.instagram.com/lessentiel.radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/09a2a73b-232b-46e3-8efe-64f8749816b8"
+    "https://www.radio-browser.info/history/09a2a73b-232b-46e3-8efe-64f8749816b8",
+    "https://www.wikidata.org/wiki/Q20572940",
+    "https://www.lessentielradio.lu/"
   ],
   "order": 104
 }

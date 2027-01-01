@@ -5,8 +5,14 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.instagram.com/blazin_nation_slu",
+    "https://www.facebook.com/blazination",
+    "https://www.tiktok.com/@blazin993"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c1056cd6-a7c1-461e-9b53-72ecfd7a250e"
+    "https://www.radio-browser.info/history/c1056cd6-a7c1-461e-9b53-72ecfd7a250e",
+    "https://www.blazin993.com/"
   ],
   "order": 102
 }

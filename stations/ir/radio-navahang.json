@@ -8,8 +8,14 @@
   "languages": [
     "fa"
   ],
+  "social": [
+    "https://www.facebook.com/navahang",
+    "https://x.com/Navahang",
+    "https://www.instagram.com/navahang"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/aa408a3b-3d07-415d-8af1-a60b64e07043"
+    "https://www.radio-browser.info/history/aa408a3b-3d07-415d-8af1-a60b64e07043",
+    "https://www.navahang.com/"
   ],
   "order": 101
 }

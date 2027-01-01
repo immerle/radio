@@ -2,8 +2,14 @@
   "name": "RCV+ Radio Cabo Verde Jovem",
   "streamUrl": "https://a8.my-control-panel.com:8670/radio.mp3",
   "homepageUrl": "https://www.rtc.cv/rcvm",
+  "social": [
+    "https://www.facebook.com/rtc.caboverde",
+    "https://www.instagram.com/rtc.caboverde",
+    "https://www.youtube.com/c/RTCCaboVerde"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d0cdbba0-70d5-45d8-ac11-ad9c8008a15d"
+    "https://www.radio-browser.info/history/d0cdbba0-70d5-45d8-ac11-ad9c8008a15d",
+    "https://www.rtc.cv/rcvm"
   ],
   "order": 101
 }

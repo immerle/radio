@@ -8,8 +8,14 @@
   "languages": [
     "he"
   ],
+  "social": [
+    "https://www.instagram.com/radiodarom",
+    "https://x.com/radiodarom97",
+    "https://www.youtube.com/channel/UCAO_tqT1fnnclZR_lFQ3jkg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/91929581-befa-4f52-bb5b-07cb376906d5"
+    "https://www.radio-browser.info/history/91929581-befa-4f52-bb5b-07cb376906d5",
+    "https://www.radiodarom.co.il/"
   ],
   "order": 110
 }

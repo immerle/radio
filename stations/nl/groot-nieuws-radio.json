@@ -5,11 +5,24 @@
   "genres": [
     "religious"
   ],
+  "city": "Veenendaal",
   "languages": [
     "nl"
   ],
+  "wikidata": "Q1978073",
+  "wikipedia": {
+    "nl": "https://nl.wikipedia.org/wiki/Groot_Nieuws_Radio"
+  },
+  "social": [
+    "https://x.com/grootnieuwsnl",
+    "https://www.facebook.com/GrootNieuwsRadio",
+    "https://www.instagram.com/grootnieuwsradio",
+    "https://www.youtube.com/user/grootnieuwsradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ead62101-c57c-4841-9677-8500f9097091"
+    "https://www.radio-browser.info/history/ead62101-c57c-4841-9677-8500f9097091",
+    "https://www.wikidata.org/wiki/Q1978073",
+    "https://www.grootnieuwsradio.nl/"
   ],
   "order": 111
 }

@@ -2,14 +2,29 @@
   "name": "Коммерсантъ FM 93.6",
   "streamUrl": "https://kommersant77.hostingradio.ru:8085/kommersant128.mp3",
   "homepageUrl": "https://www.kommersant.ru/fm",
+  "type": "broadcast",
   "genres": [
     "news",
     "talk"
   ],
+  "description": {
+    "en": "Коммерсантъ FM 93.6 is a radio station from Russia, created in 2010. Owner: Kommersant publishing house. On air: news, talk.",
+    "fr": "Коммерсантъ FM 93.6 est une station de radio (Russie), créée en 2010. Propriétaire : Kommersant publishing house. À l’antenne : info, débats."
+  },
   "languages": [
     "ru"
   ],
+  "founded": 2010,
+  "owner": "Kommersant publishing house",
+  "frequencies": [
+    "93.6 FM"
+  ],
+  "wikidata": "Q4229783",
+  "wikipedia": {
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BC%D0%B5%D1%80%D1%81%D0%B0%D0%BD%D1%82%D1%8A_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/756183e3-cc68-4195-b2c7-531a6cbc2f5a"
+    "https://www.radio-browser.info/history/756183e3-cc68-4195-b2c7-531a6cbc2f5a",
+    "https://www.wikidata.org/wiki/Q4229783"
   ]
 }

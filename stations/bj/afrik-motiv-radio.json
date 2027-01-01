@@ -10,8 +10,13 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://x.com/AfrikMotiv",
+    "https://www.youtube.com/@afrikmotiv"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c75695e3-b8e8-4ad1-a97e-af5395ff762f"
+    "https://www.radio-browser.info/history/c75695e3-b8e8-4ad1-a97e-af5395ff762f",
+    "https://afrikmotiv.com/"
   ],
   "order": 105
 }

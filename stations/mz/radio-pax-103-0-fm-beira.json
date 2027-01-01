@@ -2,11 +2,15 @@
   "name": "Rádio Pax 103.0 FM Beira",
   "streamUrl": "https://stream.zeno.fm/bonahzgzkkqtv",
   "homepageUrl": "https://radiopax.org/",
+  "type": "broadcast",
   "genres": [
     "religious"
   ],
   "languages": [
     "pt"
+  ],
+  "frequencies": [
+    "103.0 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/3e5681b9-3777-4393-b352-f194a354a103"

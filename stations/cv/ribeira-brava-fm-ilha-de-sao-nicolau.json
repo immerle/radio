@@ -2,8 +2,13 @@
   "name": "Ribeira Brava FM - Ilha de Sao Nicolau",
   "streamUrl": "https://sc1.xdevel.com/ribeirabrava",
   "homepageUrl": "https://ribeirabravafm.com/",
+  "social": [
+    "https://www.facebook.com/radioribeirabravafm",
+    "https://www.instagram.com/radioribeirabrava"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/347ac67e-7d17-4c3f-aa66-43ed5df5972a"
+    "https://www.radio-browser.info/history/347ac67e-7d17-4c3f-aa66-43ed5df5972a",
+    "https://ribeirabravafm.com/"
   ],
   "order": 105
 }

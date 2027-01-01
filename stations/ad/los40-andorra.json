@@ -9,8 +9,17 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.instagram.com/los40spain",
+    "https://www.tiktok.com/@los40spain",
+    "https://www.youtube.com/channel/UCDwjiSF4qEb3aeT3ZLkPc_Q",
+    "https://x.com/los40",
+    "https://www.facebook.com/los40",
+    "https://www.twitch.tv/los40_spain"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/64694da4-afbe-494b-a3d0-7170a63c0c1d"
+    "https://www.radio-browser.info/history/64694da4-afbe-494b-a3d0-7170a63c0c1d",
+    "https://los40.com/"
   ],
   "order": 106
 }

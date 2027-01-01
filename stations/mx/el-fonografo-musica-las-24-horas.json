@@ -10,8 +10,15 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/ElFonografoMX",
+    "https://www.instagram.com/ElFonografo",
+    "https://www.youtube.com/@ElFonografo690AM",
+    "https://x.com/ElFonografo"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/377f5932-431b-4a06-b21a-2c85d9e0d26b"
+    "https://www.radio-browser.info/history/377f5932-431b-4a06-b21a-2c85d9e0d26b",
+    "https://elfonografo.mx/"
   ],
   "order": 107
 }

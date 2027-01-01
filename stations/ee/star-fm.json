@@ -5,8 +5,13 @@
   "languages": [
     "et"
   ],
+  "wikidata": "Q12375341",
+  "wikipedia": {
+    "et": "https://et.wikipedia.org/wiki/Star_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/619c88a6-f858-4c39-861e-da47fcd77b85"
+    "https://www.radio-browser.info/history/619c88a6-f858-4c39-861e-da47fcd77b85",
+    "https://www.wikidata.org/wiki/Q12375341"
   ],
   "order": 102
 }

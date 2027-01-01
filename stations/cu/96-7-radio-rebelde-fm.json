@@ -2,15 +2,44 @@
   "name": "96.7 Radio Rebelde FM",
   "streamUrl": "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F",
   "homepageUrl": "https://radiorebelde.cu/",
+  "type": "broadcast",
   "genres": [
     "news",
     "talk"
   ],
+  "description": {
+    "en": "96.7 Radio Rebelde FM is a radio station based in Havana (Cuba), created in 1958. On air: news, talk.",
+    "fr": "96.7 Radio Rebelde FM est une station de radio basée à Havana (Cuba), créée en 1958. À l’antenne : info, débats."
+  },
+  "city": "Havana",
   "languages": [
     "es"
   ],
+  "founded": 1958,
+  "frequencies": [
+    "96.7 FM"
+  ],
+  "wikidata": "Q1806477",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Rebelde",
+    "bg": "https://bg.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE_%D0%A0%D0%B5%D0%B1%D0%B5%D0%BB%D0%B4%D0%B5",
+    "ca": "https://ca.wikipedia.org/wiki/Radio_Rebelde",
+    "de": "https://de.wikipedia.org/wiki/Radio_Rebelde",
+    "eo": "https://eo.wikipedia.org/wiki/Radio_Rebelde",
+    "es": "https://es.wikipedia.org/wiki/Radio_Rebelde",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Rebelde",
+    "id": "https://id.wikipedia.org/wiki/Radio_Rebelde",
+    "pt": "https://pt.wikipedia.org/wiki/Radio_Rebelde",
+    "sv": "https://sv.wikipedia.org/wiki/Radio_Rebelde",
+    "tr": "https://tr.wikipedia.org/wiki/Radio_Rebelde",
+    "zh": "https://zh.wikipedia.org/wiki/%E8%B5%B7%E4%B9%89%E7%94%B5%E5%8F%B0"
+  },
+  "social": [
+    "https://www.instagram.com/radiorebeldecu"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fe653321-02bc-47ed-9102-f50e1abc5479"
+    "https://www.radio-browser.info/history/fe653321-02bc-47ed-9102-f50e1abc5479",
+    "https://www.wikidata.org/wiki/Q1806477"
   ],
   "order": 103
 }

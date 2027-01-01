@@ -5,8 +5,12 @@
   "genres": [
     "metal"
   ],
+  "social": [
+    "https://www.facebook.com/metalzoneradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4340f942-c877-4b60-9d2e-e628db62f761"
+    "https://www.radio-browser.info/history/4340f942-c877-4b60-9d2e-e628db62f761",
+    "https://metalzone.radio.br/"
   ],
   "order": 112
 }

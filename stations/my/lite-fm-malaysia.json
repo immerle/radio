@@ -9,7 +9,14 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/LITEdotmy",
+    "https://www.instagram.com/lite.my",
+    "https://x.com/litedotmy",
+    "https://www.youtube.com/c/lite-malaysia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/90eeaa14-f579-49d6-b7c5-8ff10d506c66"
+    "https://www.radio-browser.info/history/90eeaa14-f579-49d6-b7c5-8ff10d506c66",
+    "https://lite.syok.my/"
   ]
 }

@@ -2,11 +2,36 @@
   "name": "Radios 100FM רדיוס",
   "streamUrl": "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio",
   "homepageUrl": "https://www.100fm.co.il/",
+  "type": "broadcast",
+  "description": {
+    "en": "Radios 100FM רדיוס is a radio station based in Rosh HaAyin (Israel), created in 1995. Owner: David Ben Basat.",
+    "fr": "Radios 100FM רדיוס est une station de radio basée à Rosh HaAyin (Israël), créée en 1995. Propriétaire : David Ben Basat."
+  },
+  "city": "Rosh HaAyin",
   "languages": [
     "he"
   ],
+  "founded": 1995,
+  "owner": "David Ben Basat",
+  "frequencies": [
+    "100 FM"
+  ],
+  "wikidata": "Q6780828",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radios_100FM",
+    "fr": "https://fr.wikipedia.org/wiki/Radious_100FM",
+    "he": "https://he.wikipedia.org/wiki/%D7%A8%D7%93%D7%99%D7%95%D7%A1_100FM"
+  },
+  "social": [
+    "https://www.instagram.com/radios100fm",
+    "https://www.facebook.com/100fmradios",
+    "https://x.com/radios100",
+    "https://www.tiktok.com/@radios100fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5ae9af57-5254-44c7-8632-8d638468ca38"
+    "https://www.radio-browser.info/history/5ae9af57-5254-44c7-8632-8d638468ca38",
+    "https://www.wikidata.org/wiki/Q6780828",
+    "https://www.100fm.co.il/"
   ],
   "order": 105
 }

@@ -2,8 +2,15 @@
   "name": "Radio 41",
   "streamUrl": "https://stream20.usastreams.com:7008/;",
   "homepageUrl": "https://www.radio41.com.uy/",
+  "social": [
+    "https://www.facebook.com/radio41sj",
+    "https://www.youtube.com/user/1360AMradio41",
+    "https://x.com/radio41sj",
+    "https://www.instagram.com/radio41sj"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/49777892-8a22-4806-b509-d3d2d0f7edb1"
+    "https://www.radio-browser.info/history/49777892-8a22-4806-b509-d3d2d0f7edb1",
+    "https://www.radio41.com.uy/"
   ],
   "order": 107
 }

@@ -2,8 +2,13 @@
   "name": "Club FM Kosova",
   "streamUrl": "https://cp1.sednastream.com/proxy/clubfmkosova?mp=/stream",
   "homepageUrl": "https://clubfm.al/",
+  "social": [
+    "https://www.twitch.tv/clubfmalbania",
+    "https://www.tiktok.com/@radioclubfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/560f9371-4859-4552-9c9b-fcdbfe18d39c"
+    "https://www.radio-browser.info/history/560f9371-4859-4552-9c9b-fcdbfe18d39c",
+    "https://clubfm.al/"
   ],
   "order": 105
 }

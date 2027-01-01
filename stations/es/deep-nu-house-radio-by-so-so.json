@@ -10,7 +10,12 @@
     "en",
     "es"
   ],
+  "social": [
+    "https://www.youtube.com/c/DeepNuHouseSOSO",
+    "https://www.facebook.com/SOandSO.Deep.Nu.House"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/21ebd718-0d21-41dd-899c-56fd80f005ab"
+    "https://www.radio-browser.info/history/21ebd718-0d21-41dd-899c-56fd80f005ab",
+    "https://deepnuhouse.com/"
   ]
 }

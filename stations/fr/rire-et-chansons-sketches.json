@@ -2,7 +2,27 @@
   "name": "Rire et Chansons Sketches",
   "streamUrl": "https://streaming.nrjaudio.fm/ou8oqegk7oiu?aw_0_1st.station=Rire-Chansons-SKETCHES&origine=mytuner",
   "homepageUrl": "https://www.rireetchansons.fr/webradios/mur-des-radios/rire-et-chansons-sketches",
+  "description": {
+    "en": "Rire et Chansons Sketches is a radio station from France, created in 1989. Owner: NRJ Group.",
+    "fr": "Rire et Chansons Sketches est une station de radio (France), créée en 1989. Propriétaire : NRJ Group."
+  },
+  "founded": 1989,
+  "owner": "NRJ Group",
+  "wikidata": "Q3433078",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Rire_%26_Chansons",
+    "fr": "https://fr.wikipedia.org/wiki/Rire_et_Chansons"
+  },
+  "social": [
+    "https://x.com/rirechansons",
+    "https://www.facebook.com/Rirechansons",
+    "https://www.youtube.com/c/rireetchansons_officiel",
+    "https://www.instagram.com/rireetchansons",
+    "https://www.tiktok.com/@rireetchansons"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1b60b688-13b5-4eeb-8fa4-ce0fb2cf813d"
+    "https://www.radio-browser.info/history/1b60b688-13b5-4eeb-8fa4-ce0fb2cf813d",
+    "https://www.wikidata.org/wiki/Q3433078",
+    "https://www.rireetchansons.fr/webradios/mur-des-radios/rire-et-chansons-sketches"
   ]
 }

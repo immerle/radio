@@ -8,8 +8,12 @@
   "languages": [
     "ha"
   ],
+  "social": [
+    "https://www.youtube.com/channel/UC3hBLSdeS1bplVVxIONShlw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e1cc37a7-d71b-4b71-91fa-93026fc98675"
+    "https://www.radio-browser.info/history/e1cc37a7-d71b-4b71-91fa-93026fc98675",
+    "https://www.hakkaradio.org.tw/"
   ],
   "order": 109
 }

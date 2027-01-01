@@ -9,8 +9,16 @@
   "languages": [
     "sk"
   ],
+  "founded": 2009,
+  "wikidata": "Q568660",
+  "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/R%C3%A1dio_Litera",
+    "pl": "https://pl.wikipedia.org/wiki/R%C3%A1dio_Litera",
+    "sk": "https://sk.wikipedia.org/wiki/R%C3%A1dio_Litera"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/9085bd94-5e3d-4d15-a223-0588c235e11e"
+    "https://www.radio-browser.info/history/9085bd94-5e3d-4d15-a223-0588c235e11e",
+    "https://www.wikidata.org/wiki/Q568660"
   ],
   "order": 107
 }

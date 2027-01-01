@@ -7,7 +7,15 @@
     "sports",
     "electronic"
   ],
+  "social": [
+    "https://www.youtube.com/@SlowEnglishFM",
+    "https://www.twitch.tv/slowenglishfm",
+    "https://www.instagram.com/slowenglish.fm",
+    "https://www.tiktok.com/@slowenglish.fm",
+    "https://x.com/slowenglishfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/49476d42-0ff1-4de2-b083-0c55a7231d55"
+    "https://www.radio-browser.info/history/49476d42-0ff1-4de2-b083-0c55a7231d55",
+    "https://slowenglish.fm/"
   ]
 }

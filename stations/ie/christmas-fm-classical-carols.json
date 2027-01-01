@@ -8,8 +8,15 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.instagram.com/christmasfm",
+    "https://www.tiktok.com/@christmasfm",
+    "https://www.threads.net/@christmasfm",
+    "https://www.facebook.com/christmasfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c422abf3-929d-41bc-9d39-bffdf56b7a7e"
+    "https://www.radio-browser.info/history/c422abf3-929d-41bc-9d39-bffdf56b7a7e",
+    "https://christmasfm.com/"
   ],
   "order": 102
 }

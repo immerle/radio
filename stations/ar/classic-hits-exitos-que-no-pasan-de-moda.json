@@ -9,8 +9,13 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/ClassicHitsbb",
+    "https://www.instagram.com/classichitsbb"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ed1d2dae-a530-46d5-83b4-1002795bb54c"
+    "https://www.radio-browser.info/history/ed1d2dae-a530-46d5-83b4-1002795bb54c",
+    "https://zeno.fm/radio/Classic-Hits/"
   ],
   "order": 114
 }

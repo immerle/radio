@@ -11,8 +11,16 @@
     "de",
     "en"
   ],
+  "social": [
+    "https://www.instagram.com/radiofm4",
+    "https://www.tiktok.com/@radiofm4",
+    "https://www.facebook.com/radioFM4",
+    "https://bsky.app/profile/fm4.orf.at",
+    "https://x.com/radiofm4"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1e13ed4e-daa9-4728-8550-e08d89c1c8e7"
+    "https://www.radio-browser.info/history/1e13ed4e-daa9-4728-8550-e08d89c1c8e7",
+    "https://fm4.orf.at/"
   ],
   "order": 102
 }

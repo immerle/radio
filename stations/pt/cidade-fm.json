@@ -2,8 +2,30 @@
   "name": "Cidade FM",
   "streamUrl": "https://stream-icy.bauermedia.pt/cidade.mp3",
   "homepageUrl": "https://cidade.fm/",
+  "description": {
+    "en": "Cidade FM is a radio station from Portugal, created in 1992. Owner: Media Capital.",
+    "fr": "Cidade FM est une station de radio (Portugal), créée en 1992. Propriétaire : Media Capital."
+  },
+  "founded": 1992,
+  "owner": "Media Capital",
+  "wikidata": "Q2972305",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Cidade_FM",
+    "es": "https://es.wikipedia.org/wiki/Cidade_FM",
+    "fr": "https://fr.wikipedia.org/wiki/Cidade",
+    "pt": "https://pt.wikipedia.org/wiki/Cidade_FM_(Portugal)"
+  },
+  "social": [
+    "https://x.com/cidade",
+    "https://www.facebook.com/cidadefm",
+    "https://www.youtube.com/user/CidadeFMRadio",
+    "https://www.instagram.com/cdd_fm",
+    "https://www.tiktok.com/@cidade.fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d1c00267-9915-4854-8f28-3e486f1c0591"
+    "https://www.radio-browser.info/history/d1c00267-9915-4854-8f28-3e486f1c0591",
+    "https://www.wikidata.org/wiki/Q2972305",
+    "https://cidade.fm/"
   ],
   "order": 103
 }

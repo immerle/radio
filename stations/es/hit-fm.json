@@ -9,7 +9,21 @@
   "languages": [
     "es"
   ],
+  "owner": "Grupo KISS Media",
+  "wikidata": "Q5391216",
+  "wikipedia": {
+    "es": "https://es.wikipedia.org/wiki/Hit_FM"
+  },
+  "social": [
+    "https://x.com/Hit_fm",
+    "https://www.facebook.com/hitfm.es",
+    "https://www.instagram.com/hit_fm",
+    "https://www.youtube.com/channel/UC1-uPe9pbKW-qG3prmNQBRw",
+    "https://www.tiktok.com/@hitfm_es"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/288c2c9f-2e85-450e-83b7-b7d7b27f62e9"
+    "https://www.radio-browser.info/history/288c2c9f-2e85-450e-83b7-b7d7b27f62e9",
+    "https://www.wikidata.org/wiki/Q5391216",
+    "https://www.hitfm.es/"
   ]
 }

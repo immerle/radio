@@ -6,8 +6,15 @@
     "news",
     "talk"
   ],
+  "social": [
+    "https://www.instagram.com/afintl.tv",
+    "https://www.facebook.com/afintltv",
+    "https://x.com/afintlbrk",
+    "https://www.youtube.com/c/afintltv"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/75ffc539-12d0-4c99-b348-bf903f2ed7a4"
+    "https://www.radio-browser.info/history/75ffc539-12d0-4c99-b348-bf903f2ed7a4",
+    "https://www.afintl.com/"
   ],
   "order": 108
 }

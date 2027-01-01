@@ -5,7 +5,11 @@
   "genres": [
     "classical"
   ],
+  "social": [
+    "https://www.facebook.com/CornelNiOn"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c57670ff-eb19-49a2-8a79-d84dd8e855c4"
+    "https://www.radio-browser.info/history/c57670ff-eb19-49a2-8a79-d84dd8e855c4",
+    "https://zeno.fm/radio/acustic-radiotrepc6mcwnhvv/"
   ]
 }

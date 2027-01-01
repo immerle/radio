@@ -4,8 +4,14 @@
   "languages": [
     "fr"
   ],
+  "founded": 1953,
+  "wikidata": "Q140444821",
+  "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Lom%C3%A9"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/6944bdb9-d220-4ea3-9a73-d4ff5231e61e"
+    "https://www.radio-browser.info/history/6944bdb9-d220-4ea3-9a73-d4ff5231e61e",
+    "https://www.wikidata.org/wiki/Q140444821"
   ],
   "order": 107
 }

@@ -2,11 +2,26 @@
   "name": "Usmaradio",
   "streamUrl": "https://usmaradio.out.airtime.pro:8000/usmaradio_a",
   "homepageUrl": "https://www.usmaradio.org/",
+  "description": {
+    "en": "Usmaradio is a radio station based in San Marino (San Marino), created in 2017. Owner: University of the Republic of San Marino.",
+    "fr": "Usmaradio est une station de radio basée à San Marino (Saint-Marin), créée en 2017. Propriétaire : University of the Republic of San Marino."
+  },
+  "city": "San Marino",
   "languages": [
     "it"
   ],
+  "founded": 2017,
+  "owner": "University of the Republic of San Marino",
+  "wikidata": "Q66614469",
+  "social": [
+    "https://www.facebook.com/usmaradio",
+    "https://www.instagram.com/usmaradio",
+    "https://www.youtube.com/@usmaradio7058"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9bcbc0e8-5be8-4bc0-88d3-8f5239e79ca0"
+    "https://www.radio-browser.info/history/9bcbc0e8-5be8-4bc0-88d3-8f5239e79ca0",
+    "https://www.wikidata.org/wiki/Q66614469",
+    "https://www.usmaradio.org/"
   ],
   "order": 101
 }

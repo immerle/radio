@@ -9,8 +9,15 @@
   "languages": [
     "ku"
   ],
+  "social": [
+    "https://www.instagram.com/kirkuk.satellite.channel",
+    "https://www.youtube.com/@kirkuktv",
+    "https://www.facebook.com/kirkuksatellitechannel",
+    "https://www.threads.net/@kirkuk.satellite.channel"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/447e9ec5-b51a-4b33-bb03-4be842eb0f33"
+    "https://www.radio-browser.info/history/447e9ec5-b51a-4b33-bb03-4be842eb0f33",
+    "https://www.kirkuktv.net/KU/Radio"
   ],
   "order": 104
 }

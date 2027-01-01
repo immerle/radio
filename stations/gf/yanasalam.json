@@ -9,8 +9,15 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/guyane.yanasalam",
+    "https://x.com/radioyanasalam",
+    "https://www.youtube.com/@yanasalam973",
+    "https://www.instagram.com/yanasalam973"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9d3b3508-a452-4ae7-8b4d-cb1881143e01"
+    "https://www.radio-browser.info/history/9d3b3508-a452-4ae7-8b4d-cb1881143e01",
+    "https://yanasalam.fr/"
   ],
   "order": 102
 }

@@ -5,11 +5,22 @@
   "genres": [
     "pop"
   ],
+  "city": "Nova Gorica",
   "languages": [
     "sl"
   ],
+  "wikidata": "Q139665902",
+  "social": [
+    "https://www.facebook.com/Radio.Robin.goriski",
+    "https://www.instagram.com/radio_robin",
+    "https://x.com/RADIO_ROBIN",
+    "https://www.youtube.com/@radiorobin9953",
+    "https://www.tiktok.com/@radio.robin"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3e5be19c-3469-4de2-b3aa-282db4c74650"
+    "https://www.radio-browser.info/history/3e5be19c-3469-4de2-b3aa-282db4c74650",
+    "https://www.wikidata.org/wiki/Q139665902",
+    "https://www.robin.si/"
   ],
   "order": 105
 }

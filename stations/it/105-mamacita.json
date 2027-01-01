@@ -9,7 +9,15 @@
   "languages": [
     "it"
   ],
+  "social": [
+    "https://www.instagram.com/radio105",
+    "https://www.tiktok.com/@radio105",
+    "https://www.facebook.com/Radio105",
+    "https://www.youtube.com/user/radio105network",
+    "https://x.com/Radio105"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ed65463c-b249-4ea6-9c02-ef006bbd8bd7"
+    "https://www.radio-browser.info/history/ed65463c-b249-4ea6-9c02-ef006bbd8bd7",
+    "https://www.105.net/web-radio/105-mamacita/"
   ]
 }

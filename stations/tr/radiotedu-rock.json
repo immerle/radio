@@ -9,7 +9,12 @@
   "languages": [
     "tr"
   ],
+  "social": [
+    "https://www.instagram.com/radiotedu",
+    "https://www.youtube.com/@RadioTEDU"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5b8cfcd0-8f19-4401-95df-04eb344eebaf"
+    "https://www.radio-browser.info/history/5b8cfcd0-8f19-4401-95df-04eb344eebaf",
+    "https://radiotedu.com/radyolar/rock/"
   ]
 }

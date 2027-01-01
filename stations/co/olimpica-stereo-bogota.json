@@ -2,11 +2,17 @@
   "name": "Olímpica Stereo(Bogotá)",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTAAAC.aac",
   "homepageUrl": "https://olimpicastereo.com.co/",
+  "city": "Barranquilla",
   "languages": [
     "es"
   ],
+  "wikidata": "Q6050408",
+  "wikipedia": {
+    "es": "https://es.wikipedia.org/wiki/Ol%C3%ADmpica_Stereo"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/c6d59222-e9e0-4c0e-a1b0-1b6372e21131"
+    "https://www.radio-browser.info/history/c6d59222-e9e0-4c0e-a1b0-1b6372e21131",
+    "https://www.wikidata.org/wiki/Q6050408"
   ],
   "order": 103
 }

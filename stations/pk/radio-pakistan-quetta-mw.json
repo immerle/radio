@@ -2,8 +2,15 @@
   "name": "Radio Pakistan Quetta MW",
   "streamUrl": "https://whmsonic.radio.gov.pk:8060/relay",
   "homepageUrl": "https://radio.gov.pk/",
+  "social": [
+    "https://x.com/radiopakistan",
+    "https://www.facebook.com/radiopakistannewsofficial",
+    "https://www.youtube.com/channel/UCqipFkkctswGKhRtxUkO9xA",
+    "https://www.tiktok.com/@radiopakistannews"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ea24a46f-5bb4-4d28-9a72-c2145981a741"
+    "https://www.radio-browser.info/history/ea24a46f-5bb4-4d28-9a72-c2145981a741",
+    "https://radio.gov.pk/"
   ],
   "order": 103
 }

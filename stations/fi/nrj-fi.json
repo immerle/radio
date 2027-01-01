@@ -5,11 +5,29 @@
   "genres": [
     "pop"
   ],
+  "description": {
+    "en": "NRJ is a radio station based in Lauttasaari (Finland), created in 1995. On air: pop.",
+    "fr": "NRJ est une station de radio basée à Lauttasaari (Finlande), créée en 1995. À l’antenne : pop."
+  },
+  "city": "Lauttasaari",
   "languages": [
     "fi"
   ],
+  "founded": 1995,
+  "wikidata": "Q57998682",
+  "wikipedia": {
+    "fi": "https://fi.wikipedia.org/wiki/NRJ_(Suomi)"
+  },
+  "social": [
+    "https://x.com/NRJfi",
+    "https://www.facebook.com/nrjfinland",
+    "https://www.instagram.com/nrjfi",
+    "https://www.youtube.com/channel/UC2JbEl4IFmEYHrRx3LizsJw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1917621f-352f-4589-8e4d-74c0402cd11b"
+    "https://www.radio-browser.info/history/1917621f-352f-4589-8e4d-74c0402cd11b",
+    "https://www.wikidata.org/wiki/Q57998682",
+    "https://radioplay.fi/nrj"
   ],
   "order": 102
 }

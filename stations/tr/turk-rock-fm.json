@@ -9,8 +9,13 @@
   "languages": [
     "tr"
   ],
+  "social": [
+    "https://www.facebook.com/turkrockfm",
+    "https://www.youtube.com/@turkrockfmcom"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c8d41d0e-0437-485c-a62c-ae95ecfdae40"
+    "https://www.radio-browser.info/history/c8d41d0e-0437-485c-a62c-ae95ecfdae40",
+    "https://turkrockfm.com/"
   ],
   "order": 106
 }

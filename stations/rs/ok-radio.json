@@ -5,8 +5,14 @@
   "languages": [
     "sr"
   ],
+  "social": [
+    "https://www.facebook.com/okradio.beograd.9",
+    "https://www.instagram.com/okradiobeograd",
+    "https://www.youtube.com/@okradiobeograd7228"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c97e2821-9f9e-4ee3-b043-25823e459832"
+    "https://www.radio-browser.info/history/c97e2821-9f9e-4ee3-b043-25823e459832",
+    "https://www.okradio.net/"
   ],
   "order": 101
 }

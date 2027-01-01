@@ -10,8 +10,14 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/radio.fmplus",
+    "https://www.instagram.com/radiofmpluschile",
+    "https://x.com/FmPlusChile"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e9eb8dcc-dc9e-4e7d-93f5-1f287e881240"
+    "https://www.radio-browser.info/history/e9eb8dcc-dc9e-4e7d-93f5-1f287e881240",
+    "https://www.fmplus.cl/"
   ],
   "order": 104
 }

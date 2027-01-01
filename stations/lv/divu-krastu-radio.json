@@ -8,8 +8,12 @@
   "languages": [
     "lv"
   ],
+  "social": [
+    "https://www.facebook.com/dkrretro"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/93d79144-d3a0-453b-8445-558828e70156"
+    "https://www.radio-browser.info/history/93d79144-d3a0-453b-8445-558828e70156",
+    "https://www.dkradio.lv/"
   ],
   "order": 109
 }

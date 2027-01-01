@@ -10,8 +10,12 @@
     "kk",
     "ru"
   ],
+  "social": [
+    "https://www.instagram.com/hitfm.kz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7f1f97b2-e45d-4408-a096-42dde804fed8"
+    "https://www.radio-browser.info/history/7f1f97b2-e45d-4408-a096-42dde804fed8",
+    "https://www.instagram.com/hitfm.kz/"
   ],
   "order": 105
 }

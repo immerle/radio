@@ -7,8 +7,15 @@
     "reggae",
     "dance"
   ],
+  "social": [
+    "https://www.facebook.com/ubuntufm",
+    "https://www.instagram.com/ubuntuFM",
+    "https://x.com/ubuntu_fm",
+    "https://www.youtube.com/c/UbuntuFM"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2ad985ec-f235-4e36-b362-b3b993174b40"
+    "https://www.radio-browser.info/history/2ad985ec-f235-4e36-b362-b3b993174b40",
+    "https://www.ubuntu.fm/radio"
   ],
   "order": 108
 }

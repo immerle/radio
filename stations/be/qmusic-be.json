@@ -5,8 +5,21 @@
   "genres": [
     "pop"
   ],
+  "description": {
+    "en": "Qmusic is a radio station based in Vilvoorde (Belgium). Owner: Medialaan. On air: pop.",
+    "fr": "Qmusic est une station de radio basée à Vilvoorde (Belgique). Propriétaire : Medialaan. À l’antenne : pop."
+  },
+  "city": "Vilvoorde",
+  "owner": "Medialaan",
+  "wikidata": "Q2600631",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Qmusic_(Flanders)",
+    "fr": "https://fr.wikipedia.org/wiki/Qmusic_(Flandre)",
+    "nl": "https://nl.wikipedia.org/wiki/Qmusic_(Vlaanderen)"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/130f37a8-bcba-4d2d-a39d-a1881df1f185"
+    "https://www.radio-browser.info/history/130f37a8-bcba-4d2d-a39d-a1881df1f185",
+    "https://www.wikidata.org/wiki/Q2600631"
   ],
   "order": 101
 }

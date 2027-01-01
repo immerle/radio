@@ -9,8 +9,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://x.com/jfsrlive",
+    "https://www.instagram.com/jazzfunksoulradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e392aeac-2fb8-4f34-9543-6f4c8209d3a7"
+    "https://www.radio-browser.info/history/e392aeac-2fb8-4f34-9543-6f4c8209d3a7",
+    "https://jfsr.co.uk/"
   ],
   "order": 112
 }

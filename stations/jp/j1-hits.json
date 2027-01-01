@@ -2,6 +2,9 @@
   "name": "J1 HITS",
   "streamUrl": "https://jenny.torontocast.com:2000/stream/J1HITS?_=184325",
   "homepageUrl": "https://www.j1fm.tokyo/",
+  "genres": [
+    "hits"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/5a4eb5bc-7fbd-43fb-a6a4-cc4517ce6ac4"
   ]

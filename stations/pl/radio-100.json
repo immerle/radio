@@ -11,7 +11,13 @@
     "en",
     "pl"
   ],
+  "founded": 1995,
+  "wikidata": "Q9302111",
+  "wikipedia": {
+    "pl": "https://pl.wikipedia.org/wiki/Radio_100"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/395010f4-b039-4692-88bd-0624da22fa6d"
+    "https://www.radio-browser.info/history/395010f4-b039-4692-88bd-0624da22fa6d",
+    "https://www.wikidata.org/wiki/Q9302111"
   ]
 }

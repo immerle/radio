@@ -8,8 +8,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/loungefm.ua",
+    "https://www.instagram.com/loungefm.ua"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/866138d6-d407-4763-ac75-ecfa6d0352fc"
+    "https://www.radio-browser.info/history/866138d6-d407-4763-ac75-ecfa6d0352fc",
+    "https://loungefm.com.ua/chill"
   ],
   "order": 109
 }

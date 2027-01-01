@@ -2,6 +2,7 @@
   "name": "Pulse 102.7 FM (The Hits)",
   "streamUrl": "https://a10.asurahosting.com:7100/radio.mp3",
   "homepageUrl": "https://pulselinks.pro/pulse-1027fm-official-hub",
+  "type": "broadcast",
   "genres": [
     "electronic",
     "dance",
@@ -9,6 +10,9 @@
   ],
   "languages": [
     "en"
+  ],
+  "frequencies": [
+    "102.7 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/2b01f54c-3e79-4bda-b1f5-eb7563f81362"

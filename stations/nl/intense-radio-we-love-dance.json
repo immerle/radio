@@ -11,8 +11,14 @@
     "en",
     "nl"
   ],
+  "social": [
+    "https://x.com/RadioIntense",
+    "https://www.facebook.com/intenseradio.net",
+    "https://www.instagram.com/intense_radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/af6f51b1-0ca9-11ea-a87e-52543be04c81"
+    "https://www.radio-browser.info/history/af6f51b1-0ca9-11ea-a87e-52543be04c81",
+    "https://www.intenseradio.net/"
   ],
   "order": 101
 }

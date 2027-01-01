@@ -10,7 +10,15 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://bsky.app/profile/indiexfm.com",
+    "https://www.facebook.com/Indiexfm",
+    "https://www.instagram.com/indiexfm",
+    "https://www.threads.net/@indiexfm",
+    "https://x.com/thelocalpyle"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2d0403e9-2d8f-4a6a-8a55-0720bb80bfb8"
+    "https://www.radio-browser.info/history/2d0403e9-2d8f-4a6a-8a55-0720bb80bfb8",
+    "https://indiexfm.com/"
   ]
 }

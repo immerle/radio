@@ -8,8 +8,15 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.instagram.com/love101fmjamaica",
+    "https://www.facebook.com/love101fmjamaica",
+    "https://x.com/LoveFMJAMAICA",
+    "https://www.youtube.com/@LOVE101FMJAMAICA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/76c8b817-c100-4030-a6d8-2f1d5ebb6701"
+    "https://www.radio-browser.info/history/76c8b817-c100-4030-a6d8-2f1d5ebb6701",
+    "https://love101.org/"
   ],
   "order": 107
 }

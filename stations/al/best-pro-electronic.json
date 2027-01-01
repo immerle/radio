@@ -10,8 +10,12 @@
     "en",
     "sq"
   ],
+  "social": [
+    "https://www.tiktok.com/@bestprorecords"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d074385f-1061-486d-95ab-aeaa51b7778d"
+    "https://www.radio-browser.info/history/d074385f-1061-486d-95ab-aeaa51b7778d",
+    "https://bestproradio.com/"
   ],
   "order": 101
 }

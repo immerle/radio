@@ -9,8 +9,12 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radiosetif.dz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2bff5955-3a88-46cd-92e9-57033683a7f0"
+    "https://www.radio-browser.info/history/2bff5955-3a88-46cd-92e9-57033683a7f0",
+    "https://my.radioalgerie.dz/ar/setif"
   ],
   "order": 114
 }

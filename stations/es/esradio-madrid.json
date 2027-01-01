@@ -2,8 +2,12 @@
   "name": "esRadio Madrid",
   "streamUrl": "https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-med.aac",
   "homepageUrl": "https://esradio.libertaddigital.com/",
+  "social": [
+    "https://www.instagram.com/esRadioOficial"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/08b873e3-b047-4239-9c21-f97827f87df7"
+    "https://www.radio-browser.info/history/08b873e3-b047-4239-9c21-f97827f87df7",
+    "https://esradio.libertaddigital.com/"
   ],
   "order": 115
 }

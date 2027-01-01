@@ -9,8 +9,14 @@
   "languages": [
     "el"
   ],
+  "social": [
+    "https://www.facebook.com/Imagine897",
+    "https://x.com/Imagineradio897",
+    "https://www.instagram.com/imagineradio897"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/08231184-20f1-4bc2-9ca5-d8fd34202f9d"
+    "https://www.radio-browser.info/history/08231184-20f1-4bc2-9ca5-d8fd34202f9d",
+    "https://www.imagine897.gr/el/"
   ],
   "order": 110
 }

@@ -10,8 +10,14 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.instagram.com/airairadio",
+    "https://www.youtube.com/@airairadio",
+    "https://www.tiktok.com/@airairadio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a5a06790-3481-4e6a-85f5-1a86797eb5ca"
+    "https://www.radio-browser.info/history/a5a06790-3481-4e6a-85f5-1a86797eb5ca",
+    "https://listentoair.live/aive"
   ],
   "order": 102
 }

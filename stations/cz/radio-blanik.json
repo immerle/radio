@@ -2,8 +2,21 @@
   "name": "Rádio BLANÍK",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_BLANIK.aac?gdpr=0",
   "homepageUrl": "https://radioblanik.cz/",
+  "founded": 1999,
+  "wikidata": "Q12048581",
+  "wikipedia": {
+    "cs": "https://cs.wikipedia.org/wiki/R%C3%A1dio_Blan%C3%ADk",
+    "sk": "https://sk.wikipedia.org/wiki/R%C3%A1dio_Blan%C3%ADk"
+  },
+  "social": [
+    "https://www.facebook.com/RadioBLANIK",
+    "https://www.instagram.com/radioblanik_official",
+    "https://www.youtube.com/user/radioblanikcz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/eac6a047-c06e-42bf-a504-09ace8f810a3"
+    "https://www.radio-browser.info/history/eac6a047-c06e-42bf-a504-09ace8f810a3",
+    "https://www.wikidata.org/wiki/Q12048581",
+    "https://radioblanik.cz/"
   ],
   "order": 102
 }

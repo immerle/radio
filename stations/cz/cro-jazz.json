@@ -5,11 +5,29 @@
   "genres": [
     "jazz"
   ],
+  "description": {
+    "en": "ČRo Jazz is a radio station based in Prague (Czechia), created in 2013. On air: jazz.",
+    "fr": "ČRo Jazz est une station de radio basée à Prague (Tchéquie), créée en 2013. À l’antenne : jazz."
+  },
+  "city": "Prague",
   "languages": [
     "cs"
   ],
+  "founded": 2013,
+  "wikidata": "Q6099400",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/%C4%8CRo_Jazz",
+    "cs": "https://cs.wikipedia.org/wiki/%C4%8Cesk%C3%BD_rozhlas_Jazz"
+  },
+  "social": [
+    "https://x.com/crozhlas",
+    "https://www.facebook.com/crojazz",
+    "https://www.instagram.com/ceskyrozhlas"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d062112c-fffb-4eea-95d6-0f02ea8673af"
+    "https://www.radio-browser.info/history/d062112c-fffb-4eea-95d6-0f02ea8673af",
+    "https://www.wikidata.org/wiki/Q6099400",
+    "https://jazz.rozhlas.cz/"
   ],
   "order": 108
 }

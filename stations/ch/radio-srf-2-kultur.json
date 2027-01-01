@@ -7,11 +7,26 @@
     "culture",
     "jazz"
   ],
+  "description": {
+    "en": "Radio SRF 2 Kultur is a radio station from Switzerland, created in 1956. Owner: Swiss Broadcasting Corporation. On air: classical, culture, jazz.",
+    "fr": "Radio SRF 2 Kultur est une station de radio (Suisse), créée en 1956. Propriétaire : Swiss Broadcasting Corporation. À l’antenne : classique, culture, jazz."
+  },
   "languages": [
     "de"
   ],
+  "founded": 1956,
+  "owner": "Swiss Broadcasting Corporation",
+  "wikidata": "Q1157798",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_SRF_2_Kultur",
+    "de": "https://de.wikipedia.org/wiki/Radio_SRF_2_Kultur",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_SRF_2_Kultur",
+    "it": "https://it.wikipedia.org/wiki/Radio_SRF_2_Kultur",
+    "pl": "https://pl.wikipedia.org/wiki/Radio_SRF_2_Kultur"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/212be1bd-8350-41d7-bec9-763a7041de7a"
+    "https://www.radio-browser.info/history/212be1bd-8350-41d7-bec9-763a7041de7a",
+    "https://www.wikidata.org/wiki/Q1157798"
   ],
   "order": 111
 }

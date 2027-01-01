@@ -2,14 +2,26 @@
   "name": "Rádio Jovem Pan 100.9 FM",
   "streamUrl": "https://stream.zeno.fm/c45wbq2us3buv",
   "homepageUrl": "https://jovempan.com.br/",
+  "type": "broadcast",
   "genres": [
     "sports"
   ],
   "languages": [
     "pt"
   ],
+  "frequencies": [
+    "100.9 FM"
+  ],
+  "social": [
+    "https://www.youtube.com/@jovempannews",
+    "https://www.facebook.com/jovempannews",
+    "https://x.com/JovemPanNews",
+    "https://www.instagram.com/jovempannews",
+    "https://www.tiktok.com/@jovempannews"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8e9b5ba4-dcc1-4dad-8ddf-e7cc04c33a00"
+    "https://www.radio-browser.info/history/8e9b5ba4-dcc1-4dad-8ddf-e7cc04c33a00",
+    "https://jovempan.com.br/"
   ],
   "order": 102
 }

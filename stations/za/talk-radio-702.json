@@ -2,6 +2,9 @@
   "name": "Talk Radio 702",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM702_192AAC.aac",
   "homepageUrl": "https://www.primediaplus.com/station/702/",
+  "genres": [
+    "talk"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/0c5a3d4f-ecd6-430e-bcf4-f51ff1b13d1c"
   ],

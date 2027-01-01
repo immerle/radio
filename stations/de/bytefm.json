@@ -7,10 +7,25 @@
     "pop",
     "rock"
   ],
+  "description": {
+    "en": "ByteFM is a radio station based in Hamburg-Mitte (Germany), created in 2008. On air: indie, pop, rock.",
+    "fr": "ByteFM est une station de radio basée à Hamburg-Mitte (Allemagne), créée en 2008. À l’antenne : indé, pop, rock."
+  },
+  "city": "Hamburg-Mitte",
   "languages": [
     "de"
   ],
+  "founded": 2008,
+  "wikidata": "Q1018707",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/ByteFM"
+  },
+  "social": [
+    "https://www.facebook.com/bytefm",
+    "https://www.instagram.com/bytefm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/efcd88c5-cd6f-11e8-a54a-52543be04c81"
+    "https://www.radio-browser.info/history/efcd88c5-cd6f-11e8-a54a-52543be04c81",
+    "https://www.wikidata.org/wiki/Q1018707"
   ]
 }

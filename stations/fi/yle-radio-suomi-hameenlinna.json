@@ -5,8 +5,15 @@
   "languages": [
     "fi"
   ],
+  "social": [
+    "https://www.facebook.com/yleareena",
+    "https://www.instagram.com/yleareena",
+    "https://www.tiktok.com/@yleareena",
+    "https://www.youtube.com/c/yleareena"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9d79fe27-142d-43b1-a723-0718482f6e09"
+    "https://www.radio-browser.info/history/9d79fe27-142d-43b1-a723-0718482f6e09",
+    "https://areena.yle.fi/podcastit/ohjelmat/yle-radio-suomi?_c=yle-radio-suomi-hameenlinna"
   ],
   "order": 104
 }

@@ -1,6 +1,10 @@
 {
   "name": "Hits Classic Rock,Pop & Disco",
   "streamUrl": "https://stream.zeno.fm/r1ek0ge23hhvv",
+  "genres": [
+    "rock",
+    "hits"
+  ],
   "languages": [
     "es",
     "gn"

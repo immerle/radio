@@ -12,7 +12,13 @@
     "en",
     "es"
   ],
+  "social": [
+    "https://x.com/hitzconnect",
+    "https://www.instagram.com/hitzconnectradio",
+    "https://www.facebook.com/hitzconnect"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/51be338f-3e72-484e-8c67-948f63302dcc"
+    "https://www.radio-browser.info/history/51be338f-3e72-484e-8c67-948f63302dcc",
+    "https://www.hitzconnect.com/"
   ]
 }

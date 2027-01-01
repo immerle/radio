@@ -9,8 +9,12 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radiosoummam"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7d3a9ce0-e63b-4518-b8cf-c0513727c376"
+    "https://www.radio-browser.info/history/7d3a9ce0-e63b-4518-b8cf-c0513727c376",
+    "https://my.radioalgerie.dz/fr/bejaia"
   ],
   "order": 116
 }

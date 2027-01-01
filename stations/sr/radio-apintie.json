@@ -2,8 +2,21 @@
   "name": "Radio Apintie",
   "streamUrl": "https://surilive.com:8000/;",
   "homepageUrl": "https://www.apintie.sr/radio",
+  "city": "Paramaribo",
+  "languages": [
+    "nl"
+  ],
+  "wikidata": "Q2239716",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Apintie",
+    "nl": "https://nl.wikipedia.org/wiki/Radio_Apintie"
+  },
+  "social": [
+    "https://www.instagram.com/apintie"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/dae53e9d-c541-4a13-9f89-1676a07f1bb7"
+    "https://www.radio-browser.info/history/dae53e9d-c541-4a13-9f89-1676a07f1bb7",
+    "https://www.wikidata.org/wiki/Q2239716"
   ],
   "order": 104
 }

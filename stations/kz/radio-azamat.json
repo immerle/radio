@@ -9,8 +9,14 @@
     "kk",
     "ru"
   ],
+  "social": [
+    "https://www.facebook.com/myradio24com",
+    "https://www.instagram.com/myradio24",
+    "https://www.tiktok.com/@myradio24"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a4be486b-4dbc-443d-afbf-0d6483d80181"
+    "https://www.radio-browser.info/history/a4be486b-4dbc-443d-afbf-0d6483d80181",
+    "https://myradio24.com/8162"
   ],
   "order": 104
 }

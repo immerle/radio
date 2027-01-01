@@ -8,8 +8,21 @@
   "languages": [
     "es"
   ],
+  "wikidata": "Q6096512",
+  "wikipedia": {
+    "es": "https://es.wikipedia.org/wiki/Onda_Cero_(Per%C3%BA)"
+  },
+  "social": [
+    "https://www.facebook.com/ondaceroperu",
+    "https://x.com/radioondacero",
+    "https://www.youtube.com/user/OndaCeroTV",
+    "https://www.instagram.com/radioondacero",
+    "https://www.tiktok.com/@radioondacero"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8d0aec80-3705-4068-b982-866e5a3a3a3b"
+    "https://www.radio-browser.info/history/8d0aec80-3705-4068-b982-866e5a3a3a3b",
+    "https://www.wikidata.org/wiki/Q6096512",
+    "https://www.ondacero.com.pe/"
   ],
   "order": 116
 }

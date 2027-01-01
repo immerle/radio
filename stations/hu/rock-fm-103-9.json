@@ -2,11 +2,27 @@
   "name": "ROCK FM: 103.9",
   "streamUrl": "https://icast.connectmedia.hu/5301/live.mp3/",
   "homepageUrl": "https://rockradio.hu/",
+  "type": "broadcast",
   "genres": [
     "rock"
   ],
+  "city": "Budapest",
+  "frequencies": [
+    "103.9 FM"
+  ],
+  "wikidata": "Q124332141",
+  "wikipedia": {
+    "hu": "https://hu.wikipedia.org/wiki/103,9_Rock_FM"
+  },
+  "social": [
+    "https://www.facebook.com/rockradio.hu",
+    "https://www.instagram.com/rockradio.hu",
+    "https://www.youtube.com/channel/UCCA3TichhXU2Po6gS9ENDRA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0924da3a-c8ae-4dfb-a24d-7f48b9f0b7ba"
+    "https://www.radio-browser.info/history/0924da3a-c8ae-4dfb-a24d-7f48b9f0b7ba",
+    "https://www.wikidata.org/wiki/Q124332141",
+    "https://rockradio.hu/"
   ],
   "order": 112
 }

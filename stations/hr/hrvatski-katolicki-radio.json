@@ -2,8 +2,33 @@
   "name": "Hrvatski katolicki radio",
   "streamUrl": "https://stream.hkr.hr/hkr.mp3",
   "homepageUrl": "https://hkr.hkm.hr/",
+  "description": {
+    "en": "Hrvatski katolicki radio is a radio station from Croatia, created in 1997. Owner: Croatian Bishops' Conference.",
+    "fr": "Hrvatski katolicki radio est une station de radio (Croatie), créée en 1997. Propriétaire : Croatian Bishops' Conference."
+  },
+  "languages": [
+    "hr"
+  ],
+  "founded": 1997,
+  "owner": "Croatian Bishops' Conference",
+  "wikidata": "Q3514564",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Croatian_Catholic_Radio",
+    "hr": "https://hr.wikipedia.org/wiki/Hrvatski_katoli%C4%8Dki_radio",
+    "pl": "https://pl.wikipedia.org/wiki/Hrvatski_katoli%C4%8Dki_radio",
+    "sl": "https://sl.wikipedia.org/wiki/Hrva%C5%A1ki_katoli%C5%A1ki_radio"
+  },
+  "social": [
+    "https://x.com/hkr_radio",
+    "https://www.facebook.com/Hrvatski.Katolicki.Radio",
+    "https://www.instagram.com/hkr_hkm",
+    "https://www.youtube.com/channel/UCrfV3uhCoHNBaqiva1wCB4Q",
+    "https://www.tiktok.com/@hrvatskakatolickamreza"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/eefbebcd-0d3c-481b-810d-ba36129b2b2f"
+    "https://www.radio-browser.info/history/eefbebcd-0d3c-481b-810d-ba36129b2b2f",
+    "https://www.wikidata.org/wiki/Q3514564",
+    "https://hkr.hkm.hr/"
   ],
   "order": 107
 }

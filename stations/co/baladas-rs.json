@@ -8,7 +8,11 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/Baladas-Rom%C3%A1nticas-306091686835367"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/668ec074-59fd-46fc-a878-01040799298f"
+    "https://www.radio-browser.info/history/668ec074-59fd-46fc-a878-01040799298f",
+    "https://zeno.fm/radio/baladas-rs/"
   ]
 }

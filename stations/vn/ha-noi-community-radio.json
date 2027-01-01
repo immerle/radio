@@ -5,8 +5,13 @@
   "genres": [
     "eclectic"
   ],
+  "social": [
+    "https://www.instagram.com/hanoicommunityradio",
+    "https://www.facebook.com/hanoicommunityradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6b0831ab-3ace-4529-9eb3-dd0074f9579c"
+    "https://www.radio-browser.info/history/6b0831ab-3ace-4529-9eb3-dd0074f9579c",
+    "https://www.hanoicommunityradio.com/"
   ],
   "order": 102
 }

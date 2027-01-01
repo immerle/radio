@@ -12,7 +12,12 @@
     "fr",
     "ja"
   ],
+  "social": [
+    "https://bsky.app/profile/yumicoradio.bsky.social",
+    "https://www.instagram.com/SaintJulianXV"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9cdbf78f-2503-4dee-9574-da839474c1b4"
+    "https://www.radio-browser.info/history/9cdbf78f-2503-4dee-9574-da839474c1b4",
+    "https://yumicoradio.net/"
   ]
 }

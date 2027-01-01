@@ -8,8 +8,14 @@
   "languages": [
     "mn"
   ],
+  "social": [
+    "https://www.facebook.com/HuuhedRadio",
+    "https://www.youtube.com/@huuhedradio",
+    "https://www.instagram.com/huuhedradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/09ba8910-6f04-40df-8301-4a3f8dc8d48e"
+    "https://www.radio-browser.info/history/09ba8910-6f04-40df-8301-4a3f8dc8d48e",
+    "https://www.mglhuuhedradio.mn/"
   ],
   "order": 103
 }

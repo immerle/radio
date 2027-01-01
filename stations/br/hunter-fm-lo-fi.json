@@ -5,7 +5,15 @@
   "genres": [
     "ambient"
   ],
+  "social": [
+    "https://www.instagram.com/hunterfm",
+    "https://www.tiktok.com/@hunter.fm",
+    "https://www.facebook.com/hunterfm",
+    "https://x.com/hunterfm_br",
+    "https://www.threads.net/@hunterfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e44b3091-c21e-435a-aaef-88bbbe2a6ce5"
+    "https://www.radio-browser.info/history/e44b3091-c21e-435a-aaef-88bbbe2a6ce5",
+    "https://hunter.fm/lofi/"
   ]
 }

@@ -2,8 +2,27 @@
   "name": "Chilli ZET",
   "streamUrl": "https://n-4-1.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx",
   "homepageUrl": "https://www.chillizet.pl/",
+  "genres": [
+    "ambient"
+  ],
+  "description": {
+    "en": "Chilli ZET is a radio station from Poland, created in 2008. Owner: Eurozet. On air: ambient.",
+    "fr": "Chilli ZET est une station de radio (Pologne), créée en 2008. Propriétaire : Eurozet. À l’antenne : ambient."
+  },
+  "founded": 2008,
+  "owner": "Eurozet",
+  "wikidata": "Q9189724",
+  "wikipedia": {
+    "pl": "https://pl.wikipedia.org/wiki/Chillizet"
+  },
+  "social": [
+    "https://www.facebook.com/Chillizet",
+    "https://www.instagram.com/radio_chillizet"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/40114c00-90ca-4c7d-a5b2-2f91616cacae"
+    "https://www.radio-browser.info/history/40114c00-90ca-4c7d-a5b2-2f91616cacae",
+    "https://www.wikidata.org/wiki/Q9189724",
+    "https://www.chillizet.pl/"
   ],
   "order": 107
 }

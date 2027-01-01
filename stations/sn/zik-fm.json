@@ -4,8 +4,13 @@
   "languages": [
     "fr"
   ],
+  "wikidata": "Q56304037",
+  "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Zik_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/46ae8d5c-febc-4228-b68f-14ed5c6b2bd2"
+    "https://www.radio-browser.info/history/46ae8d5c-febc-4228-b68f-14ed5c6b2bd2",
+    "https://www.wikidata.org/wiki/Q56304037"
   ],
   "order": 103
 }

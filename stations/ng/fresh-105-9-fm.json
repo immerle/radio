@@ -2,8 +2,24 @@
   "name": "Fresh 105.9 FM",
   "streamUrl": "https://stream.zeno.fm/e9x2n97b9uduv",
   "homepageUrl": "http://fresh1059fm.com/",
+  "type": "broadcast",
+  "description": {
+    "en": "Fresh 105.9 FM is a radio station based in National Broadcasting Commission (Nigeria). Owner: Yinka Ayefele.",
+    "fr": "Fresh 105.9 FM est une station de radio basée à National Broadcasting Commission (Nigeria). Propriétaire : Yinka Ayefele."
+  },
+  "city": "National Broadcasting Commission",
+  "owner": "Yinka Ayefele",
+  "frequencies": [
+    "105.9 FM"
+  ],
+  "wikidata": "Q110129120",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Fresh_FM_(Nigeria)",
+    "yo": "https://yo.wikipedia.org/wiki/Fresh_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/78c9894a-5177-4772-9712-7a3ef030432f"
+    "https://www.radio-browser.info/history/78c9894a-5177-4772-9712-7a3ef030432f",
+    "https://www.wikidata.org/wiki/Q110129120"
   ],
   "order": 108
 }

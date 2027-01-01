@@ -5,8 +5,15 @@
   "genres": [
     "reggae"
   ],
+  "social": [
+    "https://x.com/riddimradiolive",
+    "https://www.instagram.com/riddimradiolive",
+    "https://www.facebook.com/riddimradio",
+    "https://www.youtube.com/@riddimradiolive"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1c49165c-70f5-4ef7-8743-633a0cdc6b5d"
+    "https://www.radio-browser.info/history/1c49165c-70f5-4ef7-8743-633a0cdc6b5d",
+    "https://riddimradio.com/"
   ],
   "order": 102
 }

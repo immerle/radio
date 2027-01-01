@@ -11,8 +11,12 @@
     "en",
     "ms"
   ],
+  "social": [
+    "https://www.youtube.com/@MusicVaultWithNassy"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1b5d23b1-3102-4e32-a1a4-f4a40470a85d"
+    "https://www.radio-browser.info/history/1b5d23b1-3102-4e32-a1a4-f4a40470a85d",
+    "https://zeno.fm/radio/music-vault/"
   ],
   "order": 109
 }

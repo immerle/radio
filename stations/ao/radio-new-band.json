@@ -5,11 +5,25 @@
   "genres": [
     "eclectic"
   ],
+  "description": {
+    "en": "Rádio New Band is a radio station based in Luanda (Angola), created in 2017. On air: eclectic.",
+    "fr": "Rádio New Band est une station de radio basée à Luanda (Angola), créée en 2017. À l’antenne : éclectique."
+  },
+  "city": "Luanda",
   "languages": [
     "pt"
   ],
+  "founded": 2017,
+  "wikidata": "Q142392112",
+  "social": [
+    "https://www.instagram.com/newband558",
+    "https://www.youtube.com/@radionewband",
+    "https://x.com/NewBand78129"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/57bd22f1-8340-4765-9e5e-72473f19609c"
+    "https://www.radio-browser.info/history/57bd22f1-8340-4765-9e5e-72473f19609c",
+    "https://www.wikidata.org/wiki/Q142392112",
+    "https://radionewband.ao/"
   ],
   "order": 106
 }

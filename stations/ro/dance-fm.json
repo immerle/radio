@@ -2,11 +2,34 @@
   "name": "Dance FM",
   "streamUrl": "https://edge126.rcs-rds.ro/profm/dancefm.mp3",
   "homepageUrl": "https://www.dancefm.ro/",
+  "genres": [
+    "dance"
+  ],
+  "description": {
+    "en": "Dance FM is a radio station from Romania, created in 2011. Owner: Digi. On air: dance.",
+    "fr": "Dance FM est une station de radio (Roumanie), créée en 2011. Propriétaire : Digi. À l’antenne : dance."
+  },
   "languages": [
     "ro"
   ],
+  "founded": 2011,
+  "owner": "Digi",
+  "wikidata": "Q5215118",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Dance_FM",
+    "hu": "https://hu.wikipedia.org/wiki/Dance_FM",
+    "ro": "https://ro.wikipedia.org/wiki/Dance_FM"
+  },
+  "social": [
+    "https://x.com/dancefmromania",
+    "https://www.facebook.com/dancefm895",
+    "https://www.instagram.com/dancefmromania",
+    "https://www.youtube.com/channel/UCn3knBAaU2CKdxxI9IeL9zA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/da7c8174-3e94-4fa7-966a-cf9907a4b0d1"
+    "https://www.radio-browser.info/history/da7c8174-3e94-4fa7-966a-cf9907a4b0d1",
+    "https://www.wikidata.org/wiki/Q5215118",
+    "https://www.dancefm.ro/"
   ],
   "order": 102
 }

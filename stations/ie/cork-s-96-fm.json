@@ -1,12 +1,29 @@
 {
   "name": "Cork's 96 FM",
   "streamUrl": "https://wg.cdn.tibus.net/96fm",
+  "description": {
+    "en": "Cork's 96 FM is a radio station based in Cork (Ireland), created in 1989. Owner: News Broadcasting.",
+    "fr": "Cork's 96 FM est une station de radio basée à Cork (Irlande), créée en 1989. Propriétaire : News Broadcasting."
+  },
+  "city": "Cork",
   "languages": [
     "en",
     "ga"
   ],
+  "founded": 1989,
+  "owner": "News Broadcasting",
+  "wikidata": "Q5170734",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Cork%27s_96FM",
+    "ga": "https://ga.wikipedia.org/wiki/Cork%27s_96FM"
+  },
+  "social": [
+    "https://x.com/Corks96FM",
+    "https://www.instagram.com/corks_96fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/023480ba-cd60-44e4-95fd-7f9af7c9e96d"
+    "https://www.radio-browser.info/history/023480ba-cd60-44e4-95fd-7f9af7c9e96d",
+    "https://www.wikidata.org/wiki/Q5170734"
   ],
   "order": 112
 }

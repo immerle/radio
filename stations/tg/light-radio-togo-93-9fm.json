@@ -5,8 +5,13 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://www.youtube.com/@tvlightradio",
+    "https://www.instagram.com/lightradiotogo"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/645dcd9f-131f-4cc2-baf7-0479cf2d3ded"
+    "https://www.radio-browser.info/history/645dcd9f-131f-4cc2-baf7-0479cf2d3ded",
+    "https://lightradiotogo.com/"
   ],
   "order": 106
 }

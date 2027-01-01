@@ -2,11 +2,19 @@
   "name": "KINK",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK.mp3",
   "homepageUrl": "https://kink.nl/",
+  "type": "web",
   "languages": [
     "nl"
   ],
+  "founded": 2019,
+  "wikidata": "Q60845235",
+  "wikipedia": {
+    "fy": "https://fy.wikipedia.org/wiki/KINK_(radiostjoerder)",
+    "nl": "https://nl.wikipedia.org/wiki/KINK_(radiozender)"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/cf10d104-e508-4dd2-ad05-8acd4b96a6e4"
+    "https://www.radio-browser.info/history/cf10d104-e508-4dd2-ad05-8acd4b96a6e4",
+    "https://www.wikidata.org/wiki/Q60845235"
   ],
   "order": 107
 }

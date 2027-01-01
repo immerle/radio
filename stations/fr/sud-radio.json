@@ -5,10 +5,36 @@
   "genres": [
     "talk"
   ],
+  "description": {
+    "en": "Sud Radio is a radio station based in Labège (France), created in 1958. Owner: Groupe 1981. On air: talk.",
+    "fr": "Sud Radio est une station de radio basée à Labège (France), créée en 1958. Propriétaire : Groupe 1981. À l’antenne : débats."
+  },
+  "city": "Labège",
   "languages": [
     "fr"
   ],
+  "founded": 1958,
+  "owner": "Groupe 1981",
+  "wikidata": "Q372375",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Sud_Radio",
+    "ca": "https://ca.wikipedia.org/wiki/Sud_R%C3%A0dio",
+    "de": "https://de.wikipedia.org/wiki/Sud_Radio",
+    "es": "https://es.wikipedia.org/wiki/Sud_Radio",
+    "fr": "https://fr.wikipedia.org/wiki/Sud_Radio_(France)",
+    "nl": "https://nl.wikipedia.org/wiki/Sud_Radio_(Frankrijk)",
+    "no": "https://no.wikipedia.org/wiki/Sud_Radio"
+  },
+  "social": [
+    "https://x.com/SudRadio",
+    "https://www.facebook.com/SudRadioOfficiel",
+    "https://www.instagram.com/sudradioofficiel",
+    "https://www.youtube.com/c/SudRadioyoutube",
+    "https://www.tiktok.com/@sudradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/12300aac-86c0-41ea-9a72-eba52a2c114d"
+    "https://www.radio-browser.info/history/12300aac-86c0-41ea-9a72-eba52a2c114d",
+    "https://www.wikidata.org/wiki/Q372375",
+    "https://www.sudradio.fr/"
   ]
 }

@@ -2,8 +2,19 @@
   "name": "Sheger FM 102.1",
   "streamUrl": "https://stream.zenolive.com/y91n1vtbaw5tv",
   "homepageUrl": "https://www.shegerfm.com/",
+  "type": "broadcast",
+  "frequencies": [
+    "102.1 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/Sheger102.1",
+    "https://x.com/shegerfm",
+    "https://www.youtube.com/channel/UC9uvm3QhajePOVdct3Jv8Hg",
+    "https://www.tiktok.com/@shegerfmradio102.1"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/566306b4-6f54-4ab6-a238-adcef2b645fd"
+    "https://www.radio-browser.info/history/566306b4-6f54-4ab6-a238-adcef2b645fd",
+    "https://www.shegerfm.com/"
   ],
   "order": 102
 }

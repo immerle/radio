@@ -2,8 +2,18 @@
   "name": "NOVA - Horsens 103.6 FM",
   "streamUrl": "https://live-bauerdk.sharp-stream.com/nova_dk_mp3",
   "homepageUrl": "https://radioplay.dk/nova",
+  "type": "broadcast",
+  "frequencies": [
+    "103.6 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/novafmdk",
+    "https://x.com/NOVAfmdk",
+    "https://www.instagram.com/novafmdk"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9929aca5-2a39-4915-87b4-c62d55761d4d"
+    "https://www.radio-browser.info/history/9929aca5-2a39-4915-87b4-c62d55761d4d",
+    "https://radioplay.dk/nova"
   ],
   "order": 105
 }

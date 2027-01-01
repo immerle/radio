@@ -2,6 +2,7 @@
   "name": "Karadenizim FM 101.9",
   "streamUrl": "https://karadenizimfm.kesintisizyayin.com/9990/stream",
   "homepageUrl": "https://www.karadenizimfm.com/",
+  "type": "broadcast",
   "genres": [
     "folk",
     "news"
@@ -9,8 +10,17 @@
   "languages": [
     "tr"
   ],
+  "frequencies": [
+    "101.9 FM"
+  ],
+  "social": [
+    "https://www.instagram.com/karadenizimfm101.9",
+    "https://www.facebook.com/1558887077678203",
+    "https://www.youtube.com/@KaradenizimFM101.9"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b14b0a21-921a-4573-8b34-d20ba570ee8a"
+    "https://www.radio-browser.info/history/b14b0a21-921a-4573-8b34-d20ba570ee8a",
+    "https://www.karadenizimfm.com/"
   ],
   "order": 103
 }

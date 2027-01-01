@@ -2,6 +2,7 @@
   "name": "Café Radio 91.7 FM",
   "streamUrl": "https://usa3.lhdserver.es:8139/stream",
   "homepageUrl": "https://caferadio917.com.ec/",
+  "type": "broadcast",
   "genres": [
     "latin",
     "reggae",
@@ -10,8 +11,17 @@
   "languages": [
     "es"
   ],
+  "frequencies": [
+    "91.7 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/caferadio917",
+    "https://x.com/caferadio917",
+    "https://www.instagram.com/caferadio917"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/aa1b793c-8936-4a12-9b02-62998f6ab84e"
+    "https://www.radio-browser.info/history/aa1b793c-8936-4a12-9b02-62998f6ab84e",
+    "https://caferadio917.com.ec/"
   ],
   "order": 106
 }

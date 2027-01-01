@@ -8,8 +8,12 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/jazzwavradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e06ee212-1fc0-4e10-aff8-6c97966e2b9e"
+    "https://www.radio-browser.info/history/e06ee212-1fc0-4e10-aff8-6c97966e2b9e",
+    "https://jazzwaveradio.webradiosite.com/"
   ],
   "order": 102
 }

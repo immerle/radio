@@ -6,6 +6,13 @@
     "en",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/cinemixradio",
+    "https://www.instagram.com/cinemixradio",
+    "https://x.com/cinemix",
+    "https://www.threads.net/@cinemixradio",
+    "https://bsky.app/profile/cinemixradio.bsky.social"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/82ee5e84-415f-4064-ac99-06dbb4027a3b"
   ]

@@ -2,11 +2,37 @@
   "name": "اذاعة الشمس - A-Shams",
   "streamUrl": "https://cdna.streamgates.net/Ashams/Live/icecast.audio",
   "homepageUrl": "https://www.ashams.com/",
+  "type": "broadcast",
+  "description": {
+    "en": "اذاعة الشمس - A-Shams is a radio station based in Nazareth (Israel), created in 2003.",
+    "fr": "اذاعة الشمس - A-Shams est une station de radio basée à Nazareth (Israël), créée en 2003."
+  },
+  "city": "Nazareth",
   "languages": [
     "ar"
   ],
+  "founded": 2003,
+  "frequencies": [
+    "98.1 FM",
+    "101 FM"
+  ],
+  "wikidata": "Q6864954",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Ashams_Radio",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D9%85%D8%B3",
+    "he": "https://he.wikipedia.org/wiki/%D7%A8%D7%93%D7%99%D7%95_%D7%90-%D7%A9%D7%9E%D7%A1"
+  },
+  "social": [
+    "https://x.com/ashamsdigital",
+    "https://www.facebook.com/ashams.digital",
+    "https://www.instagram.com/ashams.radio",
+    "https://www.youtube.com/user/ashamsTV1",
+    "https://www.tiktok.com/@ashams.digital"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3b20727f-de34-40b3-84ba-f7ba1ed9821b"
+    "https://www.radio-browser.info/history/3b20727f-de34-40b3-84ba-f7ba1ed9821b",
+    "https://www.wikidata.org/wiki/Q6864954",
+    "https://www.ashams.com/"
   ],
   "order": 104
 }

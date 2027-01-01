@@ -2,7 +2,14 @@
   "name": "Ostseewelle",
   "streamUrl": "https://addrad.io/4454pjf",
   "homepageUrl": "https://www.ostseewelle.de/",
+  "city": "Rostock",
+  "wikidata": "Q2036090",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Ostseewelle",
+    "fr": "https://fr.wikipedia.org/wiki/Ostseewelle"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/9188d3aa-9dbe-419d-9f0e-994914f67d90"
+    "https://www.radio-browser.info/history/9188d3aa-9dbe-419d-9f0e-994914f67d90",
+    "https://www.wikidata.org/wiki/Q2036090"
   ]
 }

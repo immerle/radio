@@ -2,11 +2,31 @@
   "name": "WARNA 942",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FM_PREM.aac",
   "homepageUrl": "https://www.melisten.sg/radio/warna-942",
+  "type": "broadcast",
+  "description": {
+    "en": "WARNA 942 is a radio station from Singapore, created in 1959. Owner: Mediacorp.",
+    "fr": "WARNA 942 est une station de radio (Singapour), créée en 1959. Propriétaire : Mediacorp."
+  },
   "languages": [
     "ms"
   ],
+  "founded": 1959,
+  "owner": "Mediacorp",
+  "frequencies": [
+    "94.2 FM"
+  ],
+  "wikidata": "Q7969659",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Warna942",
+    "ms": "https://ms.wikipedia.org/wiki/Warna_942"
+  },
+  "social": [
+    "https://www.facebook.com/warna942",
+    "https://www.instagram.com/warna942"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f699e43f-b717-41d1-8d05-b5e07506a2d0"
+    "https://www.radio-browser.info/history/f699e43f-b717-41d1-8d05-b5e07506a2d0",
+    "https://www.wikidata.org/wiki/Q7969659"
   ],
   "order": 104
 }

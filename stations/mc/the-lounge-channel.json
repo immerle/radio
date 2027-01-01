@@ -1,6 +1,9 @@
 {
   "name": "The Lounge Channel",
   "streamUrl": "https://stream.zeno.fm/h6mzt7ccvsbuv",
+  "genres": [
+    "ambient"
+  ],
   "languages": [
     "fr"
   ],

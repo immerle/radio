@@ -2,11 +2,19 @@
   "name": "Radio Suno 87.6 FM",
   "streamUrl": "https://osrnstream.olivesuno.com/suno876.mp3",
   "homepageUrl": "https://suno.bh/",
+  "type": "broadcast",
   "languages": [
     "ml"
   ],
+  "frequencies": [
+    "87.6 FM"
+  ],
+  "social": [
+    "https://www.youtube.com/@radiosuno"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f9458c14-4db2-40a6-8457-a7607610c829"
+    "https://www.radio-browser.info/history/f9458c14-4db2-40a6-8457-a7607610c829",
+    "https://suno.bh/"
   ],
   "order": 101
 }

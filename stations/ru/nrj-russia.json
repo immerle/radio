@@ -2,10 +2,24 @@
   "name": "NRJ Russia",
   "streamUrl": "https://srv02.gpmradio.ru:8443/stream/air/aac/64/99",
   "homepageUrl": "http://energyfm.ru/",
+  "description": {
+    "en": "NRJ Russia is a radio station based in Moscow (Russia). Owner: Gazprom-Media.",
+    "fr": "NRJ Russia est une station de radio basée à Moscow (Russie). Propriétaire : Gazprom-Media."
+  },
+  "city": "Moscow",
   "languages": [
     "ru"
   ],
+  "owner": "Gazprom-Media",
+  "wikidata": "Q6554913",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Energy_Russia"
+  },
+  "social": [
+    "https://www.youtube.com/channel/UCO1HHUrnG2LIPxP3vKOy-WQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e0cdd6a5-8772-408a-894b-d66a2f65a20a"
+    "https://www.radio-browser.info/history/e0cdd6a5-8772-408a-894b-d66a2f65a20a",
+    "https://www.wikidata.org/wiki/Q6554913"
   ]
 }

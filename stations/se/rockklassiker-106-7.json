@@ -8,8 +8,21 @@
   "languages": [
     "sv"
   ],
+  "owner": "Bauer Media Group",
+  "wikidata": "Q4353623",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Rockklassiker",
+    "fi": "https://fi.wikipedia.org/wiki/Rockklassiker",
+    "sv": "https://sv.wikipedia.org/wiki/Rockklassiker"
+  },
+  "social": [
+    "https://www.facebook.com/rockklassiker",
+    "https://www.instagram.com/rockklassiker",
+    "https://www.youtube.com/channel/UCSlnmU5CQ-mONJSWV_E0uKg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c9537f7a-03d2-4e52-9765-45b84d15b3bf"
+    "https://www.radio-browser.info/history/c9537f7a-03d2-4e52-9765-45b84d15b3bf",
+    "https://www.wikidata.org/wiki/Q4353623"
   ],
   "order": 106
 }

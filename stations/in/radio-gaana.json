@@ -8,8 +8,12 @@
   "languages": [
     "hi"
   ],
+  "social": [
+    "https://www.youtube.com/@radiogaanafm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/459908f6-58d2-438a-ac40-dbac3af8e0b6"
+    "https://www.radio-browser.info/history/459908f6-58d2-438a-ac40-dbac3af8e0b6",
+    "https://radiohotstar.com/radiogaana.php"
   ],
   "order": 113
 }

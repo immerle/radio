@@ -1,6 +1,9 @@
 {
   "name": "J-side Radio Chill",
   "streamUrl": "https://stream.zeno.fm/gh0tatii7kitv",
+  "genres": [
+    "ambient"
+  ],
   "languages": [
     "ja"
   ],

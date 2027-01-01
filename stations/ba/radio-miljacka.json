@@ -5,8 +5,12 @@
   "languages": [
     "bs"
   ],
+  "social": [
+    "https://www.instagram.com/radio.miljacka"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/94074efd-84b4-44b5-bc77-d09c1e4d73b1"
+    "https://www.radio-browser.info/history/94074efd-84b4-44b5-bc77-d09c1e4d73b1",
+    "https://radiomiljacka.ba/"
   ],
   "order": 105
 }

@@ -10,8 +10,14 @@
   "languages": [
     "en"
   ],
+  "owner": "Fiji Broadcasting Corporation",
+  "wikidata": "Q5578728",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Gold_FM_(Fiji)"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/a83c3365-931f-4216-a1c8-42cb8feae481"
+    "https://www.radio-browser.info/history/a83c3365-931f-4216-a1c8-42cb8feae481",
+    "https://www.wikidata.org/wiki/Q5578728"
   ],
   "order": 103
 }

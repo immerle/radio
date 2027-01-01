@@ -2,8 +2,17 @@
   "name": "Music Radio 97.1 FM",
   "streamUrl": "https://ice42.securenetsystems.net/MR97?playSessionID=C3852F04-F653-4223-80E2177BC1CE1988",
   "homepageUrl": "https://www.musicradio97.com/",
+  "type": "broadcast",
+  "frequencies": [
+    "97.1 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/musicradio97",
+    "https://www.instagram.com/musicradio97fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/83df748f-89e6-4f38-8d40-4d2b97ca4bca"
+    "https://www.radio-browser.info/history/83df748f-89e6-4f38-8d40-4d2b97ca4bca",
+    "https://www.musicradio97.com/"
   ],
   "order": 101
 }

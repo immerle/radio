@@ -2,8 +2,33 @@
   "name": "DZRH",
   "streamUrl": "https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3",
   "homepageUrl": "https://www.dzrh.com.ph/",
+  "type": "broadcast",
+  "description": {
+    "en": "DZRH is a radio station based in Pasay (Philippines), created in 1939. Owner: MBC Media Group.",
+    "fr": "DZRH est une station de radio basée à Pasay (Philippines), créée en 1939. Propriétaire : MBC Media Group."
+  },
+  "city": "Pasay",
+  "founded": 1939,
+  "owner": "MBC Media Group",
+  "frequencies": [
+    "666 AM"
+  ],
+  "wikidata": "Q3545759",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/DZRH",
+    "tl": "https://tl.wikipedia.org/wiki/DZRH"
+  },
+  "social": [
+    "https://x.com/dzrhnews",
+    "https://www.facebook.com/dzrhnews",
+    "https://www.youtube.com/@dzrhdigital",
+    "https://www.instagram.com/dzrhdigital",
+    "https://www.tiktok.com/@dzrhnews"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2940f5dc-195e-4547-ab7a-f33ae2f70f41"
+    "https://www.radio-browser.info/history/2940f5dc-195e-4547-ab7a-f33ae2f70f41",
+    "https://www.wikidata.org/wiki/Q3545759",
+    "https://www.dzrh.com.ph/"
   ],
   "order": 104
 }

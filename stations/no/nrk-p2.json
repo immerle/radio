@@ -4,8 +4,21 @@
   "languages": [
     "no"
   ],
+  "founded": 1984,
+  "wikidata": "Q2815517",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/NRK_P2",
+    "de": "https://de.wikipedia.org/wiki/NRK_P2",
+    "fr": "https://fr.wikipedia.org/wiki/NRK_P2",
+    "he": "https://he.wikipedia.org/wiki/NRK_P2",
+    "nn": "https://nn.wikipedia.org/wiki/NRK_P2",
+    "no": "https://no.wikipedia.org/wiki/NRK_P2",
+    "sv": "https://sv.wikipedia.org/wiki/NRK_P2",
+    "zh": "https://zh.wikipedia.org/wiki/%E6%8C%AA%E5%A8%81%E5%BB%A3%E6%92%AD%E5%85%AC%E5%8F%B8%E7%AC%AC%E4%BA%8C%E5%A5%97%E7%AF%80%E7%9B%AE"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/f92ff5a4-e4f0-4918-a394-a95494ec162e"
+    "https://www.radio-browser.info/history/f92ff5a4-e4f0-4918-a394-a95494ec162e",
+    "https://www.wikidata.org/wiki/Q2815517"
   ],
   "order": 109
 }

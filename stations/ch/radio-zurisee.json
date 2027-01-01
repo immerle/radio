@@ -7,11 +7,24 @@
     "rock",
     "pop"
   ],
+  "description": {
+    "en": "Radio Zürisee is a radio station based in Rapperswil (Switzerland), created in 1983. On air: hits, rock, pop.",
+    "fr": "Radio Zürisee est une station de radio basée à Rapperswil (Suisse), créée en 1983. À l’antenne : hits, rock, pop."
+  },
+  "city": "Rapperswil",
   "languages": [
     "de"
   ],
+  "founded": 1983,
+  "wikidata": "Q1676279",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Z%C3%BCrisee",
+    "de": "https://de.wikipedia.org/wiki/Radio_Z%C3%BCrisee",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Z%C3%BCrisee"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/495a3710-7aae-4122-83b5-a49757c0a812"
+    "https://www.radio-browser.info/history/495a3710-7aae-4122-83b5-a49757c0a812",
+    "https://www.wikidata.org/wiki/Q1676279"
   ],
   "order": 108
 }

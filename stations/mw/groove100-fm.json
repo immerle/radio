@@ -2,8 +2,15 @@
   "name": "Groove100 FM",
   "streamUrl": "https://a9.asurahosting.com/listen/groove100_fm/radio.mp3",
   "homepageUrl": "https://groove100.mw/",
+  "social": [
+    "https://www.facebook.com/groove100fm",
+    "https://x.com/groove100fm",
+    "https://www.instagram.com/groove100_",
+    "https://www.tiktok.com/@groove100"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/bb34c088-e61e-45a7-a9c2-5655000b9c90"
+    "https://www.radio-browser.info/history/bb34c088-e61e-45a7-a9c2-5655000b9c90",
+    "https://groove100.mw/"
   ],
   "order": 107
 }

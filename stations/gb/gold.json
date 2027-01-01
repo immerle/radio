@@ -7,11 +7,29 @@
     "oldies",
     "eclectic"
   ],
+  "description": {
+    "en": "Gold is a radio station based in Leicester Square (United Kingdom), created in 2007. Owner: Global. On air: hits, oldies, eclectic.",
+    "fr": "Gold est une station de radio basée à Leicester Square (Royaume-Uni), créée en 2007. Propriétaire : Global. À l’antenne : hits, rétro, éclectique."
+  },
+  "city": "Leicester Square",
   "languages": [
     "en"
   ],
+  "founded": 2007,
+  "owner": "Global",
+  "wikidata": "Q5578576",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Gold_(British_radio_network)",
+    "pl": "https://pl.wikipedia.org/wiki/Gold_(radio)"
+  },
+  "social": [
+    "https://x.com/MyGoldMusic",
+    "https://www.facebook.com/goldradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0a1e0bb0-dc37-11e9-a8ba-52543be04c81"
+    "https://www.radio-browser.info/history/0a1e0bb0-dc37-11e9-a8ba-52543be04c81",
+    "https://www.wikidata.org/wiki/Q5578576",
+    "https://www.mygoldmusic.co.uk/"
   ],
   "order": 108
 }

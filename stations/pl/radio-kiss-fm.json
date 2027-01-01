@@ -9,7 +9,19 @@
   "languages": [
     "pl"
   ],
+  "founded": 2026,
+  "wikidata": "Q141265357",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Radio_KISS_FM"
+  },
+  "social": [
+    "https://www.tiktok.com/@kissfm_pl",
+    "https://www.instagram.com/kissfm_pl",
+    "https://www.youtube.com/@kissfm_pl"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/73d9ec7e-f816-4ccf-9873-a0aed063fa9a"
+    "https://www.radio-browser.info/history/73d9ec7e-f816-4ccf-9873-a0aed063fa9a",
+    "https://www.wikidata.org/wiki/Q141265357",
+    "https://radiokiss.fm/"
   ]
 }

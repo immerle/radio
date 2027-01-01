@@ -2,8 +2,30 @@
   "name": "Cafe del Mar Calm",
   "streamUrl": "https://streamer.radio.co/sb748f24ad/listen",
   "homepageUrl": "https://cafedelmar.com/radio",
+  "founded": 1978,
+  "wikidata": "Q572570",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Caf%C3%A9_del_Mar",
+    "ar": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%81%D9%8A%D9%87_%D8%AF%D9%8A%D9%84_%D9%85%D8%A7%D8%B1",
+    "ca": "https://ca.wikipedia.org/wiki/Caf%C3%A9_del_Mar",
+    "de": "https://de.wikipedia.org/wiki/Caf%C3%A9_del_Mar",
+    "el": "https://el.wikipedia.org/wiki/Caf%C3%A9_del_Mar",
+    "es": "https://es.wikipedia.org/wiki/Caf%C3%A9_del_Mar",
+    "fa": "https://fa.wikipedia.org/wiki/%DA%A9%D8%A7%D9%81%D9%87_%D8%AF%D9%84%E2%80%8C%D9%85%D8%A7%D8%B1",
+    "fi": "https://fi.wikipedia.org/wiki/Caf%C3%A9_del_Mar",
+    "fr": "https://fr.wikipedia.org/wiki/Caf%C3%A9_del_Mar",
+    "gl": "https://gl.wikipedia.org/wiki/Caf%C3%A9_del_Mar",
+    "hu": "https://hu.wikipedia.org/wiki/Caf%C3%A9_del_Mar",
+    "it": "https://it.wikipedia.org/wiki/Caf%C3%A9_del_Mar"
+  },
+  "social": [
+    "https://x.com/CafedelMar_Ibz",
+    "https://www.facebook.com/officialcafedelmar",
+    "https://www.youtube.com/channel/UCha0QKR45iw7FCUQ3-1PnhQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d8228e87-ff75-441b-b773-d559eb1c90a7"
+    "https://www.radio-browser.info/history/d8228e87-ff75-441b-b773-d559eb1c90a7",
+    "https://www.wikidata.org/wiki/Q572570"
   ],
   "order": 114
 }

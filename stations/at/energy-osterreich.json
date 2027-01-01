@@ -10,8 +10,20 @@
   "languages": [
     "de"
   ],
+  "founded": 1998,
+  "wikidata": "Q1341540",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Energy_%C3%96sterreich"
+  },
+  "social": [
+    "https://www.facebook.com/energyoesterreich",
+    "https://www.instagram.com/energy_oesterreich",
+    "https://www.tiktok.com/@energy_oesterreich"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f9e99aae-d4cc-47e3-ac1a-cecc842343a1"
+    "https://www.radio-browser.info/history/f9e99aae-d4cc-47e3-ac1a-cecc842343a1",
+    "https://www.wikidata.org/wiki/Q1341540",
+    "https://energy.at/"
   ],
   "order": 107
 }

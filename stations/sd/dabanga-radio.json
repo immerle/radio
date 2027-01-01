@@ -2,8 +2,14 @@
   "name": "Dabanga Radio",
   "streamUrl": "https://stream.dabangasudan.org/",
   "homepageUrl": "https://www.dabangasudan.org/en",
+  "social": [
+    "https://www.facebook.com/dabangasudan",
+    "https://x.com/Radiodabanga",
+    "https://www.youtube.com/user/darfurradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8d0e2e24-22c4-4544-8eb9-5f9fba1c441d"
+    "https://www.radio-browser.info/history/8d0e2e24-22c4-4544-8eb9-5f9fba1c441d",
+    "https://www.dabangasudan.org/en"
   ],
   "order": 101
 }

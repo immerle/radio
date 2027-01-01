@@ -2,12 +2,16 @@
   "name": "Estéreo Alegre 101.5 FM",
   "streamUrl": "https://stream.zeno.fm/597dgr66e2zuv",
   "homepageUrl": "https://zeno.fm/radio/estereo-alegre-toto/",
+  "type": "broadcast",
   "genres": [
     "latin",
     "folk"
   ],
   "languages": [
     "es"
+  ],
+  "frequencies": [
+    "101.5 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/95d09e83-9054-4287-8c8b-e1ee9511821f"

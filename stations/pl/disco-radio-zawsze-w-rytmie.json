@@ -8,8 +8,12 @@
   "languages": [
     "pl"
   ],
+  "social": [
+    "https://www.facebook.com/discoradiodab"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e897baf8-00b4-4621-8b46-d4af935de45c"
+    "https://www.radio-browser.info/history/e897baf8-00b4-4621-8b46-d4af935de45c",
+    "https://www.radiodisco.pl/"
   ],
   "order": 108
 }

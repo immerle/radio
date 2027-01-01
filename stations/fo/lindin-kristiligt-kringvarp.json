@@ -2,8 +2,12 @@
   "name": "Lindin: Kristiligt Kringvarp",
   "streamUrl": "https://high.lindin.fo/",
   "homepageUrl": "https://lindin.fo/",
+  "social": [
+    "https://www.facebook.com/Lindin.fo"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/04958d14-f0fd-4c34-ad43-7b0a0a562e0c"
+    "https://www.radio-browser.info/history/04958d14-f0fd-4c34-ad43-7b0a0a562e0c",
+    "https://lindin.fo/"
   ],
   "order": 102
 }

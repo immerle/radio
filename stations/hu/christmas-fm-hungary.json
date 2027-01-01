@@ -5,8 +5,13 @@
   "languages": [
     "hu"
   ],
+  "social": [
+    "https://www.instagram.com/christmasfmhu",
+    "https://www.tiktok.com/@christmasfmhu"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/884b0c91-9c97-465a-ad0e-f73ad99179c6"
+    "https://www.radio-browser.info/history/884b0c91-9c97-465a-ad0e-f73ad99179c6",
+    "https://christmasfm.hu/"
   ],
   "order": 106
 }

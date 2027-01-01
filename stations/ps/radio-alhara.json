@@ -2,16 +2,30 @@
   "name": "Radio alHara",
   "streamUrl": "https://stream.radioalhara.net/ra",
   "homepageUrl": "https://radioalhara.net/",
+  "type": "web",
   "genres": [
     "eclectic",
     "culture"
   ],
+  "description": {
+    "en": "Radio alHara is a radio station based in Bethlehem (Palestinian Territories), created in 2020. On air: eclectic, culture.",
+    "fr": "Radio alHara est une station de radio basée à Bethlehem (Territoires palestiniens), créée en 2020. À l’antenne : éclectique, culture."
+  },
+  "city": "Bethlehem",
   "languages": [
     "ar",
     "en"
   ],
+  "founded": 2020,
+  "wikidata": "Q115803003",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Alhara",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88_%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%A9",
+    "ja": "https://ja.wikipedia.org/wiki/Radio_Alhara"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/cb9d0283-160c-40a6-8322-f59f90bc3975"
+    "https://www.radio-browser.info/history/cb9d0283-160c-40a6-8322-f59f90bc3975",
+    "https://www.wikidata.org/wiki/Q115803003"
   ],
   "order": 101
 }

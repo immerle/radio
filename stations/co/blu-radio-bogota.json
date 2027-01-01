@@ -5,8 +5,15 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.youtube.com/user/bluradioco",
+    "https://www.facebook.com/bluradio",
+    "https://www.instagram.com/bluradio",
+    "https://x.com/BluradioCo"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4a7dbaeb-13fb-4a1f-86d8-962990a5a874"
+    "https://www.radio-browser.info/history/4a7dbaeb-13fb-4a1f-86d8-962990a5a874",
+    "https://www.bluradio.com/"
   ],
   "order": 109
 }

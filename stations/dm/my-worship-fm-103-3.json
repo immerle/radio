@@ -2,11 +2,15 @@
   "name": "My Worship FM 103.3",
   "streamUrl": "https://stream.myworshipfm.com/stream",
   "homepageUrl": "https://myworshipfm.com/",
+  "type": "broadcast",
   "genres": [
     "religious"
   ],
   "languages": [
     "en"
+  ],
+  "frequencies": [
+    "103.3 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/616ec3fd-1b0d-4480-904b-9ef764697b2a"

@@ -2,8 +2,15 @@
   "name": "Radio Slovenija 1",
   "streamUrl": "https://mp3.rtvslo.si/prvi",
   "homepageUrl": "https://prvi.rtvslo.si/",
+  "social": [
+    "https://x.com/radioprvi",
+    "https://www.facebook.com/radioprvi",
+    "https://www.instagram.com/prvi_program",
+    "https://www.youtube.com/channel/UCfB_wlYrW1zIP8FbTUiuC1Q"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9dd2f8e5-11f7-4fd9-aa10-c93df36965ee"
+    "https://www.radio-browser.info/history/9dd2f8e5-11f7-4fd9-aa10-c93df36965ee",
+    "https://prvi.rtvslo.si/"
   ],
   "order": 107
 }

@@ -2,6 +2,9 @@
   "name": "Sion Radio Gospel",
   "streamUrl": "https://listen.radioking.com/radio/550517/stream/609773",
   "homepageUrl": "https://radioking.com/",
+  "genres": [
+    "religious"
+  ],
   "languages": [
     "fr"
   ],

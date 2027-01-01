@@ -4,8 +4,13 @@
   "genres": [
     "electronic"
   ],
+  "wikidata": "Q2399485",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/TechnoBase"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/6058ff93-ee55-407e-9221-c6ad07fd2531"
+    "https://www.radio-browser.info/history/6058ff93-ee55-407e-9221-c6ad07fd2531",
+    "https://www.wikidata.org/wiki/Q2399485"
   ],
   "order": 113
 }

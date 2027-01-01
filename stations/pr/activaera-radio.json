@@ -10,8 +10,15 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://x.com/activaeraradio",
+    "https://www.facebook.com/ActivaeraRadio",
+    "https://www.instagram.com/activaeraradio",
+    "https://www.tiktok.com/@activaeraradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1d7f37f0-c58e-45ee-946c-839cdaf9e2d6"
+    "https://www.radio-browser.info/history/1d7f37f0-c58e-45ee-946c-839cdaf9e2d6",
+    "https://activaeraradio.com/"
   ],
   "order": 107
 }

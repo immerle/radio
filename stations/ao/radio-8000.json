@@ -7,8 +7,15 @@
     "eclectic",
     "culture"
   ],
+  "social": [
+    "https://x.com/radiozango8000",
+    "https://www.youtube.com/channel/UC39XKSfiOFuHr9MioRheUQQ",
+    "https://www.instagram.com/radiozango",
+    "https://www.tiktok.com/@radiozango8000"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/acdbff23-ca29-4cb2-8b17-c7660cc9393c"
+    "https://www.radio-browser.info/history/acdbff23-ca29-4cb2-8b17-c7660cc9393c",
+    "https://radiozango8000.com/"
   ],
   "order": 105
 }

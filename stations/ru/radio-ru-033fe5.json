@@ -5,11 +5,39 @@
   "genres": [
     "pop"
   ],
+  "description": {
+    "en": "Русское Радио is a radio station based in Moscow (Russia), created in 1995. Owner: Русская Медиагруппа. On air: pop.",
+    "fr": "Русское Радио est une station de radio basée à Moscow (Russie), créée en 1995. Propriétaire : Русская Медиагруппа. À l’antenne : pop."
+  },
+  "city": "Moscow",
   "languages": [
     "ru"
   ],
+  "founded": 1995,
+  "owner": "Русская Медиагруппа",
+  "wikidata": "Q162429",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Russkoye_Radio",
+    "be": "https://be.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D0%BA%D0%B0%D0%B5_%D0%A0%D0%B0%D0%B4%D1%8B%D1%91",
+    "cs": "https://cs.wikipedia.org/wiki/Russkoje_radio",
+    "de": "https://de.wikipedia.org/wiki/Russkoje_Radio",
+    "es": "https://es.wikipedia.org/wiki/Russkoye_Radio",
+    "fr": "https://fr.wikipedia.org/wiki/Russkoie_Radio",
+    "he": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%A1%D7%A7%D7%95%D7%99%D7%94_%D7%A8%D7%93%D7%99%D7%95",
+    "nl": "https://nl.wikipedia.org/wiki/Roesskoje_radio",
+    "pl": "https://pl.wikipedia.org/wiki/Russkoje_Radio",
+    "ro": "https://ro.wikipedia.org/wiki/Russkoe_Radio",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE",
+    "uk": "https://uk.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE"
+  },
+  "social": [
+    "https://www.facebook.com/russkoeradio",
+    "https://www.instagram.com/russkoe_radio",
+    "https://www.youtube.com/channel/UC5oMqPJv6OT9Zs33cOmW0yA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/033fe547-b71c-4ea0-8274-e6522444629c"
+    "https://www.radio-browser.info/history/033fe547-b71c-4ea0-8274-e6522444629c",
+    "https://www.wikidata.org/wiki/Q162429"
   ],
   "order": 102
 }

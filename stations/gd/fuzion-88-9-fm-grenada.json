@@ -1,8 +1,12 @@
 {
   "name": "Fuzion 88.9 FM Grenada",
   "streamUrl": "https://fire.doscast.com/8006/stream",
+  "type": "broadcast",
   "languages": [
     "en"
+  ],
+  "frequencies": [
+    "88.9 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/ec3c4a09-4c98-4953-a52c-7d077487f6d2"

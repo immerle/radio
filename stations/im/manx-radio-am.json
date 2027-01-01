@@ -7,11 +7,31 @@
     "sports",
     "talk"
   ],
+  "description": {
+    "en": "Manx Radio AM is a radio station based in Douglas (Isle of Man), created in 1964. On air: news, sports, talk.",
+    "fr": "Manx Radio AM est une station de radio basée à Douglas (Île de Man), créée en 1964. À l’antenne : info, sport, débats."
+  },
+  "city": "Douglas",
   "languages": [
     "en"
   ],
+  "founded": 1964,
+  "wikidata": "Q3365538",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Manx_Radio",
+    "eo": "https://eo.wikipedia.org/wiki/Manx_Radio",
+    "gv": "https://gv.wikipedia.org/wiki/Radio_Vannin",
+    "no": "https://no.wikipedia.org/wiki/Manx_Radio"
+  },
+  "social": [
+    "https://www.facebook.com/ManxRadio",
+    "https://x.com/ManxRadio",
+    "https://www.instagram.com/manx_radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b1b83d7e-841f-4ee1-a382-b2ff80198bb0"
+    "https://www.radio-browser.info/history/b1b83d7e-841f-4ee1-a382-b2ff80198bb0",
+    "https://www.wikidata.org/wiki/Q3365538",
+    "https://www.manxradio.com/"
   ],
   "order": 102
 }

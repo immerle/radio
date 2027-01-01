@@ -2,12 +2,20 @@
   "name": "Radio HIT 107.6 FM",
   "streamUrl": "https://mpc.my-control-panel.eu/stream/radiohit",
   "homepageUrl": "https://www.radiohit.net.pl/",
+  "type": "broadcast",
   "genres": [
     "dance",
     "hits",
     "news"
   ],
+  "frequencies": [
+    "107.6 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/Radio-Hit-W%C5%82oc%C5%82awek-official-1305065526303893"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e6372fb6-d871-443a-a387-61b751a0a269"
+    "https://www.radio-browser.info/history/e6372fb6-d871-443a-a387-61b751a0a269",
+    "https://www.radiohit.net.pl/"
   ]
 }

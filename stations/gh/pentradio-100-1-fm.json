@@ -2,12 +2,16 @@
   "name": "PentRadio 100.1 FM",
   "streamUrl": "https://stream.zeno.fm/3zqct1ury8quv",
   "homepageUrl": "https://www.facebook.com/pentradio/",
+  "type": "broadcast",
   "genres": [
     "religious"
   ],
   "languages": [
     "ak",
     "en"
+  ],
+  "frequencies": [
+    "100.1 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/c556b4e4-f0dc-4db5-9593-66c2044a1152"

@@ -5,11 +5,30 @@
   "genres": [
     "classical"
   ],
+  "description": {
+    "en": "Klassik Radio is a radio station based in Augsburg (Germany), created in 1990. Owner: Klassik Radio AG. On air: classical.",
+    "fr": "Klassik Radio est une station de radio basée à Augsburg (Allemagne), créée en 1990. Propriétaire : Klassik Radio AG. À l’antenne : classique."
+  },
+  "city": "Augsburg",
   "languages": [
     "de"
   ],
+  "founded": 1990,
+  "owner": "Klassik Radio AG",
+  "wikidata": "Q1744646",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Klassik_Radio",
+    "de": "https://de.wikipedia.org/wiki/Klassik_Radio"
+  },
+  "social": [
+    "https://www.facebook.com/klassikradio",
+    "https://www.instagram.com/klassik_radio",
+    "https://www.youtube.com/user/KlassikRadio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ffd351fe-219e-4c6e-b14f-9c2e02fbe45e"
+    "https://www.radio-browser.info/history/ffd351fe-219e-4c6e-b14f-9c2e02fbe45e",
+    "https://www.wikidata.org/wiki/Q1744646",
+    "https://klassikradio.de/"
   ],
   "order": 116
 }

@@ -6,11 +6,36 @@
     "pop",
     "rock"
   ],
+  "description": {
+    "en": "1LIVE is a radio station based in Altstadt-Nord (Germany), created in 1995. Owner: Westdeutscher Rundfunk. On air: pop, rock.",
+    "fr": "1LIVE est une station de radio basée à Altstadt-Nord (Allemagne), créée en 1995. Propriétaire : Westdeutscher Rundfunk. À l’antenne : pop, rock."
+  },
+  "city": "Altstadt-Nord",
   "languages": [
     "de"
   ],
+  "founded": 1995,
+  "owner": "Westdeutscher Rundfunk",
+  "wikidata": "Q208998",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/1LIVE",
+    "de": "https://de.wikipedia.org/wiki/1_Live",
+    "eo": "https://eo.wikipedia.org/wiki/Einslive",
+    "es": "https://es.wikipedia.org/wiki/1_LIVE",
+    "fr": "https://fr.wikipedia.org/wiki/1_Live",
+    "nl": "https://nl.wikipedia.org/wiki/1_Live",
+    "pl": "https://pl.wikipedia.org/wiki/1_Live"
+  },
+  "social": [
+    "https://x.com/1LIVE",
+    "https://www.instagram.com/1live",
+    "https://www.youtube.com/user/1LIVE",
+    "https://www.tiktok.com/@1live"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b2cbd1fd-275d-432a-8b20-37dcb3572315"
+    "https://www.radio-browser.info/history/b2cbd1fd-275d-432a-8b20-37dcb3572315",
+    "https://www.wikidata.org/wiki/Q208998",
+    "https://einslive.de/"
   ],
   "order": 103
 }

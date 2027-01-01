@@ -9,8 +9,18 @@
   "languages": [
     "mn"
   ],
+  "founded": 2008,
+  "wikidata": "Q136101773",
+  "wikipedia": {
+    "mn": "https://mn.wikipedia.org/wiki/%D0%94%D1%8D%D0%BB%D1%85%D0%B8%D0%B9%D0%BD_%D0%9C%D0%BE%D0%BD%D0%B3%D0%BE%D0%BB%D1%87%D1%83%D1%83%D0%B4%D1%8B%D0%BD_-_MGLRADIO_88.3"
+  },
+  "social": [
+    "https://www.facebook.com/mglradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d71dfa2c-126e-49ee-8cb2-d235b1b59c68"
+    "https://www.radio-browser.info/history/d71dfa2c-126e-49ee-8cb2-d235b1b59c68",
+    "https://www.wikidata.org/wiki/Q136101773",
+    "https://www.mglradio.com/"
   ],
   "order": 105
 }

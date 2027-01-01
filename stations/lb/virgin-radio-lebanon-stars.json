@@ -6,8 +6,19 @@
     "ar",
     "en"
   ],
+  "founded": 2013,
+  "wikidata": "Q16991512",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Virgin_Radio_Lebanon"
+  },
+  "social": [
+    "https://www.facebook.com/VirginRadioStarsLebanon",
+    "https://www.instagram.com/virginradiostarslb"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/234b8531-a493-4f79-8837-f8f2ad9bbc6b"
+    "https://www.radio-browser.info/history/234b8531-a493-4f79-8837-f8f2ad9bbc6b",
+    "https://www.wikidata.org/wiki/Q16991512",
+    "https://virginradiolb.com/stars"
   ],
   "order": 105
 }

@@ -2,8 +2,24 @@
   "name": "KISS FM",
   "streamUrl": "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3&lang=es&gdpr=0&gdpr_consent=null",
   "homepageUrl": "https://www.kissfm.es/",
+  "owner": "Grupo KISS Media",
+  "wikidata": "Q3325253",
+  "wikipedia": {
+    "ca": "https://ca.wikipedia.org/wiki/Kiss_FM_(Espanya)",
+    "es": "https://es.wikipedia.org/wiki/Kiss_FM_(Espa%C3%B1a)",
+    "eu": "https://eu.wikipedia.org/wiki/Kiss_FM",
+    "gl": "https://gl.wikipedia.org/wiki/Kiss_FM"
+  },
+  "social": [
+    "https://www.facebook.com/kissfm.es",
+    "https://www.instagram.com/kissfm_oficial",
+    "https://www.youtube.com/@KISSFMmusica",
+    "https://x.com/kissfm_es"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3f6ced42-f3c9-48bb-986a-e64b61acda63"
+    "https://www.radio-browser.info/history/3f6ced42-f3c9-48bb-986a-e64b61acda63",
+    "https://www.wikidata.org/wiki/Q3325253",
+    "https://www.kissfm.es/"
   ],
   "order": 110
 }

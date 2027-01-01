@@ -8,8 +8,15 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.instagram.com/visiticas",
+    "https://www.facebook.com/visiticas",
+    "https://www.tiktok.com/@visiticas",
+    "https://www.youtube.com/@VisiticasPuntoCom"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c246f820-0e0e-4231-8448-07dbd1f37e28"
+    "https://www.radio-browser.info/history/c246f820-0e0e-4231-8448-07dbd1f37e28",
+    "https://visiticas.com/"
   ],
   "order": 108
 }

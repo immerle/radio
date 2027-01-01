@@ -1,6 +1,9 @@
 {
   "name": "00's Hits",
   "streamUrl": "https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "da"
   ],

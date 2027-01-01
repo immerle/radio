@@ -6,8 +6,16 @@
     "en",
     "zu"
   ],
+  "owner": "South African Broadcasting Corporation",
+  "wikidata": "Q3547872",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Ukhozi_FM",
+    "fr": "https://fr.wikipedia.org/wiki/Ukhozi_FM",
+    "zu": "https://zu.wikipedia.org/wiki/Ukhozi_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/14c9c6fb-c776-4079-ac4e-8d6c3f3e0fd1"
+    "https://www.radio-browser.info/history/14c9c6fb-c776-4079-ac4e-8d6c3f3e0fd1",
+    "https://www.wikidata.org/wiki/Q3547872"
   ],
   "order": 101
 }

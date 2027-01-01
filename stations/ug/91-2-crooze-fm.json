@@ -2,8 +2,19 @@
   "name": "91.2 Crooze FM",
   "streamUrl": "https://stream-159.zeno.fm/vyxwdk08apxtv",
   "homepageUrl": "https://croozefm.com/",
+  "type": "broadcast",
+  "frequencies": [
+    "91.2 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/91.2croozefm",
+    "https://x.com/912CroozeFM",
+    "https://www.youtube.com/channel/UCk1n2x340fsEPvgeLlKB2AA",
+    "https://www.tiktok.com/@croozetv"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/801b0097-38b9-4247-a1cb-052d1cf737dd"
+    "https://www.radio-browser.info/history/801b0097-38b9-4247-a1cb-052d1cf737dd",
+    "https://croozefm.com/"
   ],
   "order": 101
 }

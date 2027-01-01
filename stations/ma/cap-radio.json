@@ -9,8 +9,16 @@
     "ar",
     "fr"
   ],
+  "founded": 2007,
+  "wikidata": "Q2937087",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Cap_Radio_(Morocco)",
+    "ar": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%A8_%D8%B1%D8%A7%D8%AF%D9%8A%D9%88",
+    "fr": "https://fr.wikipedia.org/wiki/Cap_Radio"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/ee24e505-e4e1-4a52-b036-544358008808"
+    "https://www.radio-browser.info/history/ee24e505-e4e1-4a52-b036-544358008808",
+    "https://www.wikidata.org/wiki/Q2937087"
   ],
   "order": 110
 }

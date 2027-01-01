@@ -5,8 +5,23 @@
   "genres": [
     "pop"
   ],
+  "founded": 1971,
+  "wikidata": "Q4262307",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Prambors_FM",
+    "id": "https://id.wikipedia.org/wiki/Prambors",
+    "jv": "https://jv.wikipedia.org/wiki/Prambors"
+  },
+  "social": [
+    "https://x.com/Prambors",
+    "https://www.instagram.com/prambors",
+    "https://www.tiktok.com/@pramborsradio",
+    "https://www.facebook.com/Prambors"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/183223f7-bd0e-4789-aa92-8945b6921e87"
+    "https://www.radio-browser.info/history/183223f7-bd0e-4789-aa92-8945b6921e87",
+    "https://www.wikidata.org/wiki/Q4262307",
+    "https://www.pramborsfm.com/"
   ],
   "order": 101
 }

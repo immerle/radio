@@ -8,8 +8,14 @@
   "languages": [
     "sq"
   ],
+  "social": [
+    "https://www.facebook.com/RadioPopulloreShqip",
+    "https://www.instagram.com/radiopopullore",
+    "https://www.youtube.com/@RadioPopulloreAlbania"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/57191e9d-ba42-4a45-9104-3964b27275d3"
+    "https://www.radio-browser.info/history/57191e9d-ba42-4a45-9104-3964b27275d3",
+    "https://radiopopullore.al/"
   ],
   "order": 103
 }

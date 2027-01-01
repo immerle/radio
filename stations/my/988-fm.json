@@ -2,8 +2,21 @@
   "name": "988 FM",
   "streamUrl": "https://28103.live.streamtheworld.com/988_FMAAC.aac",
   "homepageUrl": "https://www.988.com.my/on-air/",
+  "wikidata": "Q4646210",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/988_FM",
+    "ms": "https://ms.wikipedia.org/wiki/988_FM",
+    "zh": "https://zh.wikipedia.org/wiki/988%E7%94%B5%E5%8F%B0"
+  },
+  "social": [
+    "https://x.com/988FM",
+    "https://www.facebook.com/988.my",
+    "https://www.instagram.com/988",
+    "https://www.youtube.com/channel/UCvR1KNsnS5qxKIMdOEuF9nA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6ee52ee9-95c0-4e19-95fd-d9a9c345b7b3"
+    "https://www.radio-browser.info/history/6ee52ee9-95c0-4e19-95fd-d9a9c345b7b3",
+    "https://www.wikidata.org/wiki/Q4646210"
   ],
   "order": 108
 }

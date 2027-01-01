@@ -11,8 +11,15 @@
     "en",
     "ga"
   ],
+  "social": [
+    "https://www.instagram.com/overthewestonlineradio",
+    "https://x.com/otwonlineradio",
+    "https://www.youtube.com/channel/UCtP_m_qPINkBuD3pNz0oURw",
+    "https://www.tiktok.com/@overthewestonlineradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7eda14d6-f31e-4b32-b0ac-abafd2bc4d2d"
+    "https://www.radio-browser.info/history/7eda14d6-f31e-4b32-b0ac-abafd2bc4d2d",
+    "https://overthewestonlineradio.com/"
   ],
   "order": 111
 }

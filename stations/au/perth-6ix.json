@@ -9,8 +9,14 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/6iXPerth",
+    "https://www.instagram.com/6ix_perth",
+    "https://www.youtube.com/channel/UCVd2kal7PFNvyOmfB7L0tYw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/33bcb88f-14b8-494c-89f5-a4a2bd14969c"
+    "https://www.radio-browser.info/history/33bcb88f-14b8-494c-89f5-a4a2bd14969c",
+    "https://www.6ix.com.au/"
   ],
   "order": 111
 }

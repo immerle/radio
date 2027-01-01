@@ -8,8 +8,12 @@
   "languages": [
     "ko"
   ],
+  "social": [
+    "https://www.facebook.com/kpopmusic593"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f7fab6a3-9af0-4070-ab00-40049db517d7"
+    "https://www.radio-browser.info/history/f7fab6a3-9af0-4070-ab00-40049db517d7",
+    "https://zeno.fm/radio/kpop-music-ueuu/"
   ],
   "order": 108
 }

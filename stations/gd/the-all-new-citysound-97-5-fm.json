@@ -2,6 +2,7 @@
   "name": "The All New Citysound 97.5 FM",
   "streamUrl": "https://auds1.intacs.com/citysoundfm",
   "homepageUrl": "https://citysoundfm.com/",
+  "type": "broadcast",
   "genres": [
     "reggae",
     "dance",
@@ -10,8 +11,18 @@
   "languages": [
     "en"
   ],
+  "frequencies": [
+    "97.5 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/CitySound975FM",
+    "https://www.instagram.com/citysound975fm",
+    "https://x.com/citysound975fm",
+    "https://www.tiktok.com/@citysound975fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/39bcd4a3-0ed4-44d0-a5b3-7843e3bc4588"
+    "https://www.radio-browser.info/history/39bcd4a3-0ed4-44d0-a5b3-7843e3bc4588",
+    "https://citysoundfm.com/"
   ],
   "order": 101
 }

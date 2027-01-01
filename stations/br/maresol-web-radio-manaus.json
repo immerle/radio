@@ -11,7 +11,14 @@
     "en",
     "pt"
   ],
+  "social": [
+    "https://www.instagram.com/maresolwebradio",
+    "https://www.facebook.com/maresolwebradiobr",
+    "https://www.tiktok.com/@maresolwebradio",
+    "https://www.youtube.com/@radiomaresol"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1711620a-b6bd-4b9b-bc07-297e0f0649d7"
+    "https://www.radio-browser.info/history/1711620a-b6bd-4b9b-bc07-297e0f0649d7",
+    "https://www.radiomaresol.com.br/"
   ]
 }

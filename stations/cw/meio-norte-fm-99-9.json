@@ -2,8 +2,17 @@
   "name": "Meio Norte FM 99.9",
   "streamUrl": "https://webradio.amsolution.com.br/radio/8280/meionorte",
   "homepageUrl": "https://www.meionews.com/radios/fmmeionorte",
+  "type": "broadcast",
+  "frequencies": [
+    "99.9 FM"
+  ],
+  "social": [
+    "https://www.instagram.com/radiomeionortefm",
+    "https://www.facebook.com/meionortefmoficial"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c895652a-090e-4908-86dd-d2feffef9a27"
+    "https://www.radio-browser.info/history/c895652a-090e-4908-86dd-d2feffef9a27",
+    "https://www.meionews.com/radios/fmmeionorte"
   ],
   "order": 101
 }

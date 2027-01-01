@@ -9,8 +9,15 @@
     "de",
     "la"
   ],
+  "social": [
+    "https://www.facebook.com/vaticannews.de",
+    "https://x.com/vaticannews_de",
+    "https://www.youtube.com/c/VaticanNewsDE",
+    "https://www.instagram.com/vaticannews_de"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2fac88af-0312-404f-b7bd-cd59bdda0540"
+    "https://www.radio-browser.info/history/2fac88af-0312-404f-b7bd-cd59bdda0540",
+    "https://www.vaticannews.va/de.html"
   ],
   "order": 103
 }

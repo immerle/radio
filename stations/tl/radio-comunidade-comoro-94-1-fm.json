@@ -2,14 +2,22 @@
   "name": "Rádio Comunidade Comoro 94.1 FM",
   "streamUrl": "https://streaming.kalohan.net/proxy/comoro?mp=/stream",
   "homepageUrl": "https://radio-comoro.blogspot.com/",
+  "type": "broadcast",
   "genres": [
     "eclectic"
   ],
   "languages": [
     "te"
   ],
+  "frequencies": [
+    "94.1 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/Radio-Comunidade-Comoro-1701465060131489"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/635db0a2-5a3d-4507-a83e-6104bb52b036"
+    "https://www.radio-browser.info/history/635db0a2-5a3d-4507-a83e-6104bb52b036",
+    "https://radio-comoro.blogspot.com/"
   ],
   "order": 104
 }

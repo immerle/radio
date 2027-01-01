@@ -7,8 +7,13 @@
     "es",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radio24andorra",
+    "https://www.instagram.com/radio24andorra"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/25a3721f-aff4-40ec-9b6e-5093bd06600e"
+    "https://www.radio-browser.info/history/25a3721f-aff4-40ec-9b6e-5093bd06600e",
+    "https://radio24andorra.com/"
   ],
   "order": 103
 }

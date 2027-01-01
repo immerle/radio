@@ -2,6 +2,11 @@
   "name": "RADIO VERONIKA",
   "streamUrl": "https://play.global.audio/veronika64",
   "homepageUrl": "http://radioveronika.bg/",
+  "social": [
+    "https://www.facebook.com/radioveronika",
+    "https://www.instagram.com/radioveronika.bg",
+    "https://www.tiktok.com/@radioveronika.bg"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/6b681eda-9c8f-4a3d-82db-6d6c8ac7cb08"
   ],

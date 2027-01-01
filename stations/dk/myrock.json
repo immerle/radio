@@ -5,8 +5,12 @@
   "languages": [
     "da"
   ],
+  "social": [
+    "https://www.facebook.com/myrockdk"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b4d7f87f-89c8-4d1b-af0b-fc2fcafd8d66"
+    "https://www.radio-browser.info/history/b4d7f87f-89c8-4d1b-af0b-fc2fcafd8d66",
+    "https://radioplay.dk/myrock/"
   ],
   "order": 107
 }

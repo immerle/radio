@@ -8,8 +8,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/CaribbeanRadioLighthouse",
+    "https://www.youtube.com/channel/UCsFpZVTNMYVs44LLeh5hzpw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3b0e45eb-e188-4038-b20d-47788389012e"
+    "https://www.radio-browser.info/history/3b0e45eb-e188-4038-b20d-47788389012e",
+    "https://radiolighthouse.org/"
   ],
   "order": 101
 }

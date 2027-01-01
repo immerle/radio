@@ -5,8 +5,13 @@
   "languages": [
     "da"
   ],
+  "social": [
+    "https://www.facebook.com/julekanalen",
+    "https://www.instagram.com/julekanalen"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d181c551-b869-4cf8-b50c-682c34dc0272"
+    "https://www.radio-browser.info/history/d181c551-b869-4cf8-b50c-682c34dc0272",
+    "https://julekanalen.dk/"
   ],
   "order": 103
 }

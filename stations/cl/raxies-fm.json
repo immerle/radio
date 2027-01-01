@@ -11,8 +11,12 @@
     "en",
     "es"
   ],
+  "social": [
+    "https://mastodon.social/@raxiesfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c0206ab4-0bfd-401c-8248-62016ac010b0"
+    "https://www.radio-browser.info/history/c0206ab4-0bfd-401c-8248-62016ac010b0",
+    "https://raxiesfm.neocities.org/"
   ],
   "order": 105
 }

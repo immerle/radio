@@ -2,8 +2,15 @@
   "name": "Radio 9090",
   "streamUrl": "https://9090streaming.mobtada.com/9090FMEGYPT",
   "homepageUrl": "https://www.9090.fm/",
+  "social": [
+    "https://x.com/elradio9090",
+    "https://www.facebook.com/elradio9090",
+    "https://www.instagram.com/elradio9090",
+    "https://www.youtube.com/user/elradio9090"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/006d7922-ffce-4c74-85ab-55ff2ed60fcc"
+    "https://www.radio-browser.info/history/006d7922-ffce-4c74-85ab-55ff2ed60fcc",
+    "https://www.9090.fm/"
   ],
   "order": 105
 }

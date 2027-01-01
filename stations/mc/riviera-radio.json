@@ -5,8 +5,21 @@
   "languages": [
     "en"
   ],
+  "founded": 1987,
+  "wikidata": "Q24971267",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Riviera_Radio",
+    "fr": "https://fr.wikipedia.org/wiki/Riviera_Radio"
+  },
+  "social": [
+    "https://www.facebook.com/RivieraRadio",
+    "https://www.youtube.com/user/RivieraRadioMonaco",
+    "https://www.instagram.com/rivieraradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3f68c6ee-6b03-45e9-a3b7-0118518fd2db"
+    "https://www.radio-browser.info/history/3f68c6ee-6b03-45e9-a3b7-0118518fd2db",
+    "https://www.wikidata.org/wiki/Q24971267",
+    "https://www.rivieraradio.mc/"
   ],
   "order": 101
 }

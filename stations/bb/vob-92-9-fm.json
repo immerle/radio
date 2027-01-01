@@ -2,12 +2,16 @@
   "name": "VOB 92.9 FM",
   "streamUrl": "https://ice66.securenetsystems.net:80/VOB929",
   "homepageUrl": "https://vob929.com/",
+  "type": "broadcast",
   "genres": [
     "news",
     "talk"
   ],
   "languages": [
     "en"
+  ],
+  "frequencies": [
+    "92.9 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/9c863a9c-e941-44a9-aec0-c54a2c430955"

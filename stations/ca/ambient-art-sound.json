@@ -2,6 +2,9 @@
   "name": "Ambient Art Sound",
   "streamUrl": "https://ambientartsound.skydesignltd.com:8000/radio.mp3?refresh=1652750904243",
   "homepageUrl": "http://www.ambientartsound.com/",
+  "genres": [
+    "ambient"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/02279184-b44e-47db-857d-06bd4c53a6ae"
   ],

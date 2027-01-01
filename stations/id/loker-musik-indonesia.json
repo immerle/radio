@@ -9,7 +9,14 @@
     "en",
     "id"
   ],
+  "social": [
+    "https://www.facebook.com/lokermusik",
+    "https://www.instagram.com/lokermusik",
+    "https://www.youtube.com/@lokermusikindonesia",
+    "https://www.tiktok.com/@lokermusik"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/083d312c-59c5-47fc-a00a-5515cc6771f2"
+    "https://www.radio-browser.info/history/083d312c-59c5-47fc-a00a-5515cc6771f2",
+    "https://www.lokermusik.com/"
   ]
 }

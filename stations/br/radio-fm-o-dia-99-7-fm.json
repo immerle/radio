@@ -2,8 +2,18 @@
   "name": "Rádio FM O Dia 99.7 FM",
   "streamUrl": "https://wz7.servidoresbrasil.com:8274/stream",
   "homepageUrl": "https://macae.fmodia.com.br/",
+  "type": "broadcast",
+  "frequencies": [
+    "99.7 FM"
+  ],
+  "social": [
+    "https://www.instagram.com/fmodia.macae",
+    "https://x.com/fmodia.macae",
+    "https://www.tiktok.com/@fmodia.macae"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4317dca3-9e67-4226-82a8-8f650ba50219"
+    "https://www.radio-browser.info/history/4317dca3-9e67-4226-82a8-8f650ba50219",
+    "https://macae.fmodia.com.br/"
   ],
   "order": 107
 }

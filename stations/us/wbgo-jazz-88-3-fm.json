@@ -2,14 +2,26 @@
   "name": "WBGO Jazz 88.3 FM",
   "streamUrl": "https://ais-sa8.cdnstream1.com/3629_128.mp3",
   "homepageUrl": "https://www.wbgo.org/",
+  "type": "broadcast",
   "genres": [
     "jazz"
   ],
   "languages": [
     "en"
   ],
+  "frequencies": [
+    "88.3 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/wbgojazz",
+    "https://www.instagram.com/wbgojazz",
+    "https://x.com/wbgo",
+    "https://www.youtube.com/user/wbgoblog",
+    "https://www.threads.net/@wbgojazz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3487079b-91b1-4fb8-b315-c4150e705b7a"
+    "https://www.radio-browser.info/history/3487079b-91b1-4fb8-b315-c4150e705b7a",
+    "https://www.wbgo.org/"
   ],
   "order": 115
 }

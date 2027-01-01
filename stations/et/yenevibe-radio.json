@@ -10,8 +10,16 @@
     "am",
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/YeneVibeRadio",
+    "https://www.instagram.com/yeneviberadio",
+    "https://www.tiktok.com/@yeneviberadio",
+    "https://www.youtube.com/@YeneVibeRadio",
+    "https://x.com/YeneVibeRadio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/94984219-a38e-47b3-ba54-206761e93d62"
+    "https://www.radio-browser.info/history/94984219-a38e-47b3-ba54-206761e93d62",
+    "https://yeneviberadio.com/"
   ],
   "order": 112
 }

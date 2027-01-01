@@ -6,8 +6,16 @@
     "news",
     "talk"
   ],
+  "social": [
+    "https://www.facebook.com/radiosimba",
+    "https://x.com/simbaradio",
+    "https://www.instagram.com/simbafm_ug",
+    "https://www.tiktok.com/@simbafm_973",
+    "https://www.youtube.com/@simbakulutimbe973"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1af1c327-1872-462a-8b7b-d5aea5700e43"
+    "https://www.radio-browser.info/history/1af1c327-1872-462a-8b7b-d5aea5700e43",
+    "https://www.radiosimba.ug/"
   ],
   "order": 102
 }

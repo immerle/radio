@@ -6,8 +6,14 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/vestaradioofficiel",
+    "https://www.youtube.com/c/SARLVestaradio",
+    "https://www.instagram.com/vestaradio_officiel"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/49962924-7cac-4b85-9eb0-b61afd5a1ead"
+    "https://www.radio-browser.info/history/49962924-7cac-4b85-9eb0-b61afd5a1ead",
+    "https://vestaradio.com/"
   ],
   "order": 101
 }

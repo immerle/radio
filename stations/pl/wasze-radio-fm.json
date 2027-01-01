@@ -2,10 +2,20 @@
   "name": "Wasze Radio FM",
   "streamUrl": "https://sluchaj.link:5443/wasze",
   "homepageUrl": "https://www.waszeradiofm.pl/",
+  "city": "Wągrowiec",
   "languages": [
     "pl"
   ],
+  "wikidata": "Q140301141",
+  "wikipedia": {
+    "pl": "https://pl.wikipedia.org/wiki/Wasze_Radio_FM"
+  },
+  "social": [
+    "https://www.facebook.com/waszeradiofm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/21a59f6d-a10c-45cb-8dcb-ab20bd5e4f9e"
+    "https://www.radio-browser.info/history/21a59f6d-a10c-45cb-8dcb-ab20bd5e4f9e",
+    "https://www.wikidata.org/wiki/Q140301141",
+    "https://www.waszeradiofm.pl/"
   ]
 }

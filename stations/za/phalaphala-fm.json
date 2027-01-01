@@ -2,8 +2,24 @@
   "name": "Phalaphala FM",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/PHALAPHALAAAC.aac",
   "homepageUrl": "https://www.phalaphalafm.co.za/phalaphalafm/",
+  "description": {
+    "en": "Phalaphala FM is a radio station from South Africa, created in 1965. Owner: South African Broadcasting Corporation.",
+    "fr": "Phalaphala FM est une station de radio (Afrique du Sud), créée en 1965. Propriétaire : South African Broadcasting Corporation."
+  },
+  "founded": 1965,
+  "owner": "South African Broadcasting Corporation",
+  "wikidata": "Q6516592",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Phalaphala_FM",
+    "ve": "https://ve.wikipedia.org/wiki/Phalaphala_FM"
+  },
+  "social": [
+    "https://www.tiktok.com/@phalaphala_fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3e0a9b36-3f58-4b68-be58-35b95f89d2c9"
+    "https://www.radio-browser.info/history/3e0a9b36-3f58-4b68-be58-35b95f89d2c9",
+    "https://www.wikidata.org/wiki/Q6516592",
+    "https://www.phalaphalafm.co.za/phalaphalafm/"
   ],
   "order": 106
 }

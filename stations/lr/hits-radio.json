@@ -2,6 +2,9 @@
   "name": "Hits Radio",
   "streamUrl": "https://s4.radio.co/sada156669/listen",
   "homepageUrl": "https://s4.radio.co/",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "en"
   ],

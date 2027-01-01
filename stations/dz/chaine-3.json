@@ -9,8 +9,13 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/chaineIII",
+    "https://www.youtube.com/@radioalgerienneCH3"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/29e75334-77df-4a21-bce3-258197bfbb18"
+    "https://www.radio-browser.info/history/29e75334-77df-4a21-bce3-258197bfbb18",
+    "https://my.radioalgerie.dz/ar/chaine3"
   ],
   "order": 104
 }

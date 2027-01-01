@@ -1,8 +1,12 @@
 {
   "name": "Class 91.3 FM",
   "streamUrl": "https://classfm-atunwadigital.streamguys1.com/classfm",
+  "type": "broadcast",
   "languages": [
     "en"
+  ],
+  "frequencies": [
+    "91.3 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/ccd12e51-ef2f-4431-ad2f-0f7b3bc11adb"

@@ -2,8 +2,21 @@
   "name": "Radio Pilatus",
   "streamUrl": "https://stream.streambase.ch/radiopilatus/mp3-192/chmedia/",
   "homepageUrl": "https://www.radiopilatus.ch/",
+  "founded": 1983,
+  "wikidata": "Q1110537",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Pilatus",
+    "de": "https://de.wikipedia.org/wiki/Radio_Pilatus"
+  },
+  "social": [
+    "https://www.facebook.com/radiopilatus.ch",
+    "https://www.instagram.com/radiopilatus",
+    "https://www.tiktok.com/@radiopilatus"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7fa043b5-6a69-40ce-abaa-2274634484bc"
+    "https://www.radio-browser.info/history/7fa043b5-6a69-40ce-abaa-2274634484bc",
+    "https://www.wikidata.org/wiki/Q1110537",
+    "https://www.radiopilatus.ch/"
   ],
   "order": 106
 }

@@ -10,8 +10,15 @@
   "languages": [
     "pl"
   ],
+  "social": [
+    "https://www.facebook.com/HouseOfPoland",
+    "https://www.instagram.com/houseofpoland.pl",
+    "https://www.youtube.com/channel/UCfY7QRa8b-FqYo128t3NIEg",
+    "https://www.tiktok.com/@houseofpoland"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c054d862-c7b2-401a-912f-d1692657feb3"
+    "https://www.radio-browser.info/history/c054d862-c7b2-401a-912f-d1692657feb3",
+    "https://houseofpoland.org/"
   ],
   "order": 111
 }

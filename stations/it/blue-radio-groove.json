@@ -9,7 +9,13 @@
   "languages": [
     "it"
   ],
+  "social": [
+    "https://www.instagram.com/blueradiogroove",
+    "https://www.facebook.com/blueradiogroove",
+    "https://www.tiktok.com/@blueradiogroove"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5fd333e4-8c6d-4993-88e0-068eb73add3d"
+    "https://www.radio-browser.info/history/5fd333e4-8c6d-4993-88e0-068eb73add3d",
+    "https://blueradio.it/"
   ]
 }

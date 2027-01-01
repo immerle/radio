@@ -5,8 +5,21 @@
   "genres": [
     "classical"
   ],
+  "city": "Istanbul",
+  "wikidata": "Q6091005",
+  "wikipedia": {
+    "tr": "https://tr.wikipedia.org/wiki/Alem_FM"
+  },
+  "social": [
+    "https://www.facebook.com/alemfmcom",
+    "https://x.com/alemfmcom",
+    "https://www.youtube.com/channel/UCS1c4-TpGcQ-N28RaU_GMZw",
+    "https://www.instagram.com/alemfmcom"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a96f83d1-d225-4eda-91cd-1a99dc230032"
+    "https://www.radio-browser.info/history/a96f83d1-d225-4eda-91cd-1a99dc230032",
+    "https://www.wikidata.org/wiki/Q6091005",
+    "https://www.alemfm.com/"
   ],
   "order": 101
 }

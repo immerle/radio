@@ -5,8 +5,14 @@
   "genres": [
     "rock"
   ],
+  "social": [
+    "https://x.com/SalseoRadio",
+    "https://www.instagram.com/salseoradio",
+    "https://www.facebook.com/SalseoRadio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/71afbc31-af1d-4603-a001-ce559e063d2f"
+    "https://www.radio-browser.info/history/71afbc31-af1d-4603-a001-ce559e063d2f",
+    "https://www.salseoradio.com/radios"
   ],
   "order": 105
 }

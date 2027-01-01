@@ -6,11 +6,25 @@
     "pop",
     "hits"
   ],
+  "description": {
+    "en": "Qmusic is a radio station from the Netherlands, created in 2005. Owner: De Persgroep. On air: pop, hits.",
+    "fr": "Qmusic est une station de radio (Pays-Bas), créée en 2005. Propriétaire : De Persgroep. À l’antenne : pop, hits."
+  },
   "languages": [
     "nl"
   ],
+  "founded": 2005,
+  "owner": "De Persgroep",
+  "wikidata": "Q611521",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Qmusic_(Netherlands)",
+    "fr": "https://fr.wikipedia.org/wiki/Qmusic_(Pays-Bas)",
+    "nl": "https://nl.wikipedia.org/wiki/Qmusic_(Nederland)",
+    "tr": "https://tr.wikipedia.org/wiki/Q-music"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/c0357737-c4b3-4237-b8e9-1b14db02c157"
+    "https://www.radio-browser.info/history/c0357737-c4b3-4237-b8e9-1b14db02c157",
+    "https://www.wikidata.org/wiki/Q611521"
   ],
   "order": 102
 }

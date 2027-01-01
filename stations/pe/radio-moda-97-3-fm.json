@@ -2,6 +2,7 @@
   "name": "Radio Moda 97.3 FM",
   "streamUrl": "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd",
   "homepageUrl": "https://www.moda.com.pe/",
+  "type": "broadcast",
   "genres": [
     "latin",
     "reggae",
@@ -10,8 +11,19 @@
   "languages": [
     "es"
   ],
+  "frequencies": [
+    "97.3 FM"
+  ],
+  "social": [
+    "https://www.youtube.com/@radiomodafm",
+    "https://www.facebook.com/RadioModa",
+    "https://www.tiktok.com/@radiomodafm",
+    "https://www.instagram.com/radiomodafm",
+    "https://x.com/ModaTeMueve"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cd917b43-a65d-4f09-a08f-699284125550"
+    "https://www.radio-browser.info/history/cd917b43-a65d-4f09-a08f-699284125550",
+    "https://www.moda.com.pe/"
   ],
   "order": 103
 }

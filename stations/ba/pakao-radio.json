@@ -5,8 +5,14 @@
   "genres": [
     "rock"
   ],
+  "social": [
+    "https://www.youtube.com/channel/UCM2XxkmJlZrxPPk6vrZLPWw",
+    "https://www.instagram.com/pakaonazivo",
+    "https://x.com/pakaoradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/23a0d2d4-724e-4ce4-9c3a-7e96d4cbe792"
+    "https://www.radio-browser.info/history/23a0d2d4-724e-4ce4-9c3a-7e96d4cbe792",
+    "https://www.pakaoradio.net/"
   ],
   "order": 108
 }

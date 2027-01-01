@@ -8,8 +8,14 @@
   "languages": [
     "sw"
   ],
+  "social": [
+    "https://www.facebook.com/RadiouhaiTabora",
+    "https://x.com/radiouhaifm",
+    "https://www.youtube.com/channel/UCRri63t3oOPlp0LrXrJwhGg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2bd5571d-efb0-495b-96fb-bda7f192f46e"
+    "https://www.radio-browser.info/history/2bd5571d-efb0-495b-96fb-bda7f192f46e",
+    "https://www.radiouhai.co.tz/"
   ],
   "order": 104
 }

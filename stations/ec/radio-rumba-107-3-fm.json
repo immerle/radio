@@ -2,8 +2,19 @@
   "name": "Radio Rumba 107.3 FM",
   "streamUrl": "https://streamingecuador.net:8078/RadioRumba",
   "homepageUrl": "https://radiorumba.fm/",
+  "type": "broadcast",
+  "frequencies": [
+    "107.3 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/RadioRumbaEc",
+    "https://x.com/RadioRumbaEc",
+    "https://www.instagram.com/RadioRumbaEc",
+    "https://www.youtube.com/channel/UCSucprhsPUKXMYzxnO2_zvQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/eccc2afb-931b-4f3c-bc96-08d61d180150"
+    "https://www.radio-browser.info/history/eccc2afb-931b-4f3c-bc96-08d61d180150",
+    "https://radiorumba.fm/"
   ],
   "order": 103
 }

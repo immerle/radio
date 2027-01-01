@@ -2,11 +2,21 @@
   "name": "Radio Pueblo 1280 AM",
   "streamUrl": "https://stream.zeno.fm/pixytbpabcsuv",
   "homepageUrl": "https://elpueblobolivia.blogspot.com/",
+  "type": "broadcast",
   "genres": [
     "folk"
   ],
+  "frequencies": [
+    "1280 AM"
+  ],
+  "social": [
+    "https://www.facebook.com/templatesyard",
+    "https://x.com/LiveBlogger1",
+    "https://www.instagram.com/livebloggerofficial"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8b413e6a-64b9-46df-9361-49d32188d27b"
+    "https://www.radio-browser.info/history/8b413e6a-64b9-46df-9361-49d32188d27b",
+    "https://elpueblobolivia.blogspot.com/"
   ],
   "order": 107
 }

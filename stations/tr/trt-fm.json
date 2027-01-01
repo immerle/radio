@@ -2,8 +2,27 @@
   "name": "TRT FM",
   "streamUrl": "https://trt.radyotvonline.net/trtfm",
   "homepageUrl": "https://radyo.trt.net.tr/kanallar/trt-fm",
+  "description": {
+    "en": "TRT FM is a radio station based in Ankara (Türkiye). Owner: Turkish Radio and Television Corporation.",
+    "fr": "TRT FM est une station de radio basée à Ankara (Turquie). Propriétaire : Turkish Radio and Television Corporation."
+  },
+  "city": "Ankara",
+  "owner": "Turkish Radio and Television Corporation",
+  "wikidata": "Q6068845",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/TRT_FM",
+    "tr": "https://tr.wikipedia.org/wiki/TRT_FM"
+  },
+  "social": [
+    "https://www.facebook.com/trt",
+    "https://x.com/trttelevizyon",
+    "https://www.youtube.com/user/TRTTelevizyon",
+    "https://www.instagram.com/trt"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/854b217a-2d13-466e-bbee-dcd24304c274"
+    "https://www.radio-browser.info/history/854b217a-2d13-466e-bbee-dcd24304c274",
+    "https://www.wikidata.org/wiki/Q6068845",
+    "https://radyo.trt.net.tr/kanallar/trt-fm"
   ],
   "order": 102
 }

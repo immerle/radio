@@ -9,8 +9,12 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/zamanfm.radioalgerie"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5f344328-0823-42fa-b2c5-39375543bbee"
+    "https://www.radio-browser.info/history/5f344328-0823-42fa-b2c5-39375543bbee",
+    "https://my.radioalgerie.dz/ar/zamanfm"
   ],
   "order": 107
 }

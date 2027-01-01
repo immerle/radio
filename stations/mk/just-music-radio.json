@@ -11,8 +11,14 @@
     "en",
     "mk"
   ],
+  "social": [
+    "https://www.facebook.com/Just-Music-Radio-101866674886350",
+    "https://www.instagram.com/justmusicradio",
+    "https://www.youtube.com/channel/UCbimclF6ts387HVRoyiWvUg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/24075e72-a24c-4baf-a9e2-eaf6c788a4e1"
+    "https://www.radio-browser.info/history/24075e72-a24c-4baf-a9e2-eaf6c788a4e1",
+    "https://justmusicradio.mk/"
   ],
   "order": 104
 }

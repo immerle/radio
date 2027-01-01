@@ -8,8 +8,13 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/laretrochicoperez",
+    "https://x.com/laretroradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b669063c-05f3-4386-91f4-cb9ffc722be9"
+    "https://www.radio-browser.info/history/b669063c-05f3-4386-91f4-cb9ffc722be9",
+    "https://www.laretro.cl/"
   ],
   "order": 103
 }

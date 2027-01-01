@@ -10,8 +10,15 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://x.com/80sforeverradio",
+    "https://www.facebook.com/80sforeverradio",
+    "https://www.instagram.com/80sForeverRadio",
+    "https://www.youtube.com/channel/UCKc-HsrQs_RedCl2g8BJevw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5fdf099d-a885-4671-af0c-e0ebf0cb8233"
+    "https://www.radio-browser.info/history/5fdf099d-a885-4671-af0c-e0ebf0cb8233",
+    "https://www.80sforever.radio/"
   ],
   "order": 110
 }

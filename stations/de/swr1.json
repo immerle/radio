@@ -5,7 +5,14 @@
   "languages": [
     "de"
   ],
+  "founded": 1998,
+  "wikidata": "Q2208781",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/SWR1",
+    "fr": "https://fr.wikipedia.org/wiki/SWR1"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/287e1c64-b9d5-49b3-b47e-cf9f9e2503ac"
+    "https://www.radio-browser.info/history/287e1c64-b9d5-49b3-b47e-cf9f9e2503ac",
+    "https://www.wikidata.org/wiki/Q2208781"
   ]
 }

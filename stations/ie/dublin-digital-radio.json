@@ -9,8 +9,12 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.instagram.com/dublindigitalradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/11e3be6e-1b64-4fe1-9245-f302ac938cf2"
+    "https://www.radio-browser.info/history/11e3be6e-1b64-4fe1-9245-f302ac938cf2",
+    "https://listen.dublindigitalradio.com/home"
   ],
   "order": 107
 }

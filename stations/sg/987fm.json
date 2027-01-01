@@ -2,14 +2,35 @@
   "name": "987FM",
   "streamUrl": "https://22393.live.streamtheworld.com/987FM_PREM.aac",
   "homepageUrl": "https://www.melisten.sg/radio/987",
+  "type": "broadcast",
   "genres": [
     "news"
   ],
+  "description": {
+    "en": "987FM is a radio station from Singapore, created in 1989. Owner: Mediacorp. On air: news.",
+    "fr": "987FM est une station de radio (Singapour), créée en 1989. Propriétaire : Mediacorp. À l’antenne : info."
+  },
   "languages": [
     "en"
   ],
+  "founded": 1989,
+  "owner": "Mediacorp",
+  "frequencies": [
+    "98.7 FM"
+  ],
+  "wikidata": "Q4646208",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/987FM"
+  },
+  "social": [
+    "https://x.com/987fm",
+    "https://www.facebook.com/987fm",
+    "https://www.instagram.com/987fm",
+    "https://www.youtube.com/channel/UCqgteJAQkU7BEZ2EJV4WRKw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/82102b0e-68e9-411e-87b8-7cae36046096"
+    "https://www.radio-browser.info/history/82102b0e-68e9-411e-87b8-7cae36046096",
+    "https://www.wikidata.org/wiki/Q4646208"
   ],
   "order": 105
 }

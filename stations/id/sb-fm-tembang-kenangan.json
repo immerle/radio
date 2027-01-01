@@ -9,8 +9,14 @@
   "languages": [
     "id"
   ],
+  "social": [
+    "https://www.facebook.com/sbfm.parepare",
+    "https://x.com/sbfmparepare",
+    "https://www.youtube.com/channel/UCWCKkHV7D91V84yvQbyjhIQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c8f4aa0a-5eec-484f-9449-c640e0d03a99"
+    "https://www.radio-browser.info/history/c8f4aa0a-5eec-484f-9449-c640e0d03a99",
+    "https://sbfmparepare.radio12345.com/"
   ],
   "order": 107
 }

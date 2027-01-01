@@ -9,8 +9,22 @@
   "languages": [
     "bs"
   ],
+  "founded": 2005,
+  "wikidata": "Q12640901",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Sarajevo_90,2",
+    "bs": "https://bs.wikipedia.org/wiki/Radio_Sarajevo",
+    "hr": "https://hr.wikipedia.org/wiki/Radio_Sarajevo"
+  },
+  "social": [
+    "https://www.facebook.com/RadioSarajevo",
+    "https://x.com/radiosarajevo",
+    "https://www.youtube.com/channel/UCoMY2JtBEfX_1ZEZCeYWdKw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/862898ae-b5fd-4bfb-b123-455a9fb221fe"
+    "https://www.radio-browser.info/history/862898ae-b5fd-4bfb-b123-455a9fb221fe",
+    "https://www.wikidata.org/wiki/Q12640901",
+    "https://radiosarajevo.ba/"
   ],
   "order": 109
 }

@@ -8,8 +8,21 @@
   "languages": [
     "sv"
   ],
+  "owner": "Bauer Media Group",
+  "wikidata": "Q4354837",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Mix_Megapol",
+    "fi": "https://fi.wikipedia.org/wiki/Mix_Megapol",
+    "sv": "https://sv.wikipedia.org/wiki/Mix_Megapol"
+  },
+  "social": [
+    "https://www.facebook.com/mixmegapol",
+    "https://www.instagram.com/mixmegapol",
+    "https://www.youtube.com/channel/UCjClWK0yDxJWOSmDuu_JiUQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0772676d-9fe4-4945-b63f-3e88e5aeb374"
+    "https://www.radio-browser.info/history/0772676d-9fe4-4945-b63f-3e88e5aeb374",
+    "https://www.wikidata.org/wiki/Q4354837"
   ],
   "order": 101
 }

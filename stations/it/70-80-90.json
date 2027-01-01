@@ -8,8 +8,13 @@
   "languages": [
     "it"
   ],
+  "social": [
+    "https://www.facebook.com/radio708090",
+    "https://www.instagram.com/radio708090"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e81cf293-174e-4936-b3cb-db62decedacd"
+    "https://www.radio-browser.info/history/e81cf293-174e-4936-b3cb-db62decedacd",
+    "https://www.radio708090.it/"
   ],
   "order": 103
 }

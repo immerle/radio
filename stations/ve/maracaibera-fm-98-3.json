@@ -2,11 +2,15 @@
   "name": "MARACAIBERA FM 98.3",
   "streamUrl": "https://stream.zeno.fm/t8g2xp8gr68uv",
   "homepageUrl": "https://zeno.fm/radio/maracaibera-fm/",
+  "type": "broadcast",
   "genres": [
     "latin"
   ],
   "languages": [
     "es"
+  ],
+  "frequencies": [
+    "98.3 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/2a2ce0a5-e750-4f4e-8f83-a1b442e6c90e"

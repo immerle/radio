@@ -2,6 +2,7 @@
   "name": "Rádio Liberdade Dili 95.8 FM",
   "streamUrl": "https://streaming.kalohan.net/proxy/raliber?mp=/stream",
   "homepageUrl": "https://radioliberdadedili.com/",
+  "type": "broadcast",
   "genres": [
     "news",
     "pop"
@@ -9,8 +10,18 @@
   "languages": [
     "te"
   ],
+  "frequencies": [
+    "95.8 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/raliber958",
+    "https://x.com/RadioLiberdadeD",
+    "https://www.youtube.com/channel/UCXzVqz3_OQ-8y_jc-jasb0A",
+    "https://www.tiktok.com/@radio.liberdade.2010"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/663ae114-eaf0-4630-a5a1-cea918677091"
+    "https://www.radio-browser.info/history/663ae114-eaf0-4630-a5a1-cea918677091",
+    "https://radioliberdadedili.com/"
   ],
   "order": 103
 }

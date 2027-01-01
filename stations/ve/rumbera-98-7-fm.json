@@ -2,6 +2,7 @@
   "name": "Rumbera 98.7 FM",
   "streamUrl": "https://stream.zeno.fm/85y72q4wzdfuv",
   "homepageUrl": "https://zeno.fm/radio/rumberamcbo98-7/",
+  "type": "broadcast",
   "genres": [
     "hits",
     "latin",
@@ -9,6 +10,9 @@
   ],
   "languages": [
     "es"
+  ],
+  "frequencies": [
+    "98.7 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/9b65b9dd-808a-4b76-a9c4-81e7a84e95d9"

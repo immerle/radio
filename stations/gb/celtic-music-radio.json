@@ -10,7 +10,19 @@
   "languages": [
     "en"
   ],
+  "founded": 2008,
+  "wikidata": "Q5058515",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Celtic_Music_Radio"
+  },
+  "social": [
+    "https://www.facebook.com/celticmusicradio95FM",
+    "https://x.com/celt95fm",
+    "https://www.instagram.com/celticmusicradio95fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/39e5d255-c3ad-4f81-9957-a1ceb59a3488"
+    "https://www.radio-browser.info/history/39e5d255-c3ad-4f81-9957-a1ceb59a3488",
+    "https://www.wikidata.org/wiki/Q5058515",
+    "https://www.celticmusicradio.net/"
   ]
 }

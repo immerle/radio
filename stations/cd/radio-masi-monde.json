@@ -8,8 +8,12 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://www.instagram.com/Franck%20Sando%20Kanda%20Israel"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/de837acd-f83c-434c-a9d9-f668aa9db5f6"
+    "https://www.radio-browser.info/history/de837acd-f83c-434c-a9d9-f668aa9db5f6",
+    "https://laut.fm/radiomasimonde"
   ],
   "order": 108
 }

@@ -1,6 +1,9 @@
 {
   "name": "Flashback 80's",
   "streamUrl": "https://ice-11.spilarinn.is/80flashback",
+  "genres": [
+    "oldies"
+  ],
   "languages": [
     "is"
   ],

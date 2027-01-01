@@ -1,6 +1,9 @@
 {
   "name": "Full Metal City Radio",
   "streamUrl": "https://stream.zeno.fm/rizy824qnlutv",
+  "genres": [
+    "metal"
+  ],
   "languages": [
     "es"
   ],

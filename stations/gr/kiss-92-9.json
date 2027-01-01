@@ -2,7 +2,13 @@
   "name": "Kiss 92.9",
   "streamUrl": "https://kissfm.live24.gr/kissfmathens",
   "homepageUrl": "https://www.kiss929.gr/",
+  "social": [
+    "https://www.facebook.com/kissfm929",
+    "https://x.com/KissFM929",
+    "https://www.instagram.com/kissfm929"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d0b872a1-1015-4e6c-8e29-36e00ba9667a"
+    "https://www.radio-browser.info/history/d0b872a1-1015-4e6c-8e29-36e00ba9667a",
+    "https://www.kiss929.gr/"
   ]
 }

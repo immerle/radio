@@ -8,8 +8,20 @@
   "languages": [
     "cs"
   ],
+  "wikidata": "Q3512231",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Beat",
+    "cs": "https://cs.wikipedia.org/wiki/Radio_Beat",
+    "sk": "https://sk.wikipedia.org/wiki/Radio_Beat"
+  },
+  "social": [
+    "https://www.facebook.com/radiobeat",
+    "https://x.com/radiobeat_cz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c80ec3dc-15ca-4b52-8dcd-c03efa77c95c"
+    "https://www.radio-browser.info/history/c80ec3dc-15ca-4b52-8dcd-c03efa77c95c",
+    "https://www.wikidata.org/wiki/Q3512231",
+    "https://www.radiobeat.cz/"
   ],
   "order": 103
 }

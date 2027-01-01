@@ -11,8 +11,13 @@
     "ca",
     "es"
   ],
+  "wikidata": "Q131178555",
+  "wikipedia": {
+    "ca": "https://ca.wikipedia.org/wiki/R%C3%A0dio_SER_Principat_d%27Andorra"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/577bb24e-0316-479f-933e-72848e760148"
+    "https://www.radio-browser.info/history/577bb24e-0316-479f-933e-72848e760148",
+    "https://www.wikidata.org/wiki/Q131178555"
   ],
   "order": 107
 }

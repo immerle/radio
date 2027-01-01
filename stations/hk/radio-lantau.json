@@ -10,8 +10,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://x.com/rockettheme",
+    "https://www.facebook.com/rockettheme"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/93b7ad6f-abdc-4a24-a947-f87dec018269"
+    "https://www.radio-browser.info/history/93b7ad6f-abdc-4a24-a947-f87dec018269",
+    "https://radiolantau.com/"
   ],
   "order": 102
 }

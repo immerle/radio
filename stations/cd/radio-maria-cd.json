@@ -2,6 +2,9 @@
   "name": "Radio Maria",
   "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmcongo2?mp=/stream?ver=860933",
   "homepageUrl": "https://dreamsiteradiocp2.com/",
+  "genres": [
+    "religious"
+  ],
   "languages": [
     "fr"
   ],

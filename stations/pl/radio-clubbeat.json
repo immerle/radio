@@ -9,7 +9,11 @@
   "languages": [
     "pl"
   ],
+  "social": [
+    "https://www.youtube.com/@ClubBeatRadio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d33c530a-2cb4-441e-857b-6427e9b52757"
+    "https://www.radio-browser.info/history/d33c530a-2cb4-441e-857b-6427e9b52757",
+    "https://clubbeat.eu/"
   ]
 }

@@ -8,8 +8,12 @@
   "languages": [
     "am"
   ],
+  "social": [
+    "https://www.tiktok.com/janofm1"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/448a7bdc-29b1-4953-b134-1e8ae5a087c6"
+    "https://www.radio-browser.info/history/448a7bdc-29b1-4953-b134-1e8ae5a087c6",
+    "https://zeno.fm/radio/jano-fm/"
   ],
   "order": 107
 }

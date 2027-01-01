@@ -5,7 +5,13 @@
   "genres": [
     "pop"
   ],
+  "social": [
+    "https://www.facebook.com/hit889.gr",
+    "https://www.instagram.com/hit889",
+    "https://www.youtube.com/channel/UCl8N7EgDyV4H9qVfwX6iYTw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2d8e4fd5-867b-40dc-9f65-667f46c9d01c"
+    "https://www.radio-browser.info/history/2d8e4fd5-867b-40dc-9f65-667f46c9d01c",
+    "https://www.hit889.gr/"
   ]
 }

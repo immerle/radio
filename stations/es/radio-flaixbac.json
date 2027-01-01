@@ -2,7 +2,19 @@
   "name": "Radio Flaixbac",
   "streamUrl": "https://stream.flaixbac.cat/icecast",
   "homepageUrl": "https://flaixbac.cat/",
+  "founded": 1994,
+  "wikidata": "Q9071533",
+  "wikipedia": {
+    "ca": "https://ca.wikipedia.org/wiki/R%C3%A0dio_Flaixbac",
+    "es": "https://es.wikipedia.org/wiki/R%C3%A0dio_Flaixbac",
+    "eu": "https://eu.wikipedia.org/wiki/R%C3%A0dio_Flaixbac",
+    "fr": "https://fr.wikipedia.org/wiki/R%C3%A0dio_Flaixbac"
+  },
+  "social": [
+    "https://x.com/radioflaixbac"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/136f974e-9aa4-47f4-b4b7-44d7709ef078"
+    "https://www.radio-browser.info/history/136f974e-9aa4-47f4-b4b7-44d7709ef078",
+    "https://www.wikidata.org/wiki/Q9071533"
   ]
 }

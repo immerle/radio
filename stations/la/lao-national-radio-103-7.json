@@ -2,8 +2,18 @@
   "name": "Lao National Radio 103.7",
   "streamUrl": "https://radio.lnr.org.la/fm103",
   "homepageUrl": "https://lnr.org.la/",
+  "wikidata": "Q6487782",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Lao_National_Radio",
+    "id": "https://id.wikipedia.org/wiki/Lao_National_Radio",
+    "ja": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%AA%E3%82%B9%E5%9B%BD%E5%96%B6%E3%83%A9%E3%82%B8%E3%82%AA",
+    "km": "https://km.wikipedia.org/wiki/%E1%9E%9C%E1%9E%B7%E1%9E%91%E1%9F%92%E1%9E%99%E1%9E%BB%E1%9E%87%E1%9E%B6%E1%9E%8F%E1%9E%B7%E1%9E%A1%E1%9E%B6%E1%9E%9C",
+    "lo": "https://lo.wikipedia.org/wiki/%E0%BA%A7%E0%BA%B4%E0%BA%97%E0%BA%B0%E0%BA%8D%E0%BA%B8%E0%BA%81%E0%BA%B0%E0%BA%88%E0%BA%B2%E0%BA%8D%E0%BA%AA%E0%BA%BD%E0%BA%87%E0%BB%81%E0%BA%AB%E0%BB%88%E0%BA%87%E0%BA%8A%E0%BA%B2%E0%BA%94%E0%BA%A5%E0%BA%B2%E0%BA%A7",
+    "zh": "https://zh.wikipedia.org/wiki/%E8%80%81%E6%8C%9D%E5%9B%BD%E5%AE%B6%E5%B9%BF%E6%92%AD%E7%94%B5%E5%8F%B0"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/6f2c8848-d39e-4e07-8a9c-046c2356c5de"
+    "https://www.radio-browser.info/history/6f2c8848-d39e-4e07-8a9c-046c2356c5de",
+    "https://www.wikidata.org/wiki/Q6487782"
   ],
   "order": 101
 }

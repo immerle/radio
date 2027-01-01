@@ -9,7 +9,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.youtube.com/@StupidPotatoStudios",
+    "https://www.instagram.com/stupidpotatostudios",
+    "https://www.tiktok.com/@stupidpotatostudios"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7576e960-e7e5-46a8-90da-e9da4ff84da1"
+    "https://www.radio-browser.info/history/7576e960-e7e5-46a8-90da-e9da4ff84da1",
+    "https://stupidpotato.com/christmas-lounge/"
   ]
 }

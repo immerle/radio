@@ -2,8 +2,12 @@
   "name": "NRJ SXM 103.9",
   "streamUrl": "https://2stream.net/nrjsxm",
   "homepageUrl": "https://nrj.sx/",
+  "social": [
+    "https://www.facebook.com/energysxm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/43733fda-99f9-4b1d-ba60-214647306cb3"
+    "https://www.radio-browser.info/history/43733fda-99f9-4b1d-ba60-214647306cb3",
+    "https://nrj.sx/"
   ],
   "order": 101
 }

@@ -2,8 +2,13 @@
   "name": "Dj Shaggy Venezuela",
   "streamUrl": "https://radio.mipanel.stream:7000/stream",
   "homepageUrl": "https://djshaggyradio.com/",
+  "social": [
+    "https://www.instagram.com/hercolubusdiscplay",
+    "https://www.tiktok.com/@hercolubusdiscplay"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cff8e384-a8d7-4b76-aa97-51870a499e07"
+    "https://www.radio-browser.info/history/cff8e384-a8d7-4b76-aa97-51870a499e07",
+    "https://djshaggyradio.com/"
   ],
   "order": 114
 }

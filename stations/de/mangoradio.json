@@ -9,8 +9,15 @@
     "de",
     "en"
   ],
+  "social": [
+    "https://www.instagram.com/mangoradioDE",
+    "https://x.com/mangoradioDE",
+    "https://www.tiktok.com/@mangoradiode",
+    "https://www.youtube.com/channel/UCk7MfIaaZbFgBs47sMClV2g"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/78012206-1aa1-11e9-a80b-52543be04c81"
+    "https://www.radio-browser.info/history/78012206-1aa1-11e9-a80b-52543be04c81",
+    "https://mangoradio.de/"
   ],
   "order": 106
 }

@@ -5,8 +5,15 @@
   "languages": [
     "ar"
   ],
+  "wikidata": "Q3474667",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Sawt_El_Ghad",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA_%D8%A7%D9%84%D8%BA%D8%AF",
+    "fr": "https://fr.wikipedia.org/wiki/Sawt_el-Ghad"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/cbf8067e-8c54-4d62-81b9-df6589d782b1"
+    "https://www.radio-browser.info/history/cbf8067e-8c54-4d62-81b9-df6589d782b1",
+    "https://www.wikidata.org/wiki/Q3474667"
   ],
   "order": 104
 }

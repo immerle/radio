@@ -5,8 +5,14 @@
   "languages": [
     "en"
   ],
+  "owner": "MediaWorks New Zealand",
+  "wikidata": "Q7719948",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/The_Breeze_(New_Zealand_radio_station)"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/74ee4b8c-1c55-4a2f-8fa6-2d6136e6fb8f"
+    "https://www.radio-browser.info/history/74ee4b8c-1c55-4a2f-8fa6-2d6136e6fb8f",
+    "https://www.wikidata.org/wiki/Q7719948"
   ],
   "order": 101
 }

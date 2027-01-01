@@ -8,8 +8,14 @@
   "languages": [
     "lt"
   ],
+  "social": [
+    "https://www.facebook.com/fmrelax",
+    "https://www.instagram.com/relaxfmlietuva",
+    "https://www.youtube.com/@relaxfmlietuva"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/311716b6-a375-4342-81da-3ae2c6fca8ad"
+    "https://www.radio-browser.info/history/311716b6-a375-4342-81da-3ae2c6fca8ad",
+    "https://relaxfm.lt/"
   ],
   "order": 101
 }

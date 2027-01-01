@@ -11,8 +11,13 @@
     "ja",
     "ko"
   ],
+  "social": [
+    "https://www.facebook.com/SBSAustralia",
+    "https://www.instagram.com/sbs_australia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7078d270-62b8-49c3-a729-ad325d60d29c"
+    "https://www.radio-browser.info/history/7078d270-62b8-49c3-a729-ad325d60d29c",
+    "https://www.sbs.com.au/popasia/"
   ],
   "order": 105
 }

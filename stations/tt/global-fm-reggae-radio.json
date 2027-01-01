@@ -8,8 +8,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://x.com/FmReggae",
+    "https://www.instagram.com/globalfmreggaeradio.tt"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cb5a94c0-b66e-4ce3-ac08-8e1825e5b77b"
+    "https://www.radio-browser.info/history/cb5a94c0-b66e-4ce3-ac08-8e1825e5b77b",
+    "https://globalfmreggaeradio.webradiosite.com/"
   ],
   "order": 106
 }

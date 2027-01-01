@@ -5,11 +5,28 @@
   "genres": [
     "pop"
   ],
+  "description": {
+    "en": "Dublin's Q102 is a radio station from Ireland, created in 2000. Owner: News Broadcasting. On air: pop.",
+    "fr": "Dublin's Q102 est une station de radio (Irlande), créée en 2000. Propriétaire : News Broadcasting. À l’antenne : pop."
+  },
   "languages": [
     "en"
   ],
+  "founded": 2000,
+  "owner": "News Broadcasting",
+  "wikidata": "Q5310793",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Dublin%27s_Q102",
+    "ga": "https://ga.wikipedia.org/wiki/Dublin%27s_Q102"
+  },
+  "social": [
+    "https://x.com/q102feelgood",
+    "https://www.instagram.com/dublinsq102",
+    "https://www.facebook.com/dublinsq102"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4475900d-a213-4d33-81c8-86e278d08cb2"
+    "https://www.radio-browser.info/history/4475900d-a213-4d33-81c8-86e278d08cb2",
+    "https://www.wikidata.org/wiki/Q5310793"
   ],
   "order": 104
 }

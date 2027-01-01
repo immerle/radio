@@ -2,6 +2,7 @@
   "name": "Radio San Rafael 92.5 FM",
   "streamUrl": "https://guri.tepuyserver.net:7098/stream",
   "homepageUrl": "https://radiosanrafael.com.bo/",
+  "type": "broadcast",
   "genres": [
     "latin",
     "folk",
@@ -10,6 +11,9 @@
   "languages": [
     "es",
     "qu"
+  ],
+  "frequencies": [
+    "92.5 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/cbbc409c-bff4-4f59-a07a-5b690cb8ebc8"

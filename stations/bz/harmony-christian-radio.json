@@ -1,6 +1,9 @@
 {
   "name": "Harmony Christian Radio",
   "streamUrl": "https://stream.zeno.fm/v8nzntvdqw2tv",
+  "genres": [
+    "religious"
+  ],
   "languages": [
     "en"
   ],

@@ -2,6 +2,9 @@
   "name": "Rock FM",
   "streamUrl": "https://nashe1.hostingradio.ru:80/rock-128.mp3?wcid=10ed2ab6-e2e8-4384-aca0-34a1a6cbbc6e&stationId=rock-main",
   "homepageUrl": "https://www.rockfm.ru/",
+  "genres": [
+    "rock"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/16ba795e-2c04-49a2-8fdf-5aa06e877b86"
   ]

@@ -2,6 +2,7 @@
   "name": "Fiesta Latina 89.1 FM",
   "streamUrl": "https://radios.solumedia.com/6596/stream",
   "homepageUrl": "https://fiestalatina.com.ni/",
+  "type": "broadcast",
   "genres": [
     "latin",
     "hiphop"
@@ -9,8 +10,17 @@
   "languages": [
     "es"
   ],
+  "frequencies": [
+    "89.1 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/fiestalatina891",
+    "https://www.youtube.com/channel/UCaI93waeTr37MMIlSD-Px_Q",
+    "https://www.instagram.com/FiestaLatina891"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5d7846e7-214d-4c1b-b352-750fafb497ae"
+    "https://www.radio-browser.info/history/5d7846e7-214d-4c1b-b352-750fafb497ae",
+    "https://fiestalatina.com.ni/"
   ],
   "order": 104
 }

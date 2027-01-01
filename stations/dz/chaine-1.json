@@ -9,8 +9,14 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/chaine.une",
+    "https://www.youtube.com/@chaineune",
+    "https://www.instagram.com/chaine.une"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/22f064ab-be27-4e6e-8f34-8d6509c97007"
+    "https://www.radio-browser.info/history/22f064ab-be27-4e6e-8f34-8d6509c97007",
+    "https://my.radioalgerie.dz/ar/chaine1"
   ],
   "order": 101
 }

@@ -2,8 +2,12 @@
   "name": "Island FM - The Rhythm Of Cayman",
   "streamUrl": "https://iriefm-hurleysmedia.radioca.st/stream?_=912521",
   "homepageUrl": "https://www.islandfm.ky/",
+  "social": [
+    "https://www.facebook.com/IslandFMCayman"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/be8f2bad-ecf7-420f-af22-7fba6aa57662"
+    "https://www.radio-browser.info/history/be8f2bad-ecf7-420f-af22-7fba6aa57662",
+    "https://www.islandfm.ky/"
   ],
   "order": 103
 }

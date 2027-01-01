@@ -9,8 +9,14 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/OGDIs",
+    "https://www.youtube.com/@ObservatorioOGDIGuatemala",
+    "https://www.tiktok.com/@ogdiguatemala"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c94ad96a-be86-4f2d-9b99-cfb5f709a1fc"
+    "https://www.radio-browser.info/history/c94ad96a-be86-4f2d-9b99-cfb5f709a1fc",
+    "https://ogdi.org/"
   ],
   "order": 101
 }

@@ -5,8 +5,14 @@
   "languages": [
     "hy"
   ],
+  "founded": 2012,
+  "wikidata": "Q25485228",
+  "wikipedia": {
+    "hy": "https://hy.wikipedia.org/wiki/%D4%BC%D5%A1%D5%BE_%D5%8C%D5%A1%D5%A4%D5%AB%D5%B8"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/27effcfc-5821-437d-be8a-872b2b65f994"
+    "https://www.radio-browser.info/history/27effcfc-5821-437d-be8a-872b2b65f994",
+    "https://www.wikidata.org/wiki/Q25485228"
   ],
   "order": 101
 }

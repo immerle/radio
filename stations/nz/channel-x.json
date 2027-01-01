@@ -5,8 +5,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.instagram.com/theradiobureaunz",
+    "https://www.facebook.com/theradiobureau"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/be963cd8-af71-4fa6-b87e-0eedddc667a9"
+    "https://www.radio-browser.info/history/be963cd8-af71-4fa6-b87e-0eedddc667a9",
+    "https://www.trb.co.nz/brand-profiles/channel-x"
   ],
   "order": 106
 }

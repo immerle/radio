@@ -8,8 +8,13 @@
   "languages": [
     "ms"
   ],
+  "social": [
+    "https://www.facebook.com/patanifm.radio",
+    "https://www.youtube.com/@PataniFM"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9806396a-54a2-4134-a76f-c752b90304a7"
+    "https://www.radio-browser.info/history/9806396a-54a2-4134-a76f-c752b90304a7",
+    "https://patani.cc/"
   ],
   "order": 108
 }

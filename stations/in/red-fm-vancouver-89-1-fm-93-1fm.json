@@ -1,6 +1,10 @@
 {
   "name": "RED FM Vancouver 89.1 FM / 93.1FM",
   "streamUrl": "https://ice24.securenetsystems.net/CKYE",
+  "type": "broadcast",
+  "frequencies": [
+    "89.1 FM"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/b4776fcc-74d9-4d47-a5d6-ba1eb4f587e8"
   ]

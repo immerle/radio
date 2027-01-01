@@ -7,8 +7,14 @@
     "reggae",
     "talk"
   ],
+  "social": [
+    "https://www.instagram.com/bes100fm",
+    "https://www.facebook.com/Bes100FM",
+    "https://x.com/bessfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d41d1424-5704-42f4-9252-fda2ae622b4d"
+    "https://www.radio-browser.info/history/d41d1424-5704-42f4-9252-fda2ae622b4d",
+    "https://www.bessfm.com/"
   ],
   "order": 105
 }

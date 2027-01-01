@@ -2,11 +2,21 @@
   "name": "Radio Impuls -Cluj Napoca 101,5 FM",
   "streamUrl": "https://live.radio-impuls.ro/stream",
   "homepageUrl": "https://www.radioimpuls.ro/",
+  "type": "broadcast",
   "genres": [
     "hits"
   ],
+  "frequencies": [
+    "101.5 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/RadioImpulsRomania",
+    "https://www.instagram.com/RadioImpulsRomania",
+    "https://www.tiktok.com/@radio_impuls"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/76b0da5b-e0ad-442e-8d6c-2296dbbcd777"
+    "https://www.radio-browser.info/history/76b0da5b-e0ad-442e-8d6c-2296dbbcd777",
+    "https://www.radioimpuls.ro/"
   ],
   "order": 111
 }

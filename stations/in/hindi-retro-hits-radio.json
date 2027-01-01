@@ -1,6 +1,9 @@
 {
   "name": "Hindi Retro Hits Radio",
   "streamUrl": "https://stream-006.zeno.fm/v2zfmxef798uv",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "en",
     "hi"

@@ -2,8 +2,23 @@
   "name": "RADIO SUBASIO",
   "streamUrl": "https://icy.unitedradio.it/Subasio.mp3",
   "homepageUrl": "https://www.radiosubasio.it/",
+  "city": "Assisi",
+  "wikidata": "Q3928820",
+  "wikipedia": {
+    "it": "https://it.wikipedia.org/wiki/Radio_Subasio"
+  },
+  "social": [
+    "https://www.facebook.com/RadioSubasio",
+    "https://x.com/RadioSubasio",
+    "https://www.instagram.com/radiosubasio",
+    "https://www.threads.net/@radiosubasio",
+    "https://www.youtube.com/@radiosubasio_ufficiale",
+    "https://www.tiktok.com/@radiosubasio_official"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4cae5ab7-991a-4808-bb50-c1df97988b37"
+    "https://www.radio-browser.info/history/4cae5ab7-991a-4808-bb50-c1df97988b37",
+    "https://www.wikidata.org/wiki/Q3928820",
+    "https://www.radiosubasio.it/"
   ],
   "order": 110
 }

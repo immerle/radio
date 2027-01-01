@@ -6,8 +6,20 @@
     "ar",
     "fr"
   ],
+  "owner": "Radio Algeria",
+  "wikidata": "Q3178676",
+  "wikipedia": {
+    "ar": "https://ar.wikipedia.org/wiki/%D8%AC%D9%8A%D9%84_%D8%A3%D9%81_%D8%A3%D9%85",
+    "fr": "https://fr.wikipedia.org/wiki/Jil_FM"
+  },
+  "social": [
+    "https://x.com/jil_fm",
+    "https://www.facebook.com/jilfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ed186ea7-ac3e-47f5-bf33-99fbb15ffc86"
+    "https://www.radio-browser.info/history/ed186ea7-ac3e-47f5-bf33-99fbb15ffc86",
+    "https://www.wikidata.org/wiki/Q3178676",
+    "https://my.radioalgerie.dz/fr/jilfm"
   ],
   "order": 103
 }

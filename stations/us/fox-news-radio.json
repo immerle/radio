@@ -5,8 +5,26 @@
   "genres": [
     "news"
   ],
+  "description": {
+    "en": "Fox News Radio is a radio station based in New York City (United States), created in 2003. On air: news.",
+    "fr": "Fox News Radio est une station de radio basée à New York City (États-Unis), créée en 2003. À l’antenne : info."
+  },
+  "city": "New York City",
+  "founded": 2003,
+  "wikidata": "Q5476834",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Fox_News_Radio",
+    "de": "https://de.wikipedia.org/wiki/Fox_News_Radio",
+    "es": "https://es.wikipedia.org/wiki/Fox_News_Radio",
+    "pt": "https://pt.wikipedia.org/wiki/Fox_News_Radio",
+    "zh": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%85%8B%E6%96%AF%E6%96%B0%E9%97%BB%E7%94%B5%E5%8F%B0"
+  },
+  "social": [
+    "https://x.com/foxnewsradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/510aeeac-e7a0-41c2-aea2-e572e811ffe7"
+    "https://www.radio-browser.info/history/510aeeac-e7a0-41c2-aea2-e572e811ffe7",
+    "https://www.wikidata.org/wiki/Q5476834"
   ],
   "order": 104
 }

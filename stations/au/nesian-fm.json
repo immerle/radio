@@ -9,8 +9,17 @@
     "en",
     "sm"
   ],
+  "founded": 2025,
+  "wikidata": "Q141092231",
+  "social": [
+    "https://www.facebook.com/nesianfm",
+    "https://www.youtube.com/@TamaVaiusu",
+    "https://www.tiktok.com/@tama.vaiusu"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e12e5d32-4a05-4a14-8f46-2b1476c9eb06"
+    "https://www.radio-browser.info/history/e12e5d32-4a05-4a14-8f46-2b1476c9eb06",
+    "https://www.wikidata.org/wiki/Q141092231",
+    "https://nesianfm.com/"
   ],
   "order": 112
 }

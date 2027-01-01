@@ -2,6 +2,9 @@
   "name": "Retro FM 70s 80s 90s",
   "streamUrl": "https://25443.live.streamtheworld.com/RETRO_LATVIJA_FM_70_80_90S.mp3",
   "homepageUrl": "https://retrofm.lv/",
+  "genres": [
+    "oldies"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/bb8f3cfa-b120-4565-84af-431886af80e3"
   ],

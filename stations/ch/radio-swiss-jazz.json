@@ -5,8 +5,29 @@
   "genres": [
     "jazz"
   ],
+  "description": {
+    "en": "Radio Swiss Jazz is a radio station from Switzerland, created in 1998. Owner: Swiss Broadcasting Corporation. On air: jazz.",
+    "fr": "Radio Swiss Jazz est une station de radio (Suisse), créée en 1998. Propriétaire : Swiss Broadcasting Corporation. À l’antenne : jazz."
+  },
+  "founded": 1998,
+  "owner": "Swiss Broadcasting Corporation",
+  "wikidata": "Q1648398",
+  "wikipedia": {
+    "cs": "https://cs.wikipedia.org/wiki/Radio_Swiss_Jazz",
+    "de": "https://de.wikipedia.org/wiki/Radio_Swiss_Jazz",
+    "et": "https://et.wikipedia.org/wiki/Radio_Swiss_Jazz",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Swiss_Jazz",
+    "it": "https://it.wikipedia.org/wiki/Radio_Swiss_Jazz",
+    "pl": "https://pl.wikipedia.org/wiki/Radio_Swiss_Jazz",
+    "tr": "https://tr.wikipedia.org/wiki/Radio_Swiss_Jazz"
+  },
+  "social": [
+    "https://x.com/jazz_onair",
+    "https://www.facebook.com/radioswissjazz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/766a0b33-3936-458b-ab92-db8500dccaf9"
+    "https://www.radio-browser.info/history/766a0b33-3936-458b-ab92-db8500dccaf9",
+    "https://www.wikidata.org/wiki/Q1648398"
   ],
   "order": 102
 }

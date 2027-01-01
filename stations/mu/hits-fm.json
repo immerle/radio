@@ -2,6 +2,9 @@
   "name": "Hits FM",
   "streamUrl": "https://stream.zenolive.com/8e5h28q71bwtv",
   "homepageUrl": "https://zenolive.com/",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "en",
     "fr"

@@ -8,8 +8,15 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://x.com/VirginRadioUK",
+    "https://www.facebook.com/VirginRadioUK",
+    "https://www.instagram.com/virginradiouk",
+    "https://www.youtube.com/channel/UCIhTZA7_-jz6nyxW2LePWLQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/723e042f-3c2f-4562-b8fa-3f9a8d31cf3e"
+    "https://www.radio-browser.info/history/723e042f-3c2f-4562-b8fa-3f9a8d31cf3e",
+    "https://virginradio.co.uk/"
   ],
   "order": 114
 }

@@ -2,11 +2,15 @@
   "name": "Rádio Girimba 97.4 FM Montepuez",
   "streamUrl": "https://stream.zeno.fm/hhjc0ie5ruwuv",
   "homepageUrl": "https://zeno.fm/radio/ics-radio-girimba-montepuez/",
+  "type": "broadcast",
   "genres": [
     "eclectic"
   ],
   "languages": [
     "pt"
+  ],
+  "frequencies": [
+    "97.4 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/e2ad601d-b8c2-44cf-a4c9-a0399a417848"

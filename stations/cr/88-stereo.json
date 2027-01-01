@@ -10,8 +10,13 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://x.com/88stereo",
+    "https://www.instagram.com/radio88stereo"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/aab2b18c-0154-4d37-b63b-a5011cfa296d"
+    "https://www.radio-browser.info/history/aab2b18c-0154-4d37-b63b-a5011cfa296d",
+    "https://www.88stereo.com/"
   ],
   "order": 107
 }

@@ -10,8 +10,14 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://x.com/afrikaluxradio",
+    "https://www.instagram.com/afrikaluxradio",
+    "https://www.tiktok.com/@afrikaluxradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/703323d5-7551-4904-a2fd-b6149c2a200a"
+    "https://www.radio-browser.info/history/703323d5-7551-4904-a2fd-b6149c2a200a",
+    "https://afrikaluxradio.com/"
   ],
   "order": 108
 }

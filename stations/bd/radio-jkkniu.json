@@ -7,8 +7,12 @@
     "indie",
     "pop"
   ],
+  "social": [
+    "https://www.facebook.com/radiojkkniu"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b174d5db-bfb0-4274-b284-96fc98e81311"
+    "https://www.radio-browser.info/history/b174d5db-bfb0-4274-b284-96fc98e81311",
+    "https://radiojkkniu.vercel.app/"
   ],
   "order": 103
 }

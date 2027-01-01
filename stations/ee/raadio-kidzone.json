@@ -6,8 +6,15 @@
     "en",
     "et"
   ],
+  "social": [
+    "https://www.facebook.com/myhitsEE",
+    "https://www.instagram.com/myhitseesti",
+    "https://www.tiktok.com/@myhitseesti",
+    "https://www.youtube.com/channel/UCV2ebviJh_ZVsjtpdbkWIDA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/99dba6ec-5162-498b-a7f6-4f9d67a1eae2"
+    "https://www.radio-browser.info/history/99dba6ec-5162-498b-a7f6-4f9d67a1eae2",
+    "https://raadioduo.pleier.ee/uudised/raadio-kidzone-eesti-esimene-lasteraadio"
   ],
   "order": 107
 }

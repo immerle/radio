@@ -2,6 +2,9 @@
   "name": "Retro Hits Bolivia",
   "streamUrl": "https://sc10.conectarhosting.com/proxy/retrohits3/stream",
   "homepageUrl": "https://sc10.conectarhosting.com/",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "es"
   ],

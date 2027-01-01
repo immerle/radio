@@ -2,8 +2,22 @@
   "name": "Antenne Bayern",
   "streamUrl": "https://stream.antenne.de/antenne/stream/mp3",
   "homepageUrl": "https://www.antenne.de/programm/empfang/webradio",
+  "founded": 1988,
+  "wikidata": "Q571871",
+  "wikipedia": {
+    "da": "https://da.wikipedia.org/wiki/Antenne_Bayern",
+    "de": "https://de.wikipedia.org/wiki/Antenne_Bayern",
+    "fr": "https://fr.wikipedia.org/wiki/Antenne_Bayern"
+  },
+  "social": [
+    "https://www.facebook.com/antennebayern",
+    "https://www.instagram.com/antennebayern",
+    "https://www.tiktok.com/@antenne.bayern"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d45dff01-bb08-4703-992d-a679a0ba0b05"
+    "https://www.radio-browser.info/history/d45dff01-bb08-4703-992d-a679a0ba0b05",
+    "https://www.wikidata.org/wiki/Q571871",
+    "https://www.antenne.de/programm/empfang/webradio"
   ],
   "order": 109
 }

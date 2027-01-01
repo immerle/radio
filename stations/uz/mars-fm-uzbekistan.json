@@ -2,14 +2,26 @@
   "name": "Mars FM Uzbekistan",
   "streamUrl": "https://marsfm.uz/stream.php",
   "homepageUrl": "https://marsfm.uz/",
+  "type": "web",
   "genres": [
     "pop"
   ],
+  "description": {
+    "en": "Mars FM Uzbekistan is a radio station based in Qarshi (Uzbekistan), created in 2022. On air: pop.",
+    "fr": "Mars FM Uzbekistan est une station de radio basée à Qarshi (Ouzbékistan), créée en 2022. À l’antenne : pop."
+  },
+  "city": "Qarshi",
   "languages": [
     "uz"
   ],
+  "founded": 2022,
+  "wikidata": "Q142251128",
+  "wikipedia": {
+    "uz": "https://uz.wikipedia.org/wiki/Mars_FM_Uzbekistan"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/5f23a96a-afda-40b4-881f-fef95d0328e5"
+    "https://www.radio-browser.info/history/5f23a96a-afda-40b4-881f-fef95d0328e5",
+    "https://www.wikidata.org/wiki/Q142251128"
   ],
   "order": 101
 }

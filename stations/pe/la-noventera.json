@@ -10,8 +10,12 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/radiolanoventera"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fb96f767-c155-41f5-b25f-1b6628d772e1"
+    "https://www.radio-browser.info/history/fb96f767-c155-41f5-b25f-1b6628d772e1",
+    "https://www.facebook.com/radiolanoventera/"
   ],
   "order": 101
 }

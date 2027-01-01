@@ -2,8 +2,16 @@
   "name": "Nehanda Radio",
   "streamUrl": "https://eu4.fastcast4u.com/proxy/lancguma?mp=/1",
   "homepageUrl": "https://nehandaradio.com/",
+  "social": [
+    "https://www.facebook.com/nehandaradio",
+    "https://www.instagram.com/nehandaradio",
+    "https://x.com/nehandaradio",
+    "https://www.youtube.com/@NehandaTV",
+    "https://www.threads.net/@nehandaradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1657e161-f098-4549-b2f4-40493e3d9be6"
+    "https://www.radio-browser.info/history/1657e161-f098-4549-b2f4-40493e3d9be6",
+    "https://nehandaradio.com/"
   ],
   "order": 103
 }

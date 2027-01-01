@@ -2,8 +2,12 @@
   "name": "Zeta 93",
   "streamUrl": "https://liveaudio.lamusica.com/PR_WZNT_icy",
   "homepageUrl": "https://www.lamusica.com/stations/wznt",
+  "social": [
+    "https://www.tiktok.com/@zeta93fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a91013aa-a0b5-431b-aabe-145fc2a520aa"
+    "https://www.radio-browser.info/history/a91013aa-a0b5-431b-aabe-145fc2a520aa",
+    "https://www.lamusica.com/stations/wznt"
   ],
   "order": 103
 }

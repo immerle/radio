@@ -9,8 +9,14 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/croonerradioDAB",
+    "https://x.com/croonerradio",
+    "https://www.instagram.com/croonerradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/693cae89-483b-4c7f-a4cc-9a748a66d01e"
+    "https://www.radio-browser.info/history/693cae89-483b-4c7f-a4cc-9a748a66d01e",
+    "https://www.croonerradio.lu/"
   ],
   "order": 102
 }

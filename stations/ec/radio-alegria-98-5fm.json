@@ -8,8 +8,12 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/radioalegria98.5"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/318ac78c-5fe7-4ff8-add2-29ddf2801af8"
+    "https://www.radio-browser.info/history/318ac78c-5fe7-4ff8-add2-29ddf2801af8",
+    "https://radioalegriafm.com/"
   ],
   "order": 105
 }

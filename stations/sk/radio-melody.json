@@ -2,8 +2,19 @@
   "name": "Rádio Melody",
   "streamUrl": "https://stream.bauermedia.sk/melody-hi.mp3",
   "homepageUrl": "https://www.radiomelody.sk/",
+  "wikidata": "Q12767997",
+  "wikipedia": {
+    "sk": "https://sk.wikipedia.org/wiki/R%C3%A1dio_Melody"
+  },
+  "social": [
+    "https://www.facebook.com/radiomelody.sk",
+    "https://www.instagram.com/radiomelody_sk",
+    "https://www.youtube.com/channel/UCoOpAmXrP0-WzwxZ-9SSb-w"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/dfb09fd4-9844-46ef-8905-906e6b1e62eb"
+    "https://www.radio-browser.info/history/dfb09fd4-9844-46ef-8905-906e6b1e62eb",
+    "https://www.wikidata.org/wiki/Q12767997",
+    "https://www.radiomelody.sk/"
   ],
   "order": 102
 }

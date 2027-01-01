@@ -2,11 +2,29 @@
   "name": "радио Минск 92.4",
   "streamUrl": "https://radio.mk.by:8443/radiominsk",
   "homepageUrl": "https://minsknews.by/radio-minsk/",
+  "description": {
+    "en": "радио Минск 92.4 is a radio station based in Minsk (Belarus), created in 2004.",
+    "fr": "радио Минск 92.4 est une station de radio basée à Minsk (Biélorussie), créée en 2004."
+  },
+  "city": "Minsk",
   "languages": [
     "ru"
   ],
+  "founded": 2004,
+  "wikidata": "Q16690416",
+  "wikipedia": {
+    "be": "https://be.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D1%8B%D1%91-%D0%9C%D1%96%D0%BD%D1%81%D0%BA"
+  },
+  "social": [
+    "https://x.com/radiominsk",
+    "https://www.youtube.com/channel/UCmPNL5ogNvN6mMiGrkzgmdQ",
+    "https://www.tiktok.com/@minsknews.by",
+    "https://www.facebook.com/minsknews"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1e9b6159-e500-49a9-9054-9aad3a5f6023"
+    "https://www.radio-browser.info/history/1e9b6159-e500-49a9-9054-9aad3a5f6023",
+    "https://www.wikidata.org/wiki/Q16690416",
+    "https://minsknews.by/radio-minsk/"
   ],
   "order": 106
 }

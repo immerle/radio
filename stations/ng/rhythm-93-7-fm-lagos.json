@@ -2,11 +2,31 @@
   "name": "Rhythm 93.7 FM Lagos",
   "streamUrl": "https://rhythmfmlagos-atunwadigital.streamguys1.com/rhythmfmlagos",
   "homepageUrl": "https://rhythm937.com/",
+  "type": "broadcast",
+  "description": {
+    "en": "Rhythm 93.7 FM Lagos is a radio station based in Lagos (Nigeria), created in 1997.",
+    "fr": "Rhythm 93.7 FM Lagos est une station de radio basée à Lagos (Nigeria), créée en 1997."
+  },
+  "city": "Lagos",
   "languages": [
     "en"
   ],
+  "founded": 1997,
+  "frequencies": [
+    "93.7 FM"
+  ],
+  "wikidata": "Q22031730",
+  "wikipedia": {
+    "ig": "https://ig.wikipedia.org/wiki/Rhythm_93.7_FM_Lagos",
+    "yo": "https://yo.wikipedia.org/wiki/Rhythm_93.7_FM_Lagos"
+  },
+  "social": [
+    "https://www.instagram.com/937rhythmfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fbb6eeb9-e895-4c69-ba15-9442b21dfb4d"
+    "https://www.radio-browser.info/history/fbb6eeb9-e895-4c69-ba15-9442b21dfb4d",
+    "https://www.wikidata.org/wiki/Q22031730",
+    "https://rhythm937.com/"
   ],
   "order": 109
 }

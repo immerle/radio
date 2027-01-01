@@ -2,6 +2,7 @@
   "name": "Radio Dawn 107.6 FM",
   "streamUrl": "https://radiodawn.radioca.st/stream",
   "homepageUrl": "https://www.radiodawn.com/",
+  "type": "broadcast",
   "genres": [
     "eclectic",
     "religious",
@@ -12,7 +13,17 @@
     "en",
     "pa"
   ],
+  "frequencies": [
+    "107.6 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/RadioDawn107.6FM",
+    "https://x.com/radio_dawn",
+    "https://www.instagram.com/radiodawn107.6fm",
+    "https://www.youtube.com/@radiodawn107.6fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3fba760a-dd5e-4b6b-8762-aedde5fa6c94"
+    "https://www.radio-browser.info/history/3fba760a-dd5e-4b6b-8762-aedde5fa6c94",
+    "https://www.radiodawn.com/"
   ]
 }

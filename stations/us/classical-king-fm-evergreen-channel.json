@@ -8,7 +8,14 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.youtube.com/@ClassicalKINGfm",
+    "https://www.instagram.com/classicalkingfm",
+    "https://www.facebook.com/ClassicalKINGFM",
+    "https://www.tiktok.com/@classicalkingfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a2bdf19f-b5b8-4ab6-b12b-591d415897d6"
+    "https://www.radio-browser.info/history/a2bdf19f-b5b8-4ab6-b12b-591d415897d6",
+    "https://www.king.org/"
   ]
 }

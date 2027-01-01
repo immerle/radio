@@ -8,8 +8,13 @@
   "languages": [
     "km"
   ],
+  "social": [
+    "https://www.facebook.com/SangkemTV",
+    "https://www.instagram.com/SangkemTV"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/01a2ce04-7098-700f-b40b-fafd96cad4eb"
+    "https://www.radio-browser.info/history/01a2ce04-7098-700f-b40b-fafd96cad4eb",
+    "https://www.sangkemtv.com/sangkem-online-radio"
   ],
   "order": 102
 }

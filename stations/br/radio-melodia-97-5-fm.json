@@ -2,11 +2,26 @@
   "name": "Rádio Melodia 97.5 FM",
   "streamUrl": "https://26573.live.streamtheworld.com/MELODIAFMAAC.aac?1771864900231",
   "homepageUrl": "http://www.melodia.com.br/",
+  "type": "broadcast",
   "genres": [
     "religious"
   ],
+  "city": "Rio de Janeiro",
+  "frequencies": [
+    "97.5 FM"
+  ],
+  "wikidata": "Q10365965",
+  "wikipedia": {
+    "pt": "https://pt.wikipedia.org/wiki/R%C3%A1dio_Melodia"
+  },
+  "social": [
+    "https://www.facebook.com/Melodia97",
+    "https://x.com/radiomelodia",
+    "https://www.instagram.com/radiomelodia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/12c34710-3f54-4834-b9c4-60b7deebf888"
+    "https://www.radio-browser.info/history/12c34710-3f54-4834-b9c4-60b7deebf888",
+    "https://www.wikidata.org/wiki/Q10365965"
   ],
   "order": 113
 }

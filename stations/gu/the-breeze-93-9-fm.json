@@ -2,9 +2,13 @@
   "name": "The Breeze 93.9 FM",
   "streamUrl": "https://www.ophanim.net:8444/s/8370",
   "homepageUrl": "https://ophanim.net/",
+  "type": "broadcast",
   "languages": [
     "ch",
     "en"
+  ],
+  "frequencies": [
+    "93.9 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/8c8cadf5-d19b-4000-9549-77589db25f9e"

@@ -2,7 +2,17 @@
   "name": "Greatest Hits Radio",
   "streamUrl": "https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
   "homepageUrl": "https://www.hellorayo.co.uk/greatest-hits/west-midlands",
+  "genres": [
+    "hits"
+  ],
+  "social": [
+    "https://www.facebook.com/greatesthitsuk",
+    "https://x.com/greatesthitsuk",
+    "https://www.instagram.com/greatesthitsuk",
+    "https://www.youtube.com/channel/UCmDWiCM1s1Htiq8hZt5dyBw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1bfae443-4fa5-45ed-92a5-8aecd6a70756"
+    "https://www.radio-browser.info/history/1bfae443-4fa5-45ed-92a5-8aecd6a70756",
+    "https://www.hellorayo.co.uk/greatest-hits/west-midlands"
   ]
 }

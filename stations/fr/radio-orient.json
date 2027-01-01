@@ -6,11 +6,24 @@
     "religious",
     "news"
   ],
+  "description": {
+    "en": "Radio Orient is a radio station based in Paris (France), created in 1982. On air: world, religious, news.",
+    "fr": "Radio Orient est une station de radio basée à Paris (France), créée en 1982. À l’antenne : musiques du monde, religieux, info."
+  },
+  "city": "Paris",
   "languages": [
     "ar",
     "fr"
   ],
+  "founded": 1982,
+  "wikidata": "Q12201195",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Orient",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D9%82",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Orient"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/e3ecb332-be77-4641-9b52-39cb4e79e042"
+    "https://www.radio-browser.info/history/e3ecb332-be77-4641-9b52-39cb4e79e042",
+    "https://www.wikidata.org/wiki/Q12201195"
   ]
 }

@@ -2,6 +2,7 @@
   "name": "Radioactiva 99.7 FM",
   "streamUrl": "https://stream.zeno.fm/6n7fp9t2pceuv/",
   "homepageUrl": "https://radioactiva997.com/",
+  "type": "broadcast",
   "genres": [
     "hiphop",
     "reggae",
@@ -10,8 +11,20 @@
   "languages": [
     "es"
   ],
+  "frequencies": [
+    "99.7 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/RadioactivaHN",
+    "https://www.youtube.com/@Radioactivahn",
+    "https://www.twitch.tv/activatvhn",
+    "https://x.com/radioactivahn",
+    "https://www.instagram.com/radioactivahn",
+    "https://www.tiktok.com/@radioactivahn"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d6d379f0-dae0-4827-bdd8-d823bb0fafaa"
+    "https://www.radio-browser.info/history/d6d379f0-dae0-4827-bdd8-d823bb0fafaa",
+    "https://radioactiva997.com/"
   ],
   "order": 101
 }

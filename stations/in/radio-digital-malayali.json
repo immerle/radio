@@ -9,8 +9,12 @@
   "languages": [
     "ml"
   ],
+  "social": [
+    "https://mastodon.social/@RadioDigitalMalayali"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/15d870bb-86aa-4f97-8360-b586f71886d4"
+    "https://www.radio-browser.info/history/15d870bb-86aa-4f97-8360-b586f71886d4",
+    "https://radio.digitalmalayali.in/"
   ],
   "order": 108
 }

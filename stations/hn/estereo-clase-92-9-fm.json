@@ -2,6 +2,7 @@
   "name": "Estereo Clase 92.9 FM",
   "streamUrl": "https://stream.zeno.fm/k6grbcx0zceuv",
   "homepageUrl": "https://estereoclase.com/",
+  "type": "broadcast",
   "genres": [
     "oldies",
     "hits",
@@ -10,8 +11,17 @@
   "languages": [
     "en"
   ],
+  "frequencies": [
+    "92.9 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/EstereoClase",
+    "https://www.instagram.com/estereoclase",
+    "https://x.com/estereoclase"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a99825c0-67ae-41c8-bd89-da28b5b9b4a7"
+    "https://www.radio-browser.info/history/a99825c0-67ae-41c8-bd89-da28b5b9b4a7",
+    "https://estereoclase.com/"
   ],
   "order": 102
 }

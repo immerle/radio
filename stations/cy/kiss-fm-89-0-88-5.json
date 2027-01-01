@@ -2,8 +2,17 @@
   "name": "KISS FM 89.0 - 88.5",
   "streamUrl": "https://securestreams3.autopo.st:1417/89FM",
   "homepageUrl": "https://kissfm.com.cy/",
+  "type": "broadcast",
+  "frequencies": [
+    "89.0 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/kissfm.com.cy",
+    "https://www.instagram.com/kissfmcy"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5c8ec37e-f584-4af2-93d7-d942ae6bf41c"
+    "https://www.radio-browser.info/history/5c8ec37e-f584-4af2-93d7-d942ae6bf41c",
+    "https://kissfm.com.cy/"
   ],
   "order": 105
 }

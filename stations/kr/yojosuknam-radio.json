@@ -11,8 +11,12 @@
     "en",
     "ko"
   ],
+  "social": [
+    "https://www.youtube.com/channel/UCl_D2zwR6AfgTBAJ6jQq00Q"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/24163c48-89c6-4d34-99b7-a3c2e9d4cadd"
+    "https://www.radio-browser.info/history/24163c48-89c6-4d34-99b7-a3c2e9d4cadd",
+    "https://music.yojosuknam.com/radio"
   ],
   "order": 101
 }

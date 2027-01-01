@@ -2,7 +2,15 @@
   "name": "Hirschmilch Radio - Chillout",
   "streamUrl": "https://hirschmilch.de:7501/chillout.mp3",
   "homepageUrl": "https://hirschmilch.de/kanal/chillout",
+  "genres": [
+    "ambient"
+  ],
+  "social": [
+    "https://www.facebook.com/hirschmilch",
+    "https://www.instagram.com/hirschmilchradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1c2eb3a7-ea78-4caf-9900-916422aec119"
+    "https://www.radio-browser.info/history/1c2eb3a7-ea78-4caf-9900-916422aec119",
+    "https://hirschmilch.de/kanal/chillout"
   ]
 }

@@ -6,8 +6,14 @@
     "pop",
     "rock"
   ],
+  "social": [
+    "https://www.facebook.com/Stereo97Bolivia",
+    "https://www.instagram.com/stereo97.3",
+    "https://www.tiktok.com/@stereo97.3"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2567fbb2-5ae5-469b-95cb-dcabb90f2fef"
+    "https://www.radio-browser.info/history/2567fbb2-5ae5-469b-95cb-dcabb90f2fef",
+    "https://stereo97.fm/"
   ],
   "order": 102
 }

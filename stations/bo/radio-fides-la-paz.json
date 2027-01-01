@@ -8,8 +8,20 @@
   "languages": [
     "es"
   ],
+  "wikidata": "Q6096338",
+  "wikipedia": {
+    "ca": "https://ca.wikipedia.org/wiki/Radio_Fides",
+    "es": "https://es.wikipedia.org/wiki/Radio_Fides"
+  },
+  "social": [
+    "https://x.com/grupofides",
+    "https://www.facebook.com/FidesRadio",
+    "https://www.instagram.com/radiofides",
+    "https://www.youtube.com/channel/UCOKH-HX2BS6JBAMOJx8e1yA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cb1fb8a2-99eb-457a-9628-04f7cba06958"
+    "https://www.radio-browser.info/history/cb1fb8a2-99eb-457a-9628-04f7cba06958",
+    "https://www.wikidata.org/wiki/Q6096338"
   ],
   "order": 101
 }

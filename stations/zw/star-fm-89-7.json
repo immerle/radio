@@ -2,8 +2,15 @@
   "name": "Star FM 89.7",
   "streamUrl": "https://edge.iono.fm/xice/159_medium.aac",
   "homepageUrl": "https://www.starfm.co.zw/#&panel1-9",
+  "type": "broadcast",
+  "city": "Harare",
+  "frequencies": [
+    "89.7 FM"
+  ],
+  "wikidata": "Q119787697",
   "sources": [
-    "https://www.radio-browser.info/history/7ebca806-72d8-41e1-9510-92cb1791c062"
+    "https://www.radio-browser.info/history/7ebca806-72d8-41e1-9510-92cb1791c062",
+    "https://www.wikidata.org/wiki/Q119787697"
   ],
   "order": 101
 }

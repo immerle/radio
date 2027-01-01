@@ -7,11 +7,32 @@
     "pop",
     "talk"
   ],
+  "description": {
+    "en": "Metro FM is a radio station based in Istanbul (Türkiye), created in 1992. On air: news, pop, talk.",
+    "fr": "Metro FM est une station de radio basée à Istanbul (Turquie), créée en 1992. À l’antenne : info, pop, débats."
+  },
+  "city": "Istanbul",
   "languages": [
     "tr"
   ],
+  "founded": 1992,
+  "wikidata": "Q6824570",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Metro_FM_(Turkey)",
+    "fr": "https://fr.wikipedia.org/wiki/Metro_FM_(Turquie)",
+    "no": "https://no.wikipedia.org/wiki/Metro_FM_(Tyrkia)",
+    "ro": "https://ro.wikipedia.org/wiki/Metro_FM_(Turcia)",
+    "tr": "https://tr.wikipedia.org/wiki/Metro_FM_(T%C3%BCrkiye)"
+  },
+  "social": [
+    "https://x.com/metro_fm",
+    "https://www.instagram.com/metrofmtr",
+    "https://www.facebook.com/MetroFm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1b8e49a0-1e6b-4521-859b-3997da925f17"
+    "https://www.radio-browser.info/history/1b8e49a0-1e6b-4521-859b-3997da925f17",
+    "https://www.wikidata.org/wiki/Q6824570",
+    "https://metrofm.com.tr/"
   ],
   "order": 115
 }

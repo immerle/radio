@@ -2,11 +2,31 @@
   "name": "YES 933",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/YES933_PREM.aac",
   "homepageUrl": "https://www.melisten.sg/radio/yes-933",
+  "type": "broadcast",
+  "description": {
+    "en": "YES 933 is a radio station from Singapore, created in 1990. Owner: Mediacorp.",
+    "fr": "YES 933 est une station de radio (Singapour), créée en 1990. Propriétaire : Mediacorp."
+  },
   "languages": [
     "en"
   ],
+  "founded": 1990,
+  "owner": "Mediacorp",
+  "frequencies": [
+    "93.3 FM"
+  ],
+  "wikidata": "Q8045724",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/YES_933",
+    "zh": "https://zh.wikipedia.org/wiki/YES_933"
+  },
+  "social": [
+    "https://www.facebook.com/yes933",
+    "https://www.instagram.com/yes933"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9a09b7c9-3254-4a1c-be15-d039938742b4"
+    "https://www.radio-browser.info/history/9a09b7c9-3254-4a1c-be15-d039938742b4",
+    "https://www.wikidata.org/wiki/Q8045724"
   ],
   "order": 108
 }

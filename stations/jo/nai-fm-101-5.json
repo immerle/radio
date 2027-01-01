@@ -2,11 +2,20 @@
   "name": "Nai FM 101.5",
   "streamUrl": "https://naifm.radioca.st/;",
   "homepageUrl": "https://www.radionai.fm/",
+  "type": "broadcast",
   "languages": [
     "ar"
   ],
+  "frequencies": [
+    "101.5 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/radionaifm",
+    "https://www.instagram.com/nai_fm101.5"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5b074abe-974b-4065-87ee-27dc8612edbe"
+    "https://www.radio-browser.info/history/5b074abe-974b-4065-87ee-27dc8612edbe",
+    "https://www.radionai.fm/"
   ],
   "order": 103
 }

@@ -2,11 +2,30 @@
   "name": "Fun Radio",
   "streamUrl": "https://funradiobe.ice.infomaniak.ch/funradiobe-high.mp3",
   "homepageUrl": "http://funradio.be/",
+  "description": {
+    "en": "Fun Radio is a radio station based in Mönchengladbach (Belgium), created in 1989.",
+    "fr": "Fun Radio est une station de radio basée à Mönchengladbach (Belgique), créée en 1989."
+  },
+  "city": "Mönchengladbach",
   "languages": [
     "fr"
   ],
+  "founded": 1989,
+  "wikidata": "Q3090859",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Fun_Radio_(Belgium)",
+    "fr": "https://fr.wikipedia.org/wiki/Fun_Radio_(Belgique)"
+  },
+  "social": [
+    "https://x.com/funradio",
+    "https://www.facebook.com/funradioBE",
+    "https://www.instagram.com/funradiobe",
+    "https://www.youtube.com/user/funradiobelgique",
+    "https://www.tiktok.com/@funradiobe"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/960ee5c9-0601-11e8-ae97-52543be04c81"
+    "https://www.radio-browser.info/history/960ee5c9-0601-11e8-ae97-52543be04c81",
+    "https://www.wikidata.org/wiki/Q3090859"
   ],
   "order": 107
 }

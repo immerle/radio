@@ -2,6 +2,9 @@
   "name": "Gospel XplosivesGh Radio",
   "streamUrl": "https://stream.zenolive.com/bgu3tfy3vxquv",
   "homepageUrl": "https://zenolive.com/",
+  "genres": [
+    "religious"
+  ],
   "languages": [
     "en"
   ],

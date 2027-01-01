@@ -5,11 +5,32 @@
   "genres": [
     "pop"
   ],
+  "description": {
+    "en": "Хіт FM is a radio station based in Kyiv (Ukraine), created in 1999. Owner: TAVR Media. On air: pop.",
+    "fr": "Хіт FM est une station de radio basée à Kyiv (Ukraine), créée en 1999. Propriétaire : TAVR Media. À l’antenne : pop."
+  },
+  "city": "Kyiv",
   "languages": [
     "uk"
   ],
+  "founded": 1999,
+  "owner": "TAVR Media",
+  "wikidata": "Q4494228",
+  "wikipedia": {
+    "uk": "https://uk.wikipedia.org/wiki/%D0%A5%D1%96%D1%82_FM"
+  },
+  "social": [
+    "https://x.com/hitfm_ua",
+    "https://www.facebook.com/hitfm.ua",
+    "https://www.instagram.com/hitfm_ua",
+    "https://www.tiktok.com/@hitfm.ua",
+    "https://www.youtube.com/channel/UCqsoivTCmYi5oei-E2JVonw",
+    "https://www.threads.net/@hitfm_ua"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e75c8795-d8e6-456e-a0b2-6f5992966969"
+    "https://www.radio-browser.info/history/e75c8795-d8e6-456e-a0b2-6f5992966969",
+    "https://www.wikidata.org/wiki/Q4494228",
+    "https://www.hitfm.ua/"
   ],
   "order": 101
 }

@@ -5,8 +5,22 @@
   "genres": [
     "talk"
   ],
+  "languages": [
+    "si"
+  ],
+  "wikidata": "Q5771839",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Hiru_FM"
+  },
+  "social": [
+    "https://www.facebook.com/HiruFMSriLanka",
+    "https://x.com/hirufmsrilanka",
+    "https://www.youtube.com/user/HIRUFM"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/756c4ac1-c020-4139-86c2-57cc4dd12643"
+    "https://www.radio-browser.info/history/756c4ac1-c020-4139-86c2-57cc4dd12643",
+    "https://www.wikidata.org/wiki/Q5771839",
+    "https://www.hirufm.lk/"
   ],
   "order": 102
 }

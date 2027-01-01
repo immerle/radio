@@ -8,8 +8,12 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/classicalreleases"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/08f17b3c-6072-4cb9-8c42-5e5edd51bcda"
+    "https://www.radio-browser.info/history/08f17b3c-6072-4cb9-8c42-5e5edd51bcda",
+    "https://tuneyou.com/radio/jp/an-opera-celebration"
   ],
   "order": 110
 }

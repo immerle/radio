@@ -7,11 +7,35 @@
     "pop",
     "talk"
   ],
+  "description": {
+    "en": "RTL 102.5 is a radio station based in Cologno Monzese (Italy), created in 1975. On air: news, pop, talk.",
+    "fr": "RTL 102.5 est une station de radio basée à Cologno Monzese (Italie), créée en 1975. À l’antenne : info, pop, débats."
+  },
+  "city": "Cologno Monzese",
   "languages": [
     "it"
   ],
+  "founded": 1975,
+  "wikidata": "Q1812894",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/RTL_102.5",
+    "de": "https://de.wikipedia.org/wiki/RTL_102.5",
+    "es": "https://es.wikipedia.org/wiki/RTL_102.5",
+    "fr": "https://fr.wikipedia.org/wiki/RTL_102.5",
+    "hu": "https://hu.wikipedia.org/wiki/RTL_102.5",
+    "it": "https://it.wikipedia.org/wiki/RTL_102.5"
+  },
+  "social": [
+    "https://www.instagram.com/rtl1025",
+    "https://x.com/rtl1025",
+    "https://www.facebook.com/RTL1025",
+    "https://www.tiktok.com/@rtl1025",
+    "https://www.youtube.com/@RTL1025"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/42b36b0b-0768-445c-977e-0d05ea43cbf6"
+    "https://www.radio-browser.info/history/42b36b0b-0768-445c-977e-0d05ea43cbf6",
+    "https://www.wikidata.org/wiki/Q1812894",
+    "https://www.rtl.it/radio/"
   ],
   "order": 106
 }

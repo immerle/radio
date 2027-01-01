@@ -8,8 +8,23 @@
   "languages": [
     "hu"
   ],
+  "wikidata": "Q1114071",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3",
+    "de": "https://de.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3",
+    "es": "https://es.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3",
+    "hu": "https://hu.wikipedia.org/wiki/Klubr%C3%A1di%C3%B3"
+  },
+  "social": [
+    "https://www.facebook.com/klubradio",
+    "https://www.instagram.com/klubradio",
+    "https://www.youtube.com/channel/UC6jNYMLmsMRMjRQ5o12nMiw",
+    "https://www.twitch.tv/klubradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9e077bed-f46f-4506-8237-c26be0538fdc"
+    "https://www.radio-browser.info/history/9e077bed-f46f-4506-8237-c26be0538fdc",
+    "https://www.wikidata.org/wiki/Q1114071",
+    "https://www.klubradio.hu/"
   ],
   "order": 104
 }

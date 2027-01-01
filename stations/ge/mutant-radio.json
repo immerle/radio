@@ -7,8 +7,14 @@
     "culture",
     "talk"
   ],
+  "social": [
+    "https://www.youtube.com/channel/UC7n1-g_hz0KlDf6p_ROJo4w",
+    "https://www.instagram.com/mutantradiotbilisi",
+    "https://www.facebook.com/MutantRadio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f040eba8-1cef-45e7-a20d-8134bb5ea7e8"
+    "https://www.radio-browser.info/history/f040eba8-1cef-45e7-a20d-8134bb5ea7e8",
+    "https://www.mutantradio.net/"
   ],
   "order": 104
 }

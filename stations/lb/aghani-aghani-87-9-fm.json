@@ -2,11 +2,23 @@
   "name": "Aghani Aghani 87.9 FM",
   "streamUrl": "https://streaming.nrjaudio.fm/ou6pfgxp336f",
   "homepageUrl": "https://aghaniaghani.com/",
+  "type": "broadcast",
   "languages": [
     "ar"
   ],
+  "frequencies": [
+    "87.9 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/Aghaniaghani",
+    "https://www.instagram.com/aghaniaghani",
+    "https://x.com/aghaniaghani",
+    "https://www.youtube.com/user/AghaniAghani",
+    "https://www.tiktok.com/@aghaniaghaniofficial"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/12e6be24-23f1-42ea-8d6e-b816f901aba6"
+    "https://www.radio-browser.info/history/12e6be24-23f1-42ea-8d6e-b816f901aba6",
+    "https://aghaniaghani.com/"
   ],
   "order": 103
 }

@@ -2,12 +2,16 @@
   "name": "Hum FM 106.2",
   "streamUrl": "https://server.mediacast4u.stream/8002/stream",
   "homepageUrl": "https://www.1062.fm/",
+  "type": "broadcast",
   "genres": [
     "world"
   ],
   "languages": [
     "en",
     "ur"
+  ],
+  "frequencies": [
+    "106.2 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/a754b1cb-4a13-47ab-9215-10473d5a13c8"

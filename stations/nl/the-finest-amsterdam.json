@@ -11,8 +11,13 @@
     "en",
     "nl"
   ],
+  "social": [
+    "https://www.tiktok.com/@thefinestamsterdam",
+    "https://www.instagram.com/the_finest_amsterdam"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fd7c6cd0-0e97-4fb1-90fc-7ecd8a3424c4"
+    "https://www.radio-browser.info/history/fd7c6cd0-0e97-4fb1-90fc-7ecd8a3424c4",
+    "https://thefinest.amsterdam/"
   ],
   "order": 115
 }

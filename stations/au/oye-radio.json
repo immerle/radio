@@ -12,8 +12,13 @@
     "en",
     "hi"
   ],
+  "social": [
+    "https://www.instagram.com/radiooyee",
+    "https://www.facebook.com/Radiooyee"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/022ee200-6337-418d-b497-530fb365191e"
+    "https://www.radio-browser.info/history/022ee200-6337-418d-b497-530fb365191e",
+    "https://oye.radio/"
   ],
   "order": 103
 }

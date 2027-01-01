@@ -2,8 +2,18 @@
   "name": "Superfly Radio",
   "streamUrl": "https://web.stream.superfly.fm/superfly-live?aggregator=Website",
   "homepageUrl": "https://superfly.fm/player/index.php?stream=web_main_playlist",
+  "wikidata": "Q277121",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Superfly_FM",
+    "fr": "https://fr.wikipedia.org/wiki/98.3_superfly"
+  },
+  "social": [
+    "https://www.facebook.com/radiosuperfly",
+    "https://www.instagram.com/radio_superfly"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5734cc64-61d7-4525-82f1-7c104ae10c19"
+    "https://www.radio-browser.info/history/5734cc64-61d7-4525-82f1-7c104ae10c19",
+    "https://www.wikidata.org/wiki/Q277121"
   ],
   "order": 110
 }

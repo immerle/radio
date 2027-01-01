@@ -2,8 +2,15 @@
   "name": "The Edge 105 FM",
   "streamUrl": "https://listen.radioking.com/radio/331171/stream/387835",
   "homepageUrl": "https://edge105.com/",
+  "social": [
+    "https://www.facebook.com/theedge105FM",
+    "https://x.com/theedge105fm",
+    "https://www.instagram.com/edge105fm",
+    "https://www.youtube.com/channel/UCRFsdZ5bcydGzakJJH8LSZA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1ce359d0-4606-4c94-9314-3e203ed3c261"
+    "https://www.radio-browser.info/history/1ce359d0-4606-4c94-9314-3e203ed3c261",
+    "https://edge105.com/"
   ],
   "order": 104
 }

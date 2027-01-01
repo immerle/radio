@@ -5,8 +5,24 @@
   "languages": [
     "he"
   ],
+  "founded": 1993,
+  "wikidata": "Q2748387",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Galgalatz",
+    "de": "https://de.wikipedia.org/wiki/Galgalatz",
+    "es": "https://es.wikipedia.org/wiki/Galgalatz",
+    "fr": "https://fr.wikipedia.org/wiki/Galgalatz",
+    "he": "https://he.wikipedia.org/wiki/%D7%92%D7%9C%D7%92%D7%9C%D7%A6",
+    "pt": "https://pt.wikipedia.org/wiki/Galgalatz"
+  },
+  "social": [
+    "https://www.facebook.com/glglz.co.il",
+    "https://www.instagram.com/glglz",
+    "https://www.youtube.com/channel/UCeyWTMc9SBDvAzaQpcGLrhg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/29cd4b62-14e2-11e9-a80b-52543be04c81"
+    "https://www.radio-browser.info/history/29cd4b62-14e2-11e9-a80b-52543be04c81",
+    "https://www.wikidata.org/wiki/Q2748387"
   ],
   "order": 101
 }

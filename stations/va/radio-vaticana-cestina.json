@@ -9,8 +9,12 @@
     "cs",
     "la"
   ],
+  "social": [
+    "https://www.facebook.com/vaticannews.cz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fdc60a7e-21af-4061-ad0d-50de9531533a"
+    "https://www.radio-browser.info/history/fdc60a7e-21af-4061-ad0d-50de9531533a",
+    "https://www.vaticannews.va/cs.html"
   ],
   "order": 108
 }

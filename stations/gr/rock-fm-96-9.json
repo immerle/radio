@@ -2,17 +2,30 @@
   "name": "Rock FM 96.9",
   "streamUrl": "https://az10.yesstreaming.net:8060/radio.mp3",
   "homepageUrl": "https://www.atticaradios.gr/rockfm969/",
+  "type": "broadcast",
   "genres": [
     "indie",
     "rock",
     "pop"
   ],
+  "city": "Athens",
   "languages": [
     "el",
     "en"
   ],
+  "frequencies": [
+    "96.9 FM"
+  ],
+  "wikidata": "Q112177093",
+  "social": [
+    "https://x.com/969rockfm",
+    "https://www.facebook.com/969rockfm",
+    "https://www.instagram.com/969rockfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b7e57990-b3ad-44a9-9458-2f8f58dcbde2"
+    "https://www.radio-browser.info/history/b7e57990-b3ad-44a9-9458-2f8f58dcbde2",
+    "https://www.wikidata.org/wiki/Q112177093",
+    "https://www.atticaradios.gr/rockfm969/"
   ],
   "order": 101
 }

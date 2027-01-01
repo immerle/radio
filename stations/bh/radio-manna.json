@@ -8,8 +8,15 @@
   "languages": [
     "ml"
   ],
+  "social": [
+    "https://www.facebook.com/radiomannalive",
+    "https://x.com/Radiomannalive",
+    "https://www.instagram.com/radiomannalive",
+    "https://www.youtube.com/c/RadioManna"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a3cc2f22-180a-40ae-aea0-a315c3ffb17e"
+    "https://www.radio-browser.info/history/a3cc2f22-180a-40ae-aea0-a315c3ffb17e",
+    "https://radiomannalive.wordpress.com/"
   ],
   "order": 102
 }

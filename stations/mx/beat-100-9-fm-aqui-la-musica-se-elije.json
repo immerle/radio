@@ -2,6 +2,7 @@
   "name": "BEAT 100.9 FM: Aquí la música se elije",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHSONFMAAC_SC.aac",
   "homepageUrl": "https://beatdigital.mx/",
+  "type": "broadcast",
   "genres": [
     "dance",
     "electronic"
@@ -9,8 +10,19 @@
   "languages": [
     "es"
   ],
+  "frequencies": [
+    "100.9 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/beat1009fm",
+    "https://www.instagram.com/beat1009fm",
+    "https://x.com/BEATOFICIAL",
+    "https://www.youtube.com/c/BEAT1009FMOFICIAL",
+    "https://www.tiktok.com/@beat1009fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/278efc0b-0579-400c-98c8-850d79d11aa2"
+    "https://www.radio-browser.info/history/278efc0b-0579-400c-98c8-850d79d11aa2",
+    "https://beatdigital.mx/"
   ],
   "order": 111
 }

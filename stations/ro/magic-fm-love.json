@@ -6,8 +6,13 @@
     "en",
     "ro"
   ],
+  "wikidata": "Q12734708",
+  "wikipedia": {
+    "ro": "https://ro.wikipedia.org/wiki/Magic_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/a89adf47-b311-4c2b-afbd-611dca3b1140"
+    "https://www.radio-browser.info/history/a89adf47-b311-4c2b-afbd-611dca3b1140",
+    "https://www.wikidata.org/wiki/Q12734708"
   ],
   "order": 114
 }

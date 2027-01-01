@@ -6,11 +6,33 @@
     "sports",
     "talk"
   ],
+  "description": {
+    "en": "TSF Rádio Notícias is a radio station based in Lisbon (Portugal), created in 1989. Owner: Global Media Group. On air: sports, talk.",
+    "fr": "TSF Rádio Notícias est une station de radio basée à Lisbon (Portugal), créée en 1989. Propriétaire : Global Media Group. À l’antenne : sport, débats."
+  },
+  "city": "Lisbon",
   "languages": [
     "pt"
   ],
+  "founded": 1989,
+  "owner": "Global Media Group",
+  "wikidata": "Q2384927",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/TSF_(radio_station)",
+    "de": "https://de.wikipedia.org/wiki/TSF_(H%C3%B6rfunksender)",
+    "fr": "https://fr.wikipedia.org/wiki/TSF_R%C3%A1dio_Not%C3%ADcias",
+    "it": "https://it.wikipedia.org/wiki/TSF_(radio)",
+    "pt": "https://pt.wikipedia.org/wiki/TSF_R%C3%A1dio_Not%C3%ADcias"
+  },
+  "social": [
+    "https://x.com/tsfradio",
+    "https://www.facebook.com/tsfradio",
+    "https://www.instagram.com/tsfradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cc461784-3150-4a34-81c5-2116fe024740"
+    "https://www.radio-browser.info/history/cc461784-3150-4a34-81c5-2116fe024740",
+    "https://www.wikidata.org/wiki/Q2384927",
+    "https://www.tsf.pt/"
   ],
   "order": 102
 }

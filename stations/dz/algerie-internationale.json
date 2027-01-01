@@ -9,8 +9,14 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radioalgerieinternationale",
+    "https://x.com/radioalginter",
+    "https://www.youtube.com/@radioalginter"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/06d8af5e-3f5a-4473-8f71-8343140a938f"
+    "https://www.radio-browser.info/history/06d8af5e-3f5a-4473-8f71-8343140a938f",
+    "https://my.radioalgerie.dz/fr/rai"
   ],
   "order": 106
 }

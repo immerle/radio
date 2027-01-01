@@ -9,7 +9,14 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/Hotmixradios",
+    "https://www.instagram.com/hotmixradio",
+    "https://x.com/HotmixRadio",
+    "https://www.youtube.com/@HotmixSimplyMusic"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0e7af339-da8e-441a-a33b-a83284453968"
+    "https://www.radio-browser.info/history/0e7af339-da8e-441a-a33b-a83284453968",
+    "https://www.hotmixradio.com/"
   ]
 }

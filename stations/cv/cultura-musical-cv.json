@@ -5,8 +5,14 @@
   "languages": [
     "pt"
   ],
+  "social": [
+    "https://www.facebook.com/Misterdj_MMpro-Admir-Miranda-115450983530871",
+    "https://www.instagram.com/culturamusicalcv",
+    "https://www.youtube.com/channel/UCTuDkvZyQ1NZX0TOJeBSg-g"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2ba4a5ed-eb84-49ab-b73a-8b42c9a3477e"
+    "https://www.radio-browser.info/history/2ba4a5ed-eb84-49ab-b73a-8b42c9a3477e",
+    "https://zeno.fm/radio/web-radio-cm/"
   ],
   "order": 108
 }

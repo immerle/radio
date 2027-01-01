@@ -5,8 +5,15 @@
   "genres": [
     "hiphop"
   ],
+  "social": [
+    "https://www.instagram.com/hyperadio.nl",
+    "https://www.tiktok.com/@hyperadio.nl",
+    "https://www.facebook.com/hyperadioonline",
+    "https://www.youtube.com/@hyperadiotv"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1584cdc3-7e41-4468-982f-11942404f54d"
+    "https://www.radio-browser.info/history/1584cdc3-7e41-4468-982f-11942404f54d",
+    "https://hyperadio.nl/"
   ],
   "order": 102
 }

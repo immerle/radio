@@ -5,8 +5,14 @@
   "languages": [
     "uk"
   ],
+  "social": [
+    "https://www.facebook.com/luxfmlviv",
+    "https://www.youtube.com/channel/UCAmqt8mdsi7QObNJ4BeEFTg",
+    "https://www.instagram.com/luxfm.lviv"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0f81f654-ce29-4f96-97c3-5e41d5ee2188"
+    "https://www.radio-browser.info/history/0f81f654-ce29-4f96-97c3-5e41d5ee2188",
+    "https://lviv-radio.lux.fm/"
   ],
   "order": 112
 }

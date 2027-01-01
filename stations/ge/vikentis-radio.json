@@ -2,8 +2,13 @@
   "name": "Vikentis Radio",
   "streamUrl": "https://servidor33-3.brlogic.com:7210/live",
   "homepageUrl": "https://www.vikentisradio.com/",
+  "social": [
+    "https://www.tiktok.com/@vikentisradio",
+    "https://www.instagram.com/vikentis_radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/406e74cf-2897-442e-a4f1-1c300583fdc1"
+    "https://www.radio-browser.info/history/406e74cf-2897-442e-a4f1-1c300583fdc1",
+    "https://www.vikentisradio.com/"
   ],
   "order": 105
 }

@@ -9,8 +9,18 @@
   "languages": [
     "nl"
   ],
+  "owner": "FD Mediagroep",
+  "wikidata": "Q796840",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/BNR_Nieuwsradio",
+    "de": "https://de.wikipedia.org/wiki/BNR_Nieuwsradio",
+    "fr": "https://fr.wikipedia.org/wiki/BNR_Nieuwsradio",
+    "it": "https://it.wikipedia.org/wiki/BNR_Nieuwsradio",
+    "nl": "https://nl.wikipedia.org/wiki/BNR_Nieuwsradio"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/da5d71d1-d8cc-4301-9f86-b6abaa1201bd"
+    "https://www.radio-browser.info/history/da5d71d1-d8cc-4301-9f86-b6abaa1201bd",
+    "https://www.wikidata.org/wiki/Q796840"
   ],
   "order": 106
 }

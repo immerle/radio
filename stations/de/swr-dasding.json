@@ -9,7 +9,12 @@
   "languages": [
     "de"
   ],
+  "social": [
+    "https://www.tiktok.com/@dasding",
+    "https://www.youtube.com/@Deutschrapideal"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0fd40b7b-1ce5-4b4e-ae86-7a6d608f1b0e"
+    "https://www.radio-browser.info/history/0fd40b7b-1ce5-4b4e-ae86-7a6d608f1b0e",
+    "https://dasding.de/"
   ]
 }

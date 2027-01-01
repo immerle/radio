@@ -5,8 +5,12 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/onlineradiobox"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d230739e-7e24-4537-98e1-a291a1b25c57"
+    "https://www.radio-browser.info/history/d230739e-7e24-4537-98e1-a291a1b25c57",
+    "https://onlineradiobox.com/pe/?cs=pe.perufolk&p=1&tzLoc=America%2FLima"
   ],
   "order": 110
 }

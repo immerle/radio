@@ -2,8 +2,16 @@
   "name": "Radio 103FM",
   "streamUrl": "https://cdn.cybercdn.live/103FM/Live/icecast.audio",
   "homepageUrl": "https://103fm.maariv.co.il/",
+  "social": [
+    "https://www.youtube.com/user/103fmradio",
+    "https://www.tiktok.com/@radio103fm",
+    "https://www.instagram.com/radio103fm",
+    "https://x.com/radio103fm",
+    "https://www.facebook.com/103fmRadio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/91935dcb-e4fb-49fc-81d9-8b8f8e2549d5"
+    "https://www.radio-browser.info/history/91935dcb-e4fb-49fc-81d9-8b8f8e2549d5",
+    "https://103fm.maariv.co.il/"
   ],
   "order": 102
 }

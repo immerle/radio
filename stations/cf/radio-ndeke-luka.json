@@ -2,8 +2,26 @@
   "name": "Radio Ndeke Luka",
   "streamUrl": "https://stream.radiondekeluka.org/ndekeluka",
   "homepageUrl": "https://www.radiondekeluka.org/",
+  "description": {
+    "en": "Radio Ndeke Luka is a radio station based in Bangui (Central African Republic), created in 2000.",
+    "fr": "Radio Ndeke Luka est une station de radio basée à Bangui (République centrafricaine), créée en 2000."
+  },
+  "city": "Bangui",
+  "founded": 2000,
+  "wikidata": "Q2373328",
+  "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Ndeke_Luka"
+  },
+  "social": [
+    "https://x.com/RadioNdekeLuka",
+    "https://www.facebook.com/RadioNdekeLukaFH",
+    "https://www.instagram.com/radiondekeluka",
+    "https://www.youtube.com/channel/UCLurXoVzND8Fdv97z7f7INA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fc8196f6-4b51-4c00-891a-6ddde79b2a60"
+    "https://www.radio-browser.info/history/fc8196f6-4b51-4c00-891a-6ddde79b2a60",
+    "https://www.wikidata.org/wiki/Q2373328",
+    "https://www.radiondekeluka.org/"
   ],
   "order": 101
 }
