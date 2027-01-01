@@ -43,6 +43,7 @@ ${field('wikipedia.en', t('wikipedia'), html`<input id="wikipedia.en" name="wiki
 <noscript><p class="notice">${t('noscript')}</p></noscript>
 <div id="notice" role="alert"></div>
 <section class="card" id="account" hidden></section>
+<section id="mine" class="card" hidden><h2>${t('mine')}</h2><ul class="pulls"></ul><details hidden><summary>${t('mineDone')}</summary><ul class="pulls"></ul></details></section>
 <section id="done" class="card" tabindex="-1" hidden></section>
 <form id="form" novalidate hidden>
 <section class="card"><h2>${t('essentials')}</h2><div class="fields">
@@ -68,7 +69,6 @@ ${field('social', t('social'), lines('social', 'https://'), t('socialHelp', { na
 ${field('sources', t('sources'), lines('sources', 'https://'), t('sourcesHelp'))}`)}
 <div class="submit"><button type="submit" class="button primary" id="send">${t('send')}</button><p class="help">${t('public')}</p></div>
 </form>
-<section id="mine" hidden><h2>${t('mine')}</h2><ul class="pulls"></ul></section>
 </div>`,
   };
 }

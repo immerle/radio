@@ -15,7 +15,9 @@ const send = $<HTMLButtonElement>('#send');
 const test = $<HTMLButtonElement>('#test');
 const params = new URLSearchParams(location.search);
 const id = params.get('id');
-const draftKey = `draft:${id ?? ''}`;
+/** The number of a suggestion in review, to change it. */
+const pr = /^[1-9]\d{0,8}$/.exec(params.get('pr') ?? '')?.[0];
+const draftKey = `draft:${pr ?? id ?? ''}`;
 let cover: { base64: string; url: string } | undefined;
 
 type TextField = HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement;
@@ -187,7 +189,7 @@ function account(session: Session): void {
     return;
   }
   if (!session.user) {
-    const back = location.pathname + (id ? `?id=${encodeURIComponent(id)}` : '');
+    const back = location.pathname + (pr ? `?pr=${pr}` : id ? `?id=${encodeURIComponent(id)}` : '');
     box.replaceChildren(h('p', {}, t('why')), h('a', { class: 'button primary', href: `/api/auth/login?return=${encodeURIComponent(back)}` }, t('signIn')));
     return;
   }
@@ -201,16 +203,22 @@ function account(session: Session): void {
 
 /** The earlier suggestions are only a comfort: whatever happens, the form stays. */
 async function showMine(): Promise<void> {
-  const list = $('#mine .pulls');
+  const [open, done] = document.querySelectorAll('#mine .pulls') as unknown as [HTMLElement, HTMLElement];
+  const row = (p: Pull) => {
+    const name = p.title.replace(/^\w+\(stations\): (?:add|update) /, '');
+    const edit = p.status === 'open' && String(p.number) !== pr && h('a', { class: 'button', href: `${location.pathname}?pr=${p.number}`, 'aria-label': t('editTitle', { name }) }, t('editMine'));
+    return h('li', {}, h('a', { href: p.url }, name), h('span', { class: p.status === 'merged' ? 'status merged' : 'status' }, t(`status.${p.status}`)), ...(edit ? [edit] : []));
+  };
   try {
     const { submissions } = await api<{ submissions: Pull[] }>('submissions');
     $('#mine').hidden = !submissions.length;
-    list.replaceChildren(
-      ...submissions.map((p) => h('li', {}, h('a', { href: p.url }, `#${p.number} ${p.title}`), h('span', { class: `status ${p.status}` }, t(`status.${p.status}`)))),
-    );
+    const reviewed = submissions.filter((p) => p.status !== 'open');
+    open.replaceChildren(...submissions.filter((p) => p.status === 'open').map(row));
+    done.replaceChildren(...reviewed.map(row));
+    done.closest('details')!.hidden = !reviewed.length;
   } catch {
     $('#mine').hidden = false;
-    list.replaceChildren(h('li', { class: 'muted' }, t('mineFailed')));
+    open.replaceChildren(h('li', { class: 'muted' }, t('mineFailed')));
   }
 }
 
@@ -239,7 +247,7 @@ form.addEventListener('submit', async (e) => {
   send.textContent = t('sending');
   stop();
   try {
-    const { submission } = await api<{ submission: Pull }>('submissions', { ...data, ...(id && { id }), ...(cover && { cover: cover.base64 }) });
+    const { submission } = await api<{ submission: Pull }>(pr ? `submissions/${pr}` : 'submissions', { ...data, ...(id && !pr && { id }), ...(cover && { cover: cover.base64 }) });
     sessionStorage.removeItem(draftKey);
     showDone(submission);
     await showMine();
@@ -302,11 +310,29 @@ async function loadEdited(): Promise<StationDetails | undefined> {
     return undefined;
   }
   const station = (await res.json()) as StationDetails;
-  const title = t('editTitle', { name: station.name });
-  $('#title').textContent = title;
-  $('#intro').textContent = t('editLede');
-  document.title = document.title.replace(/^[^|]+/, `${title} `);
+  introduce(station.name, t('editLede'));
   return station;
+}
+
+function introduce(name: string, lede: string): void {
+  const title = t('editTitle', { name });
+  $('#title').textContent = title;
+  $('#intro').textContent = lede;
+  document.title = document.title.replace(/^[^|]+/, `${title} `);
+}
+
+/** Fills the form from a suggestion in review. False when it cannot be changed. */
+async function loadSuggestion(): Promise<boolean> {
+  try {
+    const { station, cover: src } = await api<{ station: StationFile & { country: string }; cover: string }>(`submissions/${pr}`);
+    introduce(station.name, t('suggestionLede'));
+    fill(station);
+    if (src) $('#preview').replaceChildren(h('img', { src, alt: '' }));
+    return true;
+  } catch (e) {
+    notice(message(e instanceof ApiFailure ? e.message : 'unknown'));
+    return false;
+  }
 }
 
 if (params.get('error') === 'signin') {
@@ -314,13 +340,16 @@ if (params.get('error') === 'signin') {
   history.replaceState(null, '', location.pathname);
 }
 try {
-  const [session, edited] = await Promise.all([api<Session>('session'), loadEdited()]);
+  const [session, edited] = await Promise.all([api<Session>('session'), pr ? undefined : loadEdited()]);
   if (edited) {
     fill(edited);
     fillCover($('#preview'), edited);
   }
-  restoreDraft();
-  if (!id || edited) account(session);
+  const ready = pr ? !session.open || !session.user || (await loadSuggestion()) : !id || edited;
+  if (ready) {
+    restoreDraft();
+    account(session);
+  }
   if (session.open && session.user) void showMine();
 } catch {
   notice(t('error.unknown'));

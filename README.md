@@ -108,7 +108,7 @@ The Worker is a public way to write to this repository, so:
   id and login.
 - Writes use a GitHub App token limited to this repository, and only create
   `contrib/*` branches. The paths are built from checked values only.
-- Submissions need the site's own `Origin`, and are limited to 5 a minute and 5
+- Submissions need the site's own `Origin`, and are limited to 5 a minute and 20
   open pull requests per user, and 100 open pull requests in total.
 - The Worker never fetches an address given by a user.
 
