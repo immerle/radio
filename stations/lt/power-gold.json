@@ -1,0 +1,12 @@
+{
+  "name": "Power Gold",
+  "streamUrl": "https://stream.powerhitradio.lt/PHR_GOLD_AAC",
+  "homepageUrl": "https://powerhitradio.lt/",
+  "languages": [
+    "lt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a752e600-6665-4583-b5a4-8fc6a6446e16"
+  ],
+  "order": 103
+}

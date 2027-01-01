@@ -1,0 +1,9 @@
+{
+  "name": "Kiss FM Deep",
+  "streamUrl": "https://online.kissfm.ua/KissFM_Deep",
+  "homepageUrl": "https://www.kissfm.ua/",
+  "sources": [
+    "https://www.radio-browser.info/history/d813e74b-48dd-4ef5-b842-b6bf11c759cf"
+  ],
+  "order": 103
+}

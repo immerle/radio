@@ -1,0 +1,18 @@
+{
+  "name": "4YOU.fm",
+  "streamUrl": "https://myradio24.org/2455",
+  "homepageUrl": "https://4you.fm/",
+  "genres": [
+    "ambient",
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fa88d4ee-82ba-4531-aacd-6b4a58cec56e"
+  ],
+  "order": 101
+}

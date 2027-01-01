@@ -1,0 +1,15 @@
+{
+  "name": "Radio Disco Party - Disco Impreza",
+  "streamUrl": "https://s3.slotex.pl/shoutcast/7046/stream",
+  "homepageUrl": "https://discoparty.pl/",
+  "genres": [
+    "oldies",
+    "dance"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c79b6a33-4b8d-4dad-8ad0-a4139e4ebf21"
+  ]
+}

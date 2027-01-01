@@ -1,0 +1,9 @@
+{
+  "name": "Avto Radio",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_L.aac",
+  "homepageUrl": "https://www.avtoradio.bg/",
+  "sources": [
+    "https://www.radio-browser.info/history/7a9787ef-210e-4915-b604-c5b1e63ed525"
+  ],
+  "order": 104
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Impuls Ráááádio",
+  "streamUrl": "https://stream.sepia.sk:8000/impuls128.mp3",
+  "homepageUrl": "https://www.impuls.cz/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ce32fdeb-3e90-49b7-b7da-5904cbd6798e"
+  ],
+  "order": 106
+}

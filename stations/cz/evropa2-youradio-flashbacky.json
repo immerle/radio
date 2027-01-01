@@ -1,0 +1,15 @@
+{
+  "name": "Evropa2 Youradio Flashbacky",
+  "streamUrl": "https://ice.actve.net/web-e2-flashback",
+  "homepageUrl": "https://evropa2.cz/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "cs"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7feb3c60-f5b5-4796-8c4c-a0acd40d4895"
+  ],
+  "order": 107
+}

@@ -1,0 +1,17 @@
+{
+  "name": "RADIO 100",
+  "streamUrl": "https://s3.slotex.pl:7278/stream/",
+  "homepageUrl": "https://onlineradiobox.com/pl/radio100/",
+  "genres": [
+    "oldies",
+    "electronic",
+    "hits"
+  ],
+  "languages": [
+    "en",
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/395010f4-b039-4692-88bd-0624da22fa6d"
+  ]
+}

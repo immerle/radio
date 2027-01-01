@@ -1,0 +1,15 @@
+{
+  "name": "101.RU - Дискотека СССР",
+  "streamUrl": "https://pub0201.101.ru/stream/pro/aac/64/144",
+  "homepageUrl": "https://101.ru/radio/channel/144",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dc3592d3-3ada-4aae-ae41-0e4a1f5096ef"
+  ],
+  "order": 106
+}

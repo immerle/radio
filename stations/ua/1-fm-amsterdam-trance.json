@@ -1,0 +1,12 @@
+{
+  "name": "1.FM - Amsterdam Trance",
+  "streamUrl": "https://strm112.1.fm/atr_mobile_mp3",
+  "homepageUrl": "https://strm112.1.fm/",
+  "languages": [
+    "uk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/14279dd3-b106-43ec-8864-e86047d726c2"
+  ],
+  "order": 105
+}

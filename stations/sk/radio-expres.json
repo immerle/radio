@@ -1,0 +1,12 @@
+{
+  "name": "RÁDIO EXPRES",
+  "streamUrl": "https://stream.bauermedia.sk/128.mp3",
+  "homepageUrl": "https://www.expres.sk/",
+  "languages": [
+    "sk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a39a5e69-81c7-4823-aabd-202472fc644b"
+  ],
+  "order": 101
+}

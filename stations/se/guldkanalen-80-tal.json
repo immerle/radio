@@ -1,0 +1,12 @@
+{
+  "name": "Guldkanalen (80-tal)",
+  "streamUrl": "https://stream.dbmedia.se/gk80tal96",
+  "homepageUrl": "https://playnow.se/guldkanalen-webbradio/",
+  "languages": [
+    "sv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/678cb641-f43d-456b-8980-cba70cb7c414"
+  ],
+  "order": 108
+}

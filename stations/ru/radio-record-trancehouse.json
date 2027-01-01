@@ -1,0 +1,12 @@
+{
+  "name": "Radio Record Trancehouse",
+  "streamUrl": "https://radiorecord.hostingradio.ru/trancehouse96.aacp",
+  "homepageUrl": "https://radiorecord.ru/",
+  "genres": [
+    "electronic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/09902861-999f-4a6e-915b-3692401aee84"
+  ],
+  "order": 115
+}

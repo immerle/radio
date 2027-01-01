@@ -1,0 +1,12 @@
+{
+  "name": "Люкс ФМ - Українські хіти",
+  "streamUrl": "https://lux.radio.tvstitch.com/ukrayinski-hiti-sd",
+  "homepageUrl": "https://lux.fm/",
+  "languages": [
+    "uk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d4d42ef7-28b7-4b15-b357-df994d8adec3"
+  ],
+  "order": 111
+}

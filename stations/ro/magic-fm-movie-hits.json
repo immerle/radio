@@ -1,0 +1,13 @@
+{
+  "name": "Magic FM Movie Hits",
+  "streamUrl": "https://dc.digi.live.kissfm.ro/magic-movies",
+  "homepageUrl": "https://www.magicfm.ro/magic-movie-hits",
+  "languages": [
+    "en",
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c1064460-1b20-4fae-ac1e-74a142be0c18"
+  ],
+  "order": 115
+}

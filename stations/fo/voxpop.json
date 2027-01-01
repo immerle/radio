@@ -1,0 +1,17 @@
+{
+  "name": "VoxPop",
+  "streamUrl": "https://stream-secure.midlar.fo/voxpop-128",
+  "homepageUrl": "https://www.fm1.fo/",
+  "genres": [
+    "dance",
+    "electronic",
+    "pop"
+  ],
+  "languages": [
+    "fo"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e70c5eb1-81f7-4193-9731-eb0a12bbbfd6"
+  ],
+  "order": 104
+}

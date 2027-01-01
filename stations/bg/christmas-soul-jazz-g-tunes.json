@@ -1,0 +1,17 @@
+{
+  "name": "Christmas Soul & Jazz | G-Tunes",
+  "streamUrl": "https://radio.g-tunes.app/christmas.mp3",
+  "homepageUrl": "https://g-tunes.app/radio",
+  "genres": [
+    "jazz",
+    "oldies",
+    "soul"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ba0b5e3a-825b-426e-8322-cb8949957863"
+  ],
+  "order": 101
+}

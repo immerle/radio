@@ -1,0 +1,15 @@
+{
+  "name": "RELAX FM Lietuva",
+  "streamUrl": "https://stream1.relaxfm.lt/relaxfm128.mp3",
+  "homepageUrl": "https://relaxfm.lt/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "lt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/311716b6-a375-4342-81da-3ae2c6fca8ad"
+  ],
+  "order": 101
+}

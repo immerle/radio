@@ -1,0 +1,13 @@
+{
+  "name": "РАДИО ГУСЬ",
+  "streamUrl": "https://stream.radiogoose.ru/listen/radiogoose/play",
+  "homepageUrl": "https://radiogoose.ru/",
+  "genres": [
+    "dance",
+    "electronic",
+    "metal"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ac26c83c-f375-4cf9-9206-5254e55f0876"
+  ]
+}

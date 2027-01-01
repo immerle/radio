@@ -1,0 +1,12 @@
+{
+  "name": "радио Минск 92.4",
+  "streamUrl": "https://radio.mk.by:8443/radiominsk",
+  "homepageUrl": "https://minsknews.by/radio-minsk/",
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1e9b6159-e500-49a9-9054-9aad3a5f6023"
+  ],
+  "order": 106
+}

@@ -1,0 +1,15 @@
+{
+  "name": "RockRadio UA (РокРадіо UA)",
+  "streamUrl": "https://rockradioua.online:8433/rock_256",
+  "homepageUrl": "https://rockradioua.online/",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "uk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3ac2b9cc-46f2-42c3-b63f-975da3b70000"
+  ],
+  "order": 114
+}

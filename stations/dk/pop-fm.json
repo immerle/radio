@@ -1,0 +1,11 @@
+{
+  "name": "Pop FM",
+  "streamUrl": "https://live-bauerdk.sharp-stream.com/popfm_dk_mp3",
+  "languages": [
+    "da"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ee2a31eb-57c6-4836-afb8-2009f413a0f7"
+  ],
+  "order": 104
+}

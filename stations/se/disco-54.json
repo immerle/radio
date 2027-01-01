@@ -1,0 +1,15 @@
+{
+  "name": "Disco 54",
+  "streamUrl": "https://wr15-ice.stream.khz.se/wr15_mp3",
+  "homepageUrl": "https://www.ilikeradio.se/disco54/",
+  "genres": [
+    "dance"
+  ],
+  "languages": [
+    "sv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e0e2a64e-3ec4-4da4-8aec-a4aa7b502163"
+  ],
+  "order": 104
+}

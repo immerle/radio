@@ -1,0 +1,18 @@
+{
+  "name": "gradio.lv ONE",
+  "streamUrl": "https://stream.gradio.lv/gradio-one.mp4a",
+  "homepageUrl": "https://gradio.lv/",
+  "genres": [
+    "dance",
+    "pop",
+    "electronic"
+  ],
+  "languages": [
+    "en",
+    "lv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cfbbbfbd-1c6c-4e9b-be7f-1e2506901bcb"
+  ],
+  "order": 110
+}

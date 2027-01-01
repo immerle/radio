@@ -1,0 +1,13 @@
+{
+  "name": "Magic FM Love",
+  "streamUrl": "https://dc.digi.live.kissfm.ro/magiclove",
+  "homepageUrl": "https://www.magicfm.ro/magic-love",
+  "languages": [
+    "en",
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a89adf47-b311-4c2b-afbd-611dca3b1140"
+  ],
+  "order": 114
+}

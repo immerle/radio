@@ -1,0 +1,15 @@
+{
+  "name": "Tre Raadio Ring FM",
+  "streamUrl": "https://cdn.treraadio.ee/ringfm",
+  "homepageUrl": "https://ringfm.treraadio.ee/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "et"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/08824e6f-0f14-4dc4-9e84-b100c3c1a338"
+  ],
+  "order": 108
+}

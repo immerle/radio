@@ -1,0 +1,16 @@
+{
+  "name": "Magic FM Relax",
+  "streamUrl": "https://live.kissfm.ro/magic.lite",
+  "homepageUrl": "https://www.magicfm.ro/magic-relax",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "en",
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/024f84fa-c110-40ac-b769-70be5669f779"
+  ],
+  "order": 113
+}

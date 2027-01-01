@@ -1,0 +1,17 @@
+{
+  "name": "Dr.DIO Radio",
+  "streamUrl": "https://drdio.studio/stream/live.mp3",
+  "homepageUrl": "https://drdio.studio/radio",
+  "genres": [
+    "ambient",
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/759f46ed-7a0f-4ae1-9e1e-949fad8eaffe"
+  ],
+  "order": 110
+}

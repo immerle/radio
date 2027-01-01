@@ -1,0 +1,13 @@
+{
+  "name": "Mixadance FM",
+  "streamUrl": "https://stream.mixadance.fm/mixadance",
+  "homepageUrl": "http://www.mixadance.fm/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d847db37-5f89-48a5-be32-b10e5406f0e6"
+  ],
+  "order": 105
+}

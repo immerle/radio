@@ -1,0 +1,15 @@
+{
+  "name": "Kiss FM Chișinău",
+  "streamUrl": "https://dc.digi.live.kissfm.ro/kissfm.chisinau",
+  "homepageUrl": "https://www.kissfm.md/",
+  "genres": [
+    "hits"
+  ],
+  "languages": [
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0280d853-bec5-40f2-895f-77746e2b0b38"
+  ],
+  "order": 108
+}

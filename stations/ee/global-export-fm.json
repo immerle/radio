@@ -1,0 +1,16 @@
+{
+  "name": "Global Export FM",
+  "streamUrl": "https://radio.globalexport.ee/stream.mp3",
+  "homepageUrl": "https://radio.globalexport.ee/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "et"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4b889ec9-03bd-4926-9daf-492883756e55"
+  ],
+  "order": 104
+}

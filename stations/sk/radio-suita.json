@@ -1,0 +1,17 @@
+{
+  "name": "Radio Suita",
+  "streamUrl": "https://radioserver.online/proxy/radiosuita/radiosuita.mp3",
+  "homepageUrl": "https://suita.sk/",
+  "genres": [
+    "classical",
+    "jazz",
+    "talk"
+  ],
+  "languages": [
+    "sk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/639ac572-c039-4860-b98d-e180e386c0e8"
+  ],
+  "order": 108
+}

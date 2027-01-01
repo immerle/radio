@@ -1,0 +1,9 @@
+{
+  "name": "Radio ZET na Święta",
+  "streamUrl": "https://zt06.cdn.eurozet.pl/ZETSWI.mp3",
+  "homepageUrl": "https://player.radiozet.pl/Kanaly-muzyczne/Radio-ZET-na-Swieta",
+  "sources": [
+    "https://www.radio-browser.info/history/707ef27d-82f5-43ee-ab22-389e8a5d7bdf"
+  ],
+  "order": 114
+}

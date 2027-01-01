@@ -1,0 +1,15 @@
+{
+  "name": "COOLFM Trance / Elektro",
+  "streamUrl": "https://mediagw.e-tiger.net/stream/zc14",
+  "homepageUrl": "https://coolfm.hu/",
+  "genres": [
+    "electronic"
+  ],
+  "languages": [
+    "hu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0f494522-92fc-4bd1-818a-8b47d797b17c"
+  ],
+  "order": 115
+}

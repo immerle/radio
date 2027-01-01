@@ -1,0 +1,13 @@
+{
+  "name": "Мелодии Века 96.2fm",
+  "streamUrl": "https://radiorecord.hostingradio.ru/sd9096.aacp",
+  "homepageUrl": "https://wwv.zvuch.com/radio-online/melodii-veka",
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9ebf344d-3885-49fa-8b1e-29f5367fda0f"
+  ],
+  "order": 101
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Radio Folclor",
+  "streamUrl": "https://ssl.omegahost.ro/8092/stream",
+  "homepageUrl": "https://radiofolclor.ro/",
+  "genres": [
+    "folk"
+  ],
+  "languages": [
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/213c4d3a-8b38-404b-81de-5b5f1e726a25"
+  ],
+  "order": 108
+}

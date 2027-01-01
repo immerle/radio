@@ -1,0 +1,15 @@
+{
+  "name": "Radio Skonto LV",
+  "streamUrl": "https://streams.radioskonto.lv:8443/radioskontolv",
+  "homepageUrl": "https://radioskonto.lv/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "lv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/54f0ac3c-f25f-4a46-88f6-0dac28585fd3"
+  ],
+  "order": 111
+}

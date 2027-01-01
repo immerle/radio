@@ -1,0 +1,15 @@
+{
+  "name": "101.ru Italo Disco",
+  "streamUrl": "https://srv01.gpmradio.ru/stream/pro/aac/64/161",
+  "homepageUrl": "https://101.ru/radio/channel/161",
+  "genres": [
+    "dance"
+  ],
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4f11fb5d-ecd1-4808-a5be-fa9342e901a1"
+  ]
+}

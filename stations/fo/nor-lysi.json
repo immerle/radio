@@ -1,0 +1,12 @@
+{
+  "name": "Norðlýsið",
+  "streamUrl": "https://liveradio.stream.fo/listen/nordlysid/web",
+  "homepageUrl": "https://nordlysid.fo/",
+  "languages": [
+    "fo"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f2ebe5fe-8d89-4a53-a012-6249f2ad3ada"
+  ],
+  "order": 101
+}

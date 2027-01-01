@@ -1,0 +1,9 @@
+{
+  "name": "Монте Карло Winter Cup",
+  "streamUrl": "https://mc-wintercup.hostingradio.ru/wintercup96.aacp",
+  "homepageUrl": "https://montecarlo.ru/mobile/",
+  "sources": [
+    "https://www.radio-browser.info/history/4fe56121-9a36-454a-b555-f08bef6ed9d7"
+  ],
+  "order": 110
+}

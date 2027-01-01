@@ -1,0 +1,9 @@
+{
+  "name": "TEPLOE RADIO NETOP FM",
+  "streamUrl": "https://listen.teploe.net:8001/netopfm",
+  "homepageUrl": "https://teploe.net/",
+  "sources": [
+    "https://www.radio-browser.info/history/805b48c3-f9ad-4253-8e64-010ca13b5edd"
+  ],
+  "order": 104
+}

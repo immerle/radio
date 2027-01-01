@@ -1,0 +1,16 @@
+{
+  "name": "Авторадио (Avto Radio)",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac",
+  "homepageUrl": "https://avtoradio.bg/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "bg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b371246b-e187-4ec7-85e9-dfd5165a5127"
+  ],
+  "order": 108
+}

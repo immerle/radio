@@ -1,0 +1,14 @@
+{
+  "name": "Zefir FM",
+  "streamUrl": "https://stream2.datacenter.by/zefirfm",
+  "homepageUrl": "https://www.zefir-fm.by/",
+  "genres": [
+    "dance",
+    "news",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3676db62-4923-44d2-80c3-9e7e423cec6d"
+  ],
+  "order": 103
+}

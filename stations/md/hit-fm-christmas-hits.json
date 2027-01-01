@@ -1,0 +1,12 @@
+{
+  "name": "HIT FM Christmas Hits",
+  "streamUrl": "https://radio4.dixi.md/listen/hit_fm_christmas_hits/hitfmchristmashits128.aac",
+  "homepageUrl": "https://hitfm.md/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ce62d38e-de8a-4339-ac0f-b76295fcde02"
+  ],
+  "order": 101
+}

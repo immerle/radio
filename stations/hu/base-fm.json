@@ -1,0 +1,16 @@
+{
+  "name": "Base FM",
+  "streamUrl": "https://icast.connectmedia.hu/5401/live.mp3",
+  "homepageUrl": "https://basefm.hu/",
+  "genres": [
+    "hiphop",
+    "rnb"
+  ],
+  "languages": [
+    "hu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/15ad7a63-dd62-479c-8608-c53922dbc8b5"
+  ],
+  "order": 108
+}

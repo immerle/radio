@@ -1,0 +1,15 @@
+{
+  "name": "ČRo Jazz",
+  "streamUrl": "https://rozhlas.stream/jazz.mp3",
+  "homepageUrl": "https://jazz.rozhlas.cz/",
+  "genres": [
+    "jazz"
+  ],
+  "languages": [
+    "cs"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d062112c-fffb-4eea-95d6-0f02ea8673af"
+  ],
+  "order": 108
+}

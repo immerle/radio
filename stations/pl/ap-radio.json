@@ -1,0 +1,16 @@
+{
+  "name": "AP Radio",
+  "streamUrl": "https://apradio.online/stream/radio.mp3?source=partner",
+  "homepageUrl": "https://apradio.online/en/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en",
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b3874262-dcee-4226-b4ac-231eb82f2134"
+  ]
+}

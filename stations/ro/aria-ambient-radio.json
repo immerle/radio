@@ -1,0 +1,13 @@
+{
+  "name": "Aria Ambient Radio",
+  "streamUrl": "https://malaimare.eu/listen/aria_ambient_radio/radio.mp3",
+  "homepageUrl": "https://malaimare.eu/",
+  "genres": [
+    "ambient",
+    "jazz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e4cf1428-a5fa-459f-b84d-be5b1ccf2d63"
+  ],
+  "order": 116
+}

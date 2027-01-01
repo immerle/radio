@@ -1,0 +1,16 @@
+{
+  "name": "Радыё Сталiца",
+  "streamUrl": "https://media2.datacenter.by/stream/stalica/stream",
+  "homepageUrl": "https://www.prfm.ru/radio/radio-stalitsa.html",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "be",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b78384bb-d173-47b4-9886-2d447759afdb"
+  ],
+  "order": 102
+}

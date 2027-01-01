@@ -1,0 +1,14 @@
+{
+  "name": "AiEon",
+  "streamUrl": "https://raadio.aieon.ee/radio.mp3",
+  "homepageUrl": "https://raadio.aieon.ee/public/raadio",
+  "genres": [
+    "country",
+    "dance",
+    "jazz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7fd6f545-eb50-4cbf-8485-2d6f965786e5"
+  ],
+  "order": 105
+}

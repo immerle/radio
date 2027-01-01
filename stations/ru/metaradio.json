@@ -1,0 +1,16 @@
+{
+  "name": "Metaradio",
+  "streamUrl": "https://s2.metaradio.ru/mradio.aacp",
+  "homepageUrl": "https://metaradio.ru/",
+  "genres": [
+    "electronic",
+    "dance",
+    "pop"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7f41c299-12af-4879-9245-7078d1972fcb"
+  ]
+}

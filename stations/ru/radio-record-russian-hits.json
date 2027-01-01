@@ -1,0 +1,15 @@
+{
+  "name": "Radio Record - Russian Hits",
+  "streamUrl": "https://radiorecord.hostingradio.ru/russianhits96.aacp",
+  "homepageUrl": "https://www.radiorecord.ru/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/aa156046-76a3-43e7-b4e8-46761d7b4ce0"
+  ],
+  "order": 109
+}

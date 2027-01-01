@@ -1,0 +1,12 @@
+{
+  "name": "VOX FM",
+  "streamUrl": "https://pldm.one.pl/radio?url=https://www.eskago.pl/radio/vox-fm",
+  "homepageUrl": "https://www.voxfm.pl/",
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a0d8c631-5097-48ed-81a8-50f6b9324665"
+  ],
+  "order": 116
+}

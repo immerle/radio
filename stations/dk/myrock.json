@@ -1,0 +1,12 @@
+{
+  "name": "myROCK",
+  "streamUrl": "https://live-bauerdk.sharp-stream.com/myrock_dk_mp3",
+  "homepageUrl": "https://radioplay.dk/myrock/",
+  "languages": [
+    "da"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b4d7f87f-89c8-4d1b-af0b-fc2fcafd8d66"
+  ],
+  "order": 107
+}

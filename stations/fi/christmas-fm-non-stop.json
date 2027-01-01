@@ -1,0 +1,18 @@
+{
+  "name": "Christmas FM Non-stop!",
+  "streamUrl": "https://xmas-node1.zip.wf/live.aac",
+  "homepageUrl": "https://armisa.it/natale",
+  "genres": [
+    "hits",
+    "jazz",
+    "ambient"
+  ],
+  "languages": [
+    "en",
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fecf742f-02cf-42ea-b664-a5ec977d8455"
+  ],
+  "order": 101
+}

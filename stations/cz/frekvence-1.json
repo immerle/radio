@@ -1,0 +1,9 @@
+{
+  "name": "FREKVENCE 1",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/FREKVENCE1.mp3",
+  "homepageUrl": "https://www.frekvence1.cz/",
+  "sources": [
+    "https://www.radio-browser.info/history/927edba2-7db7-40f2-96bd-8a9316de90f4"
+  ],
+  "order": 105
+}

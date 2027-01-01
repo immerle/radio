@@ -1,0 +1,13 @@
+{
+  "name": "Oxygen Oldies",
+  "streamUrl": "https://oxygenmusic.hu:8443/oxygenoldies",
+  "homepageUrl": "https://oxygenmusic.hu/",
+  "genres": [
+    "hits",
+    "oldies"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4545787c-07b8-497f-9c42-43a2964d0551"
+  ],
+  "order": 111
+}

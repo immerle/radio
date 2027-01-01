@@ -1,0 +1,16 @@
+{
+  "name": "Veselina Retro",
+  "streamUrl": "https://nova-radio.neterra.tv/veselinaretro",
+  "homepageUrl": "https://www.radioveselina.bg/",
+  "genres": [
+    "folk",
+    "oldies"
+  ],
+  "languages": [
+    "bg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/06b00648-7a02-4a6c-855f-423c008f3185"
+  ],
+  "order": 105
+}

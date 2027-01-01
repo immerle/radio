@@ -1,0 +1,11 @@
+{
+  "name": "Flashback 90's",
+  "streamUrl": "https://ice-11.spilarinn.is/90flashback",
+  "languages": [
+    "is"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f9ad069e-090e-44d4-bf0c-8cf96d007c6c"
+  ],
+  "order": 104
+}

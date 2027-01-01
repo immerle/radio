@@ -1,0 +1,11 @@
+{
+  "name": "Radio 100 - Premium",
+  "streamUrl": "https://live-bauerdk.sharp-stream.com/radio100-premium_96.aac",
+  "languages": [
+    "da"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1ccf2c1c-8700-442c-b174-2deb0f79130b"
+  ],
+  "order": 106
+}

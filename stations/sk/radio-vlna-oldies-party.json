@@ -1,0 +1,9 @@
+{
+  "name": "RÁDIO VLNA Oldies Party",
+  "streamUrl": "https://stream.radiovlna.sk/party-hi.mp3",
+  "homepageUrl": "https://radiovlna.sk/",
+  "sources": [
+    "https://www.radio-browser.info/history/571b264d-e432-4281-93fb-0efc77dd5fb6"
+  ],
+  "order": 104
+}

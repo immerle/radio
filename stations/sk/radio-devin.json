@@ -1,0 +1,16 @@
+{
+  "name": "Rádio Devín",
+  "streamUrl": "https://icecast.stv.livebox.sk/devin_128.mp3",
+  "homepageUrl": "https://devin.rtvs.sk/",
+  "genres": [
+    "classical",
+    "culture"
+  ],
+  "languages": [
+    "sk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f69a6077-0486-47b3-928d-3df68e09eb3d"
+  ],
+  "order": 106
+}

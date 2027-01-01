@@ -1,0 +1,9 @@
+{
+  "name": "Seyðisfjörður Community Radio",
+  "streamUrl": "https://seyisfjorur-community-radio.radiocult.fm/stream",
+  "homepageUrl": "https://www.seydisfjordurcommunityradio.net/",
+  "sources": [
+    "https://www.radio-browser.info/history/26312cb9-40de-4fa8-bb23-20a742e94d7b"
+  ],
+  "order": 102
+}

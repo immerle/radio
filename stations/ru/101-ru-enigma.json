@@ -1,0 +1,14 @@
+{
+  "name": "101.ru Enigma",
+  "streamUrl": "https://srv01.gpmradio.ru/stream/pro/aac/64/175",
+  "homepageUrl": "https://enigma.101.ru/",
+  "genres": [
+    "dance"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6b01f7a7-aaa8-4260-bf10-00f192f6d73c"
+  ]
+}

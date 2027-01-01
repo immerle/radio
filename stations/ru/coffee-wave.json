@@ -1,0 +1,17 @@
+{
+  "name": "Coffee Wave",
+  "streamUrl": "https://coffee-wave.ru:8000/aac",
+  "homepageUrl": "https://coffee-wave.ru/",
+  "genres": [
+    "hits",
+    "pop",
+    "hiphop"
+  ],
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d5a18507-2dc6-4981-b4fc-df95f94f4cb3"
+  ]
+}

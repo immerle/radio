@@ -1,0 +1,15 @@
+{
+  "name": "Relax FM Smooth Jazz",
+  "streamUrl": "https://pub0201.101.ru/stream/trust/mp3/128/31?",
+  "homepageUrl": "https://relax-fm.ru/",
+  "genres": [
+    "jazz"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b9f1682b-2d8a-414f-93b0-ef6e58e78ae3"
+  ],
+  "order": 116
+}

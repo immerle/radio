@@ -1,0 +1,15 @@
+{
+  "name": "Ретро FM Рига (Retro FM)",
+  "streamUrl": "https://live.retrofm.lv/retrofmlatvia",
+  "homepageUrl": "http://retrofm.lv/",
+  "genres": [
+    "hits"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/962cea00-0601-11e8-ae97-52543be04c81"
+  ],
+  "order": 102
+}

@@ -1,0 +1,12 @@
+{
+  "name": "P24-7 JuleRadioen",
+  "streamUrl": "https://live-bauerno.sharp-stream.com/station17_no_mp3",
+  "homepageUrl": "https://www.radio-norge.org/julerradioen",
+  "languages": [
+    "no"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/eca68275-d53f-4b89-9dc2-0e16e89250e6"
+  ],
+  "order": 110
+}

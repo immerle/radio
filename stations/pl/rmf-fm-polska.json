@@ -1,0 +1,12 @@
+{
+  "name": "Rmf Fm Polska",
+  "streamUrl": "https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48",
+  "homepageUrl": "https://www.rmfon.pl/play,5#p",
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/86329383-66ef-4156-ba8d-6ac8d3778cc5"
+  ],
+  "order": 104
+}

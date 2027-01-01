@@ -1,0 +1,16 @@
+{
+  "name": "NRJ Norge",
+  "streamUrl": "https://live-bauerno.sharp-stream.com/kiss_no_mp3",
+  "homepageUrl": "https://radioplay.no/nrj/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "no"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/45e331f5-cebc-11e9-8502-52543be04c81"
+  ],
+  "order": 105
+}

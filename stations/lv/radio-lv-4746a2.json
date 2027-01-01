@@ -1,0 +1,15 @@
+{
+  "name": "Авторадио Латвия",
+  "streamUrl": "https://live.relaxfm.lv/03",
+  "homepageUrl": "http://avtoradio.lv/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4746a29f-2beb-499a-af1d-ec5391d31632"
+  ],
+  "order": 101
+}

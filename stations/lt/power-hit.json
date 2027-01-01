@@ -1,0 +1,12 @@
+{
+  "name": "Power Hit",
+  "streamUrl": "https://ice2.powerhitradio.lt/PHR_AAC",
+  "homepageUrl": "https://ice2.powerhitradio.lt/",
+  "languages": [
+    "lt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9cb954d3-2337-44a4-9689-512ec7805e17"
+  ],
+  "order": 109
+}

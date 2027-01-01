@@ -1,0 +1,15 @@
+{
+  "name": "Instrumental Jazz",
+  "streamUrl": "https://jfm1.hostingradio.ru:14536/ijstream.mp3",
+  "homepageUrl": "https://radiojazzfm.ru/",
+  "genres": [
+    "jazz"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/518d02e0-9301-4358-bf25-4ed57372fd2d"
+  ],
+  "order": 104
+}

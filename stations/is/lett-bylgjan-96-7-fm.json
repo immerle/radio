@@ -1,0 +1,11 @@
+{
+  "name": "Létt Bylgjan 96.7 FM",
+  "streamUrl": "https://icecast.visir.is/orbLettBylgjan.aac",
+  "languages": [
+    "is"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/251f4b4e-575f-484a-8bab-47e3135d2e5c"
+  ],
+  "order": 101
+}

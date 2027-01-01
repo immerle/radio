@@ -1,0 +1,14 @@
+{
+  "name": "get.radio - Новый год",
+  "streamUrl": "https://get-radio.sipout.ai/stream/newyear.mp3",
+  "homepageUrl": "https://get-radio.sipout.ai/?wave=newyear",
+  "languages": [
+    "de",
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/332e85bc-1ee3-4f39-bfaa-1c680ec2a99e"
+  ],
+  "order": 103
+}

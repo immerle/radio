@@ -1,0 +1,15 @@
+{
+  "name": "Mix Megapol 104,3",
+  "streamUrl": "https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_mp3",
+  "homepageUrl": "https://radioplay.se/mixmegapol",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "sv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0772676d-9fe4-4945-b63f-3e88e5aeb374"
+  ],
+  "order": 101
+}

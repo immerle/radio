@@ -1,0 +1,15 @@
+{
+  "name": "Vanilla",
+  "streamUrl": "https://play.global.audio/vanillahi.aac",
+  "homepageUrl": "https://radioplay.bg/",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "bg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3f107ac4-949c-4c65-8bea-d1cba3a7e728"
+  ],
+  "order": 103
+}

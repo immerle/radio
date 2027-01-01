@@ -1,0 +1,9 @@
+{
+  "name": "NRK P1 Rogaland",
+  "streamUrl": "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk9",
+  "homepageUrl": "https://nrk.no/",
+  "sources": [
+    "https://www.radio-browser.info/history/f7050f2a-4ce4-4754-80e1-1fefc3957503"
+  ],
+  "order": 108
+}

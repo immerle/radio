@@ -1,0 +1,15 @@
+{
+  "name": "Radio ZET 128",
+  "streamUrl": "https://n-11-21.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5",
+  "homepageUrl": "https://www.radiozet.pl/",
+  "genres": [
+    "hits"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4d06407d-0e1c-4407-a6e8-b0c81c3d2659"
+  ],
+  "order": 115
+}

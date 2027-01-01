@@ -1,0 +1,9 @@
+{
+  "name": "Aldan: Hitt Radio",
+  "streamUrl": "https://streaming.radio.co/s4d14b9fcc/listen",
+  "homepageUrl": "https://www.aldan.fo/",
+  "sources": [
+    "https://www.radio-browser.info/history/cdd65fdd-3a21-481f-a20e-d20b0f58f625"
+  ],
+  "order": 103
+}

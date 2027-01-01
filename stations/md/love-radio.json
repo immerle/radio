@@ -1,0 +1,13 @@
+{
+  "name": "LOVE RADIO",
+  "streamUrl": "https://stream.mmgmoldova.md:8443/lovefm",
+  "homepageUrl": "https://mmgmoldova.md/",
+  "languages": [
+    "ro",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a312aef2-2231-4f85-850f-d2e4fdeeb7f5"
+  ],
+  "order": 107
+}

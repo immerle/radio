@@ -1,0 +1,13 @@
+{
+  "name": "Oxygen The 90s Hits",
+  "streamUrl": "https://oxygenmusic.hu:8443/oxygenthe90shits",
+  "homepageUrl": "https://oxygenmusic.hu/",
+  "genres": [
+    "oldies",
+    "hits"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/be2348b1-366d-4810-a93a-31319729c27b"
+  ],
+  "order": 105
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Мелодія FM",
+  "streamUrl": "https://online.melodiafm.ua/MelodiaFM",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/673104f3-2e52-40f1-91df-d17306d63023"
+  ],
+  "order": 102
+}

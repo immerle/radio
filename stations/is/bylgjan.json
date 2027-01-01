@@ -1,0 +1,17 @@
+{
+  "name": "Bylgjan",
+  "streamUrl": "https://icecast.visir.is/orbbylgjan.aac",
+  "homepageUrl": "https://bylgjan.visir.is/",
+  "genres": [
+    "news",
+    "pop",
+    "talk"
+  ],
+  "languages": [
+    "is"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a1913a8a-21a2-41f1-87d7-70db2eb54654"
+  ],
+  "order": 106
+}

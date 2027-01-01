@@ -1,0 +1,14 @@
+{
+  "name": "Наше радио",
+  "streamUrl": "https://nashe1.hostingradio.ru:80/nashe-128.mp3",
+  "homepageUrl": "https://www.nashe.ru/",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bc984302-4281-4b4a-943b-09e6b3cd955c"
+  ]
+}

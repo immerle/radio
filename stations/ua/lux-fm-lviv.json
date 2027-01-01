@@ -1,0 +1,12 @@
+{
+  "name": "Lux FM Lviv",
+  "streamUrl": "https://lux.radio.tvstitch.com/lux_lviv_adv_sd",
+  "homepageUrl": "https://lviv-radio.lux.fm/",
+  "languages": [
+    "uk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0f81f654-ce29-4f96-97c3-5e41d5ee2188"
+  ],
+  "order": 112
+}

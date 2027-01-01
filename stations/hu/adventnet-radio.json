@@ -1,0 +1,16 @@
+{
+  "name": "AdventNet rádió",
+  "streamUrl": "https://radio.adventnet.hu:8443/stream",
+  "homepageUrl": "https://radio.adventnet.hu/",
+  "genres": [
+    "religious",
+    "culture"
+  ],
+  "languages": [
+    "hu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/58336fd9-810f-4f77-8b2a-82ebd4924f3b"
+  ],
+  "order": 116
+}

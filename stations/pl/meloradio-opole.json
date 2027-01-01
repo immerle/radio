@@ -1,0 +1,11 @@
+{
+  "name": "Meloradio Opole",
+  "streamUrl": "https://ml02.cdn.eurozet.pl/mel-opl.mp3",
+  "homepageUrl": "http://meloradio.pl/",
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7b5c2766-4e7a-4163-bc62-4d90feaed2de"
+  ]
+}

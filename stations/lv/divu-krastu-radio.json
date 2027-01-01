@@ -1,0 +1,15 @@
+{
+  "name": "Divu Krastu Radio",
+  "streamUrl": "https://live.dkradio.lv/01",
+  "homepageUrl": "https://www.dkradio.lv/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "lv"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/93d79144-d3a0-453b-8445-558828e70156"
+  ],
+  "order": 109
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Radio City",
+  "streamUrl": "https://streaming.radioplay.fi/fi_radiocity_128.mp3",
+  "homepageUrl": "https://radioplay.fi/radio-city",
+  "genres": [
+    "hits",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "fi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/675970e4-ead1-4129-a680-1e7b64c96ecb"
+  ],
+  "order": 107
+}

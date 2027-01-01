@@ -1,0 +1,9 @@
+{
+  "name": "Retro FM Disco",
+  "streamUrl": "https://22653.live.streamtheworld.com/RETRO_FM_LATVIJA_DISCO.mp3",
+  "homepageUrl": "https://retrofm.lv/",
+  "sources": [
+    "https://www.radio-browser.info/history/ec9d93fe-a161-4c97-ad39-858afd229ca7"
+  ],
+  "order": 103
+}

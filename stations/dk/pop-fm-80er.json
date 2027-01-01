@@ -1,0 +1,15 @@
+{
+  "name": "POP FM 80er",
+  "streamUrl": "https://live-bauerdk.sharp-stream.com//popfm80.mp3",
+  "homepageUrl": "https://radioplay.dk/pop-fm-80er",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "da"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d5080e47-531e-4871-a4c2-bd98ba726311"
+  ],
+  "order": 102
+}

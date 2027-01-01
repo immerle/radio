@@ -1,0 +1,16 @@
+{
+  "name": "Urban FM",
+  "streamUrl": "https://urbanfm.ro:8777/live",
+  "homepageUrl": "https://urbanfm.ro/",
+  "genres": [
+    "hiphop",
+    "rnb"
+  ],
+  "languages": [
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5c6e31af-a4f7-4550-aee4-82a3966c27ad"
+  ],
+  "order": 110
+}

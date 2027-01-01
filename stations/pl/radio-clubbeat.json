@@ -1,0 +1,15 @@
+{
+  "name": "Radio ClubBeat",
+  "streamUrl": "https://play.clubbeat.eu/listen/club_beat/radio.mp3",
+  "homepageUrl": "https://clubbeat.eu/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "pl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d33c530a-2cb4-441e-857b-6427e9b52757"
+  ]
+}

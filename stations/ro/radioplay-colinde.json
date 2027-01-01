@@ -1,0 +1,12 @@
+{
+  "name": "RadioPlay Colinde",
+  "streamUrl": "https://colinde.radioplay.ro/mp3",
+  "homepageUrl": "https://radioplay.ro/",
+  "languages": [
+    "en",
+    "ro"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d1569522-39f9-4e73-8133-1a6a51f95665"
+  ]
+}

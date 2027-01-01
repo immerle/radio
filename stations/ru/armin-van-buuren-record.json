@@ -1,0 +1,16 @@
+{
+  "name": "Armin van Buuren (Record)",
+  "streamUrl": "https://radiorecord.hostingradio.ru/armin96.aacp",
+  "homepageUrl": "https://www.radiorecord.ru/station/armin",
+  "genres": [
+    "electronic",
+    "dance"
+  ],
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/64457ff3-73b7-473f-a79a-1985219fa221"
+  ],
+  "order": 112
+}

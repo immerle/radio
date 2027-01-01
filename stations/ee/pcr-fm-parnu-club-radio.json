@@ -1,0 +1,16 @@
+{
+  "name": "PCR.FM (Parnu Club Radio)",
+  "streamUrl": "https://pcrfm.radiocult.fm/stream",
+  "homepageUrl": "https://pcr.fm/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fce644c0-558c-4c4b-9835-7c67f1ea6dca"
+  ],
+  "order": 106
+}

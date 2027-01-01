@@ -1,0 +1,9 @@
+{
+  "name": "EHR",
+  "streamUrl": "https://stream.ehrhiti.lv:8000/ehr.aac",
+  "homepageUrl": "https://www.ehr.fm/radio/ehr",
+  "sources": [
+    "https://www.radio-browser.info/history/c7b1113e-531d-464a-af21-e25d5c6a28c9"
+  ],
+  "order": 106
+}

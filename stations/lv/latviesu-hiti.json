@@ -1,0 +1,9 @@
+{
+  "name": "Latviešu hiti",
+  "streamUrl": "https://stream.ehrhiti.lv:8000/Stream_22.aac",
+  "homepageUrl": "https://www.ehr.fm/radio/latviesu-hiti",
+  "sources": [
+    "https://www.radio-browser.info/history/2c5424a0-f301-472b-b51f-3c14bc3a4146"
+  ],
+  "order": 107
+}
