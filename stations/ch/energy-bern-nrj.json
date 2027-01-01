@@ -9,8 +9,21 @@
   "languages": [
     "de"
   ],
+  "wikidata": "Q1341546",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Energy_Bern",
+    "sk": "https://sk.wikipedia.org/wiki/Energy_Bern"
+  },
+  "social": [
+    "https://www.instagram.com/energy_ch",
+    "https://www.tiktok.com/@energy_ch",
+    "https://www.facebook.com/EnergyZuerich",
+    "https://www.youtube.com/user/energyschweiz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/489f3786-3ff8-46c1-ad14-2a7c5d9cea99"
+    "https://www.radio-browser.info/history/489f3786-3ff8-46c1-ad14-2a7c5d9cea99",
+    "https://www.wikidata.org/wiki/Q1341546",
+    "https://energy.ch/stations/energy-bern"
   ],
   "order": 104
 }

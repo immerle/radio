@@ -5,8 +5,19 @@
   "genres": [
     "dance"
   ],
+  "owner": "Global",
+  "wikidata": "Q102162327",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Capital_Dance"
+  },
+  "social": [
+    "https://www.facebook.com/capitaldanceuk",
+    "https://www.instagram.com/capitaldance"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/bee4aa5e-e55c-499d-9bbd-75ad1b9c76b9"
+    "https://www.radio-browser.info/history/bee4aa5e-e55c-499d-9bbd-75ad1b9c76b9",
+    "https://www.wikidata.org/wiki/Q102162327",
+    "https://www.capitaldance.com/"
   ],
   "order": 113
 }

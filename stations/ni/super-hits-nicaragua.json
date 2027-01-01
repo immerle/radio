@@ -1,6 +1,9 @@
 {
   "name": "Super Hits Nicaragua",
   "streamUrl": "https://stream.zeno.fm/v6836yt2ahruv",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "es"
   ],

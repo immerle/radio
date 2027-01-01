@@ -2,6 +2,9 @@
   "name": "Ireland's Classic Hits",
   "streamUrl": "https://stream.audioxi.com/CLASSIC",
   "homepageUrl": "https://audioxi.com/",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "en",
     "ga"

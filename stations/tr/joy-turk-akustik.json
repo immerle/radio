@@ -2,7 +2,19 @@
   "name": "Joy Türk Akustik",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac?/;stream.mp3",
   "homepageUrl": "https://www.canliradyodinle.fm/joy-turk-akustik-dinle.html",
+  "city": "Istanbul",
+  "languages": [
+    "tr"
+  ],
+  "wikidata": "Q131413554",
+  "social": [
+    "https://www.facebook.com/dinleti",
+    "https://x.com/radyodinle_fm",
+    "https://www.instagram.com/canliradyodinle.fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8dc05abc-5cfb-4fa5-8af5-81a1c95468db"
+    "https://www.radio-browser.info/history/8dc05abc-5cfb-4fa5-8af5-81a1c95468db",
+    "https://www.wikidata.org/wiki/Q131413554",
+    "https://www.canliradyodinle.fm/joy-turk-akustik-dinle.html"
   ]
 }

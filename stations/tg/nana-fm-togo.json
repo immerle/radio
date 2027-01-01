@@ -5,8 +5,14 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/RadioNanaFM",
+    "https://www.instagram.com/nanafm_togo",
+    "https://www.tiktok.com/@nanafm.tiktok"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/133c8215-79e7-475b-8928-426188470704"
+    "https://www.radio-browser.info/history/133c8215-79e7-475b-8928-426188470704",
+    "https://nanafm.tg/"
   ],
   "order": 102
 }

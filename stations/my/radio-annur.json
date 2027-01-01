@@ -6,8 +6,14 @@
     "en",
     "ms"
   ],
+  "social": [
+    "https://www.facebook.com/radioannurmainj",
+    "https://www.instagram.com/radio.annur",
+    "https://www.tiktok.com/@radioannurmainj"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/66f1f50c-c047-4d84-8289-4751d52acc79"
+    "https://www.radio-browser.info/history/66f1f50c-c047-4d84-8289-4751d52acc79",
+    "https://radioannurmainj.my/"
   ],
   "order": 115
 }

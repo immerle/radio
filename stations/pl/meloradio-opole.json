@@ -2,10 +2,21 @@
   "name": "Meloradio Opole",
   "streamUrl": "https://ml02.cdn.eurozet.pl/mel-opl.mp3",
   "homepageUrl": "http://meloradio.pl/",
+  "description": {
+    "en": "Meloradio Opole is a radio station from Poland, created in 2017. Owner: Eurozet.",
+    "fr": "Meloradio Opole est une station de radio (Pologne), créée en 2017. Propriétaire : Eurozet."
+  },
   "languages": [
     "pl"
   ],
+  "founded": 2017,
+  "owner": "Eurozet",
+  "wikidata": "Q48845089",
+  "wikipedia": {
+    "pl": "https://pl.wikipedia.org/wiki/Meloradio"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/7b5c2766-4e7a-4163-bc62-4d90feaed2de"
+    "https://www.radio-browser.info/history/7b5c2766-4e7a-4163-bc62-4d90feaed2de",
+    "https://www.wikidata.org/wiki/Q48845089"
   ]
 }

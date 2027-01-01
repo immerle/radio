@@ -6,10 +6,22 @@
     "pop",
     "folk"
   ],
+  "description": {
+    "en": "NDR Schlager is a radio station from Germany, created in 2016. Owner: Norddeutscher Rundfunk. On air: pop, folk.",
+    "fr": "NDR Schlager est une station de radio (Allemagne), créée en 2016. Propriétaire : Norddeutscher Rundfunk. À l’antenne : pop, folk."
+  },
   "languages": [
     "de"
   ],
+  "founded": 2016,
+  "owner": "Norddeutscher Rundfunk",
+  "wikidata": "Q25388492",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/NDR_Schlager",
+    "fr": "https://fr.wikipedia.org/wiki/NDR_Schlager"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/8f37c5fe-76b0-435f-9701-b44b6904106b"
+    "https://www.radio-browser.info/history/8f37c5fe-76b0-435f-9701-b44b6904106b",
+    "https://www.wikidata.org/wiki/Q25388492"
   ]
 }

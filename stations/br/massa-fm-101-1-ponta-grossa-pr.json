@@ -2,12 +2,27 @@
   "name": "Massa FM 101,1 (Ponta Grossa - PR)",
   "streamUrl": "https://live.virtualcast.com.br/massapontagrossa",
   "homepageUrl": "https://massa.com.br/massa-fm-ponta-grossa/",
+  "type": "broadcast",
   "genres": [
     "pop",
     "rock",
     "folk"
   ],
+  "frequencies": [
+    "101.1 FM"
+  ],
+  "wikidata": "Q10358236",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Massa_FM",
+    "pt": "https://pt.wikipedia.org/wiki/Massa_FM"
+  },
+  "social": [
+    "https://www.facebook.com/MassaFmOficial",
+    "https://www.instagram.com/massafmpontagrossa"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/45b2f3d4-b188-42ae-bb8c-d57e95d652ce"
+    "https://www.radio-browser.info/history/45b2f3d4-b188-42ae-bb8c-d57e95d652ce",
+    "https://www.wikidata.org/wiki/Q10358236",
+    "https://massa.com.br/massa-fm-ponta-grossa/"
   ]
 }

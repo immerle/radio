@@ -5,11 +5,36 @@
   "genres": [
     "news"
   ],
+  "description": {
+    "en": "talkSPORT is a radio station from the United Kingdom, created in 1995. Owner: News Broadcasting. On air: news.",
+    "fr": "talkSPORT est une station de radio (Royaume-Uni), créée en 1995. Propriétaire : News Broadcasting. À l’antenne : info."
+  },
   "languages": [
     "en"
   ],
+  "founded": 1995,
+  "owner": "News Broadcasting",
+  "wikidata": "Q7679885",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Talksport",
+    "bn": "https://bn.wikipedia.org/wiki/%E0%A6%9F%E0%A6%95%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F",
+    "fr": "https://fr.wikipedia.org/wiki/Talksport",
+    "it": "https://it.wikipedia.org/wiki/TalkSPORT",
+    "ko": "https://ko.wikipedia.org/wiki/%ED%86%A0%ED%81%AC%EC%8A%A4%ED%8F%AC%EC%B8%A0",
+    "ru": "https://ru.wikipedia.org/wiki/Talksport",
+    "ur": "https://ur.wikipedia.org/wiki/%D9%B9%D8%A7%DA%A9_%D8%A7%D8%B3%D9%BE%D9%88%D8%B1%D9%B9",
+    "zh": "https://zh.wikipedia.org/wiki/TalkSPORT"
+  },
+  "social": [
+    "https://www.facebook.com/talkSPORT",
+    "https://www.instagram.com/talksport",
+    "https://www.youtube.com/channel/UCWw6scNyopJ0yjMu1SyOEyw",
+    "https://x.com/talkSPORT"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9f5d0645-ae1e-4e9f-9b2f-91fa63d5b1fa"
+    "https://www.radio-browser.info/history/9f5d0645-ae1e-4e9f-9b2f-91fa63d5b1fa",
+    "https://www.wikidata.org/wiki/Q7679885",
+    "https://talksport.com/"
   ],
   "order": 109
 }

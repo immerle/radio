@@ -8,8 +8,13 @@
   "languages": [
     "nl"
   ],
+  "social": [
+    "https://www.instagram.com/sublimenl",
+    "https://www.facebook.com/SublimeNL"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/735c02c5-461d-4a6e-95cd-06ac47e4af05"
+    "https://www.radio-browser.info/history/735c02c5-461d-4a6e-95cd-06ac47e4af05",
+    "https://www.sublime.nl/"
   ],
   "order": 110
 }

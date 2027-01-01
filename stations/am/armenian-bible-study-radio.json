@@ -2,8 +2,14 @@
   "name": "Armenian Bible Study Radio",
   "streamUrl": "https://ssl.nexuscast.com:8082/stream?type=http&nocache=30722",
   "homepageUrl": "https://armenianbiblestudy.com/",
+  "social": [
+    "https://www.facebook.com/Armenian-Bible-Study-114074768607278",
+    "https://www.youtube.com/user/ArmenianBibleStudy",
+    "https://www.instagram.com/armenianbiblestudy"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/019ad64d-5d88-4136-8581-3d2bd949ec73"
+    "https://www.radio-browser.info/history/019ad64d-5d88-4136-8581-3d2bd949ec73",
+    "https://armenianbiblestudy.com/"
   ],
   "order": 105
 }

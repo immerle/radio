@@ -2,13 +2,31 @@
   "name": "Gen 98.7 FM (Jakarta)",
   "streamUrl": "https://ic2.mari.co.id:8443/genfm",
   "homepageUrl": "https://www.gen987fm.com/",
+  "type": "broadcast",
   "genres": [
     "jazz",
     "news",
     "pop"
   ],
+  "frequencies": [
+    "98.7 FM"
+  ],
+  "wikidata": "Q12483826",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Gen_98.7_FM",
+    "id": "https://id.wikipedia.org/wiki/Gen_FM",
+    "jv": "https://jv.wikipedia.org/wiki/Gen_FM"
+  },
+  "social": [
+    "https://www.instagram.com/gen987fm",
+    "https://x.com/gen987fm",
+    "https://www.youtube.com/channel/UCtD-NBe5xZyBrJPHIg8wNQQ",
+    "https://www.facebook.com/987genfmjkt"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/eb1d559c-dd70-4688-a6a2-48b2fd45f64d"
+    "https://www.radio-browser.info/history/eb1d559c-dd70-4688-a6a2-48b2fd45f64d",
+    "https://www.wikidata.org/wiki/Q12483826",
+    "https://www.gen987fm.com/"
   ],
   "order": 103
 }

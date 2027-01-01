@@ -8,8 +8,20 @@
   "languages": [
     "cs"
   ],
+  "wikidata": "Q108168332",
+  "wikipedia": {
+    "cs": "https://cs.wikipedia.org/wiki/Rock_Radio"
+  },
+  "social": [
+    "https://www.facebook.com/rockjeslusnamuzika",
+    "https://www.instagram.com/rockovyradio",
+    "https://www.youtube.com/user/sznapi3",
+    "https://x.com/Rockovyradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c15295f4-561f-47a5-8c4f-9bdb40210582"
+    "https://www.radio-browser.info/history/c15295f4-561f-47a5-8c4f-9bdb40210582",
+    "https://www.wikidata.org/wiki/Q108168332",
+    "https://rockovyradio.cz/"
   ],
   "order": 104
 }

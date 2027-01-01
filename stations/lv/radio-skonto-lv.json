@@ -8,8 +8,17 @@
   "languages": [
     "lv"
   ],
+  "founded": 1993,
+  "wikidata": "Q4047964",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Radio_Skonto",
+    "es": "https://es.wikipedia.org/wiki/Radio_Skonto",
+    "lv": "https://lv.wikipedia.org/wiki/Radio_Skonto",
+    "ru": "https://ru.wikipedia.org/wiki/Radio_Skonto"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/54f0ac3c-f25f-4a46-88f6-0dac28585fd3"
+    "https://www.radio-browser.info/history/54f0ac3c-f25f-4a46-88f6-0dac28585fd3",
+    "https://www.wikidata.org/wiki/Q4047964"
   ],
   "order": 111
 }

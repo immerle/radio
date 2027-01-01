@@ -5,8 +5,14 @@
   "languages": [
     "sr"
   ],
+  "social": [
+    "https://www.facebook.com/BiGportal.ba",
+    "https://www.instagram.com/bigradio.bigportal",
+    "https://x.com/BiGRadioBL"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/dcce94cd-b61b-4f15-be79-2f2aacf6fef9"
+    "https://www.radio-browser.info/history/dcce94cd-b61b-4f15-be79-2f2aacf6fef9",
+    "https://bigportal.ba/"
   ],
   "order": 102
 }

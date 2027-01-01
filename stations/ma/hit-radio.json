@@ -2,8 +2,28 @@
   "name": "HIT RADIO",
   "streamUrl": "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3",
   "homepageUrl": "https://www.hitradio.ma/",
+  "genres": [
+    "hits"
+  ],
+  "founded": 2006,
+  "wikidata": "Q3138587",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Hit_Radio_(Morocco)",
+    "ar": "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%AA_%D8%B1%D8%A7%D8%AF%D9%8A%D9%88",
+    "fr": "https://fr.wikipedia.org/wiki/Hit_Radio"
+  },
+  "social": [
+    "https://www.facebook.com/HITRADIO.OFFICIEL",
+    "https://www.instagram.com/hitradioma",
+    "https://www.youtube.com/user/HITRADIOFFICIEL",
+    "https://www.threads.net/@hitradioma",
+    "https://www.tiktok.com/@hitradio.officiel",
+    "https://x.com/HITRADIOMA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5a23e61f-3313-469d-9346-b07b63ca5b2b"
+    "https://www.radio-browser.info/history/5a23e61f-3313-469d-9346-b07b63ca5b2b",
+    "https://www.wikidata.org/wiki/Q3138587",
+    "https://www.hitradio.ma/"
   ],
   "order": 103
 }

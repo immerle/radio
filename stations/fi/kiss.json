@@ -5,11 +5,27 @@
   "genres": [
     "pop"
   ],
+  "description": {
+    "en": "Kiss is a radio station from Finland, created in 2016. Owner: Bauer Media Finland. On air: pop.",
+    "fr": "Kiss est une station de radio (Finlande), créée en 2016. Propriétaire : Bauer Media Finland. À l’antenne : pop."
+  },
   "languages": [
     "fi"
   ],
+  "founded": 2016,
+  "owner": "Bauer Media Finland",
+  "wikidata": "Q23045442",
+  "wikipedia": {
+    "fi": "https://fi.wikipedia.org/wiki/Kiss_(radioasema)"
+  },
+  "social": [
+    "https://www.facebook.com/radiokissfinland",
+    "https://www.instagram.com/radiokissfinland"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/06bf8b75-fc48-44e8-a9b4-24c0ab8dbc80"
+    "https://www.radio-browser.info/history/06bf8b75-fc48-44e8-a9b4-24c0ab8dbc80",
+    "https://www.wikidata.org/wiki/Q23045442",
+    "https://radioplay.fi/kiss"
   ],
   "order": 108
 }

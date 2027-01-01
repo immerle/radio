@@ -9,7 +9,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/magicsoulradio",
+    "https://x.com/magicfm",
+    "https://www.instagram.com/magicfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/688a9c78-cd5a-4d86-a483-848966a8a67d"
+    "https://www.radio-browser.info/history/688a9c78-cd5a-4d86-a483-848966a8a67d",
+    "https://www.hellorayo.co.uk/magic-soul"
   ]
 }

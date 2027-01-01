@@ -10,8 +10,12 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.instagram.com/889noticias"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b228e384-481f-4d73-9bf2-4d5d7a618cf4"
+    "https://www.radio-browser.info/history/b228e384-481f-4d73-9bf2-4d5d7a618cf4",
+    "https://889noticias.mx/"
   ],
   "order": 104
 }

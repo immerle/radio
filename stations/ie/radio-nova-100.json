@@ -8,8 +8,21 @@
   "languages": [
     "en"
   ],
+  "wikidata": "Q7280948",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Nova_100FM_(Ireland)",
+    "ga": "https://ga.wikipedia.org/wiki/Radio_Nova_100FM"
+  },
+  "social": [
+    "https://www.facebook.com/radionova100",
+    "https://www.instagram.com/radionova100",
+    "https://x.com/radionova100",
+    "https://www.youtube.com/user/RadioNova100FM"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f3d6ed6f-bdd3-42bf-b4a6-6db8eadd5bc0"
+    "https://www.radio-browser.info/history/f3d6ed6f-bdd3-42bf-b4a6-6db8eadd5bc0",
+    "https://www.wikidata.org/wiki/Q7280948",
+    "https://www.nova.ie/"
   ],
   "order": 103
 }

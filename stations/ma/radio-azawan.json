@@ -5,7 +5,14 @@
   "genres": [
     "world"
   ],
+  "social": [
+    "https://www.instagram.com/radioazawan",
+    "https://www.facebook.com/radioazawan",
+    "https://www.youtube.com/@radioazawan9199",
+    "https://x.com/radioazawan"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/13f7e33d-2b28-4c73-9634-e49ee2c0ae99"
+    "https://www.radio-browser.info/history/13f7e33d-2b28-4c73-9634-e49ee2c0ae99",
+    "https://radioazawan.ma/"
   ]
 }

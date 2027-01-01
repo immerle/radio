@@ -6,11 +6,27 @@
     "eclectic",
     "pop"
   ],
+  "description": {
+    "en": "Môn FM is a radio station based in Llangefni (United Kingdom), created in 2014. On air: eclectic, pop.",
+    "fr": "Môn FM est une station de radio basée à Llangefni (Royaume-Uni), créée en 2014. À l’antenne : éclectique, pop."
+  },
+  "city": "Llangefni",
   "languages": [
     "cy",
     "en"
   ],
+  "founded": 2014,
+  "wikidata": "Q18160894",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/M%C3%B4n_FM",
+    "cy": "https://cy.wikipedia.org/wiki/M%C3%B4nFM"
+  },
+  "social": [
+    "https://www.facebook.com/monfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e0678595-328c-477d-a7d3-5e78a84ebe8b"
+    "https://www.radio-browser.info/history/e0678595-328c-477d-a7d3-5e78a84ebe8b",
+    "https://www.wikidata.org/wiki/Q18160894",
+    "https://www.monfm.co.uk/"
   ]
 }

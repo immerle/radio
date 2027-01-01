@@ -2,6 +2,7 @@
   "name": "Radio San Gabriel AM 620",
   "streamUrl": "https://usa3.fastcast4u.com/proxy/sangabrielam/stream;",
   "homepageUrl": "https://radiosangabriel.org.bo/?id=am",
+  "type": "broadcast",
   "genres": [
     "folk",
     "news"
@@ -10,8 +11,20 @@
     "ay",
     "es"
   ],
+  "frequencies": [
+    "620 AM"
+  ],
+  "social": [
+    "https://www.facebook.com/radiosangabrieldebolivia",
+    "https://x.com/RadioSanGabrie1",
+    "https://www.instagram.com/radiosangabrielbolivia2",
+    "https://www.youtube.com/@RadioSanGabrielBolivia",
+    "https://www.tiktok.com/@radiosangabrielbolivia",
+    "https://www.twitch.tv/radiosangabrielbolivia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ca8f85c2-464c-411a-a8b1-8507da3f6558"
+    "https://www.radio-browser.info/history/ca8f85c2-464c-411a-a8b1-8507da3f6558",
+    "https://radiosangabriel.org.bo/?id=am"
   ],
   "order": 110
 }

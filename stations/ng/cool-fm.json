@@ -2,8 +2,22 @@
   "name": "Cool FM",
   "streamUrl": "https://coolfmlagos969-atunwadigital.streamguys1.com/coolfmlagos969",
   "homepageUrl": "http://www.coolfm.ng/",
+  "type": "broadcast",
+  "city": "Abuja",
+  "frequencies": [
+    "96.9 FM"
+  ],
+  "wikidata": "Q135665189",
+  "social": [
+    "https://www.facebook.com/coolfmnigeria",
+    "https://x.com/CoolFMNigeria",
+    "https://www.instagram.com/coolfmlagos",
+    "https://www.tiktok.com/@coolfmng",
+    "https://www.youtube.com/user/CoolFM969"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/92e7f1c4-a911-4f13-85f3-ec69c2ee9af5"
+    "https://www.radio-browser.info/history/92e7f1c4-a911-4f13-85f3-ec69c2ee9af5",
+    "https://www.wikidata.org/wiki/Q135665189"
   ],
   "order": 105
 }

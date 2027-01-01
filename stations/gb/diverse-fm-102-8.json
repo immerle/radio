@@ -2,6 +2,7 @@
   "name": "Diverse FM 102.8",
   "streamUrl": "https://icecast.mediaice.co.uk/DiverseMP3",
   "homepageUrl": "https://diversefm.com/",
+  "type": "broadcast",
   "genres": [
     "world",
     "eclectic",
@@ -12,7 +13,18 @@
     "pa",
     "ur"
   ],
+  "frequencies": [
+    "102.8 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/DiverseFM",
+    "https://x.com/diversefm",
+    "https://www.instagram.com/diversefm",
+    "https://www.youtube.com/user/DiverseFM",
+    "https://bsky.app/profile/diversefm.bsky.social"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e48389c7-4008-44ee-96c0-7f9d278a3322"
+    "https://www.radio-browser.info/history/e48389c7-4008-44ee-96c0-7f9d278a3322",
+    "https://diversefm.com/"
   ]
 }

@@ -2,8 +2,17 @@
   "name": "Radyo Alaturka",
   "streamUrl": "https://yayin.jumboserver.net:9100/stream",
   "homepageUrl": "https://radyoalaturka.com.tr/index?0",
+  "wikidata": "Q6066699",
+  "wikipedia": {
+    "tr": "https://tr.wikipedia.org/wiki/Radyo_Alaturka"
+  },
+  "social": [
+    "https://www.facebook.com/RadyoAlaturka91.0",
+    "https://www.instagram.com/radyoalaturka91"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/43b00f9a-efb4-42b2-adbd-aaa4fa2c9c6d"
+    "https://www.radio-browser.info/history/43b00f9a-efb4-42b2-adbd-aaa4fa2c9c6d",
+    "https://www.wikidata.org/wiki/Q6066699"
   ],
   "order": 112
 }

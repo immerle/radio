@@ -2,8 +2,21 @@
   "name": "Wazobia FM: Lagos",
   "streamUrl": "https://wazobiafmlagos951-atunwadigital.streamguys1.com/wazobiafmlagos951",
   "homepageUrl": "https://www.wazobiafm.com/",
+  "founded": 2007,
+  "wikidata": "Q18394680",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Wazobia_FM_Port_Harcourt",
+    "ha": "https://ha.wikipedia.org/wiki/Wazobia_FM_Port_Harcourt"
+  },
+  "social": [
+    "https://www.facebook.com/wazobiaradio",
+    "https://x.com/wazobia_fm",
+    "https://www.instagram.com/wazobiafm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1dfcc339-6292-4bf1-8b21-5c4a099ecd7e"
+    "https://www.radio-browser.info/history/1dfcc339-6292-4bf1-8b21-5c4a099ecd7e",
+    "https://www.wikidata.org/wiki/Q18394680",
+    "https://www.wazobiafm.com/"
   ],
   "order": 102
 }

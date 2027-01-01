@@ -2,6 +2,9 @@
   "name": "Hits 1 Antilles",
   "streamUrl": "https://stream.hd1.hits1radio.com/?13=",
   "homepageUrl": "https://hd1.hits1radio.com/",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "fr"
   ],

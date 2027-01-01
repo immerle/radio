@@ -9,8 +9,15 @@
   "languages": [
     "en"
   ],
+  "founded": 2024,
+  "wikidata": "Q139970784",
+  "social": [
+    "https://www.instagram.com/parnuclubradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fce644c0-558c-4c4b-9835-7c67f1ea6dca"
+    "https://www.radio-browser.info/history/fce644c0-558c-4c4b-9835-7c67f1ea6dca",
+    "https://www.wikidata.org/wiki/Q139970784",
+    "https://pcr.fm/"
   ],
   "order": 106
 }

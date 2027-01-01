@@ -2,8 +2,12 @@
   "name": "Mypinkbumper",
   "streamUrl": "https://mypinkbumper.stream.laut.fm/mypinkbumper",
   "homepageUrl": "https://laut.fm/mypinkbumper",
+  "social": [
+    "https://www.instagram.com/mypinkbumper"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/71ecb3ac-659b-470b-892c-0a45a12ce045"
+    "https://www.radio-browser.info/history/71ecb3ac-659b-470b-892c-0a45a12ce045",
+    "https://laut.fm/mypinkbumper"
   ],
   "order": 107
 }

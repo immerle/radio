@@ -10,8 +10,14 @@
   "languages": [
     "is"
   ],
+  "social": [
+    "https://www.facebook.com/Bylgjan989",
+    "https://x.com/Bylgjan989",
+    "https://www.instagram.com/Bylgjan989"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a1913a8a-21a2-41f1-87d7-70db2eb54654"
+    "https://www.radio-browser.info/history/a1913a8a-21a2-41f1-87d7-70db2eb54654",
+    "https://bylgjan.visir.is/"
   ],
   "order": 106
 }

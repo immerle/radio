@@ -7,11 +7,29 @@
     "talk",
     "hits"
   ],
+  "description": {
+    "en": "ProFM is a radio station based in Bucharest (Romania). Owner: Digi. On air: news, talk, hits.",
+    "fr": "ProFM est une station de radio basée à Bucharest (Roumanie). Propriétaire : Digi. À l’antenne : info, débats, hits."
+  },
+  "city": "Bucharest",
   "languages": [
     "ro"
   ],
+  "owner": "Digi",
+  "wikidata": "Q7246723",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Pro_FM",
+    "ro": "https://ro.wikipedia.org/wiki/PRO_FM"
+  },
+  "social": [
+    "https://www.facebook.com/profm.ro",
+    "https://www.instagram.com/profmromania",
+    "https://www.youtube.com/user/ProFMVIDEO"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2d892886-0602-46f3-9fea-5732b7aac20e"
+    "https://www.radio-browser.info/history/2d892886-0602-46f3-9fea-5732b7aac20e",
+    "https://www.wikidata.org/wiki/Q7246723",
+    "https://www.profm.ro/"
   ],
   "order": 112
 }

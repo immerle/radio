@@ -6,10 +6,31 @@
     "culture",
     "news"
   ],
+  "description": {
+    "en": "Deutschlandfunk Kultur | DLF is a radio station based in Berlin (Germany). Owner: Deutschlandradio. On air: culture, news.",
+    "fr": "Deutschlandfunk Kultur | DLF est une station de radio basée à Berlin (Allemagne). Propriétaire : Deutschlandradio. À l’antenne : culture, info."
+  },
+  "city": "Berlin",
   "languages": [
     "de"
   ],
+  "owner": "Deutschlandradio",
+  "wikidata": "Q30303189",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Deutschlandfunk_Kultur",
+    "de": "https://de.wikipedia.org/wiki/Deutschlandfunk_Kultur",
+    "fr": "https://fr.wikipedia.org/wiki/Deutschlandfunk_Kultur",
+    "nl": "https://nl.wikipedia.org/wiki/Deutschlandfunk_Kultur",
+    "no": "https://no.wikipedia.org/wiki/Deutschlandfunk_Kultur",
+    "pl": "https://pl.wikipedia.org/wiki/Deutschlandfunk_Kultur"
+  },
+  "social": [
+    "https://x.com/dlfkultur",
+    "https://www.facebook.com/DLFKultur",
+    "https://www.instagram.com/dlfkultur"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/10f16cf6-bc45-4b67-8f17-9758f249a61a"
+    "https://www.radio-browser.info/history/10f16cf6-bc45-4b67-8f17-9758f249a61a",
+    "https://www.wikidata.org/wiki/Q30303189"
   ]
 }

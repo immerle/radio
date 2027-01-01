@@ -2,14 +2,37 @@
   "name": "LBC News",
   "streamUrl": "https://media-ssl.musicradio.com/LBCNewsUK",
   "homepageUrl": "https://www.globalplayer.com/live/lbcnews/uk/",
+  "type": "broadcast",
   "genres": [
     "news"
   ],
+  "description": {
+    "en": "LBC News is a radio station based in London (United Kingdom), created in 1994. Owner: Global. On air: news.",
+    "fr": "LBC News est une station de radio basée à London (Royaume-Uni), créée en 1994. Propriétaire : Global. À l’antenne : info."
+  },
+  "city": "London",
   "languages": [
     "en"
   ],
+  "founded": 1994,
+  "owner": "Global",
+  "frequencies": [
+    "1152 AM"
+  ],
+  "wikidata": "Q6457282",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/LBC_News"
+  },
+  "social": [
+    "https://x.com/lbcnews",
+    "https://www.facebook.com/GlobalPlayerOfficial",
+    "https://www.instagram.com/globalplayer",
+    "https://www.tiktok.com/@globalplayer"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8e32c763-b926-4e57-9b8f-d60f1c5b48e3"
+    "https://www.radio-browser.info/history/8e32c763-b926-4e57-9b8f-d60f1c5b48e3",
+    "https://www.wikidata.org/wiki/Q6457282",
+    "https://www.globalplayer.com/live/lbcnews/uk/"
   ],
   "order": 111
 }

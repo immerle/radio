@@ -9,8 +9,14 @@
   "languages": [
     "hu"
   ],
+  "social": [
+    "https://www.facebook.com/basefmhungary",
+    "https://www.instagram.com/basefmhungary",
+    "https://www.youtube.com/@basefmhungary"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/15ad7a63-dd62-479c-8608-c53922dbc8b5"
+    "https://www.radio-browser.info/history/15ad7a63-dd62-479c-8608-c53922dbc8b5",
+    "https://basefm.hu/"
   ],
   "order": 108
 }

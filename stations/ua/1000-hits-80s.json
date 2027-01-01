@@ -1,6 +1,10 @@
 {
   "name": "1000 HITS 80s",
   "streamUrl": "https://c2.auracast.net:8048/stream",
+  "genres": [
+    "hits",
+    "oldies"
+  ],
   "languages": [
     "uk"
   ],

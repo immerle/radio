@@ -7,8 +7,16 @@
     "news",
     "pop"
   ],
+  "social": [
+    "https://www.facebook.com/923FMRManila",
+    "https://www.instagram.com/92.3fmrmanila",
+    "https://www.youtube.com/@923FMRManila",
+    "https://www.tiktok.com/@923fmrmanila",
+    "https://x.com/923fmrmanila"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fff43f76-b085-469a-8982-cd18a69fe1b5"
+    "https://www.radio-browser.info/history/fff43f76-b085-469a-8982-cd18a69fe1b5",
+    "https://pcmc.com.ph/923fmrmanila/"
   ],
   "order": 116
 }

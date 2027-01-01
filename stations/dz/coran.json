@@ -10,8 +10,13 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radiocoran.dz",
+    "https://x.com/CoranDz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f07420b2-244c-45fd-aa5a-321f4dbf8df6"
+    "https://www.radio-browser.info/history/f07420b2-244c-45fd-aa5a-321f4dbf8df6",
+    "https://my.radioalgerie.dz/fr/coran"
   ],
   "order": 105
 }

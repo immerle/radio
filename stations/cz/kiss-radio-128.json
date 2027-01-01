@@ -5,8 +5,13 @@
   "languages": [
     "cs"
   ],
+  "social": [
+    "https://www.facebook.com/kissradiokiss",
+    "https://www.instagram.com/kissradiokiss"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fac2e54e-c199-46fb-afd9-e47b6f7ee5d4"
+    "https://www.radio-browser.info/history/fac2e54e-c199-46fb-afd9-e47b6f7ee5d4",
+    "https://kiss.cz/"
   ],
   "order": 101
 }

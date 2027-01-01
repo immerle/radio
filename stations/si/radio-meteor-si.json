@@ -9,8 +9,12 @@
   "languages": [
     "sl"
   ],
+  "social": [
+    "https://www.facebook.com/radiometeor"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/654b4587-c4d5-44cb-a7bb-86120d6debbf"
+    "https://www.radio-browser.info/history/654b4587-c4d5-44cb-a7bb-86120d6debbf",
+    "https://www.radiometeor.si/"
   ],
   "order": 109
 }

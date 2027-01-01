@@ -2,10 +2,29 @@
   "name": "Arvorig FM",
   "streamUrl": "https://stream.radios.bzh/listen/arvorig/radio.mp3",
   "homepageUrl": "https://arvorigfm.bzh/",
+  "type": "broadcast",
+  "city": "Landerneau",
   "languages": [
     "br"
   ],
+  "frequencies": [
+    "107 FM",
+    "91.7 FM",
+    "89.8 FM"
+  ],
+  "wikidata": "Q2866083",
+  "wikipedia": {
+    "br": "https://br.wikipedia.org/wiki/Arvorig_FM",
+    "ca": "https://ca.wikipedia.org/wiki/Arvorig_FM",
+    "cy": "https://cy.wikipedia.org/wiki/Arvorig_FM",
+    "fr": "https://fr.wikipedia.org/wiki/Arvorig_FM"
+  },
+  "social": [
+    "https://www.facebook.com/Arvorig-FM-394088627349088"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7ca3cbaf-8980-46ed-9565-922bb5dd97e6"
+    "https://www.radio-browser.info/history/7ca3cbaf-8980-46ed-9565-922bb5dd97e6",
+    "https://www.wikidata.org/wiki/Q2866083",
+    "https://arvorigfm.bzh/"
   ]
 }

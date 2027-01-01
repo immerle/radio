@@ -5,8 +5,13 @@
   "languages": [
     "km"
   ],
+  "social": [
+    "https://www.youtube.com/channel/UC2fqL_UkVpg70LoC1lmJupQ",
+    "https://www.tiktok.com/@vayofmradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/21fa5132-de2e-4065-89c1-50eaabaec4b6"
+    "https://www.radio-browser.info/history/21fa5132-de2e-4065-89c1-50eaabaec4b6",
+    "https://vayofm.com/"
   ],
   "order": 101
 }

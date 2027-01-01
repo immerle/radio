@@ -7,8 +7,15 @@
     "dance",
     "hiphop"
   ],
+  "social": [
+    "https://www.facebook.com/smashradiott",
+    "https://www.instagram.com/smash_radiott",
+    "https://www.twitch.tv/smash_radio_tt",
+    "https://www.youtube.com/@smashradiott"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c19192f3-90cb-4035-bb88-42b57efd8433"
+    "https://www.radio-browser.info/history/c19192f3-90cb-4035-bb88-42b57efd8433",
+    "https://smashradiott.com/"
   ],
   "order": 102
 }

@@ -6,8 +6,14 @@
     "world",
     "latin"
   ],
+  "social": [
+    "https://www.facebook.com/RadioKuiaBue",
+    "https://www.instagram.com/radiokuiabue",
+    "https://www.youtube.com/@radiokuiabue8990"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/41eace33-d750-446d-8fff-05e041146ae5"
+    "https://www.radio-browser.info/history/41eace33-d750-446d-8fff-05e041146ae5",
+    "https://radiokuiabue.us/"
   ],
   "order": 101
 }

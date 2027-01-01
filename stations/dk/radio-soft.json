@@ -1,11 +1,21 @@
 {
   "name": "Radio Soft",
   "streamUrl": "https://live-bauerdk.sharp-stream.com/radiosoft_dk_mp3",
+  "type": "broadcast",
   "languages": [
     "da"
   ],
+  "founded": 2006,
+  "frequencies": [
+    "101.8 FM"
+  ],
+  "wikidata": "Q12332748",
+  "wikipedia": {
+    "da": "https://da.wikipedia.org/wiki/Radio_Soft"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/4d5e8076-26f3-4a85-ac1a-f07971598722"
+    "https://www.radio-browser.info/history/4d5e8076-26f3-4a85-ac1a-f07971598722",
+    "https://www.wikidata.org/wiki/Q12332748"
   ],
   "order": 101
 }

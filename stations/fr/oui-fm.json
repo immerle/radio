@@ -2,7 +2,32 @@
   "name": "OUI FM",
   "streamUrl": "https://ouifm.ice.infomaniak.ch/ouifm-high.mp3",
   "homepageUrl": "https://www.ouifm.fr/",
+  "description": {
+    "en": "OUI FM is a radio station based in Paris (France), created in 1987. Owner: Arthur.",
+    "fr": "OUI FM est une station de radio basée à Paris (France), créée en 1987. Propriétaire : Arthur."
+  },
+  "city": "Paris",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1987,
+  "owner": "Arthur",
+  "wikidata": "Q3359248",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/O%C3%BCi_FM",
+    "ca": "https://ca.wikipedia.org/wiki/Ou%C3%AF_FM",
+    "es": "https://es.wikipedia.org/wiki/Oui_FM",
+    "fr": "https://fr.wikipedia.org/wiki/O%C3%BCi_FM"
+  },
+  "social": [
+    "https://x.com/ouifm",
+    "https://www.facebook.com/radioouifm",
+    "https://www.instagram.com/ouifm",
+    "https://www.youtube.com/channel/UC907E8gUZwXsm7k7nB-60Dw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f3882c40-588c-4159-b231-a9d0f8986333"
+    "https://www.radio-browser.info/history/f3882c40-588c-4159-b231-a9d0f8986333",
+    "https://www.wikidata.org/wiki/Q3359248",
+    "https://www.ouifm.fr/"
   ]
 }

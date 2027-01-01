@@ -5,7 +5,13 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radio5050",
+    "https://www.instagram.com/radio5050officiel",
+    "https://www.youtube.com/@Radio5050officiel"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0efe7505-f1e6-11e9-a96c-52543be04c81"
+    "https://www.radio-browser.info/history/0efe7505-f1e6-11e9-a96c-52543be04c81",
+    "https://www.radio5050.com/"
   ]
 }

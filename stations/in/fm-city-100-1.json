@@ -2,8 +2,12 @@
   "name": "FM City 100.1",
   "streamUrl": "https://stream-151.zeno.fm/4yfsm0d8n98uv?zs=vPZ4f9KeRxm234lLg5HvXw",
   "homepageUrl": "https://liveradios.in/fm-city-100-1.html",
+  "type": "broadcast",
   "languages": [
     "ml"
+  ],
+  "frequencies": [
+    "100.1 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/a1d47c6b-dc5b-448f-8f13-097467747d4a"

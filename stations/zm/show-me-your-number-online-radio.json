@@ -5,8 +5,14 @@
   "genres": [
     "talk"
   ],
+  "social": [
+    "https://www.facebook.com/SMYNOnlineRadio",
+    "https://www.instagram.com/smyn_online_radio",
+    "https://www.tiktok.com/@smyn_online_radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9c1015e0-b92d-4268-8c3a-b9eb36dc0153"
+    "https://www.radio-browser.info/history/9c1015e0-b92d-4268-8c3a-b9eb36dc0153",
+    "https://smynonlineradio.com/"
   ],
   "order": 103
 }

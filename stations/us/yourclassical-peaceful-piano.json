@@ -8,7 +8,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/YourClassical",
+    "https://www.youtube.com/@YourClassical",
+    "https://www.instagram.com/yourclassical"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fb8c37c6-6c5a-4252-9b74-87b868783ca5"
+    "https://www.radio-browser.info/history/fb8c37c6-6c5a-4252-9b74-87b868783ca5",
+    "https://www.yourclassical.org/"
   ]
 }

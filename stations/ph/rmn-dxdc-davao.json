@@ -2,8 +2,12 @@
   "name": "RMN DXDC Davao",
   "streamUrl": "https://stream.zeno.fm/qrrgyy1hyuatv",
   "homepageUrl": "https://rmn.ph/dxdc621davao/",
+  "social": [
+    "https://x.com/rmnNetworks"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/54ecf469-9376-49f4-95ee-0828f47540f1"
+    "https://www.radio-browser.info/history/54ecf469-9376-49f4-95ee-0828f47540f1",
+    "https://rmn.ph/dxdc621davao/"
   ],
   "order": 110
 }

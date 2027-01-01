@@ -5,8 +5,13 @@
   "languages": [
     "ar"
   ],
+  "social": [
+    "https://x.com/sawtlebnan",
+    "https://www.facebook.com/sawtlebnan"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/368ef657-f8b5-47ce-b578-337e401cc744"
+    "https://www.radio-browser.info/history/368ef657-f8b5-47ce-b578-337e401cc744",
+    "https://www.vdl.me/"
   ],
   "order": 102
 }

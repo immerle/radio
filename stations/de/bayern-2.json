@@ -5,10 +5,30 @@
   "genres": [
     "news"
   ],
+  "description": {
+    "en": "Bayern 2 is a radio station from Germany, created in 1950. Owner: Bayerischer Rundfunk. On air: news.",
+    "fr": "Bayern 2 est une station de radio (Allemagne), créée en 1950. Propriétaire : Bayerischer Rundfunk. À l’antenne : info."
+  },
   "languages": [
     "de"
   ],
+  "founded": 1950,
+  "owner": "Bayerischer Rundfunk",
+  "wikidata": "Q812474",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Bayern_2",
+    "az": "https://az.wikipedia.org/wiki/Bayern_2",
+    "de": "https://de.wikipedia.org/wiki/Bayern_2",
+    "fr": "https://fr.wikipedia.org/wiki/Bayern_2",
+    "pl": "https://pl.wikipedia.org/wiki/Bayern_2",
+    "ru": "https://ru.wikipedia.org/wiki/Bayern_2"
+  },
+  "social": [
+    "https://www.instagram.com/bayern2"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1f3700b5-4875-4bdf-986d-1dcaa4e8dfbe"
+    "https://www.radio-browser.info/history/1f3700b5-4875-4bdf-986d-1dcaa4e8dfbe",
+    "https://www.wikidata.org/wiki/Q812474",
+    "https://www.br.de/radio/bayern2/index.html"
   ]
 }

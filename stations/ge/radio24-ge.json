@@ -6,8 +6,12 @@
     "en",
     "ka"
   ],
+  "social": [
+    "https://www.facebook.com/radio24.ge"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e6d83860-95a1-4267-97f4-b6d2cf73d093"
+    "https://www.radio-browser.info/history/e6d83860-95a1-4267-97f4-b6d2cf73d093",
+    "https://radio24.ge/"
   ],
   "order": 108
 }

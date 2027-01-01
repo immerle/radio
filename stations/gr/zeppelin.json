@@ -2,11 +2,23 @@
   "name": "Zeppelin",
   "streamUrl": "https://radiostreaming.ert.gr/ert-zeppelin",
   "homepageUrl": "https://www.ertecho.gr/",
+  "type": "broadcast",
   "genres": [
     "rock"
   ],
+  "frequencies": [
+    "106.7 FM"
+  ],
+  "wikidata": "Q61354887",
+  "wikipedia": {
+    "el": "https://el.wikipedia.org/wiki/Zeppelin_106.7"
+  },
+  "social": [
+    "https://www.facebook.com/Zeppelin106.7"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1d7a2ef5-4cf7-475a-a24e-79c3af605486"
+    "https://www.radio-browser.info/history/1d7a2ef5-4cf7-475a-a24e-79c3af605486",
+    "https://www.wikidata.org/wiki/Q61354887"
   ],
   "order": 103
 }

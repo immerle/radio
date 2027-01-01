@@ -2,6 +2,7 @@
   "name": "TW Radio 88.9 FM",
   "streamUrl": "https://a00.w3gradle.com/a21.mp3",
   "homepageUrl": "https://twradiogh.com/",
+  "type": "broadcast",
   "genres": [
     "news",
     "sports",
@@ -11,8 +12,20 @@
     "ak",
     "en"
   ],
+  "frequencies": [
+    "88.9 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/twradiogh88.9",
+    "https://www.instagram.com/twradio88.9",
+    "https://x.com/twradio88_9",
+    "https://www.tiktok.com/@twradio88.9",
+    "https://www.youtube.com/@TWRadio88.9",
+    "https://www.threads.net/@twradio88.9"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6a1d547b-6eca-45de-9eb7-957dfff31c8b"
+    "https://www.radio-browser.info/history/6a1d547b-6eca-45de-9eb7-957dfff31c8b",
+    "https://twradiogh.com/"
   ],
   "order": 101
 }

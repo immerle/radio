@@ -10,8 +10,14 @@
     "fr",
     "ln"
   ],
+  "social": [
+    "https://www.instagram.com/vibendule",
+    "https://www.facebook.com/ndulevibe",
+    "https://www.tiktok.com/@ndulevibe"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e53a3a82-95bf-4174-9475-8ab64fbe8605"
+    "https://www.radio-browser.info/history/e53a3a82-95bf-4174-9475-8ab64fbe8605",
+    "https://ndulevibe.com/"
   ],
   "order": 104
 }

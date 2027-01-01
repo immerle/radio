@@ -5,7 +5,35 @@
   "genres": [
     "country"
   ],
+  "description": {
+    "en": "CatRàdio is a radio station based in Barcelona (Spain), created in 1983. On air: country.",
+    "fr": "CatRàdio est une station de radio basée à Barcelona (Espagne), créée en 1983. À l’antenne : country."
+  },
+  "city": "Barcelona",
+  "founded": 1983,
+  "wikidata": "Q1050307",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Catalunya_R%C3%A0dio",
+    "ca": "https://ca.wikipedia.org/wiki/Catalunya_R%C3%A0dio",
+    "de": "https://de.wikipedia.org/wiki/Catalunya_R%C3%A0dio",
+    "es": "https://es.wikipedia.org/wiki/Catalunya_R%C3%A0dio",
+    "eu": "https://eu.wikipedia.org/wiki/Catalunya_R%C3%A0dio",
+    "fr": "https://fr.wikipedia.org/wiki/Catalunya_R%C3%A0dio",
+    "gl": "https://gl.wikipedia.org/wiki/Catalunya_R%C3%A0dio",
+    "it": "https://it.wikipedia.org/wiki/Catalunya_R%C3%A0dio",
+    "pt": "https://pt.wikipedia.org/wiki/Catalunya_R%C3%A0dio",
+    "sv": "https://sv.wikipedia.org/wiki/Catalunya_R%C3%A0dio"
+  },
+  "social": [
+    "https://x.com/catalunyaradio",
+    "https://www.facebook.com/catradio",
+    "https://www.instagram.com/catalunyaradio",
+    "https://www.youtube.com/user/CatRadio",
+    "https://www.tiktok.com/@catalunyaradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f240bb1d-4079-4265-8747-92f8f2b67c29"
+    "https://www.radio-browser.info/history/f240bb1d-4079-4265-8747-92f8f2b67c29",
+    "https://www.wikidata.org/wiki/Q1050307",
+    "https://www.ccma.cat/catradio/"
   ]
 }

@@ -10,8 +10,14 @@
   "languages": [
     "it"
   ],
+  "social": [
+    "https://www.facebook.com/nbcmilano",
+    "https://www.instagram.com/7080.it",
+    "https://www.youtube.com/channel/UCaHNWhFZqIwkmwi9fVNTPyw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d2f8ffd6-48ff-48da-a1c2-bd3fabd5f61d"
+    "https://www.radio-browser.info/history/d2f8ffd6-48ff-48da-a1c2-bd3fabd5f61d",
+    "https://www.70-80.it/"
   ],
   "order": 104
 }

@@ -5,10 +5,30 @@
   "genres": [
     "talk"
   ],
+  "description": {
+    "en": "Bloomberg Radio Boston is a radio station based in New York City (United States), created in 1993. Owner: Bloomberg L.P.. On air: talk.",
+    "fr": "Bloomberg Radio Boston est une station de radio basée à New York City (États-Unis), créée en 1993. Propriétaire : Bloomberg L.P.. À l’antenne : débats."
+  },
+  "city": "New York City",
   "languages": [
     "en"
   ],
+  "founded": 1993,
+  "owner": "Bloomberg L.P.",
+  "wikidata": "Q25245121",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Bloomberg_Radio",
+    "de": "https://de.wikipedia.org/wiki/Bloomberg_Radio"
+  },
+  "social": [
+    "https://x.com/BloombergRadio",
+    "https://www.facebook.com/Bloomberglp",
+    "https://www.instagram.com/bloomberg",
+    "https://www.youtube.com/@bloomberglp"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/da3527f7-b71e-49e0-a9d5-57102350ffc5"
+    "https://www.radio-browser.info/history/da3527f7-b71e-49e0-a9d5-57102350ffc5",
+    "https://www.wikidata.org/wiki/Q25245121",
+    "https://www.bloombergradio.com/"
   ]
 }

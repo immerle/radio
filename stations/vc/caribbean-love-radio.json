@@ -5,8 +5,12 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://x.com/cariloveradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f0163433-5872-4244-81e9-0d4d51cef913"
+    "https://www.radio-browser.info/history/f0163433-5872-4244-81e9-0d4d51cef913",
+    "https://cariloveradio.weebly.com/"
   ],
   "order": 107
 }

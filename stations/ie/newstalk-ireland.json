@@ -8,8 +8,16 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/newstalkfm",
+    "https://x.com/NewstalkFM",
+    "https://www.youtube.com/c/Newstalkfm",
+    "https://www.instagram.com/newstalkfm",
+    "https://www.tiktok.com/@newstalkfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/395c7b09-6311-44d2-9593-61185e2c6b7a"
+    "https://www.radio-browser.info/history/395c7b09-6311-44d2-9593-61185e2c6b7a",
+    "https://www.newstalk.com/"
   ],
   "order": 101
 }

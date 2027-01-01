@@ -2,6 +2,7 @@
   "name": "WE FM 99.9 SVG",
   "streamUrl": "https://video1.getstreamhosting.com:2000/stream/8260",
   "homepageUrl": "https://999wefm.com/",
+  "type": "broadcast",
   "genres": [
     "eclectic",
     "news"
@@ -9,8 +10,16 @@
   "languages": [
     "en"
   ],
+  "frequencies": [
+    "99.9 FM"
+  ],
+  "social": [
+    "https://www.instagram.com/wefm99svg",
+    "https://www.youtube.com/channel/UC25YCwYT60rdbiPa1z6FHmg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c90dfa45-c8bb-4994-9ca8-45afd01ea737"
+    "https://www.radio-browser.info/history/c90dfa45-c8bb-4994-9ca8-45afd01ea737",
+    "https://999wefm.com/"
   ],
   "order": 106
 }

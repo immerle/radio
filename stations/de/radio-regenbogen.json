@@ -2,7 +2,19 @@
   "name": "Radio Regenbogen",
   "streamUrl": "https://stream.regenbogen.de/mannheim/aac-128/homepage/?mode=preroll&aw_0_1st.skey=1722167636&cb=616215657&listenerid=74ef2a67034c4ec4be669b302e719b73&metaid=74ef2a67034c4ec4be669b302e719b73",
   "homepageUrl": "https://www.regenbogen.de/",
+  "wikidata": "Q2126253",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Radio_Regenbogen"
+  },
+  "social": [
+    "https://www.instagram.com/radioregenbogen",
+    "https://www.facebook.com/radioregenbogen",
+    "https://www.youtube.com/channel/UC-E5ZuD7wEB2HLNKF_B90-Q",
+    "https://x.com/radioregenbogen"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4a9014c5-9892-4762-bc6d-46ff9eacec2f"
+    "https://www.radio-browser.info/history/4a9014c5-9892-4762-bc6d-46ff9eacec2f",
+    "https://www.wikidata.org/wiki/Q2126253",
+    "https://www.regenbogen.de/"
   ]
 }

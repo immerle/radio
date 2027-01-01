@@ -9,7 +9,11 @@
     "en",
     "yo"
   ],
+  "social": [
+    "https://www.youtube.com/@CCCWorldwideCommunityHub"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/38c25788-3641-4c11-b55c-8367ab236a93"
+    "https://www.radio-browser.info/history/38c25788-3641-4c11-b55c-8367ab236a93",
+    "https://ccc-worldwide.org/app/"
   ]
 }

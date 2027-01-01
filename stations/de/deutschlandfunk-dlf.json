@@ -6,11 +6,37 @@
     "culture",
     "news"
   ],
+  "description": {
+    "en": "Deutschlandfunk | DLF is a radio station based in Cologne (Germany), created in 1962. Owner: Deutschlandradio. On air: culture, news.",
+    "fr": "Deutschlandfunk | DLF est une station de radio basée à Cologne (Allemagne), créée en 1962. Propriétaire : Deutschlandradio. À l’antenne : culture, info."
+  },
+  "city": "Cologne",
   "languages": [
     "de"
   ],
+  "founded": 1962,
+  "owner": "Deutschlandradio",
+  "wikidata": "Q695328",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Deutschlandfunk",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9_%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7",
+    "de": "https://de.wikipedia.org/wiki/Deutschlandfunk",
+    "eo": "https://eo.wikipedia.org/wiki/Deutschlandfunk",
+    "es": "https://es.wikipedia.org/wiki/Deutschlandfunk",
+    "et": "https://et.wikipedia.org/wiki/Deutschlandfunk",
+    "fa": "https://fa.wikipedia.org/wiki/Deutschlandfunk",
+    "fr": "https://fr.wikipedia.org/wiki/Deutschlandfunk",
+    "it": "https://it.wikipedia.org/wiki/Deutschlandfunk",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%8F%84%EC%9D%B4%EC%B9%A0%EB%9E%80%ED%8A%B8%ED%91%BC%ED%81%AC",
+    "nl": "https://nl.wikipedia.org/wiki/Deutschlandfunk",
+    "no": "https://no.wikipedia.org/wiki/Deutschlandfunk"
+  },
+  "social": [
+    "https://www.facebook.com/deutschlandfunk"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1c3e8be2-5b14-4933-bad3-87cbc227cba4"
+    "https://www.radio-browser.info/history/1c3e8be2-5b14-4933-bad3-87cbc227cba4",
+    "https://www.wikidata.org/wiki/Q695328"
   ],
   "order": 102
 }

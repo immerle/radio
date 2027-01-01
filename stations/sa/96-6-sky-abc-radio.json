@@ -11,8 +11,12 @@
     "ar",
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/skyabcradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7952740a-c6b3-4bd0-8db6-3728c1a94a2d"
+    "https://www.radio-browser.info/history/7952740a-c6b3-4bd0-8db6-3728c1a94a2d",
+    "https://www.facebook.com/SkyABCRadio"
   ],
   "order": 105
 }

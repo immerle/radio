@@ -2,6 +2,9 @@
   "name": "bravo! kids",
   "streamUrl": "https://audio.social3.hr/listen/bravo_kids/stream?3367",
   "homepageUrl": "https://br.hr/",
+  "genres": [
+    "kids"
+  ],
   "languages": [
     "hr"
   ],

@@ -2,8 +2,12 @@
   "name": "Instrumentals Forever",
   "streamUrl": "https://quincy.torontocast.com:1925/stream",
   "homepageUrl": "https://instrumentalsforever.eu/",
+  "social": [
+    "https://www.facebook.com/InstrumentalsForever"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/791c5785-c2d6-4a44-83d2-6217f23f7d8f"
+    "https://www.radio-browser.info/history/791c5785-c2d6-4a44-83d2-6217f23f7d8f",
+    "https://instrumentalsforever.eu/"
   ],
   "order": 112
 }

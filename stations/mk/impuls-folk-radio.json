@@ -8,8 +8,13 @@
   "languages": [
     "mk"
   ],
+  "social": [
+    "https://www.instagram.com/impuls.radio",
+    "https://www.youtube.com/@impulsradio2021"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d695d16f-f0ed-4bbc-8c1a-dc1f4d442453"
+    "https://www.radio-browser.info/history/d695d16f-f0ed-4bbc-8c1a-dc1f4d442453",
+    "https://impulsradio.mk/"
   ],
   "order": 107
 }

@@ -2,6 +2,9 @@
   "name": "Hits 1 Monaco",
   "streamUrl": "https://player.mc.hits1radio.com/",
   "homepageUrl": "https://mc.hits1radio.com/",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "fr"
   ],

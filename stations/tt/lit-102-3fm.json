@@ -2,8 +2,14 @@
   "name": "LIT 102.3FM",
   "streamUrl": "https://s8.yesstreaming.net:17106/stream",
   "homepageUrl": "https://lit102fm.com/",
+  "social": [
+    "https://www.instagram.com/lit102fm",
+    "https://www.tiktok.com/@lit102fm",
+    "https://www.facebook.com/lit102fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f2fee0e8-10d3-423f-acad-7c1d9a0d8710"
+    "https://www.radio-browser.info/history/f2fee0e8-10d3-423f-acad-7c1d9a0d8710",
+    "https://lit102fm.com/"
   ],
   "order": 103
 }

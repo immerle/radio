@@ -8,7 +8,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/RadioX",
+    "https://www.instagram.com/RadioX",
+    "https://www.youtube.com/user/XfmOfficial"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/83bb028f-9cd6-489d-a9e0-6dc0821a071b"
+    "https://www.radio-browser.info/history/83bb028f-9cd6-489d-a9e0-6dc0821a071b",
+    "https://www.radiox.co.uk/"
   ]
 }

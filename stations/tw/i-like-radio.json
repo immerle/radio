@@ -8,8 +8,12 @@
   "languages": [
     "zh"
   ],
+  "social": [
+    "https://www.facebook.com/bccevent.fans"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/02de7db3-406a-4d19-a3ac-2c5141ec60de"
+    "https://www.radio-browser.info/history/02de7db3-406a-4d19-a3ac-2c5141ec60de",
+    "https://www.bcc.com.tw/news2_index.asp"
   ],
   "order": 106
 }

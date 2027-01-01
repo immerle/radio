@@ -5,8 +5,12 @@
   "genres": [
     "news"
   ],
+  "social": [
+    "https://www.facebook.com/Laka103.3fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d7a44dec-0230-4d61-8b3f-f669c7b90548"
+    "https://www.radio-browser.info/history/d7a44dec-0230-4d61-8b3f-f669c7b90548",
+    "https://lakafm.com/"
   ],
   "order": 104
 }

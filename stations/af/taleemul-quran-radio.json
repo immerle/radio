@@ -5,8 +5,14 @@
   "genres": [
     "religious"
   ],
+  "social": [
+    "https://www.facebook.com/Taleemulquran.Radio",
+    "https://www.youtube.com/@taleemulquranradio1125",
+    "https://x.com/taleemulquranFM"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ece971f6-279b-4e6a-ad34-372d1c083099"
+    "https://www.radio-browser.info/history/ece971f6-279b-4e6a-ad34-372d1c083099",
+    "https://www.t-quran.com/"
   ],
   "order": 106
 }

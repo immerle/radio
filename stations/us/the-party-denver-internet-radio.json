@@ -10,7 +10,15 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://x.com/ThePartyDenver",
+    "https://www.instagram.com/thepartydenver",
+    "https://www.facebook.com/thepartydenver",
+    "https://www.tiktok.com/@thepartydenver",
+    "https://www.youtube.com/@ThePartyDenver"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3d5e5654-c127-4bcd-9d8e-d51f440019d0"
+    "https://www.radio-browser.info/history/3d5e5654-c127-4bcd-9d8e-d51f440019d0",
+    "https://thepartydenver.com/"
   ]
 }

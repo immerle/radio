@@ -5,8 +5,13 @@
   "languages": [
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/cheriereunion",
+    "https://www.instagram.com/cheriefmreunion"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1745916e-dd00-41fd-9703-ba9a866661d4"
+    "https://www.radio-browser.info/history/1745916e-dd00-41fd-9703-ba9a866661d4",
+    "https://www.cheriefm.re/"
   ],
   "order": 106
 }

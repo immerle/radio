@@ -4,8 +4,14 @@
   "languages": [
     "fr"
   ],
+  "founded": 2007,
+  "wikidata": "Q3416748",
+  "wikipedia": {
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Monaco"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/dc6d7b62-7712-4f3a-bd6e-2051434c4d6f"
+    "https://www.radio-browser.info/history/dc6d7b62-7712-4f3a-bd6e-2051434c4d6f",
+    "https://www.wikidata.org/wiki/Q3416748"
   ],
   "order": 104
 }

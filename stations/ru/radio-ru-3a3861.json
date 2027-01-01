@@ -9,8 +9,16 @@
   "languages": [
     "ru"
   ],
+  "wikidata": "Q55658225",
+  "social": [
+    "https://x.com/radio_kp",
+    "https://www.facebook.com/radkp",
+    "https://www.instagram.com/radio.kp",
+    "https://www.youtube.com/channel/UCRiMhZrS2VNyHVMQjQeSU4A"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3a386176-7b44-46eb-9461-75fc96121c99"
+    "https://www.radio-browser.info/history/3a386176-7b44-46eb-9461-75fc96121c99",
+    "https://www.wikidata.org/wiki/Q55658225"
   ],
   "order": 107
 }

@@ -6,8 +6,15 @@
     "country",
     "folk"
   ],
+  "social": [
+    "https://www.facebook.com/106sertaneja",
+    "https://www.instagram.com/106sertaneja",
+    "https://x.com/106sertaneja",
+    "https://www.youtube.com/channel/UChU25uB11FeWEDrnv74-yZw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/00bc4f1d-050c-49ae-bc42-a8aaa5d0ff5b"
+    "https://www.radio-browser.info/history/00bc4f1d-050c-49ae-bc42-a8aaa5d0ff5b",
+    "https://www.106sertaneja.com.br/"
   ],
   "order": 105
 }

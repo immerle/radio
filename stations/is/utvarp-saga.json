@@ -9,8 +9,13 @@
   "languages": [
     "is"
   ],
+  "wikidata": "Q135437728",
+  "wikipedia": {
+    "is": "https://is.wikipedia.org/wiki/%C3%9Atvarp_Saga"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/4123d652-36c9-41fd-b780-238cd3717f43"
+    "https://www.radio-browser.info/history/4123d652-36c9-41fd-b780-238cd3717f43",
+    "https://www.wikidata.org/wiki/Q135437728"
   ],
   "order": 103
 }

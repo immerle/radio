@@ -9,8 +9,12 @@
     "en",
     "it"
   ],
+  "social": [
+    "https://www.youtube.com/@funkydotradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/737d604c-df80-4886-8883-538febcb4189"
+    "https://www.radio-browser.info/history/737d604c-df80-4886-8883-538febcb4189",
+    "https://funky.radio/"
   ],
   "order": 109
 }

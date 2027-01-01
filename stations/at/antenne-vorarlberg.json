@@ -2,11 +2,29 @@
   "name": "Antenne Vorarlberg",
   "streamUrl": "https://web.radio.antennevorarlberg.at/av-live?aggregator=Radioplayer",
   "homepageUrl": "https://www.antennevorarlberg.at/",
+  "description": {
+    "en": "Antenne Vorarlberg is a radio station based in Schwarzach (Austria), created in 1998. Owner: Russmedia.",
+    "fr": "Antenne Vorarlberg est une station de radio basée à Schwarzach (Autriche), créée en 1998. Propriétaire : Russmedia."
+  },
+  "city": "Schwarzach",
   "languages": [
     "de"
   ],
+  "founded": 1998,
+  "owner": "Russmedia",
+  "wikidata": "Q571909",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Antenne_Vorarlberg"
+  },
+  "social": [
+    "https://www.facebook.com/antennevorarlberg",
+    "https://www.instagram.com/antennevorarlberg",
+    "https://www.tiktok.com/@antennevorarlberg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2e70591f-d42b-4b7b-84f1-62be2871d4a4"
+    "https://www.radio-browser.info/history/2e70591f-d42b-4b7b-84f1-62be2871d4a4",
+    "https://www.wikidata.org/wiki/Q571909",
+    "https://www.antennevorarlberg.at/"
   ],
   "order": 105
 }

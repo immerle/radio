@@ -5,8 +5,12 @@
   "genres": [
     "rock"
   ],
+  "social": [
+    "https://www.instagram.com/cosquinrockradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f7077337-59d4-4b30-b95e-77d2b1295ba3"
+    "https://www.radio-browser.info/history/f7077337-59d4-4b30-b95e-77d2b1295ba3",
+    "https://cosquinrock.net/cosquin-rock-radio/"
   ],
   "order": 111
 }

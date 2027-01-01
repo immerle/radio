@@ -8,8 +8,12 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://mastodon.social/@mynoise"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4dad0ae3-720a-434e-b350-7186e4c5ea6f"
+    "https://www.radio-browser.info/history/4dad0ae3-720a-434e-b350-7186e4c5ea6f",
+    "https://mynoise.net/"
   ],
   "order": 106
 }

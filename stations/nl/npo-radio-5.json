@@ -6,11 +6,27 @@
     "oldies",
     "news"
   ],
+  "description": {
+    "en": "NPO Radio 5 is a radio station from the Netherlands, created in 1983. Owner: Stichting Nederlandse Publieke Omroep. On air: oldies, news.",
+    "fr": "NPO Radio 5 est une station de radio (Pays-Bas), créée en 1983. Propriétaire : Stichting Nederlandse Publieke Omroep. À l’antenne : rétro, info."
+  },
   "languages": [
     "nl"
   ],
+  "founded": 1983,
+  "owner": "Stichting Nederlandse Publieke Omroep",
+  "wikidata": "Q2125940",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/NPO_Radio_5",
+    "de": "https://de.wikipedia.org/wiki/NPO_Radio_5",
+    "fr": "https://fr.wikipedia.org/wiki/NPO_Radio_5",
+    "fy": "https://fy.wikipedia.org/wiki/NPO_Radio_5",
+    "id": "https://id.wikipedia.org/wiki/Radio_5_(Belanda)",
+    "nl": "https://nl.wikipedia.org/wiki/NPO_Radio_5"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/5cb448f8-1f80-4d78-bc23-ef2394378708"
+    "https://www.radio-browser.info/history/5cb448f8-1f80-4d78-bc23-ef2394378708",
+    "https://www.wikidata.org/wiki/Q2125940"
   ],
   "order": 108
 }

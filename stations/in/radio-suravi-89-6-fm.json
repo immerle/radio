@@ -2,13 +2,21 @@
   "name": "Radio Suravi 89.6 FM",
   "streamUrl": "https://dhkxi1xp7j48l.cloudfront.net/suravifmodisha.aac",
   "homepageUrl": "https://suravifm.in/",
+  "type": "broadcast",
   "genres": [
     "eclectic"
   ],
   "languages": [
     "or"
   ],
+  "frequencies": [
+    "89.6 FM"
+  ],
+  "social": [
+    "https://www.instagram.com/suravifm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5ef11ff2-b1f2-40c8-9422-4c7964b6ae07"
+    "https://www.radio-browser.info/history/5ef11ff2-b1f2-40c8-9422-4c7964b6ae07",
+    "https://suravifm.in/"
   ]
 }

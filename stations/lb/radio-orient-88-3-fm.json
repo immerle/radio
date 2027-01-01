@@ -2,6 +2,7 @@
   "name": "Radio Orient 88.3 FM",
   "streamUrl": "https://streams.radiomast.io/69a2563f-dc86-4b76-a823-a4c314b08bdf?referer=onlineradiobox",
   "homepageUrl": "https://radioorient.live/",
+  "type": "broadcast",
   "genres": [
     "news",
     "sports",
@@ -9,6 +10,9 @@
   ],
   "languages": [
     "ar"
+  ],
+  "frequencies": [
+    "88.3 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/c9950cf9-3f09-4077-8795-a885c49bc73c"

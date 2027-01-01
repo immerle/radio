@@ -6,7 +6,24 @@
     "indie",
     "rock"
   ],
+  "languages": [
+    "pl"
+  ],
+  "founded": 2004,
+  "wikidata": "Q11697128",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Eska_Rock",
+    "pl": "https://pl.wikipedia.org/wiki/Eska_Rock"
+  },
+  "social": [
+    "https://www.youtube.com/user/eskarockpl",
+    "https://www.facebook.com/eskarock",
+    "https://www.instagram.com/eska_rock",
+    "https://www.tiktok.com/@eska_rock"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5c35f5b9-094d-4440-92d7-f4f21d1d7105"
+    "https://www.radio-browser.info/history/5c35f5b9-094d-4440-92d7-f4f21d1d7105",
+    "https://www.wikidata.org/wiki/Q11697128",
+    "https://www.eskarock.pl/"
   ]
 }

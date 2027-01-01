@@ -9,8 +9,14 @@
   "languages": [
     "pt"
   ],
+  "social": [
+    "https://x.com/rnangola",
+    "https://www.instagram.com/rnangola",
+    "https://www.facebook.com/rnangola"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c46c828d-aafa-492b-99da-bbe631bfc3b3"
+    "https://www.radio-browser.info/history/c46c828d-aafa-492b-99da-bbe631bfc3b3",
+    "https://rna.ao/rna.ao/radiochanels/radio-cacuaco/"
   ],
   "order": 104
 }

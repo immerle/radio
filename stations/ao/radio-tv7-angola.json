@@ -9,8 +9,14 @@
   "languages": [
     "pt"
   ],
+  "social": [
+    "https://www.instagram.com/j.m.gomesfilhos",
+    "https://www.youtube.com/@radiotv7angola",
+    "https://www.tiktok.com/@j.m.gomes.filhosl"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6bf449ff-7f63-4c28-843a-8793e114553b"
+    "https://www.radio-browser.info/history/6bf449ff-7f63-4c28-843a-8793e114553b",
+    "https://zeno.fm/radio/radio-tv7-angola-qdvx/"
   ],
   "order": 107
 }

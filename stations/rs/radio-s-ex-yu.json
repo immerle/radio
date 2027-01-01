@@ -9,8 +9,12 @@
   "languages": [
     "sr"
   ],
+  "social": [
+    "https://www.facebook.com/nacionalniradios"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/96feee92-485f-4f55-ac86-4f398f148fdc"
+    "https://www.radio-browser.info/history/96feee92-485f-4f55-ac86-4f398f148fdc",
+    "https://www.radios.rs/digitalni-radio/10/ex-yu"
   ],
   "order": 103
 }

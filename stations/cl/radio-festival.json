@@ -2,8 +2,21 @@
   "name": "Radio Festival",
   "streamUrl": "https://stream.festival.cl/1",
   "homepageUrl": "https://www.radiofestival.cl/",
+  "wikidata": "Q6096335",
+  "wikipedia": {
+    "es": "https://es.wikipedia.org/wiki/Radio_Festival"
+  },
+  "social": [
+    "https://x.com/radio_festival",
+    "https://www.facebook.com/radiofestivaloficial",
+    "https://www.instagram.com/radio_festival",
+    "https://www.tiktok.com/@radio_festival",
+    "https://www.youtube.com/@apuntesyviajesTV"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cf49f127-eaf1-41b4-a56c-8323be81e051"
+    "https://www.radio-browser.info/history/cf49f127-eaf1-41b4-a56c-8323be81e051",
+    "https://www.wikidata.org/wiki/Q6096335",
+    "https://www.radiofestival.cl/"
   ],
   "order": 106
 }

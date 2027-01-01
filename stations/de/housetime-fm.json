@@ -10,7 +10,14 @@
   "languages": [
     "de"
   ],
+  "wikidata": "Q141714280",
+  "social": [
+    "https://www.facebook.com/HouseTimeFM",
+    "https://www.instagram.com/housetime.fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/960ed525-0601-11e8-ae97-52543be04c81"
+    "https://www.radio-browser.info/history/960ed525-0601-11e8-ae97-52543be04c81",
+    "https://www.wikidata.org/wiki/Q141714280",
+    "https://housetime.fm/"
   ]
 }

@@ -7,11 +7,29 @@
     "pop",
     "rock"
   ],
+  "description": {
+    "en": "Radio City is a radio station based in Helsinki (Finland), created in 1985. Owner: Bauer Media Finland. On air: hits, pop, rock.",
+    "fr": "Radio City est une station de radio basée à Helsinki (Finlande), créée en 1985. Propriétaire : Bauer Media Finland. À l’antenne : hits, pop, rock."
+  },
+  "city": "Helsinki",
   "languages": [
     "fi"
   ],
+  "founded": 1985,
+  "owner": "Bauer Media Finland",
+  "wikidata": "Q18693307",
+  "wikipedia": {
+    "fi": "https://fi.wikipedia.org/wiki/Radio_City"
+  },
+  "social": [
+    "https://www.facebook.com/radiocitysuomi",
+    "https://x.com/radiocitysuomi",
+    "https://www.instagram.com/radiocitysuomi"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/675970e4-ead1-4129-a680-1e7b64c96ecb"
+    "https://www.radio-browser.info/history/675970e4-ead1-4129-a680-1e7b64c96ecb",
+    "https://www.wikidata.org/wiki/Q18693307",
+    "https://radioplay.fi/radio-city"
   ],
   "order": 107
 }

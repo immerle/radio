@@ -6,11 +6,17 @@
     "oldies",
     "pop"
   ],
+  "city": "Oslo",
   "languages": [
     "no"
   ],
+  "wikidata": "Q47306804",
+  "wikipedia": {
+    "no": "https://no.wikipedia.org/wiki/P7_Klem"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/d915596f-84e2-499f-9844-ed7e60c03a93"
+    "https://www.radio-browser.info/history/d915596f-84e2-499f-9844-ed7e60c03a93",
+    "https://www.wikidata.org/wiki/Q47306804"
   ],
   "order": 107
 }

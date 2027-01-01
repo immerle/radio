@@ -9,8 +9,20 @@
   "languages": [
     "en"
   ],
+  "owner": "Global",
+  "wikidata": "Q5098992",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Smooth_Chill"
+  },
+  "social": [
+    "https://www.facebook.com/smoothchill",
+    "https://www.instagram.com/smoothchill",
+    "https://www.youtube.com/user/SmoothRadioNetwork"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/478fd7f4-dc36-11e9-a8ba-52543be04c81"
+    "https://www.radio-browser.info/history/478fd7f4-dc36-11e9-a8ba-52543be04c81",
+    "https://www.wikidata.org/wiki/Q5098992",
+    "https://www.smoothradio.com/chill/"
   ],
   "order": 107
 }

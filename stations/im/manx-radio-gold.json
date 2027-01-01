@@ -9,8 +9,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/ManxRadioGold",
+    "https://www.instagram.com/manxradiogold"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/75c31530-8e90-489b-bc64-ceba6f46574c"
+    "https://www.radio-browser.info/history/75c31530-8e90-489b-bc64-ceba6f46574c",
+    "https://gold.manxradio.com/"
   ],
   "order": 101
 }

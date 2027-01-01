@@ -2,6 +2,9 @@
   "name": "Wonder 80's",
   "streamUrl": "https://80.streeemer.com/listen/80s/radio.mp3",
   "homepageUrl": "https://mytuner-radio.com/radio/wonder-80s-492680/",
+  "genres": [
+    "oldies"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/69157655-60d8-4a46-8088-764482b9eb73"
   ],

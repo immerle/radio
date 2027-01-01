@@ -10,8 +10,17 @@
   "languages": [
     "es"
   ],
+  "owner": "Caracol Radio",
+  "wikidata": "Q9023852",
+  "wikipedia": {
+    "es": "https://es.wikipedia.org/wiki/Los_40_(Colombia)"
+  },
+  "social": [
+    "https://www.instagram.com/40colombia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/bb03737b-2116-42c3-ae23-81de72bbf729"
+    "https://www.radio-browser.info/history/bb03737b-2116-42c3-ae23-81de72bbf729",
+    "https://www.wikidata.org/wiki/Q9023852"
   ],
   "order": 106
 }

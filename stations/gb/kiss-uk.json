@@ -7,11 +7,29 @@
     "hiphop",
     "hits"
   ],
+  "description": {
+    "en": "KISS (UK) is a radio station from the United Kingdom, created in 1985. Owner: Bauer Media Audio UK. On air: dance, hip-hop, hits.",
+    "fr": "KISS (UK) est une station de radio (Royaume-Uni), créée en 1985. Propriétaire : Bauer Media Audio UK. À l’antenne : dance, hip-hop, hits."
+  },
   "languages": [
     "en"
   ],
+  "founded": 1985,
+  "owner": "Bauer Media Audio UK",
+  "wikidata": "Q6416895",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Kiss_(UK_radio_station)"
+  },
+  "social": [
+    "https://www.facebook.com/playkissuk",
+    "https://www.instagram.com/playkissuk",
+    "https://x.com/playkissuk",
+    "https://www.tiktok.com/@playkissuk"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c781e30d-aa66-42ff-a83e-07451feaecd1"
+    "https://www.radio-browser.info/history/c781e30d-aa66-42ff-a83e-07451feaecd1",
+    "https://www.wikidata.org/wiki/Q6416895",
+    "https://www.hellorayo.co.uk/kiss"
   ],
   "order": 106
 }

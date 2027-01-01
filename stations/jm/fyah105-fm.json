@@ -2,8 +2,14 @@
   "name": "Fyah105 FM",
   "streamUrl": "https://play.radioking.io/fyah105-fm/514601",
   "homepageUrl": "https://fyah105.com/",
+  "social": [
+    "https://www.instagram.com/fyah105",
+    "https://www.facebook.com/Fyah105",
+    "https://x.com/fyah105"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b7a77482-6106-4d9b-a442-9e9219c4ac07"
+    "https://www.radio-browser.info/history/b7a77482-6106-4d9b-a442-9e9219c4ac07",
+    "https://fyah105.com/"
   ],
   "order": 103
 }

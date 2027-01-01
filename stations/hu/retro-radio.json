@@ -7,11 +7,28 @@
     "pop",
     "rock"
   ],
+  "description": {
+    "en": "Retro Rádió is a radio station from Hungary, created in 2017. Owner: Central European Press and Media Foundation. On air: oldies, pop, rock.",
+    "fr": "Retro Rádió est une station de radio (Hongrie), créée en 2017. Propriétaire : Central European Press and Media Foundation. À l’antenne : rétro, pop, rock."
+  },
   "languages": [
     "hu"
   ],
+  "founded": 2017,
+  "owner": "Central European Press and Media Foundation",
+  "wikidata": "Q56388358",
+  "wikipedia": {
+    "hu": "https://hu.wikipedia.org/wiki/Retro_R%C3%A1di%C3%B3",
+    "sr": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B5%D1%82%D1%80%D0%BE_%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE_%D0%9C%D0%B0%D1%92%D0%B0%D1%80%D1%81%D0%BA%D0%B0"
+  },
+  "social": [
+    "https://www.facebook.com/retroradiomagyarorszag",
+    "https://www.instagram.com/retroradiomagyarorszag",
+    "https://www.youtube.com/channel/UCV__cUheDcCtjEikCwXX86A"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/98b22cd2-0ec8-4bb1-a5f6-f168de7548b5"
+    "https://www.radio-browser.info/history/98b22cd2-0ec8-4bb1-a5f6-f168de7548b5",
+    "https://www.wikidata.org/wiki/Q56388358"
   ],
   "order": 101
 }

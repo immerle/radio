@@ -11,8 +11,12 @@
     "bg",
     "la"
   ],
+  "social": [
+    "https://www.facebook.com/vaticannews.bg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/13f4519e-6923-4013-a21f-6d3cac828d22"
+    "https://www.radio-browser.info/history/13f4519e-6923-4013-a21f-6d3cac828d22",
+    "https://www.vaticannews.va/bg.html"
   ],
   "order": 107
 }

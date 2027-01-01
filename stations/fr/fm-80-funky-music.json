@@ -2,7 +2,12 @@
   "name": "FM 80 FUNKY MUSIC",
   "streamUrl": "https://play.radioking.io/fm80funkymusic/523739",
   "homepageUrl": "https://www.fm80.fr/",
+  "social": [
+    "https://www.facebook.com/fm80funkymusicradio",
+    "https://www.instagram.com/fm80funkymusicradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9acf48e5-8acb-45d3-bbf1-75a3f637c218"
+    "https://www.radio-browser.info/history/9acf48e5-8acb-45d3-bbf1-75a3f637c218",
+    "https://www.fm80.fr/"
   ]
 }

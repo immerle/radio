@@ -6,10 +6,25 @@
     "oldies",
     "rock"
   ],
+  "description": {
+    "en": "NDR 1 Niedersachsen is a radio station from Germany, created in 1981. Owner: Norddeutscher Rundfunk. On air: oldies, rock.",
+    "fr": "NDR 1 Niedersachsen est une station de radio (Allemagne), créée en 1981. Propriétaire : Norddeutscher Rundfunk. À l’antenne : rétro, rock."
+  },
   "languages": [
     "de"
   ],
+  "founded": 1981,
+  "owner": "Norddeutscher Rundfunk",
+  "wikidata": "Q1959976",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/NDR_1_Niedersachsen",
+    "de": "https://de.wikipedia.org/wiki/NDR_1_Niedersachsen",
+    "es": "https://es.wikipedia.org/wiki/NDR_1_Niedersachsen",
+    "fr": "https://fr.wikipedia.org/wiki/NDR_1_Niedersachsen",
+    "pl": "https://pl.wikipedia.org/wiki/NDR_1_Niedersachsen"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/b6240170-f81f-4fc7-9183-5f9ebbe8b8d8"
+    "https://www.radio-browser.info/history/b6240170-f81f-4fc7-9183-5f9ebbe8b8d8",
+    "https://www.wikidata.org/wiki/Q1959976"
   ]
 }

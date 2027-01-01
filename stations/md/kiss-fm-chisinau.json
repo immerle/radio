@@ -8,8 +8,15 @@
   "languages": [
     "ro"
   ],
+  "social": [
+    "https://www.facebook.com/kissfmchisinau",
+    "https://www.instagram.com/kissfmchisinau",
+    "https://www.youtube.com/channel/UCuZ3aE_wt_2fXjMDKFHWPTQ",
+    "https://www.tiktok.com/@kissfmchisinau"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0280d853-bec5-40f2-895f-77746e2b0b38"
+    "https://www.radio-browser.info/history/0280d853-bec5-40f2-895f-77746e2b0b38",
+    "https://www.kissfm.md/"
   ],
   "order": 108
 }

@@ -2,8 +2,12 @@
   "name": "Sleep Radio",
   "streamUrl": "https://cast4.my-control-panel.com/proxy/sleeprad/stream?1721309187745",
   "homepageUrl": "https://www.sleepradio.co.nz/listen",
+  "social": [
+    "https://www.facebook.com/sleepradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a8fa8771-648a-4b70-8ee6-5994b8b2a315"
+    "https://www.radio-browser.info/history/a8fa8771-648a-4b70-8ee6-5994b8b2a315",
+    "https://www.sleepradio.co.nz/listen"
   ],
   "order": 104
 }

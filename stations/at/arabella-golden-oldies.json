@@ -5,8 +5,13 @@
   "genres": [
     "oldies"
   ],
+  "social": [
+    "https://www.instagram.com/radio.arabella",
+    "https://www.facebook.com/radioarabella"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2ce5de5b-01c0-4359-91d7-891f7c0d6bcc"
+    "https://www.radio-browser.info/history/2ce5de5b-01c0-4359-91d7-891f7c0d6bcc",
+    "https://arabella.at/"
   ],
   "order": 111
 }

@@ -5,8 +5,12 @@
   "languages": [
     "jv"
   ],
+  "social": [
+    "https://www.facebook.com/mettaswara"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/30ba9673-6034-40ff-966d-b8a8b3da2536"
+    "https://www.radio-browser.info/history/30ba9673-6034-40ff-966d-b8a8b3da2536",
+    "https://mettaswara.com/"
   ],
   "order": 104
 }

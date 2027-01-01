@@ -2,12 +2,19 @@
   "name": "Radio Vision 2000",
   "streamUrl": "https://studio.sitegenial.com:7004/stream",
   "homepageUrl": "https://studio.sitegenial.com/",
+  "city": "Port-au-Prince",
   "languages": [
     "fr",
     "ht"
   ],
+  "wikidata": "Q25002096",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Vision_2000",
+    "af": "https://af.wikipedia.org/wiki/Radio_Vision_2000"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/b338d10d-ed68-4a4f-8a29-89295a930cf7"
+    "https://www.radio-browser.info/history/b338d10d-ed68-4a4f-8a29-89295a930cf7",
+    "https://www.wikidata.org/wiki/Q25002096"
   ],
   "order": 107
 }

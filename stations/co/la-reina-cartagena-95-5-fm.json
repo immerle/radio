@@ -2,11 +2,15 @@
   "name": "La Reina Cartagena 95.5 FM",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RNA_CARTAGENAAAC.aac",
   "homepageUrl": "https://lareinadelvallenato.co/",
+  "type": "broadcast",
   "genres": [
     "latin"
   ],
   "languages": [
     "es"
+  ],
+  "frequencies": [
+    "95.5 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/4f1a51e6-429a-4e70-95a7-3895f215b459"

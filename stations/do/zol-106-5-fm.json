@@ -2,6 +2,7 @@
   "name": "Zol 106.5 FM",
   "streamUrl": "https://stream.zeno.fm/w6x7q7dtpy5tv",
   "homepageUrl": "https://zolfm.com/",
+  "type": "broadcast",
   "genres": [
     "news",
     "talk"
@@ -9,8 +10,18 @@
   "languages": [
     "es"
   ],
+  "frequencies": [
+    "106.5 FM"
+  ],
+  "social": [
+    "https://www.instagram.com/zol1065fm",
+    "https://www.facebook.com/zolfm",
+    "https://x.com/zolfm1065",
+    "https://www.youtube.com/user/zolfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5c8131f3-325a-4a62-86e8-91700cac20e2"
+    "https://www.radio-browser.info/history/5c8131f3-325a-4a62-86e8-91700cac20e2",
+    "https://zolfm.com/"
   ],
   "order": 105
 }

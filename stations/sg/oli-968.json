@@ -2,11 +2,30 @@
   "name": "OLI 968",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac",
   "homepageUrl": "https://www.melisten.sg/radio/oli-968",
+  "description": {
+    "en": "OLI 968 is a radio station from Singapore, created in 1965. Owner: Mediacorp.",
+    "fr": "OLI 968 est une station de radio (Singapour), créée en 1965. Propriétaire : Mediacorp."
+  },
   "languages": [
     "ta"
   ],
+  "founded": 1965,
+  "owner": "Mediacorp",
+  "wikidata": "Q7086756",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Oli968",
+    "ta": "https://ta.wikipedia.org/wiki/%E0%AE%92%E0%AE%B2%E0%AE%BF_96.8"
+  },
+  "social": [
+    "https://x.com/oli968FM",
+    "https://www.facebook.com/Oli96.8FM",
+    "https://www.instagram.com/oli968fm",
+    "https://www.youtube.com/channel/UCglb17ibIJLuwT1pNf0tZ1Q"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ca8099de-1d34-424b-8a52-a1ee99ae6f4e"
+    "https://www.radio-browser.info/history/ca8099de-1d34-424b-8a52-a1ee99ae6f4e",
+    "https://www.wikidata.org/wiki/Q7086756",
+    "https://www.melisten.sg/radio/oli-968"
   ],
   "order": 111
 }

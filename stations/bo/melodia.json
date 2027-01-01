@@ -5,8 +5,14 @@
   "genres": [
     "eclectic"
   ],
+  "social": [
+    "https://www.facebook.com/radiomelodia991",
+    "https://www.instagram.com/radiomelodia.fm",
+    "https://www.tiktok.com/@radiomelodia.fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6fce0a09-e859-40d1-9cf0-7db0046dc708"
+    "https://www.radio-browser.info/history/6fce0a09-e859-40d1-9cf0-7db0046dc708",
+    "https://radiomelodia.fm/"
   ],
   "order": 103
 }

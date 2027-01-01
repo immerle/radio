@@ -7,8 +7,12 @@
     "en",
     "es"
   ],
+  "social": [
+    "https://www.youtube.com/@amazingmonaco"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d6cd102a-c782-4114-99d1-ce83501ae67c"
+    "https://www.radio-browser.info/history/d6cd102a-c782-4114-99d1-ce83501ae67c",
+    "https://www.thesoundofmonaco.com/"
   ],
   "order": 102
 }

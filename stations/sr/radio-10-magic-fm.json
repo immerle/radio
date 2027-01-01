@@ -2,8 +2,15 @@
   "name": "Radio 10 Magic FM",
   "streamUrl": "https://s5.radio.co/s85a633f73/listen",
   "homepageUrl": "https://www.radio10.sr/",
+  "city": "Paramaribo",
+  "wikidata": "Q7280569",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_10_(Suriname)",
+    "nl": "https://nl.wikipedia.org/wiki/Radio_10_Magic_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/95a9b1b1-548c-41ce-8001-bc4e5be30ddc"
+    "https://www.radio-browser.info/history/95a9b1b1-548c-41ce-8001-bc4e5be30ddc",
+    "https://www.wikidata.org/wiki/Q7280569"
   ],
   "order": 102
 }

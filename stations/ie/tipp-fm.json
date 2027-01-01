@@ -5,13 +5,20 @@
   "genres": [
     "news"
   ],
+  "city": "Clonmel",
   "languages": [
     "en",
     "ga",
     "gd"
   ],
+  "wikidata": "Q7808857",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Tipp_FM",
+    "ga": "https://ga.wikipedia.org/wiki/Tipp_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/dc799d91-c6d6-4c8d-87c1-3e06e87c50df"
+    "https://www.radio-browser.info/history/dc799d91-c6d6-4c8d-87c1-3e06e87c50df",
+    "https://www.wikidata.org/wiki/Q7808857"
   ],
   "order": 114
 }

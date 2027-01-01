@@ -2,10 +2,30 @@
   "name": "THR Gegar",
   "streamUrl": "https://stream.rcs.revma.com/5k0z5ssbv4uvv",
   "homepageUrl": "https://gegar.my/",
+  "description": {
+    "en": "THR Gegar is a radio station based in Kuala Lumpur (Malaysia). Owner: Astro Malaysia Holdings.",
+    "fr": "THR Gegar est une station de radio basée à Kuala Lumpur (Malaisie). Propriétaire : Astro Malaysia Holdings."
+  },
+  "city": "Kuala Lumpur",
   "languages": [
     "ms"
   ],
+  "owner": "Astro Malaysia Holdings",
+  "wikidata": "Q31187044",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/THR_Gegar",
+    "ms": "https://ms.wikipedia.org/wiki/THR_Gegar"
+  },
+  "social": [
+    "https://x.com/gegar_my",
+    "https://www.facebook.com/GEGAR",
+    "https://www.instagram.com/gegar.my",
+    "https://www.youtube.com/c/gegarmy",
+    "https://www.tiktok.com/@thrgegar.my"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6ee6206e-8da2-43f4-8734-32f27962b58d"
+    "https://www.radio-browser.info/history/6ee6206e-8da2-43f4-8734-32f27962b58d",
+    "https://www.wikidata.org/wiki/Q31187044",
+    "https://gegar.my/"
   ]
 }

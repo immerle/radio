@@ -2,6 +2,7 @@
   "name": "Agoo 96.9 FM",
   "streamUrl": "https://agoofm-atunwadigital.streamguys1.com/agoofm",
   "homepageUrl": "https://www.facebook.com/agoofm/",
+  "type": "broadcast",
   "genres": [
     "news",
     "sports",
@@ -11,8 +12,15 @@
     "ak",
     "en"
   ],
+  "frequencies": [
+    "96.9 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/agoofm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3d877738-b7e4-4c01-8ef4-476c8a0562c6"
+    "https://www.radio-browser.info/history/3d877738-b7e4-4c01-8ef4-476c8a0562c6",
+    "https://www.facebook.com/agoofm/"
   ],
   "order": 106
 }

@@ -1,6 +1,9 @@
 {
   "name": "Mastermix Eurodance 90s",
   "streamUrl": "https://stream.zeno.fm/fttnyrzpujjtv",
+  "genres": [
+    "oldies"
+  ],
   "languages": [
     "es"
   ],

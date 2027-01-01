@@ -2,8 +2,20 @@
   "name": "Radios Nostalgia 96.3FM (רדיוס נוסטלגי)",
   "streamUrl": "https://cdna.streamgates.net/radios-audio/Nostalgia_963fm/icecast.audio",
   "homepageUrl": "https://www.963fm.co.il/",
+  "type": "broadcast",
+  "description": {
+    "en": "Radios Nostalgia 96.3FM (רדיוס נוסטלגי) is a radio station based in Rosh HaAyin (Israel). Owner: David Ben Basat.",
+    "fr": "Radios Nostalgia 96.3FM (רדיוס נוסטלגי) est une station de radio basée à Rosh HaAyin (Israël). Propriétaire : David Ben Basat."
+  },
+  "city": "Rosh HaAyin",
+  "owner": "David Ben Basat",
+  "frequencies": [
+    "96.3 FM"
+  ],
+  "wikidata": "Q140547098",
   "sources": [
-    "https://www.radio-browser.info/history/d60c0b3d-d41e-46c1-9bdd-593bd811881b"
+    "https://www.radio-browser.info/history/d60c0b3d-d41e-46c1-9bdd-593bd811881b",
+    "https://www.wikidata.org/wiki/Q140547098"
   ],
   "order": 106
 }

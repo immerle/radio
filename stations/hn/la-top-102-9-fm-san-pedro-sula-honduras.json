@@ -2,12 +2,16 @@
   "name": "La Top 102.9 FM - San Pedro Sula, Honduras",
   "streamUrl": "https://us9.maindigitalstream.com/ssl/latop102",
   "homepageUrl": "https://www.latop.hn/",
+  "type": "broadcast",
   "genres": [
     "reggae",
     "latin"
   ],
   "languages": [
     "es"
+  ],
+  "frequencies": [
+    "102.9 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/dd96c72f-3fbd-4bf7-b332-3882cc69bd6d"

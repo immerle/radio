@@ -2,8 +2,15 @@
   "name": "100.7 My FM Bataan",
   "streamUrl": "https://stream.zeno.fm/vvsqe5qk7yzuv",
   "homepageUrl": "http://myfmbataan.weebly.com/",
+  "type": "broadcast",
   "genres": [
     "hits"
+  ],
+  "frequencies": [
+    "100.7 FM"
+  ],
+  "social": [
+    "https://x.com/myfmradiobataan"
   ],
   "sources": [
     "https://www.radio-browser.info/history/f1337fe3-f3b3-47dc-b9ef-5c532ee6dfcc"

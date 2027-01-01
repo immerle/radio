@@ -1,6 +1,9 @@
 {
   "name": "80s BYLGJAN",
   "streamUrl": "https://icecast.visir.is/orb80s.aac",
+  "genres": [
+    "oldies"
+  ],
   "languages": [
     "is"
   ],

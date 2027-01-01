@@ -9,8 +9,12 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radiotizifm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c6c77aaf-e899-463d-a9f5-a556180a4f82"
+    "https://www.radio-browser.info/history/c6c77aaf-e899-463d-a9f5-a556180a4f82",
+    "https://my.radioalgerie.dz/ar/tizi-ouzou"
   ],
   "order": 108
 }

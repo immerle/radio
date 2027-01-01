@@ -8,8 +8,12 @@
   "languages": [
     "hi"
   ],
+  "social": [
+    "https://www.youtube.com/@radiohotstar"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/db96d521-d1cf-4ce0-8044-e67566361400"
+    "https://www.radio-browser.info/history/db96d521-d1cf-4ce0-8044-e67566361400",
+    "https://radiohotstar.com/"
   ],
   "order": 110
 }

@@ -5,8 +5,20 @@
   "languages": [
     "it"
   ],
+  "wikidata": "Q16594152",
+  "wikipedia": {
+    "it": "https://it.wikipedia.org/wiki/Radio_Zeta"
+  },
+  "social": [
+    "https://www.instagram.com/RadioZetaOf",
+    "https://www.tiktok.com/@radiozeta",
+    "https://www.facebook.com/radiozeta.it",
+    "https://www.youtube.com/channel/UC0mwtEXzsduT3a9R_Ajyrfg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a6732a49-cd93-4211-8d2a-2f502ae57d91"
+    "https://www.radio-browser.info/history/a6732a49-cd93-4211-8d2a-2f502ae57d91",
+    "https://www.wikidata.org/wiki/Q16594152",
+    "https://radiozeta.rtl.it/"
   ],
   "order": 115
 }

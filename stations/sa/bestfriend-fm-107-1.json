@@ -2,8 +2,12 @@
   "name": "Bestfriend FM 107.1",
   "streamUrl": "https://stream-47.zeno.fm/ewvmpjn7kultv",
   "homepageUrl": "https://www.bestfriendfm.com/",
+  "type": "broadcast",
   "genres": [
     "eclectic"
+  ],
+  "frequencies": [
+    "107.1 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/c6ced7ca-e29f-4d8d-9ad1-c44c66893e04"

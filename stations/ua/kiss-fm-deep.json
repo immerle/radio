@@ -2,8 +2,16 @@
   "name": "Kiss FM Deep",
   "streamUrl": "https://online.kissfm.ua/KissFM_Deep",
   "homepageUrl": "https://www.kissfm.ua/",
+  "social": [
+    "https://www.facebook.com/kissfmua",
+    "https://www.instagram.com/kissfm_ua",
+    "https://www.tiktok.com/@kissfm.ua",
+    "https://www.youtube.com/user/TheKissfmUkraine",
+    "https://www.threads.net/@kissfm_ua"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d813e74b-48dd-4ef5-b842-b6bf11c759cf"
+    "https://www.radio-browser.info/history/d813e74b-48dd-4ef5-b842-b6bf11c759cf",
+    "https://www.kissfm.ua/"
   ],
   "order": 103
 }

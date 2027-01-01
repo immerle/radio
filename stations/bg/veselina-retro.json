@@ -6,11 +6,30 @@
     "folk",
     "oldies"
   ],
+  "description": {
+    "en": "Veselina Retro is a radio station from Bulgaria, created in 1992. Owner: Nova Broadcasting Group. On air: folk, oldies.",
+    "fr": "Veselina Retro est une station de radio (Bulgarie), créée en 1992. Propriétaire : Nova Broadcasting Group. À l’antenne : folk, rétro."
+  },
   "languages": [
     "bg"
   ],
+  "founded": 1992,
+  "owner": "Nova Broadcasting Group",
+  "wikidata": "Q12275168",
+  "wikipedia": {
+    "bg": "https://bg.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%B8%D0%BD%D0%B0_(%D1%80%D0%B0%D0%B4%D0%B8%D0%BE)",
+    "pl": "https://pl.wikipedia.org/wiki/Weselina_(radio)",
+    "ro": "https://ro.wikipedia.org/wiki/Veselina_(radio)"
+  },
+  "social": [
+    "https://www.facebook.com/radioveselina",
+    "https://www.instagram.com/radio.veselina",
+    "https://www.tiktok.com/@radio.veselina"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/06b00648-7a02-4a6c-855f-423c008f3185"
+    "https://www.radio-browser.info/history/06b00648-7a02-4a6c-855f-423c008f3185",
+    "https://www.wikidata.org/wiki/Q12275168",
+    "https://www.radioveselina.bg/"
   ],
   "order": 105
 }

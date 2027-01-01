@@ -2,8 +2,14 @@
   "name": "Radio Yanosik",
   "streamUrl": "https://stream.rcs.revma.com/7vhveccrnquvv",
   "homepageUrl": "https://radioyanosik.pl/",
+  "social": [
+    "https://www.facebook.com/radioyanosik",
+    "https://www.instagram.com/radio_yanosik",
+    "https://www.tiktok.com/@radio.yanosik"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1da3514f-0a3e-499a-ba26-9b5227e7f6e7"
+    "https://www.radio-browser.info/history/1da3514f-0a3e-499a-ba26-9b5227e7f6e7",
+    "https://radioyanosik.pl/"
   ],
   "order": 112
 }

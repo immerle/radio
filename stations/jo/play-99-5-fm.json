@@ -2,16 +2,34 @@
   "name": "Play 99.5 FM",
   "streamUrl": "https://play995.radioca.st//stream",
   "homepageUrl": "http://play.jo/",
+  "type": "broadcast",
   "genres": [
     "dance",
     "hiphop",
     "pop"
   ],
+  "city": "Amman",
   "languages": [
     "en"
   ],
+  "frequencies": [
+    "99.5 FM"
+  ],
+  "wikidata": "Q7203000",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Play_99.5_FM",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%A7%D9%8A_99.5_%D8%A5%D9%81_%D8%A5%D9%85",
+    "he": "https://he.wikipedia.org/wiki/%D7%A4%D7%9C%D7%99%D7%99_99.5"
+  },
+  "social": [
+    "https://x.com/Play995",
+    "https://www.facebook.com/Play995",
+    "https://www.instagram.com/play995",
+    "https://www.youtube.com/channel/UCQ-APMM4LuH8EJZZzCf2xQg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/93c7e739-35d5-4a08-b95f-c3a2b37c21d1"
+    "https://www.radio-browser.info/history/93c7e739-35d5-4a08-b95f-c3a2b37c21d1",
+    "https://www.wikidata.org/wiki/Q7203000"
   ],
   "order": 109
 }

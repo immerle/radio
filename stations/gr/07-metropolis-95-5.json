@@ -2,8 +2,14 @@
   "name": "07.Metropolis 95.5",
   "streamUrl": "https://metromedia.live24.gr/metropolis955thess",
   "homepageUrl": "https://www.metrosport.gr/radio",
+  "social": [
+    "https://www.facebook.com/Metropolis955",
+    "https://www.instagram.com/metropolis955",
+    "https://www.youtube.com/user/Metropolis955"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2a604c6e-2b92-4379-addb-5a6acbe24b37"
+    "https://www.radio-browser.info/history/2a604c6e-2b92-4379-addb-5a6acbe24b37",
+    "https://www.metrosport.gr/radio"
   ],
   "order": 114
 }

@@ -8,8 +8,15 @@
   "languages": [
     "it"
   ],
+  "social": [
+    "https://www.instagram.com/djossoradio",
+    "https://www.tiktok.com/@djossoradio",
+    "https://www.facebook.com/djossoradio",
+    "https://www.youtube.com/@DjOssoofficial"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1b1878aa-073f-4279-8e74-9d0d2e07723c"
+    "https://www.radio-browser.info/history/1b1878aa-073f-4279-8e74-9d0d2e07723c",
+    "https://www.djossoradio.it/"
   ],
   "order": 114
 }

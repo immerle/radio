@@ -2,6 +2,7 @@
   "name": "104.1 FM Redentor",
   "streamUrl": "https://livestreamcdn.net:2000/stream/Redentor104.1FM/stream",
   "homepageUrl": "https://facebook.com/104.1Redentor",
+  "type": "broadcast",
   "genres": [
     "religious"
   ],
@@ -9,8 +10,15 @@
     "en",
     "es"
   ],
+  "frequencies": [
+    "104.1 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/104.1Redentor"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d14750f8-9bbf-45c7-bf9a-3315e10db893"
+    "https://www.radio-browser.info/history/d14750f8-9bbf-45c7-bf9a-3315e10db893",
+    "https://facebook.com/104.1Redentor"
   ],
   "order": 106
 }

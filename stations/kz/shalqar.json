@@ -5,8 +5,14 @@
   "languages": [
     "kk"
   ],
+  "social": [
+    "https://www.youtube.com/channel/UCt3hGpEbA3jZ2OyMESzZtIA",
+    "https://www.facebook.com/qazaqradiosy",
+    "https://www.instagram.com/qazradio.fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/21745b17-764e-471a-ae34-5f92c88e7e34"
+    "https://www.radio-browser.info/history/21745b17-764e-471a-ae34-5f92c88e7e34",
+    "https://qazradio.fm/"
   ],
   "order": 106
 }

@@ -7,8 +7,13 @@
     "dance",
     "electronic"
   ],
+  "social": [
+    "https://mastodon.social/@intamixx",
+    "https://www.instagram.com/intamixx"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8c45fcc8-a9fe-4e07-9a53-67b6a2a1fc76"
+    "https://www.radio-browser.info/history/8c45fcc8-a9fe-4e07-9a53-67b6a2a1fc76",
+    "https://80s.intamixx.uk/"
   ],
   "order": 115
 }

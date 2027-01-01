@@ -9,8 +9,12 @@
     "en",
     "ig"
   ],
+  "social": [
+    "https://www.facebook.com/credo.fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/04185e68-7262-42c3-9956-482574f141b8"
+    "https://www.radio-browser.info/history/04185e68-7262-42c3-9956-482574f141b8",
+    "https://on.voha-radio.com.ng/"
   ],
   "order": 111
 }

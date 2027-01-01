@@ -7,8 +7,12 @@
     "en",
     "es"
   ],
+  "social": [
+    "https://www.youtube.com/@get-radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/332e85bc-1ee3-4f39-bfaa-1c680ec2a99e"
+    "https://www.radio-browser.info/history/332e85bc-1ee3-4f39-bfaa-1c680ec2a99e",
+    "https://get-radio.sipout.ai/?wave=newyear"
   ],
   "order": 103
 }

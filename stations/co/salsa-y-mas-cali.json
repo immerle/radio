@@ -9,8 +9,12 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/salsaymascali"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/88685cb8-aa55-488c-8227-d97e2cd125b1"
+    "https://www.radio-browser.info/history/88685cb8-aa55-488c-8227-d97e2cd125b1",
+    "https://www.facebook.com/salsaymascali/?_rdc=1"
   ],
   "order": 101
 }

@@ -9,8 +9,15 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://x.com/CKNW",
+    "https://www.instagram.com/globalnews",
+    "https://www.tiktok.com/@globalnews.ca",
+    "https://bsky.app/profile/globalnews.ca"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cf28b06b-dc39-4846-82cf-8c8f7d62bc24"
+    "https://www.radio-browser.info/history/cf28b06b-dc39-4846-82cf-8c8f7d62bc24",
+    "https://globalnews.ca/pages/contact-cknw/?utm_source=chatgpt.com"
   ],
   "order": 115
 }

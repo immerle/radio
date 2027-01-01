@@ -10,8 +10,13 @@
   "languages": [
     "sl"
   ],
+  "social": [
+    "https://www.facebook.com/totiradio",
+    "https://www.instagram.com/totiradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cd38e3f6-038d-4a22-8661-2d20108f5235"
+    "https://www.radio-browser.info/history/cd38e3f6-038d-4a22-8661-2d20108f5235",
+    "https://totiradio.si/"
   ],
   "order": 102
 }

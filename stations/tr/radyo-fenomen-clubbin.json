@@ -11,8 +11,20 @@
     "en",
     "tr"
   ],
+  "wikidata": "Q6077762",
+  "wikipedia": {
+    "tr": "https://tr.wikipedia.org/wiki/Radyo_Fenomen"
+  },
+  "social": [
+    "https://x.com/radyofenomen",
+    "https://www.youtube.com/user/radyofenomenmaksimum",
+    "https://www.instagram.com/radyofenomen",
+    "https://www.tiktok.com/@radyo.fenomen"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6f3d3422-9998-4079-8e1a-7d23cef150ea"
+    "https://www.radio-browser.info/history/6f3d3422-9998-4079-8e1a-7d23cef150ea",
+    "https://www.wikidata.org/wiki/Q6077762",
+    "https://radyofenomen.com/"
   ],
   "order": 109
 }

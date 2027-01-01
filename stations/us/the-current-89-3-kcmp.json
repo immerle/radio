@@ -6,7 +6,20 @@
     "indie",
     "rock"
   ],
+  "description": {
+    "en": "The Current (89.3 KCMP) is a radio station based in Northfield (United States), created in 1968. Owner: Minnesota Public Radio. On air: indie, rock.",
+    "fr": "The Current (89.3 KCMP) est une station de radio basée à Northfield (États-Unis), créée en 1968. Propriétaire : Minnesota Public Radio. À l’antenne : indé, rock."
+  },
+  "city": "Northfield",
+  "founded": 1968,
+  "owner": "Minnesota Public Radio",
+  "wikidata": "Q6326982",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/KCMP",
+    "fr": "https://fr.wikipedia.org/wiki/KCMP"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/a2eaae1f-2471-49ef-9e9c-0fc303f5c4b7"
+    "https://www.radio-browser.info/history/a2eaae1f-2471-49ef-9e9c-0fc303f5c4b7",
+    "https://www.wikidata.org/wiki/Q6326982"
   ]
 }

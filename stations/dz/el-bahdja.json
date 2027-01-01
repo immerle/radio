@@ -9,8 +9,12 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radio.elbahdja"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/05fb8b90-3826-4719-b309-0ea5112a4921"
+    "https://www.radio-browser.info/history/05fb8b90-3826-4719-b309-0ea5112a4921",
+    "https://my.radioalgerie.dz/fr/bahdja"
   ],
   "order": 102
 }

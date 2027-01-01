@@ -2,14 +2,22 @@
   "name": "Rádio Evangélica FM Gabú 92.4",
   "streamUrl": "https://stream.zeno.fm/q9h6pz6agwzuv",
   "homepageUrl": "https://zeno.fm/radio/evangelica-fm-gabu/",
+  "type": "broadcast",
   "genres": [
     "religious"
   ],
   "languages": [
     "pt"
   ],
+  "frequencies": [
+    "92.4 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/efm.gabu.9"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2d8e4fd5-b881-4146-b116-555111dc49e1"
+    "https://www.radio-browser.info/history/2d8e4fd5-b881-4146-b116-555111dc49e1",
+    "https://zeno.fm/radio/evangelica-fm-gabu/"
   ],
   "order": 102
 }

@@ -2,6 +2,7 @@
   "name": "103.5 KISS FM - WKSC-FM Chicago",
   "streamUrl": "https://stream.revma.ihrhls.com/zc849",
   "homepageUrl": "https://1035kissfm.iheart.com/",
+  "type": "broadcast",
   "genres": [
     "pop",
     "hits"
@@ -9,7 +10,17 @@
   "languages": [
     "en"
   ],
+  "frequencies": [
+    "103.5 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/1035KISSFM",
+    "https://x.com/1035KISSFM",
+    "https://www.instagram.com/1035kissfm",
+    "https://www.tiktok.com/@1035kissfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e3be401b-96d2-42b2-bbcd-a5d9591941b7"
+    "https://www.radio-browser.info/history/e3be401b-96d2-42b2-bbcd-a5d9591941b7",
+    "https://1035kissfm.iheart.com/"
   ]
 }

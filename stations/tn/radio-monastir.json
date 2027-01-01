@@ -2,8 +2,22 @@
   "name": "Radio Monastir",
   "streamUrl": "https://radio.radiotunisienne.tn/monastir",
   "homepageUrl": "https://www.radiomonastir.tn/",
+  "wikidata": "Q3416753",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Monastir",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%B3%D8%AA%D9%8A%D8%B1",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Monastir"
+  },
+  "social": [
+    "https://www.facebook.com/radiomonastirofficielle",
+    "https://www.instagram.com/radiomonastirofficielle",
+    "https://www.youtube.com/@radiomonastirofficielle",
+    "https://www.tiktok.com/@radiomonastirofficielle"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/bd4c6426-6d27-42a9-a1d1-d0084cba5138"
+    "https://www.radio-browser.info/history/bd4c6426-6d27-42a9-a1d1-d0084cba5138",
+    "https://www.wikidata.org/wiki/Q3416753",
+    "https://www.radiomonastir.tn/"
   ],
   "order": 107
 }

@@ -7,8 +7,12 @@
     "jazz",
     "pop"
   ],
+  "social": [
+    "https://www.instagram.com/radiostayfm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a7d7ca76-674d-4523-960b-76cfc6dc0da7"
+    "https://www.radio-browser.info/history/a7d7ca76-674d-4523-960b-76cfc6dc0da7",
+    "https://stayfm.com/"
   ],
   "order": 111
 }

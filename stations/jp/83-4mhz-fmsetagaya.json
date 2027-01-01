@@ -2,7 +2,12 @@
   "name": "83.4MHz FMSETAGAYA",
   "streamUrl": "https://fmsetagaya834.out.airtime.pro/fmsetagaya834_a",
   "homepageUrl": "https://fmsetagaya.com/",
+  "social": [
+    "https://x.com/fmsetagaya",
+    "https://www.youtube.com/channel/UCoPY5MqYcI4DaZ9ocW6T6SQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1e054608-8472-4535-a9b5-f36c6282b958"
+    "https://www.radio-browser.info/history/1e054608-8472-4535-a9b5-f36c6282b958",
+    "https://fmsetagaya.com/"
   ]
 }

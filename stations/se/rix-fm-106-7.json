@@ -2,14 +2,37 @@
   "name": "RIX FM 106,7",
   "streamUrl": "https://fm01-ice.stream.khz.se/fm01_mp3",
   "homepageUrl": "https://www.ilikeradio.se/rixfm",
+  "type": "broadcast",
   "genres": [
     "pop"
   ],
+  "description": {
+    "en": "RIX FM 106,7 is a radio station from Sweden, created in 1993. Owner: Viaplay Group. On air: pop.",
+    "fr": "RIX FM 106,7 est une station de radio (Suède), créée en 1993. Propriétaire : Viaplay Group. À l’antenne : pop."
+  },
   "languages": [
     "sv"
   ],
+  "founded": 1993,
+  "owner": "Viaplay Group",
+  "frequencies": [
+    "106.7 FM"
+  ],
+  "wikidata": "Q10648227",
+  "wikipedia": {
+    "et": "https://et.wikipedia.org/wiki/Rix_FM",
+    "fi": "https://fi.wikipedia.org/wiki/Rix_FM",
+    "sv": "https://sv.wikipedia.org/wiki/Rix_FM"
+  },
+  "social": [
+    "https://x.com/RIXFM",
+    "https://www.facebook.com/rixfm",
+    "https://www.instagram.com/rixfm",
+    "https://www.youtube.com/channel/UC2NNWpvGBRoR606yyOW-ggA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0d3a2fd0-4c71-46ee-8700-2686fb699307"
+    "https://www.radio-browser.info/history/0d3a2fd0-4c71-46ee-8700-2686fb699307",
+    "https://www.wikidata.org/wiki/Q10648227"
   ],
   "order": 102
 }

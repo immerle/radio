@@ -2,6 +2,7 @@
   "name": "AWR Timor Leste 92.3 FM",
   "streamUrl": "https://mediacp-id1.arenastreaming.com:2020/stream/awrtimorleste",
   "homepageUrl": "https://awrtimorleste.org/",
+  "type": "broadcast",
   "genres": [
     "religious"
   ],
@@ -9,8 +10,16 @@
     "id",
     "te"
   ],
+  "frequencies": [
+    "92.3 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/awrtimorleste",
+    "https://www.youtube.com/@hopechanneltimor-lesteofficial"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/87c9950e-1445-46c2-85ad-55af2132d65f"
+    "https://www.radio-browser.info/history/87c9950e-1445-46c2-85ad-55af2132d65f",
+    "https://awrtimorleste.org/"
   ],
   "order": 101
 }

@@ -1,8 +1,12 @@
 {
   "name": "LA EXITOSA 95.3 FM",
   "streamUrl": "https://stream.zeno.fm/nvpr0uec8e9uv",
+  "type": "broadcast",
   "languages": [
     "es"
+  ],
+  "frequencies": [
+    "95.3 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/bd2c8b70-c4f7-4e50-bfc5-5e4a2d633c16"

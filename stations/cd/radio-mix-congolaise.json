@@ -6,8 +6,13 @@
     "en",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radiomix.congolaise",
+    "https://x.com/mixcongolaise"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/877b1a8c-e403-4b98-9060-2f255884e53c"
+    "https://www.radio-browser.info/history/877b1a8c-e403-4b98-9060-2f255884e53c",
+    "https://zeno.fm/radio/radio-mix-congolaise/"
   ],
   "order": 103
 }

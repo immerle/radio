@@ -2,10 +2,31 @@
   "name": "Radio Hamburg",
   "streamUrl": "https://frontend.streamonkey.net/rhh-1036?aggregator=linkradiohamburgde",
   "homepageUrl": "https://www.radiohamburg.de/",
+  "description": {
+    "en": "Radio Hamburg is a radio station based in Hamburg (Germany), created in 1989.",
+    "fr": "Radio Hamburg est une station de radio basée à Hamburg (Allemagne), créée en 1989."
+  },
+  "city": "Hamburg",
   "languages": [
     "de"
   ],
+  "founded": 1989,
+  "wikidata": "Q878050",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Hamburg",
+    "ar": "https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88_%D9%87%D8%A7%D9%85%D8%A8%D9%88%D8%B1%D8%BA",
+    "de": "https://de.wikipedia.org/wiki/Radio_Hamburg"
+  },
+  "social": [
+    "https://www.instagram.com/radiohamburg",
+    "https://www.tiktok.com/@radiohamburg",
+    "https://www.facebook.com/RadioHamburg",
+    "https://x.com/radio_hamburg",
+    "https://www.youtube.com/user/RadioHamburgOnline"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/15c35b54-4148-4a33-a298-048769f2f97a"
+    "https://www.radio-browser.info/history/15c35b54-4148-4a33-a298-048769f2f97a",
+    "https://www.wikidata.org/wiki/Q878050",
+    "https://www.radiohamburg.de/"
   ]
 }

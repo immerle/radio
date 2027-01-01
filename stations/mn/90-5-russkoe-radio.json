@@ -10,8 +10,12 @@
     "mn",
     "ru"
   ],
+  "social": [
+    "https://www.facebook.com/RusskoeRadioMongolia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ee178f79-e469-4d54-8468-daae1eda9737"
+    "https://www.radio-browser.info/history/ee178f79-e469-4d54-8468-daae1eda9737",
+    "https://www.facebook.com/russkoeradiomongolia"
   ],
   "order": 102
 }

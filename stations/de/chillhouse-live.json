@@ -9,8 +9,12 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.youtube.com/@chillhouselive"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c6c669a7-6db3-42e2-a38d-02405e882699"
+    "https://www.radio-browser.info/history/c6c669a7-6db3-42e2-a38d-02405e882699",
+    "https://chillhouse-live.com/"
   ],
   "order": 104
 }

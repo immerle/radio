@@ -2,6 +2,9 @@
   "name": "Power Hit",
   "streamUrl": "https://ice2.powerhitradio.lt/PHR_AAC",
   "homepageUrl": "https://ice2.powerhitradio.lt/",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "lt"
   ],

@@ -10,8 +10,13 @@
     "en",
     "id"
   ],
+  "social": [
+    "https://x.com/MoshheadMag",
+    "https://www.instagram.com/outdoor.mit.olli"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6bd67acb-e99e-4673-8270-19d55935be2a"
+    "https://www.radio-browser.info/history/6bd67acb-e99e-4673-8270-19d55935be2a",
+    "https://moshhead.org/"
   ],
   "order": 110
 }

@@ -7,10 +7,28 @@
     "pop",
     "latin"
   ],
+  "description": {
+    "en": "Radio RAM is a radio station based in Wrocław (Poland), created in 2000. On air: indie, pop, latin.",
+    "fr": "Radio RAM est une station de radio basée à Wrocław (Pologne), créée en 2000. À l’antenne : indé, pop, latino."
+  },
+  "city": "Wrocław",
   "languages": [
     "pl"
   ],
+  "founded": 2000,
+  "wikidata": "Q9302285",
+  "wikipedia": {
+    "pl": "https://pl.wikipedia.org/wiki/Radio_RAM"
+  },
+  "social": [
+    "https://x.com/radioram89i8",
+    "https://www.facebook.com/RadioRAM",
+    "https://www.instagram.com/radioram89i8",
+    "https://www.youtube.com/channel/UCuYpusp6YRTEpYUARk9Yagg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/60a339f4-951f-4137-814f-b95cd96eb67a"
+    "https://www.radio-browser.info/history/60a339f4-951f-4137-814f-b95cd96eb67a",
+    "https://www.wikidata.org/wiki/Q9302285",
+    "https://radioram.pl/"
   ]
 }

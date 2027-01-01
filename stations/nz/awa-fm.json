@@ -9,8 +9,13 @@
     "en",
     "mi"
   ],
+  "social": [
+    "https://www.facebook.com/awafm",
+    "https://www.instagram.com/awafmradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/47922634-e328-4eac-8078-174c379d9b85"
+    "https://www.radio-browser.info/history/47922634-e328-4eac-8078-174c379d9b85",
+    "https://awafm.co.nz/"
   ],
   "order": 109
 }

@@ -10,8 +10,15 @@
     "fr",
     "mk"
   ],
+  "social": [
+    "https://x.com/defimediainfo",
+    "https://www.instagram.com/defimedia.info",
+    "https://www.youtube.com/c/TelePlusMU",
+    "https://www.tiktok.com/@radioplus.mu"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/961a681b-0601-11e8-ae97-52543be04c81"
+    "https://www.radio-browser.info/history/961a681b-0601-11e8-ae97-52543be04c81",
+    "https://live.radioplus.mu/"
   ],
   "order": 101
 }

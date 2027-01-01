@@ -2,7 +2,33 @@
   "name": "Nostalgie",
   "streamUrl": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
   "homepageUrl": "https://www.nostalgie.fr/",
+  "type": "web",
+  "description": {
+    "en": "Nostalgie is a radio station from France, created in 1983. Owner: NRJ.",
+    "fr": "Nostalgie est une station de radio (France), créée en 1983. Propriétaire : NRJ."
+  },
+  "founded": 1983,
+  "owner": "NRJ",
+  "wikidata": "Q735936",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Nostalgie",
+    "de": "https://de.wikipedia.org/wiki/Nostalgie_(H%C3%B6rfunksender)",
+    "fr": "https://fr.wikipedia.org/wiki/Nostalgie_(France)",
+    "id": "https://id.wikipedia.org/wiki/Nostalgie",
+    "nl": "https://nl.wikipedia.org/wiki/Nostalgie_(Frankrijk)",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%B6%D0%B8_(%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "sv": "https://sv.wikipedia.org/wiki/Radio_Nostalgi"
+  },
+  "social": [
+    "https://www.facebook.com/radionostalgie",
+    "https://www.instagram.com/nostalgie",
+    "https://x.com/nostalgiefm",
+    "https://www.youtube.com/channel/UC-OLGr8mJW6EfFbCt-E6yOg",
+    "https://www.tiktok.com/@nostalgie"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d39ab442-6c34-4097-afd0-e298ac21e50c"
+    "https://www.radio-browser.info/history/d39ab442-6c34-4097-afd0-e298ac21e50c",
+    "https://www.wikidata.org/wiki/Q735936",
+    "https://www.nostalgie.fr/"
   ]
 }

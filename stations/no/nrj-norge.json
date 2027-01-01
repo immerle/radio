@@ -9,8 +9,14 @@
   "languages": [
     "no"
   ],
+  "social": [
+    "https://www.facebook.com/NRJNorwayOfficial",
+    "https://www.instagram.com/nrjnorway",
+    "https://www.tiktok.com/@nrjnorge"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/45e331f5-cebc-11e9-8502-52543be04c81"
+    "https://www.radio-browser.info/history/45e331f5-cebc-11e9-8502-52543be04c81",
+    "https://radioplay.no/nrj/"
   ],
   "order": 105
 }

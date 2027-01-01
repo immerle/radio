@@ -6,7 +6,14 @@
     "rock",
     "metal"
   ],
+  "social": [
+    "https://www.facebook.com/fipradio",
+    "https://x.com/fipradio",
+    "https://www.instagram.com/fipradio",
+    "https://www.youtube.com/@FipradioFr"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/75b6b22f-f4b7-43ae-aa73-96a7b47eeb4f"
+    "https://www.radio-browser.info/history/75b6b22f-f4b7-43ae-aa73-96a7b47eeb4f",
+    "https://www.radiofrance.fr/fip/radio-metal"
   ]
 }

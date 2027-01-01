@@ -2,8 +2,12 @@
   "name": "XFM Radio",
   "streamUrl": "https://eu.stream4cast.com/proxy/xfmradio/stream",
   "homepageUrl": "https://www.xfm.am/",
+  "social": [
+    "https://www.facebook.com/xfm.am"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e7153550-7311-4433-9cd2-74c7c24ec4b2"
+    "https://www.radio-browser.info/history/e7153550-7311-4433-9cd2-74c7c24ec4b2",
+    "https://www.xfm.am/"
   ],
   "order": 104
 }

@@ -2,10 +2,20 @@
   "name": "Radio Rodja 756 AM",
   "streamUrl": "https://radioislamindonesia.com/rodja.mp3?_=2",
   "homepageUrl": "https://www.radiorodja.com/",
+  "type": "broadcast",
   "genres": [
     "classical"
   ],
+  "frequencies": [
+    "756 AM"
+  ],
+  "social": [
+    "https://www.facebook.com/radiorodja",
+    "https://www.instagram.com/radiorodja",
+    "https://x.com/radiorodja"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4be9df7d-6314-480f-9967-469ae11f094f"
+    "https://www.radio-browser.info/history/4be9df7d-6314-480f-9967-469ae11f094f",
+    "https://www.radiorodja.com/"
   ]
 }

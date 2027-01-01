@@ -2,11 +2,20 @@
   "name": "Rádio Transamérica 100.1 FM",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SPAAC.aac",
   "homepageUrl": "https://transamericafm.com.br/",
+  "type": "broadcast",
   "genres": [
     "pop",
     "folk"
   ],
+  "frequencies": [
+    "100.1 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/tmcnewsbr",
+    "https://www.threads.net/@tmcnewsbr"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9cc39d6a-ee85-4b81-95bf-92b6141670c8"
+    "https://www.radio-browser.info/history/9cc39d6a-ee85-4b81-95bf-92b6141670c8",
+    "https://transamericafm.com.br/"
   ]
 }

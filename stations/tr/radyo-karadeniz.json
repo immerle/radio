@@ -5,8 +5,16 @@
   "languages": [
     "tr"
   ],
+  "social": [
+    "https://www.instagram.com/radyokaradeniz87.5",
+    "https://www.facebook.com/radyokaradeniz",
+    "https://x.com/radyokaradeniz",
+    "https://www.youtube.com/@radyokaradeniz",
+    "https://www.tiktok.com/@radyokaradeniz"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/238b318c-0d7d-4f3b-98e6-b9f29bac7888"
+    "https://www.radio-browser.info/history/238b318c-0d7d-4f3b-98e6-b9f29bac7888",
+    "https://www.radyokaradeniz.com/"
   ],
   "order": 107
 }

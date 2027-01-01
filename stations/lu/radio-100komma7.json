@@ -6,8 +6,13 @@
     "fr",
     "lb"
   ],
+  "social": [
+    "https://www.facebook.com/100komma7",
+    "https://www.instagram.com/100komma7"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/80f07344-504e-48dd-8775-ab60c4a82068"
+    "https://www.radio-browser.info/history/80f07344-504e-48dd-8775-ab60c4a82068",
+    "https://100komma7.lu/"
   ],
   "order": 103
 }

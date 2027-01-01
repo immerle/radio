@@ -10,7 +10,11 @@
     "en",
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/ibiza1radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c64d8c19-9374-40f7-a52b-5830dca681a7"
+    "https://www.radio-browser.info/history/c64d8c19-9374-40f7-a52b-5830dca681a7",
+    "https://www.ibiza1radio.com/en/station/ibiza-1-tech-house"
   ]
 }

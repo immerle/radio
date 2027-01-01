@@ -9,8 +9,15 @@
   "languages": [
     "el"
   ],
+  "social": [
+    "https://www.facebook.com/meganews1046",
+    "https://www.instagram.com/meganews1046",
+    "https://www.tiktok.com/@meganews_1046",
+    "https://www.youtube.com/channel/UCfzaleROwmEIf6rsGeb2tGA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1ccb237c-a634-402d-b85e-064b1014f62e"
+    "https://www.radio-browser.info/history/1ccb237c-a634-402d-b85e-064b1014f62e",
+    "https://www.meganews1046.gr/"
   ],
   "order": 108
 }

@@ -10,8 +10,12 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.instagram.com/indiepopradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/74edcfcc-af0f-45d8-a0e0-02346053f092"
+    "https://www.radio-browser.info/history/74edcfcc-af0f-45d8-a0e0-02346053f092",
+    "https://indiepopradio.com.uy/"
   ],
   "order": 104
 }

@@ -2,8 +2,20 @@
   "name": "Qabayan Radio 94.3 FM",
   "streamUrl": "https://c2.radioboss.fm:8478/live",
   "homepageUrl": "https://www.qabayanfm.com/",
+  "type": "broadcast",
+  "frequencies": [
+    "94.3 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/Qabayan943",
+    "https://www.instagram.com/qabayan943",
+    "https://www.youtube.com/c/QabayanRadio943",
+    "https://x.com/qabayan943",
+    "https://www.tiktok.com/@qabayan943"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/70a43176-1c16-4fef-bc52-9c43d1857bf8"
+    "https://www.radio-browser.info/history/70a43176-1c16-4fef-bc52-9c43d1857bf8",
+    "https://www.qabayanfm.com/"
   ],
   "order": 101
 }

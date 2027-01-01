@@ -2,8 +2,14 @@
   "name": "George FM",
   "streamUrl": "https://mediaworks.streamguys1.com/george_net_icy",
   "homepageUrl": "https://rova.nz/",
+  "owner": "MediaWorks New Zealand",
+  "wikidata": "Q5539160",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/George_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/0f9588db-66d9-411f-800d-de63753e741c"
+    "https://www.radio-browser.info/history/0f9588db-66d9-411f-800d-de63753e741c",
+    "https://www.wikidata.org/wiki/Q5539160"
   ],
   "order": 107
 }

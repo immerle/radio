@@ -10,8 +10,12 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/radio.culture"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a1887b6d-dee2-48be-8770-cbdef7951a3e"
+    "https://www.radio-browser.info/history/a1887b6d-dee2-48be-8770-cbdef7951a3e",
+    "https://my.radioalgerie.dz/fr/culture"
   ],
   "order": 113
 }

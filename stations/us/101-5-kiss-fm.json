@@ -2,7 +2,24 @@
   "name": "101.5 Kiss FM",
   "streamUrl": "https://stream.zeno.fm/q0si4olfobwvv",
   "homepageUrl": "https://bestradiostations.wixsite.com/1015kissfm",
+  "type": "broadcast",
+  "description": {
+    "en": "101.5 Kiss FM is a radio station based in San Antonio (United States), created in 1946. Owner: Cox Media Group.",
+    "fr": "101.5 Kiss FM est une station de radio basée à San Antonio (États-Unis), créée en 1946. Propriétaire : Cox Media Group."
+  },
+  "city": "San Antonio",
+  "founded": 1946,
+  "owner": "Cox Media Group",
+  "frequencies": [
+    "101.5 FM",
+    "99.5 FM"
+  ],
+  "wikidata": "Q6331114",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/KISS-FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/6b500823-fc4e-4bf7-8bde-c2c08cd51fed"
+    "https://www.radio-browser.info/history/6b500823-fc4e-4bf7-8bde-c2c08cd51fed",
+    "https://www.wikidata.org/wiki/Q6331114"
   ]
 }

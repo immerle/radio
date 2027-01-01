@@ -2,6 +2,9 @@
   "name": "Baku Jazz Radio",
   "streamUrl": "https://a9.asurahosting.com/listen/bakujazzredio/radio.mp3",
   "homepageUrl": "https://bakujazzradio.com/",
+  "genres": [
+    "jazz"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/803cea38-b64b-4a95-95fd-808c73e567be"
   ],

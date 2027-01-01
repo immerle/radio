@@ -8,8 +8,14 @@
   "languages": [
     "el"
   ],
+  "social": [
+    "https://www.facebook.com/NRG91",
+    "https://x.com/NRG91FM",
+    "https://www.youtube.com/channel/UCEkuvfkwQh4KJIM95yqDN7w"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/54c342cc-dfa8-46db-b817-5ab4071b9fad"
+    "https://www.radio-browser.info/history/54c342cc-dfa8-46db-b817-5ab4071b9fad",
+    "https://nrg91.gr/"
   ],
   "order": 105
 }

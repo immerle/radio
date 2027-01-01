@@ -11,8 +11,13 @@
     "fr",
     "ja"
   ],
+  "social": [
+    "https://www.youtube.com/@CECIL_COVER_MUSIC_BOX",
+    "https://x.com/JapanimradioFm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cef2fb88-40f2-4d3a-830e-41db64b79f80"
+    "https://www.radio-browser.info/history/cef2fb88-40f2-4d3a-830e-41db64b79f80",
+    "https://japanimradio.be/"
   ],
   "order": 105
 }

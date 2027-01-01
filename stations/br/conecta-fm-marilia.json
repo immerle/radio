@@ -7,7 +7,14 @@
     "indie",
     "hits"
   ],
+  "social": [
+    "https://www.facebook.com/conectafmoficial",
+    "https://www.instagram.com/fmconecta",
+    "https://www.youtube.com/@conectafmoficial",
+    "https://www.tiktok.com/@fmconecta"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0701f59f-69da-43c1-9ef2-3152eee11619"
+    "https://www.radio-browser.info/history/0701f59f-69da-43c1-9ef2-3152eee11619",
+    "https://fmconecta.com.br/"
   ]
 }

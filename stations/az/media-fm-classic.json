@@ -8,8 +8,14 @@
   "languages": [
     "az"
   ],
+  "social": [
+    "https://www.facebook.com/mediafmbaku",
+    "https://x.com/MediaFM3",
+    "https://www.tiktok.com/@mediafm.az"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/25a44f17-f2be-4a0a-8dfd-a8bdcc1c526e"
+    "https://www.radio-browser.info/history/25a44f17-f2be-4a0a-8dfd-a8bdcc1c526e",
+    "https://mediafm.az/"
   ],
   "order": 103
 }

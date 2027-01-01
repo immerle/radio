@@ -5,8 +5,12 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.youtube.com/@HitNetwork"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3f048f57-51db-4954-88b2-740c8cbcb3c5"
+    "https://www.radio-browser.info/history/3f048f57-51db-4954-88b2-740c8cbcb3c5",
+    "https://www.hit.com.au/fox"
   ],
   "order": 106
 }

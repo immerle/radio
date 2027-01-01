@@ -2,6 +2,9 @@
   "name": "Radio Maria",
   "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmburundi2?mp=%2Fstream",
   "homepageUrl": "https://dreamsiteradiocp2.com/",
+  "genres": [
+    "religious"
+  ],
   "languages": [
     "fr"
   ],

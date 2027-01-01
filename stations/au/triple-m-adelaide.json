@@ -9,8 +9,12 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.youtube.com/@triplem"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8b23672d-9ac5-438f-bf1a-8e853ab69e29"
+    "https://www.radio-browser.info/history/8b23672d-9ac5-438f-bf1a-8e853ab69e29",
+    "https://www.triplem.com.au/adelaide"
   ],
   "order": 109
 }

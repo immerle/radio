@@ -2,8 +2,31 @@
   "name": "Caraibes FM",
   "streamUrl": "https://stream.zeno.fm/54k0v7x14neuv",
   "homepageUrl": "https://www.radiotelecaraibes.com/",
+  "description": {
+    "en": "Caraibes FM is a radio station based in Port-au-Prince (Haiti), created in 1949.",
+    "fr": "Caraibes FM est une station de radio basée à Port-au-Prince (Haïti), créée en 1949."
+  },
+  "city": "Port-au-Prince",
+  "languages": [
+    "fr"
+  ],
+  "founded": 1949,
+  "wikidata": "Q2937920",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Cara%C3%AFbes",
+    "fr": "https://fr.wikipedia.org/wiki/Cara%C3%AFbes_FM",
+    "ht": "https://ht.wikipedia.org/wiki/Cara%C3%AFbes_FM"
+  },
+  "social": [
+    "https://www.facebook.com/rtvchaiti",
+    "https://x.com/RTVCHAITI",
+    "https://www.youtube.com/@rtvchaiti94.5-22",
+    "https://www.instagram.com/rtvchaiti"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9a2c072e-fda1-4b31-ae42-599fd6eb2902"
+    "https://www.radio-browser.info/history/9a2c072e-fda1-4b31-ae42-599fd6eb2902",
+    "https://www.wikidata.org/wiki/Q2937920",
+    "https://www.radiotelecaraibes.com/"
   ],
   "order": 101
 }

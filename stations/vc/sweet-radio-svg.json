@@ -10,8 +10,13 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://x.com/sweetradiosvg",
+    "https://www.youtube.com/@SweetRadioSVG."
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/824710e9-db6b-4370-9ed5-50ce5ecffb1c"
+    "https://www.radio-browser.info/history/824710e9-db6b-4370-9ed5-50ce5ecffb1c",
+    "https://sweetradiosvg.com/"
   ],
   "order": 108
 }

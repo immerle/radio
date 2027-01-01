@@ -5,8 +5,14 @@
   "genres": [
     "pop"
   ],
+  "social": [
+    "https://www.facebook.com/raaaadio",
+    "https://www.instagram.com/raaaadio_impuls",
+    "https://www.youtube.com/user/RadioImpuls"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ce32fdeb-3e90-49b7-b7da-5904cbd6798e"
+    "https://www.radio-browser.info/history/ce32fdeb-3e90-49b7-b7da-5904cbd6798e",
+    "https://www.impuls.cz/"
   ],
   "order": 106
 }

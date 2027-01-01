@@ -9,8 +9,14 @@
   "languages": [
     "it"
   ],
+  "social": [
+    "https://www.facebook.com/rtr99official",
+    "https://x.com/rtr99_official",
+    "https://www.instagram.com/rtr99_official"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/14274755-9b92-4dcb-8dee-d474bfc8a8fd"
+    "https://www.radio-browser.info/history/14274755-9b92-4dcb-8dee-d474bfc8a8fd",
+    "https://www.rtr99.it/"
   ],
   "order": 116
 }

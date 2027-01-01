@@ -6,8 +6,16 @@
     "reggae",
     "talk"
   ],
+  "social": [
+    "https://www.facebook.com/IrieFmJA",
+    "https://x.com/IRIE_FM",
+    "https://www.instagram.com/iriefmofficial",
+    "https://www.tiktok.com/@iriefm107",
+    "https://www.youtube.com/@iriefmjam"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/78525119-ac0d-48ad-bd5d-bae5ed512dba"
+    "https://www.radio-browser.info/history/78525119-ac0d-48ad-bd5d-bae5ed512dba",
+    "https://iriefm.net/"
   ],
   "order": 101
 }

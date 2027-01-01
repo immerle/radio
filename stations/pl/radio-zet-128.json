@@ -5,11 +5,33 @@
   "genres": [
     "hits"
   ],
+  "description": {
+    "en": "Radio ZET 128 is a radio station based in Warsaw (Poland), created in 1990. Owner: Eurozet. On air: hits.",
+    "fr": "Radio ZET 128 est une station de radio basée à Warsaw (Pologne), créée en 1990. Propriétaire : Eurozet. À l’antenne : hits."
+  },
+  "city": "Warsaw",
   "languages": [
     "pl"
   ],
+  "founded": 1990,
+  "owner": "Eurozet",
+  "wikidata": "Q886869",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Zet",
+    "cs": "https://cs.wikipedia.org/wiki/Radio_Zet_(Polsko)",
+    "de": "https://de.wikipedia.org/wiki/Radio_Zet",
+    "fi": "https://fi.wikipedia.org/wiki/Radio_Zet",
+    "it": "https://it.wikipedia.org/wiki/Radio_ZET",
+    "pl": "https://pl.wikipedia.org/wiki/Radio_Zet",
+    "sk": "https://sk.wikipedia.org/wiki/Radio_Zet"
+  },
+  "social": [
+    "https://www.facebook.com/radiozet",
+    "https://www.instagram.com/radio_zet"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4d06407d-0e1c-4407-a6e8-b0c81c3d2659"
+    "https://www.radio-browser.info/history/4d06407d-0e1c-4407-a6e8-b0c81c3d2659",
+    "https://www.wikidata.org/wiki/Q886869"
   ],
   "order": 115
 }

@@ -2,8 +2,15 @@
   "name": "80s New Wave Radio",
   "streamUrl": "https://puma.streemlion.com:2910/stream",
   "homepageUrl": "https://newwaveradio.org/",
+  "genres": [
+    "oldies"
+  ],
+  "social": [
+    "https://www.facebook.com/New-Wave-Radio-newwaveradioorg-110046744989888"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a2fa1a45-616d-48cd-8fe2-a866b205c4f8"
+    "https://www.radio-browser.info/history/a2fa1a45-616d-48cd-8fe2-a866b205c4f8",
+    "https://newwaveradio.org/"
   ],
   "order": 106
 }

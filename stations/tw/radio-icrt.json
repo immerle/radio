@@ -5,8 +5,14 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/ICRTFM100",
+    "https://www.instagram.com/icrtradio",
+    "https://x.com/ICRT100"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e4ad1f9d-f5fb-4992-bf52-ff86b405100e"
+    "https://www.radio-browser.info/history/e4ad1f9d-f5fb-4992-bf52-ff86b405100e",
+    "https://www.icrt.com.tw/"
   ],
   "order": 107
 }

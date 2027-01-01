@@ -9,8 +9,14 @@
   "languages": [
     "bg"
   ],
+  "founded": 2017,
+  "wikidata": "Q82701151",
+  "wikipedia": {
+    "bg": "https://bg.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D1%80%D0%B0%D0%B4%D0%B8%D0%BE_(%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/b371246b-e187-4ec7-85e9-dfd5165a5127"
+    "https://www.radio-browser.info/history/b371246b-e187-4ec7-85e9-dfd5165a5127",
+    "https://www.wikidata.org/wiki/Q82701151"
   ],
   "order": 108
 }

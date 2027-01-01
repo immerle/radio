@@ -2,11 +2,20 @@
   "name": "Rádio Cidade Maracaju 104.3 FM",
   "streamUrl": "https://servidor33-5.brlogic.com:7078/live",
   "homepageUrl": "https://radiocidademaracaju.com.br/",
+  "type": "broadcast",
   "genres": [
     "hits",
     "folk"
   ],
+  "frequencies": [
+    "104.3 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/radiocidademaracaju",
+    "https://www.instagram.com/radiocidademaracaju"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/35ac4203-2b03-4b57-93d6-3aeb5701d78f"
+    "https://www.radio-browser.info/history/35ac4203-2b03-4b57-93d6-3aeb5701d78f",
+    "https://radiocidademaracaju.com.br/"
   ]
 }

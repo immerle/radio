@@ -8,8 +8,14 @@
   "languages": [
     "ro"
   ],
+  "social": [
+    "https://www.youtube.com/@radiofolclor",
+    "https://www.tiktok.com/@radiofolclor.ro",
+    "https://www.facebook.com/radiofolclor"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/213c4d3a-8b38-404b-81de-5b5f1e726a25"
+    "https://www.radio-browser.info/history/213c4d3a-8b38-404b-81de-5b5f1e726a25",
+    "https://radiofolclor.ro/"
   ],
   "order": 108
 }

@@ -12,7 +12,12 @@
     "ca",
     "es"
   ],
+  "social": [
+    "https://www.facebook.com/OvejasNegrax",
+    "https://x.com/ovejasnegrax"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2d4cea44-3e5f-46ac-9bea-6929e00c2e25"
+    "https://www.radio-browser.info/history/2d4cea44-3e5f-46ac-9bea-6929e00c2e25",
+    "https://ovejasnegrax.com/"
   ]
 }

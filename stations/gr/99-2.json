@@ -5,8 +5,16 @@
   "languages": [
     "el"
   ],
+  "wikidata": "Q134704830",
+  "social": [
+    "https://www.facebook.com/melodiafm",
+    "https://www.instagram.com/melodia992",
+    "https://www.youtube.com/channel/UCoySUApio831na98BR_kGNQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/05b53b3a-5538-47e7-ba8c-6e8f25a4fa42"
+    "https://www.radio-browser.info/history/05b53b3a-5538-47e7-ba8c-6e8f25a4fa42",
+    "https://www.wikidata.org/wiki/Q134704830",
+    "https://www.melodia.gr/"
   ],
   "order": 111
 }

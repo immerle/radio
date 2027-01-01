@@ -9,8 +9,12 @@
     "la",
     "uk"
   ],
+  "social": [
+    "https://www.facebook.com/vaticannews.uk"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/6111e085-5c19-461c-9873-7bc52855d84c"
+    "https://www.radio-browser.info/history/6111e085-5c19-461c-9873-7bc52855d84c",
+    "https://www.vaticannews.va/uk.html"
   ],
   "order": 104
 }

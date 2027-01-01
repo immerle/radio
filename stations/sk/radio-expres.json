@@ -2,11 +2,32 @@
   "name": "RÁDIO EXPRES",
   "streamUrl": "https://stream.bauermedia.sk/128.mp3",
   "homepageUrl": "https://www.expres.sk/",
+  "description": {
+    "en": "RÁDIO EXPRES is a radio station from Slovakia, created in 2000. Owner: Bauer Media Group.",
+    "fr": "RÁDIO EXPRES est une station de radio (Slovaquie), créée en 2000. Propriétaire : Bauer Media Group."
+  },
   "languages": [
     "sk"
   ],
+  "founded": 2000,
+  "owner": "Bauer Media Group",
+  "wikidata": "Q3454138",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/R%C3%A1dio_Expres",
+    "es": "https://es.wikipedia.org/wiki/R%C3%A1dio_Expres",
+    "fr": "https://fr.wikipedia.org/wiki/R%C3%A1dio_Expres",
+    "hu": "https://hu.wikipedia.org/wiki/R%C3%A1dio_Expres",
+    "sk": "https://sk.wikipedia.org/wiki/R%C3%A1dio_Expres"
+  },
+  "social": [
+    "https://www.facebook.com/RadioExpres",
+    "https://www.instagram.com/radioexpres",
+    "https://www.youtube.com/channel/UCkwlix5Fv0dg3cQJCz4dO4Q"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a39a5e69-81c7-4823-aabd-202472fc644b"
+    "https://www.radio-browser.info/history/a39a5e69-81c7-4823-aabd-202472fc644b",
+    "https://www.wikidata.org/wiki/Q3454138",
+    "https://www.expres.sk/"
   ],
   "order": 101
 }

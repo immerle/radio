@@ -10,7 +10,14 @@
     "en",
     "so"
   ],
+  "social": [
+    "https://www.facebook.com/officialnomad",
+    "https://x.com/nomadradio",
+    "https://www.instagram.com/nomadradio",
+    "https://www.youtube.com/user/officialnomad"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/06b86a4f-31e4-45a8-820d-e8558112dd62"
+    "https://www.radio-browser.info/history/06b86a4f-31e4-45a8-820d-e8558112dd62",
+    "https://www.nomadradio.co.uk/"
   ]
 }

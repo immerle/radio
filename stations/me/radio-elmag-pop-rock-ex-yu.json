@@ -6,8 +6,14 @@
     "rock",
     "pop"
   ],
+  "social": [
+    "https://www.facebook.com/elmag.me",
+    "https://www.instagram.com/elmagradio",
+    "https://www.youtube.com/channel/UCbgtLU8LWDglim2cbRtGIdA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/40294b7d-0e2e-4f1f-b3f4-a487f57ad5f5"
+    "https://www.radio-browser.info/history/40294b7d-0e2e-4f1f-b3f4-a487f57ad5f5",
+    "https://www.elmag.me/"
   ],
   "order": 101
 }

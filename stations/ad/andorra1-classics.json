@@ -9,8 +9,14 @@
   "languages": [
     "ca"
   ],
+  "social": [
+    "https://www.facebook.com/flaixandorra",
+    "https://x.com/@flaixandorra",
+    "https://www.instagram.com/flaixandorra"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b5875fce-ac69-42b3-8c9b-a600f1203cde"
+    "https://www.radio-browser.info/history/b5875fce-ac69-42b3-8c9b-a600f1203cde",
+    "https://flaixandorra.com/ca/streaming-classics/"
   ],
   "order": 105
 }

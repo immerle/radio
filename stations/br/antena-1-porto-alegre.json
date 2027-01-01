@@ -5,7 +5,13 @@
   "languages": [
     "pt"
   ],
+  "social": [
+    "https://www.facebook.com/Antena1.BR",
+    "https://x.com/Antena_1",
+    "https://www.instagram.com/antena1"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b8999692-0fba-4660-8934-c74167efc9e0"
+    "https://www.radio-browser.info/history/b8999692-0fba-4660-8934-c74167efc9e0",
+    "https://www.antena1.com.br/"
   ]
 }

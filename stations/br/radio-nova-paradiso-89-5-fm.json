@@ -2,8 +2,12 @@
   "name": "Rádio Nova Paradiso 89.5 FM",
   "streamUrl": "https://27583.live.streamtheworld.com/NOVABRASIL_RIOAAC.aac?1771933348412",
   "homepageUrl": "https://novaparadiso.com/",
+  "type": "broadcast",
   "languages": [
     "pt"
+  ],
+  "frequencies": [
+    "89.5 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/55c4c15a-9885-446c-94b0-3ac4e71123f6"

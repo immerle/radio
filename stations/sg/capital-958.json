@@ -2,11 +2,28 @@
   "name": "CAPITAL 958",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FM_PREM.aac",
   "homepageUrl": "https://www.melisten.sg/radio/capital-958",
+  "description": {
+    "en": "CAPITAL 958 is a radio station from Singapore, created in 1990. Owner: Mediacorp.",
+    "fr": "CAPITAL 958 est une station de radio (Singapour), créée en 1990. Propriétaire : Mediacorp."
+  },
   "languages": [
     "zh"
   ],
+  "founded": 1990,
+  "owner": "Mediacorp",
+  "wikidata": "Q2937374",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Capital958",
+    "fr": "https://fr.wikipedia.org/wiki/Capital_95.8FM",
+    "zh": "https://zh.wikipedia.org/wiki/958%E5%9F%8E%E5%B8%82%E9%A2%91%E9%81%93"
+  },
+  "social": [
+    "https://www.facebook.com/capital958",
+    "https://www.instagram.com/capital958fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/eef37dac-e2b2-4f37-bb86-81ac3fe65135"
+    "https://www.radio-browser.info/history/eef37dac-e2b2-4f37-bb86-81ac3fe65135",
+    "https://www.wikidata.org/wiki/Q2937374"
   ],
   "order": 102
 }

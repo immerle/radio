@@ -2,8 +2,19 @@
   "name": "OCEANO",
   "streamUrl": "https://oceano-2.nty.uy/netradio/listen.mp3",
   "homepageUrl": "https://oceanofm.com/",
+  "wikidata": "Q6048784",
+  "wikipedia": {
+    "es": "https://es.wikipedia.org/wiki/Oc%C3%A9ano_FM_(Uruguay)"
+  },
+  "social": [
+    "https://www.instagram.com/oceanofm939",
+    "https://www.facebook.com/oceanofm939",
+    "https://x.com/Oceano939"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/92b09dc8-3f1b-4575-b2b4-dd8343b86dcd"
+    "https://www.radio-browser.info/history/92b09dc8-3f1b-4575-b2b4-dd8343b86dcd",
+    "https://www.wikidata.org/wiki/Q6048784",
+    "https://oceanofm.com/"
   ],
   "order": 103
 }

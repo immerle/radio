@@ -8,8 +8,13 @@
   "languages": [
     "pt"
   ],
+  "social": [
+    "https://www.facebook.com/rmm.mocambique",
+    "https://www.youtube.com/channel/UCmWxbYspQ_IHkvzxYpxAXpw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8145becb-4ad6-463c-90c5-419c67987d02"
+    "https://www.radio-browser.info/history/8145becb-4ad6-463c-90c5-419c67987d02",
+    "https://www.radiomaria.org.mz/station/rm-quelimane/"
   ],
   "order": 104
 }

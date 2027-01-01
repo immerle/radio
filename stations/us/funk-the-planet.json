@@ -7,7 +7,14 @@
     "rnb",
     "dance"
   ],
+  "social": [
+    "https://x.com/funktheplanetFM",
+    "https://www.instagram.com/funk_the_planet_radio",
+    "https://www.threads.net/@funk_the_planet_radio",
+    "https://bsky.app/profile/funktheplanet.bsky.social"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/360bb528-cea3-4e8e-84c6-3970c55bda71"
+    "https://www.radio-browser.info/history/360bb528-cea3-4e8e-84c6-3970c55bda71",
+    "https://funkthepla.net/"
   ]
 }

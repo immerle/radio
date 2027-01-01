@@ -9,8 +9,19 @@
   "languages": [
     "ca"
   ],
+  "founded": 1992,
+  "wikidata": "Q2941648",
+  "wikipedia": {
+    "ca": "https://ca.wikipedia.org/wiki/3CatInfo_(emissora_de_r%C3%A0dio)",
+    "es": "https://es.wikipedia.org/wiki/3CatInfo_(emisora_de_radio)",
+    "fr": "https://fr.wikipedia.org/wiki/3CatInfo_(radio)"
+  },
+  "social": [
+    "https://x.com/Catinformacio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/69bc7084-523c-11ea-be63-52543be04c81"
+    "https://www.radio-browser.info/history/69bc7084-523c-11ea-be63-52543be04c81",
+    "https://www.wikidata.org/wiki/Q2941648"
   ],
   "order": 111
 }

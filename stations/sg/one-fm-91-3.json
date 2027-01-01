@@ -2,8 +2,29 @@
   "name": "One FM 91.3",
   "streamUrl": "https://27223.live.streamtheworld.com/ONE_FM_913AAC_SC",
   "homepageUrl": "https://www.onefm.sg/",
+  "type": "broadcast",
+  "description": {
+    "en": "One FM 91.3 is a radio station from Singapore, created in 1991. Owner: SPH Media.",
+    "fr": "One FM 91.3 est une station de radio (Singapour), créée en 1991. Propriétaire : SPH Media."
+  },
+  "founded": 1991,
+  "owner": "SPH Media",
+  "frequencies": [
+    "91.3 FM"
+  ],
+  "wikidata": "Q5635489",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/One_FM_91.3"
+  },
+  "social": [
+    "https://www.instagram.com/onefm913",
+    "https://www.youtube.com/c/onefm913",
+    "https://www.tiktok.com/@onefm913"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ec714979-7130-483a-b25d-d2642b47e82c"
+    "https://www.radio-browser.info/history/ec714979-7130-483a-b25d-d2642b47e82c",
+    "https://www.wikidata.org/wiki/Q5635489",
+    "https://www.onefm.sg/"
   ],
   "order": 110
 }

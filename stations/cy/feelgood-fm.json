@@ -6,8 +6,13 @@
     "de",
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/radiofeelgoodfm",
+    "https://www.instagram.com/feelgoodfmradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/73e9c84f-87cd-4c11-bb8d-492caa909c11"
+    "https://www.radio-browser.info/history/73e9c84f-87cd-4c11-bb8d-492caa909c11",
+    "https://feelgood.fm/"
   ],
   "order": 103
 }

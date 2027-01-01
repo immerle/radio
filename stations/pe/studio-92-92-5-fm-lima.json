@@ -2,8 +2,24 @@
   "name": "Studio 92 (92.5 FM Lima)",
   "streamUrl": "https://mdstrm.com/audio/5fada553978fe1080e3ac5ea/icecast.audio",
   "homepageUrl": "https://www.studio92.com/",
+  "type": "broadcast",
+  "frequencies": [
+    "92.5 FM"
+  ],
+  "wikidata": "Q26905193",
+  "wikipedia": {
+    "es": "https://es.wikipedia.org/wiki/Studio_92"
+  },
+  "social": [
+    "https://www.tiktok.com/@studio92",
+    "https://www.instagram.com/studio92radio",
+    "https://x.com/Studio92",
+    "https://www.facebook.com/Studio92Radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8e04a928-6d52-41ea-9b23-8f21d3c0449c"
+    "https://www.radio-browser.info/history/8e04a928-6d52-41ea-9b23-8f21d3c0449c",
+    "https://www.wikidata.org/wiki/Q26905193",
+    "https://www.studio92.com/"
   ],
   "order": 111
 }

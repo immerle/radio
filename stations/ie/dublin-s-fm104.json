@@ -8,8 +8,14 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/DublinsFM104",
+    "https://x.com/FM104",
+    "https://www.instagram.com/dublinsfm104"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9cd72f5e-5395-4c61-a9a3-923a70cbffcb"
+    "https://www.radio-browser.info/history/9cd72f5e-5395-4c61-a9a3-923a70cbffcb",
+    "https://www.fm104.ie/"
   ],
   "order": 108
 }

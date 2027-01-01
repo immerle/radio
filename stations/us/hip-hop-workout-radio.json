@@ -2,6 +2,9 @@
   "name": "Hip Hop Workout Radio",
   "streamUrl": "https://stream.revma.ihrhls.com/zc7785",
   "homepageUrl": "https://stream.revma/",
+  "genres": [
+    "hiphop"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/bbd2fa5a-0b6c-4833-81b4-ca69acb8f264"
   ]

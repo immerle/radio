@@ -11,8 +11,13 @@
     "en",
     "ru"
   ],
+  "social": [
+    "https://www.youtube.com/@4you_fm",
+    "https://www.instagram.com/4you.fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/fa88d4ee-82ba-4531-aacd-6b4a58cec56e"
+    "https://www.radio-browser.info/history/fa88d4ee-82ba-4531-aacd-6b4a58cec56e",
+    "https://4you.fm/"
   ],
   "order": 101
 }

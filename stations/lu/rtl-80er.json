@@ -10,8 +10,14 @@
   "languages": [
     "lb"
   ],
+  "social": [
+    "https://www.facebook.com/RTL.Letzebuerg",
+    "https://x.com/RTLlu",
+    "https://www.instagram.com/rtl.letzebuerg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/18eb38f5-5233-4d54-993d-d31d9b7c01ee"
+    "https://www.radio-browser.info/history/18eb38f5-5233-4d54-993d-d31d9b7c01ee",
+    "https://play.rtl.lu/live/rtl-plus-80er"
   ],
   "order": 109
 }

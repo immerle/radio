@@ -6,8 +6,14 @@
     "culture",
     "news"
   ],
+  "owner": "Fiji Broadcasting Corporation",
+  "wikidata": "Q7280785",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Fiji_Two"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/6fe75c70-6b0f-41d3-b37c-f398bba44161"
+    "https://www.radio-browser.info/history/6fe75c70-6b0f-41d3-b37c-f398bba44161",
+    "https://www.wikidata.org/wiki/Q7280785"
   ],
   "order": 105
 }

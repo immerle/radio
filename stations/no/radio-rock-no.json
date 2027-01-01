@@ -10,8 +10,19 @@
   "languages": [
     "no"
   ],
+  "wikidata": "Q97363628",
+  "wikipedia": {
+    "no": "https://no.wikipedia.org/wiki/Radio_Rock"
+  },
+  "social": [
+    "https://www.facebook.com/radiorocknorge",
+    "https://www.instagram.com/radiorocknorge",
+    "https://www.tiktok.com/@radiorocknorge"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/bb38c058-7757-48e7-a73e-ccdc4fad7d2e"
+    "https://www.radio-browser.info/history/bb38c058-7757-48e7-a73e-ccdc4fad7d2e",
+    "https://www.wikidata.org/wiki/Q97363628",
+    "https://radioplay.no/radio-rock/"
   ],
   "order": 102
 }

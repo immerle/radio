@@ -9,7 +9,11 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/Ghardaia.radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8efd6d38-d14b-4a09-853c-10df4d012de7"
+    "https://www.radio-browser.info/history/8efd6d38-d14b-4a09-853c-10df4d012de7",
+    "https://my.radioalgerie.dz/ar/ghardaia"
   ]
 }

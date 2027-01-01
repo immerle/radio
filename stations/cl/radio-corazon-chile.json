@@ -2,8 +2,15 @@
   "name": "Radio Corazón Chile",
   "streamUrl": "https://24503.live.streamtheworld.com/CORAZON_SC",
   "homepageUrl": "https://envivo.corazon.cl/",
+  "social": [
+    "https://www.facebook.com/RadioCorazonChile",
+    "https://www.instagram.com/radiocorazonfm",
+    "https://x.com/RadioCorazonFM",
+    "https://www.youtube.com/user/RadioCorazonFM"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/9ae6c6ac-874e-4d15-8d2a-5e6df3a7300a"
+    "https://www.radio-browser.info/history/9ae6c6ac-874e-4d15-8d2a-5e6df3a7300a",
+    "https://envivo.corazon.cl/"
   ],
   "order": 102
 }

@@ -5,7 +5,13 @@
   "genres": [
     "hiphop"
   ],
+  "social": [
+    "https://www.facebook.com/GenerationsFM",
+    "https://x.com/generations",
+    "https://www.instagram.com/generations.fr"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3a60ec86-9cfc-4d5b-b28b-e98f68c9dff8"
+    "https://www.radio-browser.info/history/3a60ec86-9cfc-4d5b-b28b-e98f68c9dff8",
+    "https://generations.fr/"
   ]
 }

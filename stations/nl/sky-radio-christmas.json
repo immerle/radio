@@ -9,8 +9,15 @@
   "languages": [
     "nl"
   ],
+  "social": [
+    "https://www.instagram.com/skyradio101fm",
+    "https://www.youtube.com/@skyradio101fm",
+    "https://www.facebook.com/SkyRadio",
+    "https://x.com/skyradio101fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/757e18f6-6592-4e99-b616-2ef71f6195c0"
+    "https://www.radio-browser.info/history/757e18f6-6592-4e99-b616-2ef71f6195c0",
+    "https://www.skyradio.nl/zenders/kerst"
   ],
   "order": 109
 }

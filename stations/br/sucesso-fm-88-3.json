@@ -2,15 +2,29 @@
   "name": "Sucesso FM 88,3",
   "streamUrl": "https://servidor36.brlogic.com:8300/live?1696916321806",
   "homepageUrl": "https://sucessofm.com.br/",
+  "type": "broadcast",
   "genres": [
     "soul",
     "pop",
     "folk"
   ],
+  "city": "São Paulo",
   "languages": [
     "pt"
   ],
+  "frequencies": [
+    "88.3 FM"
+  ],
+  "wikidata": "Q10366117",
+  "wikipedia": {
+    "pt": "https://pt.wikipedia.org/wiki/Sucesso_FM_(S%C3%A3o_Paulo)"
+  },
+  "social": [
+    "https://www.instagram.com/novasucesso_oficial"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/df98c5cd-6b25-4381-950b-d15753439b97"
+    "https://www.radio-browser.info/history/df98c5cd-6b25-4381-950b-d15753439b97",
+    "https://www.wikidata.org/wiki/Q10366117",
+    "https://sucessofm.com.br/"
   ]
 }

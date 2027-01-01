@@ -7,8 +7,15 @@
     "en",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/miskdigital",
+    "https://x.com/RadioMisk",
+    "https://www.youtube.com/channel/UCZP3RDqY2aLY3WP5o5l9JxA",
+    "https://www.instagram.com/RadioMisk"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/89a65395-9af4-4c9d-9300-d765029785e8"
+    "https://www.radio-browser.info/history/89a65395-9af4-4c9d-9300-d765029785e8",
+    "https://www.misk.art/"
   ],
   "order": 102
 }

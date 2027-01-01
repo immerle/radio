@@ -1,6 +1,9 @@
 {
   "name": "Eurodance 90's Best",
   "streamUrl": "https://stream.zeno.fm/pdgmg8eu8k0uv",
+  "genres": [
+    "oldies"
+  ],
   "languages": [
     "pt"
   ],

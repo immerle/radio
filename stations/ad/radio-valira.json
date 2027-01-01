@@ -7,12 +7,30 @@
     "sports",
     "talk"
   ],
+  "description": {
+    "en": "Ràdio Valira is a radio station based in Encamp (Andorra), created in 1986. Owner: Cadena Pirenaica de Ràdio i Televisió. On air: news, sports, talk.",
+    "fr": "Ràdio Valira est une station de radio basée à Encamp (Andorre), créée en 1986. Propriétaire : Cadena Pirenaica de Ràdio i Televisió. À l’antenne : info, sport, débats."
+  },
+  "city": "Encamp",
   "languages": [
     "ca",
     "es"
   ],
+  "founded": 1986,
+  "owner": "Cadena Pirenaica de Ràdio i Televisió",
+  "wikidata": "Q98754855",
+  "wikipedia": {
+    "ca": "https://ca.wikipedia.org/wiki/R%C3%A0dio_Valira"
+  },
+  "social": [
+    "https://x.com/RadioValira",
+    "https://www.facebook.com/radiovalira",
+    "https://www.instagram.com/radiovalira"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7cadedd4-b487-4b79-917d-e0751a4e5d65"
+    "https://www.radio-browser.info/history/7cadedd4-b487-4b79-917d-e0751a4e5d65",
+    "https://www.wikidata.org/wiki/Q98754855",
+    "https://radiovalira.ad/"
   ],
   "order": 108
 }

@@ -2,8 +2,16 @@
   "name": "Ретро FM Кыргызстан 104.5",
   "streamUrl": "https://cdn.radioplayer.kg:8443/retro192",
   "homepageUrl": "https://retrofm.kg/",
+  "type": "broadcast",
+  "frequencies": [
+    "104.5 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/retrofm.kg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/2b1eacd5-9a48-493a-809e-8472164fb1c8"
+    "https://www.radio-browser.info/history/2b1eacd5-9a48-493a-809e-8472164fb1c8",
+    "https://retrofm.kg/"
   ],
   "order": 104
 }

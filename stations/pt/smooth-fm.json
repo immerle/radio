@@ -7,12 +7,31 @@
     "jazz",
     "soul"
   ],
+  "description": {
+    "en": "Smooth FM is a radio station based in Lisbon (Portugal), created in 2011. Owner: Media Capital. On air: blues, jazz, soul and funk.",
+    "fr": "Smooth FM est une station de radio basée à Lisbon (Portugal), créée en 2011. Propriétaire : Media Capital. À l’antenne : blues, jazz, soul et funk."
+  },
+  "city": "Lisbon",
   "languages": [
     "en",
     "pt"
   ],
+  "founded": 2011,
+  "owner": "Media Capital",
+  "wikidata": "Q18485016",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Smooth_FM_(Portugal)",
+    "pt": "https://pt.wikipedia.org/wiki/Smooth_FM"
+  },
+  "social": [
+    "https://www.facebook.com/SmoothFM.radio",
+    "https://www.instagram.com/smoothfmportugal",
+    "https://www.youtube.com/user/SmoothFMportugal"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/59dc2b8e-d6e6-4d89-b1c8-c652d0d88513"
+    "https://www.radio-browser.info/history/59dc2b8e-d6e6-4d89-b1c8-c652d0d88513",
+    "https://www.wikidata.org/wiki/Q18485016",
+    "https://smoothfm.pt/"
   ],
   "order": 105
 }

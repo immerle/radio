@@ -2,8 +2,28 @@
   "name": "5FM",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/5FMAAC.aac",
   "homepageUrl": "https://www.5fm.co.za/5fm/",
+  "description": {
+    "en": "5FM is a radio station from South Africa, created in 1975. Owner: South African Broadcasting Corporation.",
+    "fr": "5FM est une station de radio (Afrique du Sud), créée en 1975. Propriétaire : South African Broadcasting Corporation."
+  },
+  "founded": 1975,
+  "owner": "South African Broadcasting Corporation",
+  "wikidata": "Q3643144",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/5FM",
+    "af": "https://af.wikipedia.org/wiki/5FM"
+  },
+  "social": [
+    "https://x.com/sabcportal",
+    "https://www.facebook.com/ThePowerOf5FM",
+    "https://www.instagram.com/5fm",
+    "https://www.tiktok.com/@5fm",
+    "https://www.youtube.com/channel/UC2NrMnw60a-Z-E77FfMKqkA"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e9167f0a-5551-4952-b9ec-e2fb66879fc9"
+    "https://www.radio-browser.info/history/e9167f0a-5551-4952-b9ec-e2fb66879fc9",
+    "https://www.wikidata.org/wiki/Q3643144",
+    "https://www.5fm.co.za/5fm/"
   ],
   "order": 105
 }

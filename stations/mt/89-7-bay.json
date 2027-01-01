@@ -2,8 +2,15 @@
   "name": "89.7 Bay",
   "streamUrl": "https://stream.v3.network/proxy/897bay/stream.mp3",
   "homepageUrl": "https://bay.com.mt/",
+  "social": [
+    "https://www.facebook.com/89.7Bay",
+    "https://www.instagram.com/897bayofficial",
+    "https://www.tiktok.com/@897bay",
+    "https://www.youtube.com/user/TheBayRadioNetwork"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d509b24b-d833-4617-b278-88eba4ee8287"
+    "https://www.radio-browser.info/history/d509b24b-d833-4617-b278-88eba4ee8287",
+    "https://bay.com.mt/"
   ],
   "order": 103
 }

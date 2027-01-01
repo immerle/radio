@@ -5,8 +5,12 @@
   "languages": [
     "ta"
   ],
+  "social": [
+    "https://www.youtube.com/@tamilagaval"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/205f4518-062d-428d-be25-54b256f7cd0b"
+    "https://www.radio-browser.info/history/205f4518-062d-428d-be25-54b256f7cd0b",
+    "https://tamil.radio/"
   ],
   "order": 116
 }

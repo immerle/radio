@@ -5,8 +5,15 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/nationwideradiojm",
+    "https://x.com/Nationwideradio",
+    "https://www.instagram.com/nationwide90fm",
+    "https://www.youtube.com/user/Nationwide90fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e6f1a44e-9735-44af-8665-7ef383da7e82"
+    "https://www.radio-browser.info/history/e6f1a44e-9735-44af-8665-7ef383da7e82",
+    "https://nationwideradiojm.com/"
   ],
   "order": 106
 }

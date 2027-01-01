@@ -2,8 +2,12 @@
   "name": "Rádio Mega FM 104.7 Beira",
   "streamUrl": "https://servidor24-4.brlogic.com:7066/live",
   "homepageUrl": "https://www.megafm.co.mz/",
+  "type": "broadcast",
   "languages": [
     "pt"
+  ],
+  "frequencies": [
+    "104.7 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/1a67e725-961d-4931-949a-baf30dcc478d"

@@ -2,9 +2,13 @@
   "name": "105.9 Hot FM Manila",
   "streamUrl": "https://a8.asurahosting.com:6820/radio.mp3",
   "homepageUrl": "https://zeno.fm/radio/hot-fm/",
+  "type": "broadcast",
   "genres": [
     "hits",
     "eclectic"
+  ],
+  "frequencies": [
+    "105.9 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/7b200163-cc72-4b65-a70d-2f5c7c270480"

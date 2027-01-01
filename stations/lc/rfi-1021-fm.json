@@ -10,8 +10,15 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/rfi.soufriere",
+    "https://x.com/rfi1021fm",
+    "https://www.instagram.com/rfi1021fmslu",
+    "https://www.youtube.com/channel/UCUkYCjow82AiWSh9qDWqbAQ"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7d3634f5-95a7-4761-9ac0-18a04e28afbb"
+    "https://www.radio-browser.info/history/7d3634f5-95a7-4761-9ac0-18a04e28afbb",
+    "https://www.rfi1021fm.com/"
   ],
   "order": 103
 }

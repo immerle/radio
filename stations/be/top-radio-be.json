@@ -6,11 +6,31 @@
     "dance",
     "electronic"
   ],
+  "description": {
+    "en": "Top Radio is a radio station based in Flanders (Belgium), created in 1981. On air: dance, electronic.",
+    "fr": "Top Radio est une station de radio basée à Flanders (Belgique), créée en 1981. À l’antenne : dance, électronique."
+  },
+  "city": "Flanders",
   "languages": [
     "nl"
   ],
+  "founded": 1981,
+  "wikidata": "Q14438764",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/TOPradio",
+    "ca": "https://ca.wikipedia.org/wiki/TOPradio",
+    "nl": "https://nl.wikipedia.org/wiki/TOPradio"
+  },
+  "social": [
+    "https://www.facebook.com/TOPradio",
+    "https://www.tiktok.com/@topradiobe",
+    "https://www.instagram.com/topradio",
+    "https://www.youtube.com/@TOPradiotv"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/03612af0-486c-4127-b082-ff24c66fbdd7"
+    "https://www.radio-browser.info/history/03612af0-486c-4127-b082-ff24c66fbdd7",
+    "https://www.wikidata.org/wiki/Q14438764",
+    "https://topradio.be/"
   ],
   "order": 111
 }

@@ -5,10 +5,34 @@
   "genres": [
     "rock"
   ],
+  "description": {
+    "en": "Наше радио is a radio station based in Moscow (Russia), created in 1998. On air: rock.",
+    "fr": "Наше радио est une station de radio basée à Moscow (Russie), créée en 1998. À l’antenne : rock."
+  },
+  "city": "Moscow",
   "languages": [
     "ru"
   ],
+  "founded": 1998,
+  "wikidata": "Q2363611",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Nashe_Radio",
+    "be": "https://be.wikipedia.org/wiki/%D0%9D%D0%B0%D1%88%D0%B0_%D1%80%D0%B0%D0%B4%D1%8B%D1%91_(%D1%80%D0%B0%D0%B4%D1%8B%D1%91%D1%81%D1%82%D0%B0%D0%BD%D1%86%D1%8B%D1%8F)",
+    "cs": "https://cs.wikipedia.org/wiki/NA%C5%A0E_r%C3%A1dio",
+    "es": "https://es.wikipedia.org/wiki/Nashe_Radio",
+    "fr": "https://fr.wikipedia.org/wiki/Nashe_Radio",
+    "hr": "https://hr.wikipedia.org/wiki/Na%C5%A1e_radio_(ruska_radiopostaja)",
+    "ka": "https://ka.wikipedia.org/wiki/%E1%83%9C%E1%83%90%E1%83%A8%E1%83%94_%E1%83%A0%E1%83%90%E1%83%93%E1%83%98%E1%83%9D",
+    "ru": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%88%D0%B5_%D1%80%D0%B0%D0%B4%D0%B8%D0%BE"
+  },
+  "social": [
+    "https://x.com/NasheRadio",
+    "https://www.facebook.com/nasheradio",
+    "https://www.instagram.com/nashe_ru",
+    "https://www.youtube.com/channel/UC7EnVVhlxXtXHQxdkQEpvCw"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/bc984302-4281-4b4a-943b-09e6b3cd955c"
+    "https://www.radio-browser.info/history/bc984302-4281-4b4a-943b-09e6b3cd955c",
+    "https://www.wikidata.org/wiki/Q2363611"
   ]
 }

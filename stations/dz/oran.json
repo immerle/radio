@@ -9,8 +9,12 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/RadioElBahiaOran"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/38ba2533-565e-4ebf-a76b-4498d6ce1203"
+    "https://www.radio-browser.info/history/38ba2533-565e-4ebf-a76b-4498d6ce1203",
+    "https://my.radioalgerie.dz/ar/oran"
   ],
   "order": 109
 }

@@ -2,8 +2,33 @@
   "name": "Yammat FM",
   "streamUrl": "https://stream.yammat.fm/radio/8000/yammat.mp3",
   "homepageUrl": "https://www.yammat.fm/",
+  "type": "broadcast",
+  "description": {
+    "en": "Yammat FM is a radio station based in Zagreb (Croatia), created in 2015.",
+    "fr": "Yammat FM est une station de radio basée à Zagreb (Croatie), créée en 2015."
+  },
+  "city": "Zagreb",
+  "languages": [
+    "hr"
+  ],
+  "founded": 2015,
+  "frequencies": [
+    "102.5 FM"
+  ],
+  "wikidata": "Q131538965",
+  "wikipedia": {
+    "hr": "https://hr.wikipedia.org/wiki/Yammat_FM"
+  },
+  "social": [
+    "https://x.com/yammatfm",
+    "https://www.facebook.com/yammat.fm",
+    "https://www.instagram.com/yammat.fm",
+    "https://www.youtube.com/@yammatfm1025"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ac78d4f5-ac2b-4d9e-8f33-2187a41fb539"
+    "https://www.radio-browser.info/history/ac78d4f5-ac2b-4d9e-8f33-2187a41fb539",
+    "https://www.wikidata.org/wiki/Q131538965",
+    "https://www.yammat.fm/"
   ],
   "order": 101
 }

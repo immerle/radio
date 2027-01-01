@@ -8,8 +8,14 @@
   "languages": [
     "ar"
   ],
+  "social": [
+    "https://www.youtube.com/@gowaya",
+    "https://www.tiktok.com/@gowayaband",
+    "https://x.com/gowayaband"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/29d7cb02-09b2-4f60-b385-e620bda2497e"
+    "https://www.radio-browser.info/history/29d7cb02-09b2-4f60-b385-e620bda2497e",
+    "https://gowayaband.com/"
   ],
   "order": 107
 }

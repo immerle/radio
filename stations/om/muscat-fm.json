@@ -5,8 +5,17 @@
   "languages": [
     "ar"
   ],
+  "social": [
+    "https://www.facebook.com/aiir",
+    "https://www.instagram.com/aiir",
+    "https://bsky.app/profile/aiir.com",
+    "https://www.threads.net/@aiir",
+    "https://www.youtube.com/@aiir",
+    "https://www.tiktok.com/@aiir.com"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/eea8dfcf-aec4-4ee4-8457-87b11ff2ef08"
+    "https://www.radio-browser.info/history/eea8dfcf-aec4-4ee4-8457-87b11ff2ef08",
+    "https://aiir.com/"
   ],
   "order": 101
 }

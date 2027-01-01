@@ -2,8 +2,14 @@
   "name": "CMC Radio",
   "streamUrl": "https://radio-stream.cmc.com.hr:9011/live",
   "homepageUrl": "https://radio.cmc.com.hr/",
+  "social": [
+    "https://www.facebook.com/CroatianMusicChannel",
+    "https://www.youtube.com/user/CMCtelevizija",
+    "https://www.instagram.com/cmc_televizija"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/297d7c8c-caaf-4630-8869-2d8070ae76d5"
+    "https://www.radio-browser.info/history/297d7c8c-caaf-4630-8869-2d8070ae76d5",
+    "https://radio.cmc.com.hr/"
   ],
   "order": 105
 }

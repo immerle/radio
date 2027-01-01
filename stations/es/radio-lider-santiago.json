@@ -9,7 +9,13 @@
     "es",
     "gl"
   ],
+  "social": [
+    "https://x.com/radioliderstgo",
+    "https://www.instagram.com/radiolidersantiago",
+    "https://www.youtube.com/@lacupula_podcast"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/00921db4-f999-4a35-974b-53e2de305999"
+    "https://www.radio-browser.info/history/00921db4-f999-4a35-974b-53e2de305999",
+    "https://radiolidersantiago.com/"
   ]
 }

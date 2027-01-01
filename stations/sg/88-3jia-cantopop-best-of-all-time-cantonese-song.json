@@ -2,8 +2,15 @@
   "name": "88.3JIA Cantopop - Best of All Time Cantonese Song",
   "streamUrl": "https://22253.live.streamtheworld.com/HARRYS_S02.mp3",
   "homepageUrl": "https://kakee.sg/",
+  "social": [
+    "https://www.facebook.com/kakeesg",
+    "https://www.instagram.com/kakeesg",
+    "https://www.tiktok.com/@kakeesg",
+    "https://www.youtube.com/@kakeesg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a4f01a06-f04e-488e-9ede-17bb00091940"
+    "https://www.radio-browser.info/history/a4f01a06-f04e-488e-9ede-17bb00091940",
+    "https://kakee.sg/"
   ],
   "order": 107
 }

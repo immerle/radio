@@ -2,6 +2,7 @@
   "name": "Dala FM 88.5 Kano",
   "streamUrl": "https://stream.zeno.fm/9zdvuszaanzuv",
   "homepageUrl": "http://www.dalafmkano.com/",
+  "type": "broadcast",
   "genres": [
     "dance",
     "news",
@@ -9,6 +10,9 @@
   ],
   "languages": [
     "ha"
+  ],
+  "frequencies": [
+    "88.5 FM"
   ],
   "sources": [
     "https://www.radio-browser.info/history/e2fa6330-9155-43df-b6f0-906639d61dd2"

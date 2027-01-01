@@ -2,15 +2,40 @@
   "name": "Rádio Itatiaia 95.7 FM",
   "streamUrl": "https://8903.brasilstream.com.br/stream",
   "homepageUrl": "https://www.itatiaia.com.br/",
+  "type": "broadcast",
   "genres": [
     "news",
     "sports"
   ],
+  "description": {
+    "en": "Rádio Itatiaia 95.7 FM is a radio station based in Belo Horizonte (Brazil), created in 1952. On air: news, sports.",
+    "fr": "Rádio Itatiaia 95.7 FM est une station de radio basée à Belo Horizonte (Brésil), créée en 1952. À l’antenne : info, sport."
+  },
+  "city": "Belo Horizonte",
   "languages": [
     "pt"
   ],
+  "founded": 1952,
+  "frequencies": [
+    "95.7 FM"
+  ],
+  "wikidata": "Q10365899",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/R%C3%A1dio_Itatiaia",
+    "mg": "https://mg.wikipedia.org/wiki/Radio_Itatiaia",
+    "pt": "https://pt.wikipedia.org/wiki/R%C3%A1dio_Itatiaia"
+  },
+  "social": [
+    "https://x.com/itatiaia",
+    "https://www.facebook.com/radioitatiaia",
+    "https://www.instagram.com/itatiaiaoficial",
+    "https://www.youtube.com/channel/UC9T0ZAarQHL4cJGFzORVsFg",
+    "https://www.tiktok.com/@radioitatiaia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e5844d74-ce83-4e37-9b01-006b07c649e0"
+    "https://www.radio-browser.info/history/e5844d74-ce83-4e37-9b01-006b07c649e0",
+    "https://www.wikidata.org/wiki/Q10365899",
+    "https://www.itatiaia.com.br/"
   ],
   "order": 116
 }

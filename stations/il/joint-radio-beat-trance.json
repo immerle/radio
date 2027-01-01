@@ -9,8 +9,17 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://mastodon.social/@jointil",
+    "https://www.instagram.com/jointil",
+    "https://www.twitch.tv/jointil",
+    "https://www.facebook.com/Jointradio",
+    "https://www.youtube.com/user/jointil",
+    "https://www.tiktok.com/@joint.radio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0324180d-596a-4b6b-a486-67e606e23d36"
+    "https://www.radio-browser.info/history/0324180d-596a-4b6b-a486-67e606e23d36",
+    "https://www.jointil.com/"
   ],
   "order": 103
 }

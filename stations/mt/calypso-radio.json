@@ -8,8 +8,14 @@
   "languages": [
     "mt"
   ],
+  "social": [
+    "https://www.facebook.com/CalypsoRadio101.8",
+    "https://www.instagram.com/calypsoradio101.8",
+    "https://www.youtube.com/@calypsoradio101.8"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/bc95a0d2-666d-400d-9d9b-bba9f50277b3"
+    "https://www.radio-browser.info/history/bc95a0d2-666d-400d-9d9b-bba9f50277b3",
+    "https://www.calypsomalta.com/"
   ],
   "order": 101
 }

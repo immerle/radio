@@ -10,8 +10,13 @@
   "languages": [
     "hr"
   ],
+  "social": [
+    "https://www.facebook.com/Tranzistor.hr",
+    "https://www.instagram.com/tranzistor.hr"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/29330e29-0a70-414d-973a-a69a5b2e4258"
+    "https://www.radio-browser.info/history/29330e29-0a70-414d-973a-a69a5b2e4258",
+    "https://tranzistor.hr/"
   ],
   "order": 106
 }

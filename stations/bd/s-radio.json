@@ -2,8 +2,14 @@
   "name": "S-Radio",
   "streamUrl": "https://as1.digitalsynapsebd.com/proxy/zkpnarpg/stream",
   "homepageUrl": "https://www.shibirradio.com/",
+  "social": [
+    "https://www.facebook.com/bangladeshislamichhatrashibir",
+    "https://www.youtube.com/user/IslamiChhatrashibir",
+    "https://x.com/info_shibir"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f53d0d0c-6ef0-4fd8-ba29-43309cc5c443"
+    "https://www.radio-browser.info/history/f53d0d0c-6ef0-4fd8-ba29-43309cc5c443",
+    "https://www.shibirradio.com/"
   ],
   "order": 109
 }

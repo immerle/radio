@@ -8,8 +8,15 @@
   "languages": [
     "ta"
   ],
+  "social": [
+    "https://www.facebook.com/punnagairadiosrilanka",
+    "https://www.youtube.com/@punnagairadio",
+    "https://www.instagram.com/punnagairadiotamil",
+    "https://x.com/punnagairadio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7ac8b87c-3d0a-407a-8034-3eeff038ccb3"
+    "https://www.radio-browser.info/history/7ac8b87c-3d0a-407a-8034-3eeff038ccb3",
+    "https://punnagaivaanoli.com/en"
   ],
   "order": 104
 }

@@ -2,8 +2,13 @@
   "name": "Soundportal",
   "streamUrl": "https://rs8.stream24.net/radio-soundportal.mp3?ref=soundportal.at",
   "homepageUrl": "https://soundportal.at/?type=1",
+  "social": [
+    "https://www.instagram.com/radiosoundportal",
+    "https://www.facebook.com/soundportal"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/024e2c60-c423-4463-a057-617833a81cb2"
+    "https://www.radio-browser.info/history/024e2c60-c423-4463-a057-617833a81cb2",
+    "https://soundportal.at/?type=1"
   ],
   "order": 108
 }

@@ -2,8 +2,17 @@
   "name": "Solid FM 93.1",
   "streamUrl": "https://caribspy.com/proxy/solidfm/stream/;?type=http&amp;nocache=107036",
   "homepageUrl": "https://solidfm.com/",
+  "type": "broadcast",
+  "frequencies": [
+    "93.1 FM"
+  ],
+  "social": [
+    "https://www.youtube.com/channel/UChhUl8Va1iwJHu-y5uPiEvA",
+    "https://www.facebook.com/solidfm931"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b04fd5c7-8f94-406f-b9ff-1c1fea28e3da"
+    "https://www.radio-browser.info/history/b04fd5c7-8f94-406f-b9ff-1c1fea28e3da",
+    "https://solidfm.com/"
   ],
   "order": 101
 }

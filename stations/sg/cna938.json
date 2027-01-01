@@ -2,11 +2,30 @@
   "name": "CNA938",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac",
   "homepageUrl": "https://www.melisten.sg/radio/cna938",
+  "type": "broadcast",
+  "description": {
+    "en": "CNA938 is a radio station from Singapore, created in 2005. Owner: Mediacorp.",
+    "fr": "CNA938 est une station de radio (Singapour), créée en 2005. Propriétaire : Mediacorp."
+  },
   "languages": [
     "en"
   ],
+  "founded": 2005,
+  "owner": "Mediacorp",
+  "frequencies": [
+    "93.8 FM"
+  ],
+  "wikidata": "Q4645886",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/CNA938",
+    "zh": "https://zh.wikipedia.org/wiki/CNA938"
+  },
+  "social": [
+    "https://www.facebook.com/CNA938"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/7c4653df-6d49-466f-896f-db2de5a19608"
+    "https://www.radio-browser.info/history/7c4653df-6d49-466f-896f-db2de5a19608",
+    "https://www.wikidata.org/wiki/Q4645886"
   ],
   "order": 112
 }

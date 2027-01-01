@@ -2,8 +2,23 @@
   "name": "Radio1",
   "streamUrl": "https://icast.connectmedia.hu/5202/live.mp3",
   "homepageUrl": "https://radio1.hu/",
+  "founded": 1996,
+  "wikidata": "Q594349",
+  "wikipedia": {
+    "hu": "https://hu.wikipedia.org/wiki/R%C3%A1di%C3%B3_1",
+    "pl": "https://pl.wikipedia.org/wiki/R%C3%A1di%C3%B3_1"
+  },
+  "social": [
+    "https://x.com/radio1hungary",
+    "https://www.facebook.com/radio1hungary",
+    "https://www.instagram.com/radio1hungary",
+    "https://www.tiktok.com/@radio1hungary",
+    "https://www.youtube.com/user/radio1hun"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a7789334-2f1d-4f95-9a64-b169a963e99c"
+    "https://www.radio-browser.info/history/a7789334-2f1d-4f95-9a64-b169a963e99c",
+    "https://www.wikidata.org/wiki/Q594349",
+    "https://radio1.hu/"
   ],
   "order": 102
 }

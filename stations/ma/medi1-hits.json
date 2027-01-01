@@ -2,6 +2,9 @@
   "name": "Medi1 Hits",
   "streamUrl": "https://cdn.live.easybroadcast.io/medi1radio/Hits",
   "homepageUrl": "https://www.medi1.com/",
+  "genres": [
+    "hits"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/7401ca62-221f-42eb-9115-5aed9e71dddd"
   ],

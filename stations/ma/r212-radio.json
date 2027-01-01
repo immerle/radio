@@ -5,8 +5,15 @@
   "languages": [
     "ar"
   ],
+  "social": [
+    "https://www.facebook.com/LODJMarocOfficiel",
+    "https://x.com/lodjmaroc",
+    "https://www.instagram.com/lodjmarocofficiel",
+    "https://www.tiktok.com/@lodjmarocofficial"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/0867f945-ce8d-423f-b4b4-52030b28ad6e"
+    "https://www.radio-browser.info/history/0867f945-ce8d-423f-b4b4-52030b28ad6e",
+    "https://www.lodj.ma/radio/"
   ],
   "order": 116
 }

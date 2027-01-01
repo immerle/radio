@@ -9,7 +9,14 @@
   "languages": [
     "tr"
   ],
+  "social": [
+    "https://www.facebook.com/Karadut.FM",
+    "https://x.com/karadutfmkahta",
+    "https://www.youtube.com/@eltamtv",
+    "https://www.instagram.com/karadutfm_tv"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/869d6802-36b4-487f-900a-3b26cd9e5ee1"
+    "https://www.radio-browser.info/history/869d6802-36b4-487f-900a-3b26cd9e5ee1",
+    "https://www.karadutfm.com/"
   ]
 }

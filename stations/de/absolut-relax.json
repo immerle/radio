@@ -5,11 +5,26 @@
   "genres": [
     "ambient"
   ],
+  "description": {
+    "en": "Absolut Relax is a radio station based in Garching bei München (Germany), created in 2012. On air: ambient.",
+    "fr": "Absolut Relax est une station de radio basée à Garching bei München (Allemagne), créée en 2012. À l’antenne : ambient."
+  },
+  "city": "Garching bei München",
   "languages": [
     "de"
   ],
+  "founded": 2012,
+  "wikidata": "Q332373",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Absolut_Relax",
+    "fr": "https://fr.wikipedia.org/wiki/Absolut_Relax"
+  },
+  "social": [
+    "https://www.facebook.com/absolutrelax"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ae209b3a-d20a-48f2-b303-22d68e385bf4"
+    "https://www.radio-browser.info/history/ae209b3a-d20a-48f2-b303-22d68e385bf4",
+    "https://www.wikidata.org/wiki/Q332373"
   ],
   "order": 115
 }

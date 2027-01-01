@@ -5,8 +5,20 @@
   "languages": [
     "fo"
   ],
+  "wikidata": "Q1303317",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Nor%C3%B0l%C3%BDsi%C3%B0",
+    "cs": "https://cs.wikipedia.org/wiki/Nor%C3%B0l%C3%BDsi%C3%B0",
+    "da": "https://da.wikipedia.org/wiki/Nor%C3%B0l%C3%BDsi%C3%B0_(avis)",
+    "de": "https://de.wikipedia.org/wiki/Nor%C3%B0l%C3%BDsi%C3%B0_(Zeitung)",
+    "fo": "https://fo.wikipedia.org/wiki/Nor%C3%B0l%C3%BDsi%C3%B0_(t%C3%AD%C3%B0indabla%C3%B0)",
+    "no": "https://no.wikipedia.org/wiki/Nor%C3%B0l%C3%BDsi%C3%B0",
+    "sv": "https://sv.wikipedia.org/wiki/Nor%C3%B0l%C3%BDsi%C3%B0_(tidning)",
+    "uz": "https://uz.wikipedia.org/wiki/Nor%C3%B0l%C3%BDsi%C3%B0"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/f2ebe5fe-8d89-4a53-a012-6249f2ad3ada"
+    "https://www.radio-browser.info/history/f2ebe5fe-8d89-4a53-a012-6249f2ad3ada",
+    "https://www.wikidata.org/wiki/Q1303317"
   ],
   "order": 101
 }

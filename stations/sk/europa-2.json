@@ -2,8 +2,23 @@
   "name": "Europa 2",
   "streamUrl": "https://stream.bauermedia.sk/europa2.mp3",
   "homepageUrl": "https://www.europa2.sk/",
+  "founded": 2009,
+  "wikidata": "Q9256220",
+  "wikipedia": {
+    "es": "https://es.wikipedia.org/wiki/Europa_2",
+    "pl": "https://pl.wikipedia.org/wiki/Europa_2",
+    "sk": "https://sk.wikipedia.org/wiki/Europa_2"
+  },
+  "social": [
+    "https://www.instagram.com/e2sk",
+    "https://www.youtube.com/channel/UCSIQTps2ORFYMsXGrqntqew",
+    "https://www.facebook.com/europa2.sk",
+    "https://www.tiktok.com/@radioeuropa2"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5d4051ee-246c-429f-9fa2-651d9f043659"
+    "https://www.radio-browser.info/history/5d4051ee-246c-429f-9fa2-651d9f043659",
+    "https://www.wikidata.org/wiki/Q9256220",
+    "https://www.europa2.sk/"
   ],
   "order": 103
 }

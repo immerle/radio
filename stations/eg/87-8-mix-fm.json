@@ -2,8 +2,18 @@
   "name": "87.8 Mix FM",
   "streamUrl": "https://stream-29.zeno.fm/na3vpvn10qruv",
   "homepageUrl": "https://www.mixfmegypt.com/",
+  "type": "broadcast",
+  "frequencies": [
+    "87.8 FM"
+  ],
+  "social": [
+    "https://www.facebook.com/mixfmegypt",
+    "https://www.instagram.com/mixfmegypt",
+    "https://x.com/mixfmegypt"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b8305209-741d-4cd4-8a6d-fac3a5f43e1b"
+    "https://www.radio-browser.info/history/b8305209-741d-4cd4-8a6d-fac3a5f43e1b",
+    "https://www.mixfmegypt.com/"
   ],
   "order": 103
 }

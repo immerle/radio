@@ -2,8 +2,20 @@
   "name": "Mazaj FM",
   "streamUrl": "https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3",
   "homepageUrl": "http://www.mazaj.fm/",
+  "description": {
+    "en": "Mazaj FM is a radio station based in Amman (Jordan), created in 2005.",
+    "fr": "Mazaj FM est une station de radio basée à Amman (Jordanie), créée en 2005."
+  },
+  "city": "Amman",
+  "founded": 2005,
+  "wikidata": "Q6798216",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Mazaj_95.3_FM",
+    "ar": "https://ar.wikipedia.org/wiki/%D9%85%D8%B2%D8%A7%D8%AC_%D8%A3%D9%81_%D8%A3%D9%85"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/d04217b3-11be-4f7e-b6d7-8e238ca27efa"
+    "https://www.radio-browser.info/history/d04217b3-11be-4f7e-b6d7-8e238ca27efa",
+    "https://www.wikidata.org/wiki/Q6798216"
   ],
   "order": 105
 }

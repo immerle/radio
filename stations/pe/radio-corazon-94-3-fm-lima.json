@@ -2,11 +2,23 @@
   "name": "Radio Corazón (94.3 FM Lima)",
   "streamUrl": "https://mdstrm.com/audio/5fada514fc16c006bd63370f/icecast.audio",
   "homepageUrl": "https://audioplayer.pe/corazon",
+  "type": "broadcast",
+  "description": {
+    "en": "Radio Corazón (94.3 FM Lima) is a radio station based in Lima (Peru), created in 2012.",
+    "fr": "Radio Corazón (94.3 FM Lima) est une station de radio basée à Lima (Pérou), créée en 2012."
+  },
+  "city": "Lima",
   "languages": [
     "es"
   ],
+  "founded": 2012,
+  "frequencies": [
+    "94.3 FM"
+  ],
+  "wikidata": "Q140836117",
   "sources": [
-    "https://www.radio-browser.info/history/4ff4033a-7ce3-463e-89ea-d7e6fa78b7a2"
+    "https://www.radio-browser.info/history/4ff4033a-7ce3-463e-89ea-d7e6fa78b7a2",
+    "https://www.wikidata.org/wiki/Q140836117"
   ],
   "order": 114
 }

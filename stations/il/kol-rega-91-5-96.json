@@ -10,8 +10,14 @@
   "languages": [
     "he"
   ],
+  "social": [
+    "https://www.facebook.com/kolrega",
+    "https://www.instagram.com/radiokolrega",
+    "https://x.com/kolreganews"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b83ca2b1-4674-4944-9110-35c41fe25d70"
+    "https://www.radio-browser.info/history/b83ca2b1-4674-4944-9110-35c41fe25d70",
+    "https://96fm.co.il/"
   ],
   "order": 107
 }

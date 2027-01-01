@@ -5,12 +5,24 @@
   "genres": [
     "rock"
   ],
+  "description": {
+    "en": "Hard Rock FM is a radio station based in Sarinah (Indonesia). Owner: Mugi Rekso Abadi. On air: rock.",
+    "fr": "Hard Rock FM est une station de radio basée à Sarinah (Indonésie). Propriétaire : Mugi Rekso Abadi. À l’antenne : rock."
+  },
+  "city": "Sarinah",
   "languages": [
     "en",
     "id"
   ],
+  "owner": "Mugi Rekso Abadi",
+  "wikidata": "Q55628265",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/The_Rockin%27_Life",
+    "id": "https://id.wikipedia.org/wiki/TRL_FM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/1628187c-e965-4593-8f36-719c3dd9ad9b"
+    "https://www.radio-browser.info/history/1628187c-e965-4593-8f36-719c3dd9ad9b",
+    "https://www.wikidata.org/wiki/Q55628265"
   ],
   "order": 114
 }

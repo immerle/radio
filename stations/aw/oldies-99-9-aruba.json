@@ -1,6 +1,9 @@
 {
   "name": "Oldies 99.9 Aruba",
   "streamUrl": "https://stream.zeno.fm/ca2yy5vms68uv",
+  "genres": [
+    "oldies"
+  ],
   "languages": [
     "en",
     "nl"

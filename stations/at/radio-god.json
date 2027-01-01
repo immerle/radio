@@ -9,8 +9,14 @@
   "languages": [
     "de"
   ],
+  "social": [
+    "https://x.com/Goed_official",
+    "https://www.facebook.com/goed.official",
+    "https://www.instagram.com/goed_official"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/4f1fb5fa-8a10-4d72-b247-21d831272373"
+    "https://www.radio-browser.info/history/4f1fb5fa-8a10-4d72-b247-21d831272373",
+    "https://www.goed.at/radio"
   ],
   "order": 106
 }

@@ -2,8 +2,21 @@
   "name": "Radio Today",
   "streamUrl": "https://stream-285.surfernetwork.com/8wv4d8g4344tv",
   "homepageUrl": "https://radiotodaybd.fm/",
+  "languages": [
+    "bn"
+  ],
+  "wikidata": "Q3346932",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Today",
+    "bn": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%93_%E0%A6%9F%E0%A7%81%E0%A6%A1%E0%A7%87",
+    "id": "https://id.wikipedia.org/wiki/Radio_Today"
+  },
+  "social": [
+    "https://www.facebook.com/radiotodayfm89.6"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/d41bb3e8-ebb1-4931-964f-0d9959c1f4cf"
+    "https://www.radio-browser.info/history/d41bb3e8-ebb1-4931-964f-0d9959c1f4cf",
+    "https://www.wikidata.org/wiki/Q3346932"
   ],
   "order": 105
 }

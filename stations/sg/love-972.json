@@ -2,11 +2,26 @@
   "name": "LOVE 972",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FM_PREM.aac",
   "homepageUrl": "https://www.melisten.sg/radio/love-972",
+  "type": "broadcast",
   "languages": [
     "zh"
   ],
+  "owner": "Mediacorp",
+  "frequencies": [
+    "97.2 FM"
+  ],
+  "wikidata": "Q6690290",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Love972",
+    "zh": "https://zh.wikipedia.org/wiki/972%E6%9C%80%E6%84%9B%E9%A0%BB%E9%81%93"
+  },
+  "social": [
+    "https://www.facebook.com/love972fm",
+    "https://www.instagram.com/love972fm"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8153ae5a-0cb6-4ed2-b54d-6e24ca5be5b6"
+    "https://www.radio-browser.info/history/8153ae5a-0cb6-4ed2-b54d-6e24ca5be5b6",
+    "https://www.wikidata.org/wiki/Q6690290"
   ],
   "order": 101
 }

@@ -10,8 +10,14 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://www.instagram.com/radio2cr",
+    "https://www.facebook.com/radio2cr",
+    "https://x.com/radiodos"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/cad28be0-3d75-4b8a-aef4-a951ff362706"
+    "https://www.radio-browser.info/history/cad28be0-3d75-4b8a-aef4-a951ff362706",
+    "https://radiodos.com/"
   ],
   "order": 102
 }

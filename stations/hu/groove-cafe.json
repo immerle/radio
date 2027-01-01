@@ -10,7 +10,14 @@
   "languages": [
     "hu"
   ],
+  "social": [
+    "https://x.com/radiogroovehu",
+    "https://www.instagram.com/radiogroove",
+    "https://www.tiktok.com/@groove_radio",
+    "https://www.youtube.com/@grooveradio5462"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/a0c00725-84d9-403b-9fb4-6ea05cb12912"
+    "https://www.radio-browser.info/history/a0c00725-84d9-403b-9fb4-6ea05cb12912",
+    "https://www.radiogroove.hu/"
   ]
 }

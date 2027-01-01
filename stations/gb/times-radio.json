@@ -2,7 +2,26 @@
   "name": "Times Radio",
   "streamUrl": "https://times.live.stream.broadcasting.news/stream",
   "homepageUrl": "https://www.thetimes.co.uk/radio",
+  "description": {
+    "en": "Times Radio is a radio station from the United Kingdom, created in 2020. Owner: News UK.",
+    "fr": "Times Radio est une station de radio (Royaume-Uni), créée en 2020. Propriétaire : News UK."
+  },
+  "founded": 2020,
+  "owner": "News UK",
+  "wikidata": "Q85809763",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Times_Radio",
+    "ru": "https://ru.wikipedia.org/wiki/Times_Radio",
+    "uk": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B9%D0%BC%D1%81_%D0%A0%D0%B0%D0%B4%D1%96%D0%BE"
+  },
+  "social": [
+    "https://x.com/timesradio",
+    "https://www.facebook.com/thetimesradio",
+    "https://www.instagram.com/timesradio",
+    "https://www.youtube.com/channel/UCTjDhFuGXlhx9Us0gq0VK2w"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/ac233e42-27af-4c7a-a067-ed54da3808c7"
+    "https://www.radio-browser.info/history/ac233e42-27af-4c7a-a067-ed54da3808c7",
+    "https://www.wikidata.org/wiki/Q85809763"
   ]
 }

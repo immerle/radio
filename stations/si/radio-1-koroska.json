@@ -7,8 +7,15 @@
     "reggae",
     "pop"
   ],
+  "social": [
+    "https://www.facebook.com/RadioEna",
+    "https://www.instagram.com/radio1slo",
+    "https://www.youtube.com/user/radio1slovenia",
+    "https://www.tiktok.com/@radio1slo"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b63e193f-5950-487e-9d7e-1dad35498b61"
+    "https://www.radio-browser.info/history/b63e193f-5950-487e-9d7e-1dad35498b61",
+    "https://radio1.svet24.si/"
   ],
   "order": 108
 }

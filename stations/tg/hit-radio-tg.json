@@ -1,6 +1,9 @@
 {
   "name": "Hit Radio",
   "streamUrl": "https://hr-togo.ice.infomaniak.ch/hr-togo-64.aac",
+  "genres": [
+    "hits"
+  ],
   "languages": [
     "fr"
   ],

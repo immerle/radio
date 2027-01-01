@@ -2,8 +2,12 @@
   "name": "Hitmix Estonia",
   "streamUrl": "https://stream.hitmix.ee:8443/HIT_320",
   "homepageUrl": "https://hitmix.ee/",
+  "social": [
+    "https://www.instagram.com/hitmixestonia"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/1842c0ab-efa4-4e7d-bf50-6bd3f9ded92a"
+    "https://www.radio-browser.info/history/1842c0ab-efa4-4e7d-bf50-6bd3f9ded92a",
+    "https://hitmix.ee/"
   ],
   "order": 103
 }

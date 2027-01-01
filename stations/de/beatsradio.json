@@ -6,7 +6,17 @@
     "de",
     "en"
   ],
+  "wikidata": "Q107589475",
+  "wikipedia": {
+    "de": "https://de.wikipedia.org/wiki/Beats_Radio"
+  },
+  "social": [
+    "https://www.instagram.com/beatsradio_deutschland",
+    "https://www.facebook.com/beatsbyklassikradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/b858831f-2733-40b8-9042-eca2b7920371"
+    "https://www.radio-browser.info/history/b858831f-2733-40b8-9042-eca2b7920371",
+    "https://www.wikidata.org/wiki/Q107589475",
+    "https://www.beatsradio.de/"
   ]
 }

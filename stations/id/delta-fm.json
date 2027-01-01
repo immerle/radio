@@ -8,8 +8,21 @@
   "languages": [
     "id"
   ],
+  "wikidata": "Q122500096",
+  "wikipedia": {
+    "id": "https://id.wikipedia.org/wiki/Delta_FM"
+  },
+  "social": [
+    "https://www.instagram.com/deltafm",
+    "https://www.tiktok.com/@deltafm",
+    "https://www.youtube.com/@DeltaFMOfficial",
+    "https://www.facebook.com/DeltaFMRadio",
+    "https://x.com/Delta_FM"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/3c71fe54-9bd4-43dc-85d2-cff2d2269a5e"
+    "https://www.radio-browser.info/history/3c71fe54-9bd4-43dc-85d2-cff2d2269a5e",
+    "https://www.wikidata.org/wiki/Q122500096",
+    "https://deltafm.net/"
   ],
   "order": 108
 }

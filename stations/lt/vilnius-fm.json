@@ -2,8 +2,13 @@
   "name": "Vilnius fm",
   "streamUrl": "https://stream.vilniusfm.lt/stream",
   "homepageUrl": "https://vilniusfm.lt/",
+  "social": [
+    "https://www.youtube.com/@VilniusFM104.3",
+    "https://www.instagram.com/vilniusfm.lt"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/8ca48dbc-fd29-4bf0-95f4-21c2bd50471d"
+    "https://www.radio-browser.info/history/8ca48dbc-fd29-4bf0-95f4-21c2bd50471d",
+    "https://vilniusfm.lt/"
   ],
   "order": 102
 }

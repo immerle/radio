@@ -9,8 +9,12 @@
     "ar",
     "fr"
   ],
+  "social": [
+    "https://www.facebook.com/tlemcenproductionradio"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/279b39aa-6e80-4e2a-bb3f-f68f8cf9b6c8"
+    "https://www.radio-browser.info/history/279b39aa-6e80-4e2a-bb3f-f68f8cf9b6c8",
+    "https://my.radioalgerie.dz/ar/tlemcen"
   ],
   "order": 115
 }

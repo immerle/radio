@@ -2,11 +2,27 @@
   "name": "RFM",
   "streamUrl": "https://23603.live.streamtheworld.com/RFMAAC.aac",
   "homepageUrl": "https://rfm.sapo.pt/",
+  "description": {
+    "en": "RFM is a radio station based in Lisbon (Portugal), created in 1987. Owner: Grupo Renascença Multimédia.",
+    "fr": "RFM est une station de radio basée à Lisbon (Portugal), créée en 1987. Propriétaire : Grupo Renascença Multimédia."
+  },
+  "city": "Lisbon",
   "languages": [
     "pt"
   ],
+  "founded": 1987,
+  "owner": "Grupo Renascença Multimédia",
+  "wikidata": "Q3415174",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/RFM_(Portuguese_radio_station)",
+    "ca": "https://ca.wikipedia.org/wiki/RFM",
+    "es": "https://es.wikipedia.org/wiki/RFM",
+    "fr": "https://fr.wikipedia.org/wiki/RFM_(Portugal)",
+    "pt": "https://pt.wikipedia.org/wiki/RFM"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/856155ee-f434-4a45-9225-391c0e618b8b"
+    "https://www.radio-browser.info/history/856155ee-f434-4a45-9225-391c0e618b8b",
+    "https://www.wikidata.org/wiki/Q3415174"
   ],
   "order": 101
 }

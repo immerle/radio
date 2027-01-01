@@ -10,8 +10,14 @@
   "languages": [
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/vaticannews",
+    "https://x.com/vaticannews",
+    "https://www.youtube.com/c/VaticanNewsEN"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/5e5546ea-e811-4351-bb90-1cef3ed5be71"
+    "https://www.radio-browser.info/history/5e5546ea-e811-4351-bb90-1cef3ed5be71",
+    "https://www.vaticannews.va/en.html"
   ],
   "order": 101
 }

@@ -2,6 +2,10 @@
   "name": "TURBO FM - 93.3 FM TUNGURAHUA",
   "streamUrl": "https://streamingecuador.com/stream/radioturboambato",
   "homepageUrl": "https://laturbofm.com/",
+  "type": "broadcast",
+  "frequencies": [
+    "93.3 FM"
+  ],
   "sources": [
     "https://www.radio-browser.info/history/df44f5c5-5f39-4261-80b3-a5ad904fe379"
   ],

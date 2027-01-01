@@ -8,8 +8,13 @@
   "languages": [
     "fi"
   ],
+  "social": [
+    "https://www.facebook.com/radionostalgiasuomi",
+    "https://www.instagram.com/radionostalgiafi"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/dfecd929-2688-4107-90b4-766a0e0cb663"
+    "https://www.radio-browser.info/history/dfecd929-2688-4107-90b4-766a0e0cb663",
+    "https://radioplay.fi/radio-nostalgia"
   ],
   "order": 103
 }

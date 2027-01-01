@@ -6,8 +6,21 @@
     "hr",
     "sl"
   ],
+  "founded": 2008,
+  "wikidata": "Q20523033",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Aktual",
+    "sl": "https://sl.wikipedia.org/wiki/Radio_Aktual"
+  },
+  "social": [
+    "https://www.facebook.com/raktual",
+    "https://www.youtube.com/user/raktual",
+    "https://www.instagram.com/radioaktual"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/98891987-b5cd-4436-8711-772e12f0db28"
+    "https://www.radio-browser.info/history/98891987-b5cd-4436-8711-772e12f0db28",
+    "https://www.wikidata.org/wiki/Q20523033",
+    "https://radioaktual.svet24.si/"
   ],
   "order": 101
 }

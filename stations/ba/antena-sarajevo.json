@@ -5,8 +5,13 @@
   "languages": [
     "bs"
   ],
+  "social": [
+    "https://www.facebook.com/antenasarajevo",
+    "https://www.instagram.com/antenasarajevo"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/dece59bb-c6d2-4582-8d28-60b76141ef66"
+    "https://www.radio-browser.info/history/dece59bb-c6d2-4582-8d28-60b76141ef66",
+    "https://radio.antena.ba/"
   ],
   "order": 104
 }

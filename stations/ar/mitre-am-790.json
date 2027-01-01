@@ -2,8 +2,20 @@
   "name": "Mitre AM 790.",
   "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AM790_56AAC.aac",
   "homepageUrl": "https://radiomitre.cienradios.com/",
+  "type": "broadcast",
+  "frequencies": [
+    "790 AM"
+  ],
+  "social": [
+    "https://x.com/radiomitre",
+    "https://www.facebook.com/radiomitre",
+    "https://www.instagram.com/radiomitre",
+    "https://www.threads.net/@radiomitre",
+    "https://www.tiktok.com/@radiomitreok"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f006d4dc-9771-4109-bf35-eb09291320da"
+    "https://www.radio-browser.info/history/f006d4dc-9771-4109-bf35-eb09291320da",
+    "https://radiomitre.cienradios.com/"
   ],
   "order": 104
 }

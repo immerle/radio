@@ -5,8 +5,13 @@
   "languages": [
     "es"
   ],
+  "social": [
+    "https://x.com/rtvpueblo1",
+    "https://www.facebook.com/radiopueblo.bo"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/f4fe76fa-2470-4fe6-a116-385623b576a3"
+    "https://www.radio-browser.info/history/f4fe76fa-2470-4fe6-a116-385623b576a3",
+    "https://rtvpueblo.blogspot.com/"
   ],
   "order": 105
 }

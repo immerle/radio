@@ -5,8 +5,12 @@
   "genres": [
     "dance"
   ],
+  "social": [
+    "https://www.instagram.com/televisionklonoa"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/79f35e15-bc88-4d2e-b614-40ab2ddfc7fe"
+    "https://www.radio-browser.info/history/79f35e15-bc88-4d2e-b614-40ab2ddfc7fe",
+    "https://laut.fm/klonoa"
   ],
   "order": 103
 }

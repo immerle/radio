@@ -2,8 +2,29 @@
   "name": "ROCK FM",
   "streamUrl": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
   "homepageUrl": "https://www.rockfm.fm/",
+  "genres": [
+    "rock"
+  ],
+  "owner": "Ábside Media",
+  "wikidata": "Q3068093",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Rock_FM_(Spanish_radio_station)",
+    "ca": "https://ca.wikipedia.org/wiki/Rock_FM",
+    "es": "https://es.wikipedia.org/wiki/Rock_FM",
+    "fr": "https://fr.wikipedia.org/wiki/Rock_FM",
+    "gl": "https://gl.wikipedia.org/wiki/Rock_FM"
+  },
+  "social": [
+    "https://x.com/RockFM_ES",
+    "https://www.facebook.com/RockFM",
+    "https://www.youtube.com/user/ROCKFMTV",
+    "https://www.instagram.com/rockfm",
+    "https://www.tiktok.com/@rockfm_es"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/e46649e5-adff-42fb-b991-74d3de402576"
+    "https://www.radio-browser.info/history/e46649e5-adff-42fb-b991-74d3de402576",
+    "https://www.wikidata.org/wiki/Q3068093",
+    "https://www.rockfm.fm/"
   ],
   "order": 109
 }

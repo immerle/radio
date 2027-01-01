@@ -9,8 +9,13 @@
     "af",
     "en"
   ],
+  "social": [
+    "https://www.facebook.com/rainbowfm907",
+    "https://www.instagram.com/rainbowfm_907"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/23606a1e-a4a2-472f-90dc-775d4b2dbbe3"
+    "https://www.radio-browser.info/history/23606a1e-a4a2-472f-90dc-775d4b2dbbe3",
+    "https://rainbowfm.co.za/"
   ],
   "order": 110
 }

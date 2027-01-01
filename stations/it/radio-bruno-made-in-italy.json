@@ -8,8 +8,15 @@
   "languages": [
     "it"
   ],
+  "social": [
+    "https://www.facebook.com/radiobruno",
+    "https://www.instagram.com/radiobruno",
+    "https://x.com/radiobruno1",
+    "https://www.youtube.com/user/RadioBruno"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/57c2fbb7-4f55-4857-8cb0-876f07809a38"
+    "https://www.radio-browser.info/history/57c2fbb7-4f55-4857-8cb0-876f07809a38",
+    "https://www.radiobruno.it/"
   ],
   "order": 108
 }

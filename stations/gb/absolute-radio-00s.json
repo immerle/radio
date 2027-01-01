@@ -2,10 +2,27 @@
   "name": "Absolute Radio 00s",
   "streamUrl": "https://stream-ar.hellorayo.co.uk/absolute00shigh.aac",
   "homepageUrl": "https://www.hellorayo.co.uk/absolute-radio-00s",
+  "description": {
+    "en": "Absolute Radio 00s is a radio station based in Golden Square (United Kingdom), created in 2010. Owner: Bauer Media Audio UK.",
+    "fr": "Absolute Radio 00s est une station de radio basée à Golden Square (Royaume-Uni), créée en 2010. Propriétaire : Bauer Media Audio UK."
+  },
+  "city": "Golden Square",
   "languages": [
     "en"
   ],
+  "founded": 2010,
+  "owner": "Bauer Media Audio UK",
+  "wikidata": "Q4669787",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Absolute_Radio_00s"
+  },
+  "social": [
+    "https://www.facebook.com/AbsoluteRadio00s",
+    "https://x.com/absoluteradio00"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/c9212652-cade-40b9-82bd-6f29a8daab16"
+    "https://www.radio-browser.info/history/c9212652-cade-40b9-82bd-6f29a8daab16",
+    "https://www.wikidata.org/wiki/Q4669787",
+    "https://www.hellorayo.co.uk/absolute-radio-00s"
   ]
 }

@@ -5,13 +5,34 @@
   "genres": [
     "news"
   ],
+  "description": {
+    "en": "Radio Exterior de España is a radio station based in Madrid (Spain), created in 1973. On air: news.",
+    "fr": "Radio Exterior de España est une station de radio basée à Madrid (Espagne), créée en 1973. À l’antenne : info."
+  },
+  "city": "Madrid",
   "languages": [
     "ar",
     "en",
     "es"
   ],
+  "founded": 1973,
+  "wikidata": "Q2126117",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Radio_Exterior",
+    "ca": "https://ca.wikipedia.org/wiki/Radio_Exterior_de_Espa%C3%B1a",
+    "de": "https://de.wikipedia.org/wiki/Radio_Exterior_de_Espa%C3%B1a",
+    "es": "https://es.wikipedia.org/wiki/Radio_Exterior_de_Espa%C3%B1a",
+    "eu": "https://eu.wikipedia.org/wiki/Radio_Exterior_de_Espa%C3%B1a",
+    "fr": "https://fr.wikipedia.org/wiki/Radio_Exterior_de_Espa%C3%B1a",
+    "it": "https://it.wikipedia.org/wiki/Radio_Exterior_de_Espa%C3%B1a",
+    "ko": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%94%94%EC%98%A4_%EC%97%91%EC%8A%A4%ED%85%8C%EB%A6%AC%EC%98%A4%EB%A5%B4_%EB%8D%B0_%EC%97%90%EC%8A%A4%ED%8C%8C%EB%83%90",
+    "pt": "https://pt.wikipedia.org/wiki/Radio_Exterior_de_Espa%C3%B1a",
+    "ru": "https://ru.wikipedia.org/wiki/Radio_Exterior_de_Espa%C3%B1a",
+    "zh": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%AF%B9%E5%A4%96%E5%B9%BF%E6%92%AD%E7%94%B5%E5%8F%B0"
+  },
   "sources": [
-    "https://www.radio-browser.info/history/c9802580-7f04-46ea-be34-d8d0b98e8710"
+    "https://www.radio-browser.info/history/c9802580-7f04-46ea-be34-d8d0b98e8710",
+    "https://www.wikidata.org/wiki/Q2126117"
   ],
   "order": 108
 }

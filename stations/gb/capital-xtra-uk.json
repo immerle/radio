@@ -7,10 +7,29 @@
     "hiphop",
     "rnb"
   ],
+  "description": {
+    "en": "Capital XTRA UK is a radio station based in Leicester Square (United Kingdom), created in 1990. Owner: Global. On air: dance, hip-hop, r&b.",
+    "fr": "Capital XTRA UK est une station de radio basée à Leicester Square (Royaume-Uni), créée en 1990. Propriétaire : Global. À l’antenne : dance, hip-hop, r&b."
+  },
+  "city": "Leicester Square",
   "languages": [
     "en"
   ],
+  "founded": 1990,
+  "owner": "Global",
+  "wikidata": "Q5104020",
+  "wikipedia": {
+    "en": "https://en.wikipedia.org/wiki/Capital_Xtra"
+  },
+  "social": [
+    "https://x.com/CapitalXTRA",
+    "https://www.facebook.com/capitalxtra",
+    "https://www.instagram.com/capitalxtra",
+    "https://www.youtube.com/channel/UC9TyjYbTpMc5S1n4pvEY5kg"
+  ],
   "sources": [
-    "https://www.radio-browser.info/history/88858150-85a9-437c-8955-8c7996e51fe1"
+    "https://www.radio-browser.info/history/88858150-85a9-437c-8955-8c7996e51fe1",
+    "https://www.wikidata.org/wiki/Q5104020",
+    "https://www.capitalxtra.com/"
   ]
 }
