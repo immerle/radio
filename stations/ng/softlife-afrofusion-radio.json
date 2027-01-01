@@ -1,0 +1,15 @@
+{
+  "name": "Softlife Afrofusion Radio",
+  "streamUrl": "https://a10.asurahosting.com:7540/radio.mp3",
+  "homepageUrl": "https://sites.google.com/view/softlife-afrofusion-radio/home",
+  "genres": [
+    "rnb"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e31778fd-6e9b-4f18-9c55-e17068fa7b27"
+  ],
+  "order": 103
+}

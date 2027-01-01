@@ -1,0 +1,9 @@
+{
+  "name": "90s FM",
+  "streamUrl": "https://eu1.fastcast4u.com/proxy/prontofm?mp=/1",
+  "homepageUrl": "https://news.ninetiesfm.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/f2f74c1a-40e1-4587-b72e-91f67d6fd3b8"
+  ],
+  "order": 108
+}

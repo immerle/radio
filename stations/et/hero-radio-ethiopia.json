@@ -1,0 +1,14 @@
+{
+  "name": "Hero Radio (Ethiopia)",
+  "streamUrl": "https://a2.asurahosting.com:6790/Ethiopia.mp3",
+  "homepageUrl": "https://a2.asurahosting.com/",
+  "languages": [
+    "am",
+    "en",
+    "om"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/efcec878-55b0-438d-9964-0315f8d1f342"
+  ],
+  "order": 109
+}

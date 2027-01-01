@@ -1,0 +1,17 @@
+{
+  "name": "Nam Radio Local",
+  "streamUrl": "https://music-station.live/radio/8010/radio.mp3",
+  "homepageUrl": "https://music-station.live/public/nam_radio_local",
+  "genres": [
+    "hiphop",
+    "world",
+    "reggae"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/290f4561-51d6-4a98-a4ea-73eb230f8e1d"
+  ],
+  "order": 101
+}

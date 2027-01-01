@@ -1,0 +1,16 @@
+{
+  "name": "Voice of Hope Africa",
+  "streamUrl": "https://fm.imediaport.com/voha",
+  "homepageUrl": "https://on.voha-radio.com.ng/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "en",
+    "ig"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/04185e68-7262-42c3-9956-482574f141b8"
+  ],
+  "order": 111
+}

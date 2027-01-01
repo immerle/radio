@@ -1,0 +1,16 @@
+{
+  "name": "Setif سطيف",
+  "streamUrl": "https://webradio3.tda.dz:8001/Setif_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/setif",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2bff5955-3a88-46cd-92e9-57033683a7f0"
+  ],
+  "order": 114
+}

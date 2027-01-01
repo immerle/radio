@@ -1,0 +1,11 @@
+{
+  "name": "Radio Ngoma",
+  "streamUrl": "https://african1paris.ice.infomaniak.ch/african1paris-64.mp3",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7544f9e7-8a85-40c1-b95f-deb03262b183"
+  ],
+  "order": 106
+}

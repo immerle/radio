@@ -1,0 +1,15 @@
+{
+  "name": "Blida البليدة",
+  "streamUrl": "https://webradio3.tda.dz:8001/Blida_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/blida",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f70ec828-c8a0-4c23-a2f8-5cf1a50c0051"
+  ]
+}

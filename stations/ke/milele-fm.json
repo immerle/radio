@@ -1,0 +1,12 @@
+{
+  "name": "Milele FM",
+  "streamUrl": "https://milelefm-atunwadigital.streamguys1.com/milelefm",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d7fe2087-cd0e-4d43-a958-c0eb5b05e670"
+  ],
+  "order": 105
+}

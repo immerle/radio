@@ -1,0 +1,12 @@
+{
+  "name": "Ethio FM 107.8",
+  "streamUrl": "https://stream.zeno.fm/72y045deqeruv",
+  "homepageUrl": "https://zeno.fm/radio/ethiofm107_8/",
+  "languages": [
+    "am"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4cc6b1aa-5bf4-4fa6-87d2-9c687a854f8a"
+  ],
+  "order": 101
+}

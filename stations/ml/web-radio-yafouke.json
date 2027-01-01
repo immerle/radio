@@ -1,0 +1,11 @@
+{
+  "name": "Web Radio Yafouke",
+  "streamUrl": "https://stream.zeno.fm/62v1f6u70mzuv",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/657ac69b-441c-4772-9112-8aa254d0ed35"
+  ],
+  "order": 105
+}

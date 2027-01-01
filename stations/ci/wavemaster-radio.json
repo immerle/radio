@@ -1,0 +1,18 @@
+{
+  "name": "WaveMaster Radio",
+  "streamUrl": "https://wavemaster.diskstation.me/listen/wavemaster_radio/radio.mp3",
+  "homepageUrl": "https://wavemaster.diskstation.me/public/wavemaster_radio",
+  "genres": [
+    "hiphop",
+    "jazz",
+    "rnb"
+  ],
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a9dd1769-5dd7-4221-8ac4-bf490ab3e7de"
+  ],
+  "order": 101
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bonheur FM Guinée",
+  "streamUrl": "https://stream.zeno.fm/czwe09nqyeruv",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/53f34aae-496f-407a-b74e-10f44b634f93"
+  ],
+  "order": 101
+}

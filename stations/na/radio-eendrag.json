@@ -1,0 +1,12 @@
+{
+  "name": "Radio Eendrag",
+  "streamUrl": "https://fm.radioeendrag.com/8016/stream.mp3",
+  "homepageUrl": "https://fm.radioeendrag.com/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1566f162-36e9-4e80-88f2-aae3a096dba6"
+  ],
+  "order": 106
+}

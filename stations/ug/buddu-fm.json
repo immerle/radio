@@ -1,0 +1,9 @@
+{
+  "name": "BUDDU FM",
+  "streamUrl": "https://dc4.serverse.com/proxy/ccmxrgub/stream",
+  "homepageUrl": "https://www.livescore.cz/",
+  "sources": [
+    "https://www.radio-browser.info/history/5c80d758-f4ad-40bd-9fab-51c4cb2b4e86"
+  ],
+  "order": 103
+}

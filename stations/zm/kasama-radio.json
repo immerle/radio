@@ -1,0 +1,11 @@
+{
+  "name": "Kasama Radio",
+  "streamUrl": "https://stream.zeno.fm/n1p3a2urh98uv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/40e4671f-08b5-414e-8eb7-40e7c1e44911"
+  ],
+  "order": 101
+}

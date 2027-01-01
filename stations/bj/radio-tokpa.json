@@ -1,0 +1,16 @@
+{
+  "name": "Radio Tokpa",
+  "streamUrl": "https://radiotokpa.info/liveradio",
+  "homepageUrl": "https://radiotokpa.info/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/77bf6ec1-82f4-4ffe-acf7-6d1928f97751"
+  ],
+  "order": 108
+}

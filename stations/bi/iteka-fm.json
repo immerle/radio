@@ -1,0 +1,11 @@
+{
+  "name": "Iteka FM",
+  "streamUrl": "https://stream.zeno.fm/nsmhaykzqf9uv",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/09776fae-0947-430c-a52b-616af0b44436"
+  ],
+  "order": 101
+}

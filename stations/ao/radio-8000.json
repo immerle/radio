@@ -1,0 +1,14 @@
+{
+  "name": "Rádio 8000",
+  "streamUrl": "https://stream1.svrdedicado.org/8042/stream",
+  "homepageUrl": "https://radiozango8000.com/",
+  "genres": [
+    "world",
+    "eclectic",
+    "culture"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/acdbff23-ca29-4cb2-8b17-c7660cc9393c"
+  ],
+  "order": 105
+}

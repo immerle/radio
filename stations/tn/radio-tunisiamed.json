@@ -1,0 +1,12 @@
+{
+  "name": "Radio TunisiaMed",
+  "streamUrl": "https://stream.zeno.fm/v7v98w9vhchvv",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fdceb846-a78b-4db9-9106-849a6f2b0ebc"
+  ],
+  "order": 106
+}

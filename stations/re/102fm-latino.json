@@ -1,0 +1,16 @@
+{
+  "name": "102FM Latino",
+  "streamUrl": "https://ecmanager4.pro-fhi.net/102fmlatino",
+  "homepageUrl": "https://www.102fm.re/",
+  "genres": [
+    "latin",
+    "reggae"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fca70194-990a-4095-a2aa-95aaedf3f8ad"
+  ],
+  "order": 101
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Gowaya Radio | راديو جوّايا",
+  "streamUrl": "https://radio.gowayaband.com/live.mp3",
+  "homepageUrl": "https://gowayaband.com/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/29d7cb02-09b2-4f60-b385-e620bda2497e"
+  ],
+  "order": 107
+}

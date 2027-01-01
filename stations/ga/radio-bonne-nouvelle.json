@@ -1,0 +1,12 @@
+{
+  "name": "Radio Bonne Nouvelle",
+  "streamUrl": "https://studio.webradio.solutions:7001/stream",
+  "homepageUrl": "https://studio.webradio.solutions/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b40ebc8e-e02e-4c6e-9a63-05a2cd53c71b"
+  ],
+  "order": 101
+}

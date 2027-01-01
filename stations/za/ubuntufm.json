@@ -1,0 +1,14 @@
+{
+  "name": "UbuntuFM",
+  "streamUrl": "https://streaming.coollective.nl:8443/UbuntuFM",
+  "homepageUrl": "https://www.ubuntu.fm/radio",
+  "genres": [
+    "soul",
+    "reggae",
+    "dance"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2ad985ec-f235-4e36-b362-b3b993174b40"
+  ],
+  "order": 108
+}

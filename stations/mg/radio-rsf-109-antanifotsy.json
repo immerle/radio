@@ -1,0 +1,12 @@
+{
+  "name": "Radio RSF 109 Antanifotsy",
+  "streamUrl": "https://listen.tropicastradio.com/stations/3freccr11b/live.mp3",
+  "homepageUrl": "https://www.tropicastradio.com/fr",
+  "languages": [
+    "mg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fa937257-0bd4-41a7-99f0-b976d35c7196"
+  ],
+  "order": 101
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Energy Radio",
+  "streamUrl": "https://eu7.fastcast4u.com/proxy/energy?mp=%2F1",
+  "languages": [
+    "en",
+    "fr",
+    "rw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ed2397aa-277d-42cb-97eb-a59a9ec7ad39"
+  ],
+  "order": 105
+}

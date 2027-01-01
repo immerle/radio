@@ -1,0 +1,11 @@
+{
+  "name": "Porokhane FM",
+  "streamUrl": "https://betelgeuse.dribbcast.com/proxy/mamediarra?mp=%2Fstream",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/655899a8-1682-48ed-bfd6-4d996ca7ec91"
+  ],
+  "order": 108
+}

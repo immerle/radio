@@ -1,0 +1,12 @@
+{
+  "name": "Gn Radio - Algeria",
+  "streamUrl": "https://a11.asurahosting.com:7360/algeria.mp3",
+  "homepageUrl": "https://a11.asurahosting.com/",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/67e96110-8c10-484f-a1dd-be55742111a8"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Smiling Coast",
+  "streamUrl": "https://smiling-coast.stream.laut.fm/smiling-coast",
+  "homepageUrl": "https://laut.fm/smiling-coast",
+  "sources": [
+    "https://www.radio-browser.info/history/7fa72bb3-84a8-4336-b564-897a3b132944"
+  ],
+  "order": 102
+}

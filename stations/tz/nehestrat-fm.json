@@ -1,0 +1,9 @@
+{
+  "name": "Nehestrat FM",
+  "streamUrl": "https://eu8.fastcast4u.com/proxy/nehestratfm?mp=/1",
+  "homepageUrl": "https://www.nehestrat.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/84370cb1-5024-4282-99d6-d1518554f9b2"
+  ],
+  "order": 102
+}

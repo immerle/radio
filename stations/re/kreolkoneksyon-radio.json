@@ -1,0 +1,15 @@
+{
+  "name": "Kreolkoneksyon Radio",
+  "streamUrl": "https://listen.radioking.com/radio/511600/stream/569401",
+  "homepageUrl": "https://www.instagram.com/kreolkoneksyon/",
+  "genres": [
+    "reggae"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c0dccbae-c3c0-4d19-b82c-d6803c4cc045"
+  ],
+  "order": 102
+}

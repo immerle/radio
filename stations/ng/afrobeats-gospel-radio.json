@@ -1,0 +1,16 @@
+{
+  "name": "Afrobeats Gospel Radio",
+  "streamUrl": "https://a6.asurahosting.com:8880/radio.mp3",
+  "homepageUrl": "https://www.afrobeatsgospelradio.com/",
+  "genres": [
+    "world",
+    "religious"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4f54b171-b1bd-4ae8-b819-00d078cc2bca"
+  ],
+  "order": 101
+}

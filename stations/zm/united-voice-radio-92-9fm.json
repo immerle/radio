@@ -1,0 +1,14 @@
+{
+  "name": "United Voice Radio 92.9fm",
+  "streamUrl": "https://stream.zeno.fm/paofnsic51hvv",
+  "homepageUrl": "http://uvr929fm.on-air.fm/",
+  "genres": [
+    "religious",
+    "news",
+    "talk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7469766a-a0b0-41d0-b540-b0e60cef3063"
+  ],
+  "order": 102
+}

@@ -1,0 +1,12 @@
+{
+  "name": "GEANT RADIO",
+  "streamUrl": "https://servidor31.brlogic.com:7070/live",
+  "homepageUrl": "https://servidor31.brlogic.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cd49a68c-e1f2-476e-9e1f-3f85c1dfedfc"
+  ],
+  "order": 101
+}

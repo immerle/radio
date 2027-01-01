@@ -1,0 +1,13 @@
+{
+  "name": "إذاعة المقرن ⬤",
+  "streamUrl": "https://tijaniyyah.asuscomm.com:8000/stream/5/",
+  "homepageUrl": "https://tijaniyyah.asuscomm.com/",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/64730abe-5846-4daf-a701-e84cb1e4c67b"
+  ],
+  "order": 105
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Cap Radio Maroc",
+  "streamUrl": "https://listen.radioking.com/radio/710810/stream/776360",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a2e5069c-f1d3-4be7-af1d-f94789b26596"
+  ],
+  "order": 115
+}

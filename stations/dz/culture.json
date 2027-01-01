@@ -1,0 +1,17 @@
+{
+  "name": "Culture",
+  "streamUrl": "https://webradio3.tda.dz:8001/Culture_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/culture",
+  "genres": [
+    "culture",
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a1887b6d-dee2-48be-8770-cbdef7951a3e"
+  ],
+  "order": 113
+}

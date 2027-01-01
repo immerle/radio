@@ -1,0 +1,12 @@
+{
+  "name": "Tropicast Radio Station",
+  "streamUrl": "https://listen.tropicastradio.com/stations/gwjhbnsfzq/live.mp3",
+  "homepageUrl": "https://www.tropicastradio.com/",
+  "languages": [
+    "mg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e8069927-39e7-4589-8f92-75cad36f3f5a"
+  ],
+  "order": 103
+}

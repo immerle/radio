@@ -1,0 +1,15 @@
+{
+  "name": "Zitouna Zitouna FM",
+  "streamUrl": "https://radio.radiotunisienne.tn/radiozaitouna",
+  "homepageUrl": "http://www.zitounafm.net/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a6c8c797-e8b5-4a82-b5eb-756062a17c90"
+  ],
+  "order": 101
+}

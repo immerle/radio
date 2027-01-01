@@ -1,0 +1,13 @@
+{
+  "name": "MRE webradio",
+  "streamUrl": "https://listen.radioking.com/radio/62953/stream/100504",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr",
+    "mg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e7dc6cde-3da9-4b86-a677-7534ddf6d050"
+  ],
+  "order": 104
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Radio Moris",
+  "streamUrl": "https://azc.radiomoris.com:8010/radio.mp3",
+  "homepageUrl": "https://azc.radiomoris.com/",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/043d2ca5-a883-45bb-93ef-4cdc21e7ea89"
+  ],
+  "order": 104
+}

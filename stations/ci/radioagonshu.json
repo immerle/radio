@@ -1,0 +1,16 @@
+{
+  "name": "RadioAgonshu",
+  "streamUrl": "https://stream10.vestaradio.com/RadioAgonshu",
+  "homepageUrl": "https://bouddhismeagonshu.org/",
+  "genres": [
+    "ambient",
+    "religious"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e693045f-01e6-48d4-9b44-4dc7435eede5"
+  ],
+  "order": 102
+}

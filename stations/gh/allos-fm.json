@@ -1,0 +1,13 @@
+{
+  "name": "ALLOS FM",
+  "streamUrl": "https://stream.radiovexa.com/allos-fm.mp3",
+  "homepageUrl": "https://listen.radiovexa.com/allos-fm",
+  "languages": [
+    "en",
+    "tw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7cc1d23b-f053-4d0d-bfed-e8bcebc7c9c0"
+  ],
+  "order": 111
+}

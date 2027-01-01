@@ -1,0 +1,9 @@
+{
+  "name": "Radio Monastir",
+  "streamUrl": "https://radio.radiotunisienne.tn/monastir",
+  "homepageUrl": "https://www.radiomonastir.tn/",
+  "sources": [
+    "https://www.radio-browser.info/history/bd4c6426-6d27-42a9-a1d1-d0084cba5138"
+  ],
+  "order": 107
+}

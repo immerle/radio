@@ -1,0 +1,16 @@
+{
+  "name": "Xion",
+  "streamUrl": "https://xion.stream.laut.fm/xion",
+  "homepageUrl": "https://laut.fm/xion",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/082425a1-9d39-40f6-a15e-c2aa9d1ea8cc"
+  ],
+  "order": 108
+}

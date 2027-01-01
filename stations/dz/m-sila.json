@@ -1,0 +1,15 @@
+{
+  "name": "M'sila المسيلة",
+  "streamUrl": "https://webradio3.tda.dz:8001/Msila_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/msila",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1caeea47-6bee-411a-aa51-d11f172b9e4e"
+  ]
+}

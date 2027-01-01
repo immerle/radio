@@ -1,0 +1,12 @@
+{
+  "name": "KBC Radio 98.8FM",
+  "streamUrl": "https://stream.zeno.fm/hud5zsczn3avv",
+  "homepageUrl": "https://kbcfm.co.zm/",
+  "genres": [
+    "religious"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b5e3ca72-0f59-4fe0-b730-95a2ce6da572"
+  ],
+  "order": 105
+}

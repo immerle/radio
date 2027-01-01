@@ -1,0 +1,12 @@
+{
+  "name": "Radio Maisha",
+  "streamUrl": "https://radiomaisha-atunwadigital.streamguys1.com/radiomaisha",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9f24cd6a-cf55-4128-a338-04284c2987f2"
+  ],
+  "order": 102
+}

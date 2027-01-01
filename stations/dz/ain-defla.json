@@ -1,0 +1,15 @@
+{
+  "name": "Aïn Defla عين الدفلى",
+  "streamUrl": "https://webradio2.tda.dz:8001/AinDefla_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/aindefla",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0991a325-17d8-4ac8-a55e-a33be8d71414"
+  ]
+}

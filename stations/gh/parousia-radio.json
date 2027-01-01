@@ -1,0 +1,17 @@
+{
+  "name": "Parousia Radio",
+  "streamUrl": "https://radio.parousiaempire.org:8000/radio.mp3",
+  "homepageUrl": "https://radio.parousiaempire.org/public/parousia_radio",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "ak",
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/474b0d73-8791-4171-a8e7-3ea6bee5fd51"
+  ],
+  "order": 109
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Radio Voice of the Cross (RVC) - Koume",
+  "streamUrl": "https://listen.radioking.com/radio/232150/stream/275935",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0d863f71-9e4e-4da2-9979-09bb947a4a31"
+  ],
+  "order": 101
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Tarab Radio",
+  "streamUrl": "https://stream.zeno.fm/fy8achbq97zuv",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/26c23dc4-1b31-473c-a9c4-746d9c7ae77b"
+  ],
+  "order": 106
+}

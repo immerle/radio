@@ -1,0 +1,15 @@
+{
+  "name": "Biskra بسكرة",
+  "streamUrl": "https://webradio3.tda.dz:8001/Biskra_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/biskra",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cc6747c6-64ff-4ac3-88f5-08791402ad5e"
+  ]
+}

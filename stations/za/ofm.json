@@ -1,0 +1,13 @@
+{
+  "name": "OFM",
+  "streamUrl": "https://edge.iono.fm/xice/ofm_live_high.aac",
+  "languages": [
+    "af",
+    "en",
+    "zu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ae275449-6fc5-4512-8fc7-a5ee875511db"
+  ],
+  "order": 112
+}

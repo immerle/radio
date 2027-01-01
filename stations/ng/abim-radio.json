@@ -1,0 +1,15 @@
+{
+  "name": "Abim Radio",
+  "streamUrl": "https://stream.zeno.fm/zmvhwhtzgxxtv",
+  "homepageUrl": "https://www.abimradio.com/",
+  "genres": [
+    "hiphop"
+  ],
+  "languages": [
+    "yo"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fd4dc94c-9a50-493d-9258-cdd61a40d7f4"
+  ],
+  "order": 115
+}

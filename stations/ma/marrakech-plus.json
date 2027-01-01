@@ -1,0 +1,16 @@
+{
+  "name": "Marrakech Plus",
+  "streamUrl": "https://cast5.my-control-panel.com/proxy/marrakec/stream",
+  "homepageUrl": "https://radiolive.ma/station/marrakech-plus",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5d0a7faa-25c4-4385-9d9e-aa4e89213c6f"
+  ],
+  "order": 109
+}

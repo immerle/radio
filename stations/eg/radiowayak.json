@@ -1,0 +1,9 @@
+{
+  "name": "راديو وياك | Radiowayak",
+  "streamUrl": "https://work.radiowayak.org/listen/live/live.mp3",
+  "homepageUrl": "https://radiowayak.vercel.app/",
+  "sources": [
+    "https://www.radio-browser.info/history/feddd190-e5ff-4a0a-93c2-90068dd04608"
+  ],
+  "order": 106
+}

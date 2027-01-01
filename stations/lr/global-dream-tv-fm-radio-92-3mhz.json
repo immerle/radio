@@ -1,0 +1,11 @@
+{
+  "name": "Global Dream TV/FM Radio 92.3MHz",
+  "streamUrl": "https://stream.zeno.fm/0famqyaljaotv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/784d0b38-0ded-4ebb-9282-90e140630808"
+  ],
+  "order": 104
+}

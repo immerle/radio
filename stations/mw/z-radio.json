@@ -1,0 +1,13 @@
+{
+  "name": "Z-Radio",
+  "streamUrl": "https://play.streamafrica.net/zradio",
+  "homepageUrl": "https://play.streamafrica.net/",
+  "languages": [
+    "en",
+    "ny"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/50831bb6-3c6f-4f45-a8a9-3ef848849c80"
+  ],
+  "order": 105
+}

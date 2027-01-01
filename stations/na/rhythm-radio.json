@@ -1,0 +1,11 @@
+{
+  "name": "Rhythm Radio",
+  "streamUrl": "https://stream.zeno.fm/8vmmwpq8ny8uv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e05e6771-9ebc-45e2-88b6-b0d650fb8659"
+  ],
+  "order": 105
+}

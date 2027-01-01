@@ -1,0 +1,18 @@
+{
+  "name": "Trove Radio Station",
+  "streamUrl": "https://stream.zeno.fm/c4ghegiwnkcvv",
+  "homepageUrl": "https://march3rdmedia.com.ng/",
+  "genres": [
+    "religious",
+    "pop",
+    "jazz"
+  ],
+  "languages": [
+    "en",
+    "yo"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6f8b706b-866c-4d14-ac07-b752d2e38b2d"
+  ],
+  "order": 113
+}

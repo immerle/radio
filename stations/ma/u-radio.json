@@ -1,0 +1,18 @@
+{
+  "name": "U RADIO",
+  "streamUrl": "https://uradio-aac.ice.infomaniak.ch/uradio.aac",
+  "homepageUrl": "https://radiolive.ma/station/u-radio/",
+  "genres": [
+    "oldies",
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0bb1d938-2f1e-4ff5-8c43-2fa25ae65f68"
+  ],
+  "order": 104
+}

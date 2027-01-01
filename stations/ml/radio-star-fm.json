@@ -1,0 +1,12 @@
+{
+  "name": "Radio Star Fm",
+  "streamUrl": "https://stream.zenolive.com/kfm9pwfskfeuv",
+  "homepageUrl": "https://zenolive.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c7309227-1e6e-41eb-a28f-e5db298a87dd"
+  ],
+  "order": 106
+}

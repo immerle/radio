@@ -1,0 +1,16 @@
+{
+  "name": "Afrofusion Gospel Radio",
+  "streamUrl": "https://a10.asurahosting.com:7120/radio.mp3",
+  "homepageUrl": "https://sites.google.com/view/afrofusiongospelradio/home",
+  "genres": [
+    "religious",
+    "dance"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0bed2842-34a8-44aa-b6e2-2c08cd4a16e3"
+  ],
+  "order": 104
+}

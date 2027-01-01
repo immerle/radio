@@ -1,0 +1,12 @@
+{
+  "name": "Homeboyz Radio",
+  "streamUrl": "https://homeboyzradio-atunwadigital.streamguys1.com/homeboyzradio",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f1871107-b19d-482b-b214-bd9013ebb2df"
+  ],
+  "order": 103
+}

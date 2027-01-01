@@ -1,0 +1,11 @@
+{
+  "name": "Radio Al Fayda",
+  "streamUrl": "https://usa5.fastcast4u.com/proxy/lyartech?mp=%2F1",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3721e6bb-bc70-4ac2-8e08-b5639760ff3f"
+  ],
+  "order": 107
+}

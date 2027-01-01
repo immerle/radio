@@ -1,0 +1,12 @@
+{
+  "name": "102FM Océan Indien",
+  "streamUrl": "https://ecmanager4.pro-fhi.net/102fmtropicale",
+  "homepageUrl": "https://www.102fm.re/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e4596ad0-bee2-4fa4-821c-e5a2fb11acc3"
+  ],
+  "order": 107
+}

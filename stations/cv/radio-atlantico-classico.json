@@ -1,0 +1,12 @@
+{
+  "name": "Rádio Atlântico Clássico",
+  "streamUrl": "https://stream.zeno.fm/1cdm58dwezzuv",
+  "homepageUrl": "https://zeno.fm/radio/radio-atlantico-classico/",
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b20e7555-c6f0-4998-8d50-432822d8f55d"
+  ],
+  "order": 106
+}

@@ -1,0 +1,11 @@
+{
+  "name": "RER",
+  "streamUrl": "https://rereunion.ice.infomaniak.ch/rereunion-64.aac",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/66a103ff-2b97-4cbd-a15a-0dae32a7f287"
+  ],
+  "order": 104
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Magic Radio Station",
+  "streamUrl": "https://play.streamafrica.net/magic",
+  "homepageUrl": "https://play.streamafrica.net/",
+  "languages": [
+    "en",
+    "ny"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/04b1b798-6e7b-4c86-9ede-81ea81723707"
+  ],
+  "order": 103
+}

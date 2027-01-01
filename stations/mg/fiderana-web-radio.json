@@ -1,0 +1,16 @@
+{
+  "name": "Fiderana Web Radio",
+  "streamUrl": "https://a9.asurahosting.com/listen/fiderana/radio.mp3",
+  "homepageUrl": "https://a9.asurahosting.com/listen/fiderana",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "fr",
+    "mg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/abe69451-46d7-405f-b775-84562e809ac8"
+  ],
+  "order": 105
+}

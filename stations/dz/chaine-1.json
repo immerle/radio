@@ -1,0 +1,16 @@
+{
+  "name": "Chaine 1 القناة الأولى",
+  "streamUrl": "https://webradio1.tda.dz:8001/Chaine1_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/ar/chaine1",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/22f064ab-be27-4e6e-8f34-8d6509c97007"
+  ],
+  "order": 101
+}

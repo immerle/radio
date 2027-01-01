@@ -1,0 +1,16 @@
+{
+  "name": "Fresh 105.9 FM Ibadan",
+  "streamUrl": "https://stream.zenolive.com/e9x2n97b9uduv",
+  "homepageUrl": "https://www.freshfmnigeria.com/105-9fm-ibadan/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "en",
+    "yo"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/55ab608a-ecda-40bb-8d53-2e1aba5e3483"
+  ],
+  "order": 110
+}

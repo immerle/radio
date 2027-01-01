@@ -1,0 +1,12 @@
+{
+  "name": "Radio pour le nouveau savoir",
+  "streamUrl": "https://listen.radioking.com/radio/314909/stream/362240",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e8c9361b-0dd0-4c08-902b-362168a549ec"
+  ],
+  "order": 102
+}

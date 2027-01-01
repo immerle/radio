@@ -1,0 +1,13 @@
+{
+  "name": "Joe FM",
+  "streamUrl": "https://stream.zeno.fm/anyrmew32mzuv",
+  "languages": [
+    "af",
+    "en",
+    "zu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6dc41ce3-5c9e-49f7-86c3-bdc93fff259b"
+  ],
+  "order": 111
+}

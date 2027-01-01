@@ -1,0 +1,16 @@
+{
+  "name": "Bejaïa بجاية",
+  "streamUrl": "https://webradio1.tda.dz:8001/Bejaia_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/bejaia",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7d3a9ce0-e63b-4518-b8cf-c0513727c376"
+  ],
+  "order": 116
+}

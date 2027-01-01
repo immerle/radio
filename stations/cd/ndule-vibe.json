@@ -1,0 +1,17 @@
+{
+  "name": "Ndulé Vibe",
+  "streamUrl": "https://manager11.streamradio.fr:3125/radio",
+  "homepageUrl": "https://ndulevibe.com/",
+  "genres": [
+    "world",
+    "eclectic"
+  ],
+  "languages": [
+    "fr",
+    "ln"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e53a3a82-95bf-4174-9475-8ab64fbe8605"
+  ],
+  "order": 104
+}

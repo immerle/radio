@@ -1,0 +1,12 @@
+{
+  "name": "Hot96 FM",
+  "streamUrl": "https://hot96-atunwadigital.streamguys1.com/hot96",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/de1c107b-a834-4d99-aa71-83478b1faec2"
+  ],
+  "order": 108
+}

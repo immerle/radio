@@ -1,0 +1,13 @@
+{
+  "name": "MFM Tunisie",
+  "streamUrl": "https://mfmtunisie.toutech.net/mfmlive",
+  "homepageUrl": "https://mfmtunisie.toutech.net/",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5581b3e0-266f-435d-add6-4e8d3b369abf"
+  ],
+  "order": 105
+}

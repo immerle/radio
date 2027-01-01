@@ -1,0 +1,13 @@
+{
+  "name": "MFM RADIO",
+  "streamUrl": "https://a5.asurahosting.com:7980/radio.mp3",
+  "homepageUrl": "https://radiolive.ma/station/mfm",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/948f53ca-9253-4383-8339-83aea217ec17"
+  ],
+  "order": 102
+}

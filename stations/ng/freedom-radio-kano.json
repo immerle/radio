@@ -1,0 +1,17 @@
+{
+  "name": "Freedom Radio Kano",
+  "streamUrl": "https://stream.zeno.fm/t8bhnmek8mzuv",
+  "homepageUrl": "http://freedomradionig.com/",
+  "genres": [
+    "news",
+    "pop",
+    "talk"
+  ],
+  "languages": [
+    "ha"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b659353c-083d-4bcc-8b24-1bb29f690588"
+  ],
+  "order": 116
+}

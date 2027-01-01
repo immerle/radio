@@ -1,0 +1,13 @@
+{
+  "name": "Antenna Web Lilongwe",
+  "streamUrl": "https://malawi.radioantennaweb.com/Lilongwe",
+  "homepageUrl": "https://malawi.radioantennaweb.com/",
+  "languages": [
+    "en",
+    "ny"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/12880600-c27b-4e2a-95d2-8fd0113ca338"
+  ],
+  "order": 106
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Rádio New Band",
+  "streamUrl": "https://rnb.radionewband.ao:8445/rnb-lq",
+  "homepageUrl": "https://radionewband.ao/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/57bd22f1-8340-4765-9e5e-72473f19609c"
+  ],
+  "order": 106
+}

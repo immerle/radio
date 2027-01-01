@@ -1,0 +1,17 @@
+{
+  "name": "YeneVibe Radio",
+  "streamUrl": "https://stream.yeneviberadio.com/",
+  "homepageUrl": "https://yeneviberadio.com/",
+  "genres": [
+    "pop",
+    "talk"
+  ],
+  "languages": [
+    "am",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/94984219-a38e-47b3-ba54-206761e93d62"
+  ],
+  "order": 112
+}

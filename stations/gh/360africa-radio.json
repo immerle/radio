@@ -1,0 +1,14 @@
+{
+  "name": "360Africa Radio",
+  "streamUrl": "https://node-10.zeno.fm/5gyngmysfzzuv?rj-ttl=5&rj-tok=AAABdx05YS8AqTsc1KFbnTJr2A",
+  "homepageUrl": "https://360africahitz.com/",
+  "genres": [
+    "news",
+    "sports",
+    "talk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d528c51e-4dc0-49ab-8f7a-92f602876ee0"
+  ],
+  "order": 103
+}

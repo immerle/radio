@@ -1,0 +1,16 @@
+{
+  "name": "El Bahdja - الجزائر العاصمة",
+  "streamUrl": "https://webradio3.tda.dz:8001/ElBahdja_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/bahdja",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/05fb8b90-3826-4719-b309-0ea5112a4921"
+  ],
+  "order": 102
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Manara FM",
+  "streamUrl": "https://listen.radioking.com/radio/716657/stream/782342",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/03f9278b-9e47-41a6-9caa-2a291dceeb04"
+  ],
+  "order": 101
+}

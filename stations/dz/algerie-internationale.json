@@ -1,0 +1,16 @@
+{
+  "name": "Algérie Internationale الجزائر الدولية",
+  "streamUrl": "https://webradio3.tda.dz:8001/Internationale_64K.mp3",
+  "homepageUrl": "https://my.radioalgerie.dz/fr/rai",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/06d8af5e-3f5a-4473-8f71-8343140a938f"
+  ],
+  "order": 106
+}

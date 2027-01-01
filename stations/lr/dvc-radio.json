@@ -1,0 +1,11 @@
+{
+  "name": "DVC Radio",
+  "streamUrl": "https://stream.zeno.fm/438rwgqfwf9uv",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ac2dfadc-88c4-4cb8-bf06-19d90528e4c1"
+  ],
+  "order": 102
+}

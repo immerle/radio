@@ -1,0 +1,13 @@
+{
+  "name": "Radio Star Maroc FM",
+  "streamUrl": "https://a2.asurahosting.com:6100/radio.mp3",
+  "homepageUrl": "https://radiolive.ma/station/radio-star-maroc-fm",
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3537590f-8d22-40b9-82d8-cd7dd1a5de44"
+  ],
+  "order": 105
+}

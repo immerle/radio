@@ -1,0 +1,14 @@
+{
+  "name": "Obi Kwankwaso Network",
+  "streamUrl": "https://fm.imediaport.com/okn",
+  "homepageUrl": "https://onetv.ng/okn",
+  "languages": [
+    "en",
+    "ha",
+    "ig"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2315c733-c205-4237-ba68-f2c481f8e944"
+  ],
+  "order": 114
+}

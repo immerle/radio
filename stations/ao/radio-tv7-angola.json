@@ -1,0 +1,16 @@
+{
+  "name": "Rádio TV7 Angola",
+  "streamUrl": "https://stream.zeno.fm/m6mauajw2ghtv",
+  "homepageUrl": "https://zeno.fm/radio/radio-tv7-angola-qdvx/",
+  "genres": [
+    "religious",
+    "news"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6bf449ff-7f63-4c28-843a-8793e114553b"
+  ],
+  "order": 107
+}

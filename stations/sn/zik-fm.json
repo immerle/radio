@@ -1,0 +1,11 @@
+{
+  "name": "Zik FM",
+  "streamUrl": "https://stream.zeno.fm/z97k8ry9sxquv",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/46ae8d5c-febc-4228-b68f-14ed5c6b2bd2"
+  ],
+  "order": 103
+}

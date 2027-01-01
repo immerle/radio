@@ -1,0 +1,12 @@
+{
+  "name": "Baba FM 87.7",
+  "streamUrl": "https://stream.zeno.fm/ns28rp24dkhvv",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d5aeb737-345f-4392-a63d-6164c5753ecc"
+  ],
+  "order": 104
+}

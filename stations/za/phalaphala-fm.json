@@ -1,0 +1,9 @@
+{
+  "name": "Phalaphala FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/PHALAPHALAAAC.aac",
+  "homepageUrl": "https://www.phalaphalafm.co.za/phalaphalafm/",
+  "sources": [
+    "https://www.radio-browser.info/history/3e0a9b36-3f58-4b68-be58-35b95f89d2c9"
+  ],
+  "order": 106
+}

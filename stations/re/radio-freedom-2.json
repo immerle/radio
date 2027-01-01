@@ -1,0 +1,12 @@
+{
+  "name": "Radio Freedom 2",
+  "streamUrl": "https://freedomice.streamakaci.com/freedom2.mp3",
+  "homepageUrl": "http://www.freedom.fr/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/15a7dda6-4225-41a2-9cdd-b1bb46af2907"
+  ],
+  "order": 108
+}

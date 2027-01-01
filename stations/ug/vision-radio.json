@@ -1,0 +1,12 @@
+{
+  "name": "VISION RADIO",
+  "streamUrl": "https://stream.zeno.fm/rmtdek37zxhvv",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/78abf55e-7118-4de7-86c4-662ef89283c9"
+  ],
+  "order": 107
+}

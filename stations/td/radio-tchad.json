@@ -1,0 +1,15 @@
+{
+  "name": "Radio Tchad",
+  "streamUrl": "https://strhls.streamakaci.tv/str_tchad_radio/str_tchad_radio/icecast.audio?fbclid=IwAR32Ir_eHaV-HSrh46OVT_VeTZt5KoNggoq8qzeSiAeZTJNBKKUtsSNUtcY",
+  "homepageUrl": "https://onama.td/",
+  "genres": [
+    "world"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/41bcc450-6cce-4c33-bf61-da9fd7dd5b7b"
+  ],
+  "order": 102
+}

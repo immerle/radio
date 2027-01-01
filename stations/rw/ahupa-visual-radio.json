@@ -1,0 +1,13 @@
+{
+  "name": "Ahupa Visual Radio",
+  "streamUrl": "https://stream.zeno.fm/mptnyfvb7ehvv",
+  "languages": [
+    "en",
+    "fr",
+    "rw"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0516b8c8-dee9-4646-9952-855bf8bc0326"
+  ],
+  "order": 107
+}

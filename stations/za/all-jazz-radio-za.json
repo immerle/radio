@@ -1,0 +1,14 @@
+{
+  "name": "All Jazz Radio ZA",
+  "streamUrl": "https://zas3.ndx.co.za:8056/stream",
+  "homepageUrl": "https://zas3.ndx.co.za/",
+  "languages": [
+    "af",
+    "en",
+    "zu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ed85e634-3937-43d4-be20-288602c91713"
+  ],
+  "order": 113
+}
