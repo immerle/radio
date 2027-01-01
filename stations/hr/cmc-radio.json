@@ -1,0 +1,9 @@
+{
+  "name": "CMC Radio",
+  "streamUrl": "https://radio-stream.cmc.com.hr:9011/live",
+  "homepageUrl": "https://radio.cmc.com.hr/",
+  "sources": [
+    "https://www.radio-browser.info/history/297d7c8c-caaf-4630-8869-2d8070ae76d5"
+  ],
+  "order": 105
+}

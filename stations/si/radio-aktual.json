@@ -1,0 +1,13 @@
+{
+  "name": "Radio Aktual",
+  "streamUrl": "https://live.radio.si/Aktual",
+  "homepageUrl": "https://radioaktual.svet24.si/",
+  "languages": [
+    "hr",
+    "sl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/98891987-b5cd-4436-8711-772e12f0db28"
+  ],
+  "order": 101
+}

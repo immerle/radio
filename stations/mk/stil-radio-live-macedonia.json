@@ -1,0 +1,15 @@
+{
+  "name": "Stil Radio Live Macedonia",
+  "streamUrl": "https://eu4.fastcast4u.com/proxy/stilradiomk?mp=/1",
+  "homepageUrl": "https://stilradio.com/",
+  "genres": [
+    "folk"
+  ],
+  "languages": [
+    "mk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7317f14e-6e43-4b8a-a4b1-b430a0ac0399"
+  ],
+  "order": 102
+}

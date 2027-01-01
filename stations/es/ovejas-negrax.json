@@ -1,0 +1,18 @@
+{
+  "name": "Ovejas Negrax",
+  "streamUrl": "https://radio.radiobot.org/listen/ovejas/ovejasnegrax.mp3",
+  "homepageUrl": "https://ovejasnegrax.com/",
+  "genres": [
+    "rock",
+    "reggae",
+    "soul"
+  ],
+  "languages": [
+    "as",
+    "ca",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2d4cea44-3e5f-46ac-9bea-6929e00c2e25"
+  ]
+}

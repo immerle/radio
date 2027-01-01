@@ -1,0 +1,17 @@
+{
+  "name": "Radio Vaticana English",
+  "streamUrl": "https://radio.vaticannews.va/stream-en",
+  "homepageUrl": "https://www.vaticannews.va/en.html",
+  "genres": [
+    "religious",
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5e5546ea-e811-4351-bb90-1cef3ed5be71"
+  ],
+  "order": 101
+}

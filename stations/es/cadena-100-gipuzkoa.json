@@ -1,0 +1,12 @@
+{
+  "name": "Cadena 100 Gipuzkoa",
+  "streamUrl": "https://stream.zeno.fm/129gp05ccchvv",
+  "homepageUrl": "http://www.cadena100guipuzcoa.es/",
+  "languages": [
+    "es",
+    "eu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2e036a81-53bd-4162-9235-3784dda385b0"
+  ]
+}

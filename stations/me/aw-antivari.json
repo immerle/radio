@@ -1,0 +1,12 @@
+{
+  "name": "AW Antivari",
+  "streamUrl": "https://montenegro.radioantennaweb.com/Antivari",
+  "homepageUrl": "https://montenegro.radioantennaweb.com/",
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0c269ddd-ba39-49a5-8148-a81b8815f378"
+  ],
+  "order": 108
+}

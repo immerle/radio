@@ -1,0 +1,15 @@
+{
+  "name": "70 80 90",
+  "streamUrl": "https://rblive.it:8170/radio.mp3",
+  "homepageUrl": "https://www.radio708090.it/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e81cf293-174e-4936-b3cb-db62decedacd"
+  ],
+  "order": 103
+}

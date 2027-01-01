@@ -1,0 +1,16 @@
+{
+  "name": "Funky Radio",
+  "streamUrl": "https://funkyradio.streamingmedia.it/play.mp3",
+  "homepageUrl": "https://funky.radio/",
+  "genres": [
+    "soul"
+  ],
+  "languages": [
+    "en",
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/737d604c-df80-4886-8883-538febcb4189"
+  ],
+  "order": 109
+}

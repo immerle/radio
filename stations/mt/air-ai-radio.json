@@ -1,0 +1,17 @@
+{
+  "name": "AIR AI Radio",
+  "streamUrl": "https://listentoair.live/stream",
+  "homepageUrl": "https://listentoair.live/aive",
+  "genres": [
+    "ambient",
+    "classical",
+    "dance"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a5a06790-3481-4e6a-85f5-1a86797eb5ca"
+  ],
+  "order": 102
+}

@@ -1,0 +1,13 @@
+{
+  "name": "FEELGOOD.FM",
+  "streamUrl": "https://radio.feelgood.fm/mp3",
+  "homepageUrl": "https://feelgood.fm/",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/73e9c84f-87cd-4c11-bb8d-492caa909c11"
+  ],
+  "order": 103
+}

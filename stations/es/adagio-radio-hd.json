@@ -1,0 +1,14 @@
+{
+  "name": "Adagio Radio HD",
+  "streamUrl": "https://stream.tunerplay.com/radio/8010/adagioradioHD.mp3",
+  "homepageUrl": "http://www.adagioradio.es/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a2f2b549-d7ab-4aa7-a138-8ba37a62b343"
+  ]
+}

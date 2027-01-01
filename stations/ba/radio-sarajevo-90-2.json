@@ -1,0 +1,16 @@
+{
+  "name": "Radio Sarajevo 90.2",
+  "streamUrl": "https://443-1.autopo.st/45?type=http",
+  "homepageUrl": "https://radiosarajevo.ba/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "bs"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/862898ae-b5fd-4bfb-b123-455a9fb221fe"
+  ],
+  "order": 109
+}

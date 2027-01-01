@@ -1,0 +1,17 @@
+{
+  "name": "80 EXITOS",
+  "streamUrl": "https://80sexitos.stream.laut.fm/80sexitos",
+  "homepageUrl": "https://musica80.radioclub.es/",
+  "genres": [
+    "oldies",
+    "dance"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4a3bd909-1245-43bd-b77d-58053ad16f50"
+  ],
+  "order": 106
+}

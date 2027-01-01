@@ -1,0 +1,16 @@
+{
+  "name": "Radio Linguas",
+  "streamUrl": "https://radiolinguas.eu:8001/radiolinguas",
+  "homepageUrl": "https://radiolinguas.eu/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "de",
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0612d046-0c4c-43a3-b577-8362378caeb7"
+  ]
+}

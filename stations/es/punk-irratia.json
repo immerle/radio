@@ -1,0 +1,16 @@
+{
+  "name": "punk irratia",
+  "streamUrl": "https://punkirratia.net:8443/punk",
+  "homepageUrl": "https://punkirratia.net/",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "en",
+    "es",
+    "eu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/06abe7de-1aec-4e81-a130-7714925ce316"
+  ]
+}

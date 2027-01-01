@@ -1,0 +1,9 @@
+{
+  "name": "Hrvatski katolicki radio",
+  "streamUrl": "https://stream.hkr.hr/hkr.mp3",
+  "homepageUrl": "https://hkr.hkm.hr/",
+  "sources": [
+    "https://www.radio-browser.info/history/eefbebcd-0d3c-481b-810d-ba36129b2b2f"
+  ],
+  "order": 107
+}

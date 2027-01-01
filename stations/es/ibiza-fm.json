@@ -1,0 +1,15 @@
+{
+  "name": "Ibiza.fm",
+  "streamUrl": "https://streaming.radiostreamlive.com/ibizafm",
+  "homepageUrl": "https://ibiza.fm/",
+  "genres": [
+    "dance",
+    "ambient"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4ea5195a-7223-4cdd-9e39-5f91206a0681"
+  ]
+}

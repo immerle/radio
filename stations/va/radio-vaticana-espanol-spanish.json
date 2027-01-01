@@ -1,0 +1,15 @@
+{
+  "name": "Radio Vaticana Español spanish",
+  "streamUrl": "https://radio.vaticannews.va/stream-es",
+  "homepageUrl": "https://www.vaticannews.va/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/10763d62-a6bc-46a9-a05b-9369dc144489"
+  ],
+  "order": 102
+}

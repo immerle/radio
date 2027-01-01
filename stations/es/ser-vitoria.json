@@ -1,0 +1,12 @@
+{
+  "name": "SER Vitoria",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_VITORIA.mp3",
+  "homepageUrl": "https://cadenaser.com/ser-vitoria/",
+  "languages": [
+    "es",
+    "eu"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2a7b08fa-1dc6-4855-ad81-a0ac2fced980"
+  ]
+}

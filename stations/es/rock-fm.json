@@ -1,0 +1,9 @@
+{
+  "name": "ROCK FM",
+  "streamUrl": "https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3",
+  "homepageUrl": "https://www.rockfm.fm/",
+  "sources": [
+    "https://www.radio-browser.info/history/e46649e5-adff-42fb-b991-74d3de402576"
+  ],
+  "order": 109
+}

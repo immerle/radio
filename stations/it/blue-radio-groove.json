@@ -1,0 +1,15 @@
+{
+  "name": "Blue Radio Groove",
+  "streamUrl": "https://stream.blueradio.it/listen/blue_radio/radio.mp3",
+  "homepageUrl": "https://blueradio.it/",
+  "genres": [
+    "dance",
+    "soul"
+  ],
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5fd333e4-8c6d-4993-88e0-068eb73add3d"
+  ]
+}

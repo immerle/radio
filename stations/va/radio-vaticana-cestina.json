@@ -1,0 +1,16 @@
+{
+  "name": "Radio Vaticana Čeština",
+  "streamUrl": "https://radio.vaticannews.va/stream-cs",
+  "homepageUrl": "https://www.vaticannews.va/cs.html",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "cs",
+    "la"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fdc60a7e-21af-4061-ad0d-50de9531533a"
+  ],
+  "order": 108
+}

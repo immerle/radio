@@ -1,0 +1,14 @@
+{
+  "name": "Radio 1 Koroska",
+  "streamUrl": "https://live.radio1.si/Radio1KOR",
+  "homepageUrl": "https://radio1.svet24.si/",
+  "genres": [
+    "hits",
+    "reggae",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b63e193f-5950-487e-9d7e-1dad35498b61"
+  ],
+  "order": 108
+}

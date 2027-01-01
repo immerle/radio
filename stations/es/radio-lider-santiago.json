@@ -1,0 +1,15 @@
+{
+  "name": "Radio Líder Santiago",
+  "streamUrl": "https://server8.emitironline.com:18520/stream",
+  "homepageUrl": "https://radiolidersantiago.com/",
+  "genres": [
+    "latin"
+  ],
+  "languages": [
+    "es",
+    "gl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/00921db4-f999-4a35-974b-53e2de305999"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Italo Disco",
+  "streamUrl": "https://italo-disco.stream.laut.fm/italo-disco",
+  "homepageUrl": "https://top-radio.ru/",
+  "genres": [
+    "oldies",
+    "dance"
+  ],
+  "languages": [
+    "en",
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d34351e8-b1ed-434c-aec3-966b96cc921d"
+  ],
+  "order": 107
+}

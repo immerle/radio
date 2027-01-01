@@ -1,0 +1,17 @@
+{
+  "name": "Virgin Radio Italy",
+  "streamUrl": "https://icy.unitedradio.it/Virgin.mp3",
+  "homepageUrl": "https://www.virginradio.it/web-radio/virgin-radio-on-air/",
+  "genres": [
+    "indie",
+    "rock",
+    "pop"
+  ],
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6623c04a-8c8d-4ef7-aa6a-d14361fbb0be"
+  ],
+  "order": 102
+}

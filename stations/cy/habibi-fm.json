@@ -1,0 +1,12 @@
+{
+  "name": "Habibi FM",
+  "streamUrl": "https://stream.zeno.fm/3mpx1mjmusctv",
+  "languages": [
+    "el",
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/53ecfee4-3845-4671-880e-dfc920ee43d6"
+  ],
+  "order": 108
+}

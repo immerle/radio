@@ -1,0 +1,12 @@
+{
+  "name": "SER Lugo",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LUGOAAC.aac",
+  "homepageUrl": "https://cadenaser.com/radio-lugo/",
+  "languages": [
+    "es",
+    "gl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/92dbc004-82c5-431c-b565-d2421cbe44e0"
+  ]
+}

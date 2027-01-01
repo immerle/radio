@@ -1,0 +1,9 @@
+{
+  "name": "Yammat FM",
+  "streamUrl": "https://stream.yammat.fm/radio/8000/yammat.mp3",
+  "homepageUrl": "https://www.yammat.fm/",
+  "sources": [
+    "https://www.radio-browser.info/history/ac78d4f5-ac2b-4d9e-8f33-2187a41fb539"
+  ],
+  "order": 101
+}

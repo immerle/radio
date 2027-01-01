@@ -1,0 +1,15 @@
+{
+  "name": "Radio robin",
+  "streamUrl": "https://live.radio.si/Robin",
+  "homepageUrl": "https://www.robin.si/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "sl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3e5be19c-3469-4de2-b3aa-282db4c74650"
+  ],
+  "order": 105
+}

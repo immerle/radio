@@ -1,0 +1,12 @@
+{
+  "name": "Pueblo Vista Radio",
+  "streamUrl": "https://pueblovista.net/listen/pueblo_vista_fm/standard.mp3",
+  "homepageUrl": "https://pueblo-vista.com/radio/",
+  "genres": [
+    "ambient",
+    "hiphop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7abccefa-0a03-441b-8ad1-f7cd7bea631e"
+  ]
+}

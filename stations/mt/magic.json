@@ -1,0 +1,9 @@
+{
+  "name": "Magic",
+  "streamUrl": "https://s46.myradiostream.com:6076/stream",
+  "homepageUrl": "https://magic.mt/",
+  "sources": [
+    "https://www.radio-browser.info/history/38f192a9-5cf9-419b-be7d-4d36c7409cc5"
+  ],
+  "order": 104
+}

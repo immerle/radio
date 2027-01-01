@@ -1,0 +1,9 @@
+{
+  "name": "KISS FM",
+  "streamUrl": "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3&lang=es&gdpr=0&gdpr_consent=null",
+  "homepageUrl": "https://www.kissfm.es/",
+  "sources": [
+    "https://www.radio-browser.info/history/3f6ced42-f3c9-48bb-986a-e64b61acda63"
+  ],
+  "order": 110
+}

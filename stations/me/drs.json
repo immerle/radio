@@ -1,0 +1,12 @@
+{
+  "name": "DRS",
+  "streamUrl": "https://eu2.fastcast4u.com/proxy/mic0?mp=%2F1",
+  "homepageUrl": "https://eu2.fastcast4u.com/",
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/60175170-681f-4fea-9439-af12cbe15d00"
+  ],
+  "order": 104
+}

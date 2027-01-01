@@ -1,0 +1,12 @@
+{
+  "name": "Radio Vaticana Portuguese",
+  "streamUrl": "https://radio.vaticannews.va/stream-pt",
+  "homepageUrl": "https://www.vaticannews.va/pt/epg.html",
+  "genres": [
+    "religious"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/90141142-5ccc-4284-9a7b-015832856728"
+  ],
+  "order": 105
+}

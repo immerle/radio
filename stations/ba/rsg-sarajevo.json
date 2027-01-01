@@ -1,0 +1,9 @@
+{
+  "name": "RSG Sarajevo",
+  "streamUrl": "https://stream.rsgmedia.ba/listen/radio_stari_grad/radio.mp3",
+  "homepageUrl": "https://radio.rsg.ba/",
+  "sources": [
+    "https://www.radio-browser.info/history/407e5834-b84d-4e28-914e-39fad39555e2"
+  ],
+  "order": 103
+}

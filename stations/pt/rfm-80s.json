@@ -1,0 +1,15 @@
+{
+  "name": "RFM 80s",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/GR80SRFMAAC.aac",
+  "homepageUrl": "https://rfm.pt/ouvir-emissao-80s-rfm",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "pt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bba3ea91-a53a-430a-b5c0-6deebc23ef4a"
+  ],
+  "order": 107
+}

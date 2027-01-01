@@ -1,0 +1,9 @@
+{
+  "name": "Hits Sky Radio 102.5 FM Macedonia",
+  "streamUrl": "https://s1.skyradio.com.mk/hits.mp3",
+  "homepageUrl": "http://skyradio.com.mk/",
+  "sources": [
+    "https://www.radio-browser.info/history/36b02bfe-a94d-4c8d-9b7c-9a3fd570dc8a"
+  ],
+  "order": 106
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Radio Elmag Pop Rock EX YU",
+  "streamUrl": "https://radio.elmag.me/poprock.mp3",
+  "homepageUrl": "https://www.elmag.me/",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/40294b7d-0e2e-4f1f-b3f4-a487f57ad5f5"
+  ],
+  "order": 101
+}

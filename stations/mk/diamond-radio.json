@@ -1,0 +1,16 @@
+{
+  "name": "Diamond Radio",
+  "streamUrl": "https://cast6.asurahosting.com/proxy/nikola/stream",
+  "homepageUrl": "https://diamondradio4.wixsite.com/diamondradio",
+  "genres": [
+    "oldies",
+    "dance"
+  ],
+  "languages": [
+    "mk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/85f3fc30-81cc-45a8-a1b2-1139b0a2a7c3"
+  ],
+  "order": 108
+}

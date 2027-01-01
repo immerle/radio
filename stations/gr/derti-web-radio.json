@@ -1,0 +1,8 @@
+{
+  "name": "derti web radio",
+  "streamUrl": "https://sh.onweb.gr:9050/;",
+  "homepageUrl": "https://derti905.gr/",
+  "sources": [
+    "https://www.radio-browser.info/history/1e75354c-4206-43cb-acaf-3c4d6d1970de"
+  ]
+}

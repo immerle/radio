@@ -1,0 +1,12 @@
+{
+  "name": "Radio Miljacka",
+  "streamUrl": "https://stream1.custom.ba/listen/radio_miljacka/radio.mp3",
+  "homepageUrl": "https://radiomiljacka.ba/",
+  "languages": [
+    "bs"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/94074efd-84b4-44b5-bc77-d09c1e4d73b1"
+  ],
+  "order": 105
+}

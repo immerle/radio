@@ -1,0 +1,18 @@
+{
+  "name": "Radio Vaticana Bulgaria",
+  "streamUrl": "https://radio.vaticannews.va/stream-bg",
+  "homepageUrl": "https://www.vaticannews.va/bg.html",
+  "genres": [
+    "religious",
+    "talk",
+    "latin"
+  ],
+  "languages": [
+    "bg",
+    "la"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/13f4519e-6923-4013-a21f-6d3cac828d22"
+  ],
+  "order": 107
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Radio Slovenija 1",
+  "streamUrl": "https://mp3.rtvslo.si/prvi",
+  "homepageUrl": "https://prvi.rtvslo.si/",
+  "sources": [
+    "https://www.radio-browser.info/history/9dd2f8e5-11f7-4fd9-aa10-c93df36965ee"
+  ],
+  "order": 107
+}

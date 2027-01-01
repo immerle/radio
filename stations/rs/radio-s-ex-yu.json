@@ -1,0 +1,16 @@
+{
+  "name": "Radio S EX YU",
+  "streamUrl": "https://stream.radios.rs:9042/stream",
+  "homepageUrl": "https://www.radios.rs/digitalni-radio/10/ex-yu",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/96feee92-485f-4f55-ac86-4f398f148fdc"
+  ],
+  "order": 103
+}

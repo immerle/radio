@@ -1,0 +1,11 @@
+{
+  "name": "Mango HD Radio Albania",
+  "streamUrl": "https://stream.zeno.fm/5mhd9qdksg8uv",
+  "languages": [
+    "sq"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ec774273-0783-4aa6-b03d-9490949fa8ca"
+  ],
+  "order": 108
+}

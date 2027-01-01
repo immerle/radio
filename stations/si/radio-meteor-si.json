@@ -1,0 +1,16 @@
+{
+  "name": "Radio METEOR .si",
+  "streamUrl": "https://stream.radiometeor.si/listen/meteor/live.mp3",
+  "homepageUrl": "https://www.radiometeor.si/",
+  "genres": [
+    "pop",
+    "eclectic"
+  ],
+  "languages": [
+    "sl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/654b4587-c4d5-44cb-a7bb-86120d6debbf"
+  ],
+  "order": 109
+}

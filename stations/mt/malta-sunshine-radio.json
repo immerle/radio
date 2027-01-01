@@ -1,0 +1,12 @@
+{
+  "name": "Malta Sunshine Radio",
+  "streamUrl": "https://stream.zeno.fm/14gzk46p7yzuv",
+  "languages": [
+    "en",
+    "mt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/873b3e42-4ce1-4dcd-97e7-f6bbae9e3da0"
+  ],
+  "order": 105
+}

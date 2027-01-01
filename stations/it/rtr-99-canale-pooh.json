@@ -1,0 +1,16 @@
+{
+  "name": "RTR 99 Canale Pooh",
+  "streamUrl": "https://rtr99.fluidstream.eu/rtr99_pooh.mp3",
+  "homepageUrl": "https://www.rtr99.it/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/14274755-9b92-4dcb-8dee-d474bfc8a8fd"
+  ],
+  "order": 116
+}

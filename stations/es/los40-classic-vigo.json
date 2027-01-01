@@ -1,0 +1,12 @@
+{
+  "name": "LOS40 Classic Vigo",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40CL_ASO_VIGO.mp3",
+  "homepageUrl": "https://gruporadiovigo.com/la-radio-y-tv-online/",
+  "languages": [
+    "es",
+    "gl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/58ca54e1-c188-43fb-9609-acf460f3c668"
+  ]
+}

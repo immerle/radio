@@ -1,0 +1,11 @@
+{
+  "name": "CatRàdio",
+  "streamUrl": "https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3",
+  "homepageUrl": "https://www.ccma.cat/catradio/",
+  "genres": [
+    "country"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f240bb1d-4079-4265-8747-92f8f2b67c29"
+  ]
+}

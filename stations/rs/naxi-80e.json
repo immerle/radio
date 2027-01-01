@@ -1,0 +1,16 @@
+{
+  "name": "Naxi 80e",
+  "streamUrl": "https://naxidigital-80s128ssl.streaming.rs:8042/;",
+  "homepageUrl": "https://www.naxi.rs/80e",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "en",
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/eb67a2ec-5adf-45b1-b00c-7a37b8a8c7e3"
+  ],
+  "order": 102
+}

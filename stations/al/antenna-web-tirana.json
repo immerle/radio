@@ -1,0 +1,12 @@
+{
+  "name": "Antenna Web Tirana",
+  "streamUrl": "https://albania.radioantennaweb.com/Tirana",
+  "homepageUrl": "https://albania.radioantennaweb.com/",
+  "languages": [
+    "sq"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6faeb80f-8437-4145-b0fd-33704d0e4849"
+  ],
+  "order": 107
+}

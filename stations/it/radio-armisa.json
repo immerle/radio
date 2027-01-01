@@ -1,0 +1,18 @@
+{
+  "name": "Radio Armisa",
+  "streamUrl": "https://onair.armisa.it/listen/armisa/radio.mp3",
+  "homepageUrl": "https://armisa.it/",
+  "genres": [
+    "oldies",
+    "dance",
+    "folk"
+  ],
+  "languages": [
+    "en",
+    "it"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b1201e74-2979-44d8-866e-02f74347a8d0"
+  ],
+  "order": 101
+}

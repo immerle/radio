@@ -1,0 +1,15 @@
+{
+  "name": "Radio S 2000-te Folk",
+  "streamUrl": "https://stream.radios.rs:9060/stream",
+  "homepageUrl": "https://www.radios.rs/digitalni-radio/61/2000-te-folk",
+  "genres": [
+    "folk"
+  ],
+  "languages": [
+    "sr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b9a14f65-9e0e-45bb-9556-7b635e93f01f"
+  ],
+  "order": 105
+}

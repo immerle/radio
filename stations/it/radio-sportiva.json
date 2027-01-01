@@ -1,0 +1,9 @@
+{
+  "name": "Radio Sportiva",
+  "streamUrl": "https://sportiva.inmystream.it/stream/sportiva",
+  "homepageUrl": "https://www.radiosportiva.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/dd641269-eb06-4b43-8c6e-e4f8882e8cbb"
+  ],
+  "order": 105
+}

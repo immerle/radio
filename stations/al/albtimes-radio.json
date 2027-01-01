@@ -1,0 +1,11 @@
+{
+  "name": "Albtimes Radio",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_SC",
+  "languages": [
+    "sq"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0c8e80d8-988e-4d82-a8b2-63d7a7fb92db"
+  ],
+  "order": 104
+}

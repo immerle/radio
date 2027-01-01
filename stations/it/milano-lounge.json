@@ -1,0 +1,13 @@
+{
+  "name": "Milano Lounge",
+  "streamUrl": "https://stream.laut.fm/milanolounge",
+  "homepageUrl": "https://laut.fm/milanolounge",
+  "genres": [
+    "ambient",
+    "electronic",
+    "dance"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/844cbf81-a234-40c5-8c93-9a7d48359258"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pakao Radio",
+  "streamUrl": "https://securestream.pakaoradio.net/live",
+  "homepageUrl": "https://www.pakaoradio.net/",
+  "genres": [
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/23a0d2d4-724e-4ce4-9c3a-7e96d4cbe792"
+  ],
+  "order": 108
+}

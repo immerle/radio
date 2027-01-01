@@ -1,0 +1,12 @@
+{
+  "name": "Antenna Web La Valletta",
+  "streamUrl": "https://malta.radioantennaweb.com/LaValletta",
+  "languages": [
+    "en",
+    "mt"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0be23283-01ad-4349-bf25-19d8a9de9a30"
+  ],
+  "order": 107
+}

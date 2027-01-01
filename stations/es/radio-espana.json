@@ -1,0 +1,16 @@
+{
+  "name": "Radio España",
+  "streamUrl": "https://stream.zeno.fm/7ywx2u45vv8uv",
+  "homepageUrl": "https://www.xn--radioespaa-19a.es/",
+  "genres": [
+    "news",
+    "eclectic"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ffc3c473-6eb2-47f8-a0be-6536a8beda00"
+  ],
+  "order": 113
+}

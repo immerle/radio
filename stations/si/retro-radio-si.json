@@ -1,0 +1,15 @@
+{
+  "name": "Retro Radio",
+  "streamUrl": "https://zvok.ragla.si/gr",
+  "homepageUrl": "https://www.retro.sg/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "sl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4b59466c-4b49-4aae-b9c7-64f856338b5c"
+  ],
+  "order": 106
+}

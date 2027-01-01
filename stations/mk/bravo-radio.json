@@ -1,0 +1,16 @@
+{
+  "name": "Bravo Radio",
+  "streamUrl": "https://stream.bravoradio.mk/bravo.mp3",
+  "homepageUrl": "https://bravoradio.mk/",
+  "genres": [
+    "dance",
+    "pop"
+  ],
+  "languages": [
+    "mk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bdd9bbe8-49da-4020-9646-ce327260f16c"
+  ],
+  "order": 105
+}

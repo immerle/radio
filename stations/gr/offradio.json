@@ -1,0 +1,17 @@
+{
+  "name": "OFFradio",
+  "streamUrl": "https://s7.yesstreaming.net/stream/8000",
+  "homepageUrl": "http://offradio.gr/",
+  "genres": [
+    "indie",
+    "ambient",
+    "eclectic"
+  ],
+  "languages": [
+    "el"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0f790e00-fd3b-431f-9b7e-047fac185cdb"
+  ],
+  "order": 113
+}

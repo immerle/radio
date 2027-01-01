@@ -1,0 +1,12 @@
+{
+  "name": "Antena Sarajevo",
+  "streamUrl": "https://stream.rsgmedia.ba/listen/antena_sarajevo/radio.mp3",
+  "homepageUrl": "https://radio.antena.ba/",
+  "languages": [
+    "bs"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dece59bb-c6d2-4582-8d28-60b76141ef66"
+  ],
+  "order": 104
+}

@@ -1,0 +1,9 @@
+{
+  "name": "RTL 102.5 Best",
+  "streamUrl": "https://streamingv2.shoutcast.com/rtl-1025-best",
+  "homepageUrl": "https://play.rtl.it/live/2/best/",
+  "sources": [
+    "https://www.radio-browser.info/history/b0440b72-887a-4fe6-9d8a-5ffaa95f9935"
+  ],
+  "order": 111
+}

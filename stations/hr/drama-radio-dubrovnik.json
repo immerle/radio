@@ -1,0 +1,17 @@
+{
+  "name": "Drama radio Dubrovnik",
+  "streamUrl": "https://listen.radioking.com/radio/626884/stream/689500",
+  "homepageUrl": "https://dramaradio.hr/",
+  "genres": [
+    "news",
+    "talk",
+    "pop"
+  ],
+  "languages": [
+    "hr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/08a81254-0bf7-40c2-844b-304f22717236"
+  ],
+  "order": 108
+}
