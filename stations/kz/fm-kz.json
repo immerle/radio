@@ -1,0 +1,15 @@
+{
+  "name": "Жұлдыз FM",
+  "streamUrl": "https://live.tn.kz/zhulduz",
+  "homepageUrl": "http://zhuldyzfm.kz/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "kk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/043f291f-115b-4a2f-b2b2-428c6c59fde2"
+  ],
+  "order": 108
+}

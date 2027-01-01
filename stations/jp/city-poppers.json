@@ -1,0 +1,16 @@
+{
+  "name": "City Poppers",
+  "streamUrl": "https://stream.zeno.fm/ricmeoweux2uv",
+  "homepageUrl": "https://zeno.fm/radio/citypoppers/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/10bad67d-8ada-4430-8a45-a92dfd4bfc87"
+  ],
+  "order": 103
+}

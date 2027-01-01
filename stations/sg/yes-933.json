@@ -1,0 +1,12 @@
+{
+  "name": "YES 933",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/YES933_PREM.aac",
+  "homepageUrl": "https://www.melisten.sg/radio/yes-933",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9a09b7c9-3254-4a1c-be15-d039938742b4"
+  ],
+  "order": 108
+}

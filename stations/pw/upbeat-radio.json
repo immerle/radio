@@ -1,0 +1,9 @@
+{
+  "name": "UpBeat Radio",
+  "streamUrl": "https://live.upbeat.pw/",
+  "homepageUrl": "https://upbeatradio.net/v3/UpBeat.Home",
+  "sources": [
+    "https://www.radio-browser.info/history/51fa8080-c95e-4560-b1ce-5271a63cbaeb"
+  ],
+  "order": 101
+}

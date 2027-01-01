@@ -1,0 +1,11 @@
+{
+  "name": "Russian Dance Radio",
+  "streamUrl": "https://lux-radio.com:8015/stream",
+  "genres": [
+    "electronic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2c21d6a9-8cf2-4d26-a4bb-712352e918db"
+  ],
+  "order": 101
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Capital FM",
+  "streamUrl": "https://streaming.softnep.net:10982/stream.nsv&type=mp3&volume=10",
+  "languages": [
+    "en",
+    "ne"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/381ec304-7816-45de-83e3-afe56d241a98"
+  ],
+  "order": 102
+}

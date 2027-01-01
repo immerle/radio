@@ -1,0 +1,16 @@
+{
+  "name": "Sky News Australia Radio",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_SKYNEWSAAC.aac",
+  "homepageUrl": "https://www.skynews.com.au/sky-news-radio",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1653b791-7005-4e95-be20-4e7b626a4a20"
+  ],
+  "order": 101
+}

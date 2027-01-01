@@ -1,0 +1,16 @@
+{
+  "name": "Türk Rock FM",
+  "streamUrl": "https://yayin5.radyohizmeti.com/8090/stream;",
+  "homepageUrl": "https://turkrockfm.com/",
+  "genres": [
+    "metal",
+    "rock"
+  ],
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c8d41d0e-0437-485c-a62c-ae95ecfdae40"
+  ],
+  "order": 106
+}

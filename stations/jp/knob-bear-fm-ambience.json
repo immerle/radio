@@ -1,0 +1,17 @@
+{
+  "name": "Knob Bear FM - Ambience",
+  "streamUrl": "https://fm.knobbear.com/listen/knobbear.fm/radio.mp3",
+  "homepageUrl": "https://fm.knobbear.com/public/knobbear.fm",
+  "genres": [
+    "ambient",
+    "electronic"
+  ],
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1ffcdc65-c25d-44af-820f-92599bd35466"
+  ],
+  "order": 101
+}

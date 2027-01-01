@@ -1,0 +1,15 @@
+{
+  "name": "講客廣播電台",
+  "streamUrl": "https://n08.rcs.revma.com/akqrbx94gbkvv",
+  "homepageUrl": "https://www.hakkaradio.org.tw/",
+  "genres": [
+    "culture"
+  ],
+  "languages": [
+    "ha"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e1cc37a7-d71b-4b71-91fa-93026fc98675"
+  ],
+  "order": 109
+}

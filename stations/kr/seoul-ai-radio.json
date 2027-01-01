@@ -1,0 +1,17 @@
+{
+  "name": "Seoul AI Radio",
+  "streamUrl": "https://audio.kimkj.com/radio/en.mp3",
+  "homepageUrl": "https://kimkj.com/en/ai-radio-en/",
+  "genres": [
+    "news",
+    "talk",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7fa89c0b-5af8-429b-9c25-9bc5a10005ed"
+  ],
+  "order": 111
+}

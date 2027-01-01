@@ -1,0 +1,16 @@
+{
+  "name": "LA OCHENTERA 91.9 FM",
+  "streamUrl": "https://tupanel.info:8018/stream",
+  "homepageUrl": "https://www.todelarmedellin.com/",
+  "genres": [
+    "oldies",
+    "hits"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/da856123-ff2f-4397-ba6c-b149471a1ba9"
+  ],
+  "order": 101
+}

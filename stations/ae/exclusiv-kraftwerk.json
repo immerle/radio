@@ -1,0 +1,12 @@
+{
+  "name": "Exclusiv Kraftwerk",
+  "streamUrl": "https://streaming.exclusive.radio/er/kraftwerk/icecast.audio",
+  "homepageUrl": "https://you.radio/station/exclusiveradio-kraftwerk",
+  "genres": [
+    "electronic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ffc0f74d-d912-4f2c-b50c-cc02948a7243"
+  ],
+  "order": 115
+}

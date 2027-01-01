@@ -1,0 +1,12 @@
+{
+  "name": "რადიო აჭარა (Radio Adjara)",
+  "streamUrl": "https://edge.mixlr.com/channel/bzorq",
+  "homepageUrl": "https://www.radioajara.ge/",
+  "languages": [
+    "ka"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a482e1c5-5e7d-4731-8f6f-7db5cf2cdbf4"
+  ],
+  "order": 101
+}

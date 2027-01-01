@@ -1,0 +1,12 @@
+{
+  "name": "Muscat FM",
+  "streamUrl": "https://stream.aiir.com/r9fyk1khuywtv",
+  "homepageUrl": "https://aiir.com/",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/eea8dfcf-aec4-4ee4-8457-87b11ff2ef08"
+  ],
+  "order": 101
+}

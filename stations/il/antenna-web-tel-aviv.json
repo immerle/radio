@@ -1,0 +1,14 @@
+{
+  "name": "Antenna Web Tel Aviv",
+  "streamUrl": "https://tinyurl.com/Antenna-Web-Tel-Aviv",
+  "homepageUrl": "https://tinyurl.com/",
+  "languages": [
+    "ar",
+    "en",
+    "he"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f9218252-16db-46f4-8c83-43d106143877"
+  ],
+  "order": 109
+}

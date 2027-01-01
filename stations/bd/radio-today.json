@@ -1,0 +1,9 @@
+{
+  "name": "Radio Today",
+  "streamUrl": "https://stream-285.surfernetwork.com/8wv4d8g4344tv",
+  "homepageUrl": "https://radiotodaybd.fm/",
+  "sources": [
+    "https://www.radio-browser.info/history/d41bb3e8-ebb1-4931-964f-0d9959c1f4cf"
+  ],
+  "order": 105
+}

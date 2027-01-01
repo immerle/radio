@@ -1,0 +1,13 @@
+{
+  "name": "CityFM Macau - 90.5 FM",
+  "streamUrl": "https://lhttp.qtfm.cn/live/20500153/64k.mp3",
+  "homepageUrl": "https://m.qtfm.cn/",
+  "languages": [
+    "pt",
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5a7a719f-ed6b-46fc-a25e-b16d5d373b25"
+  ],
+  "order": 101
+}

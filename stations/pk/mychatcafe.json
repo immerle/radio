@@ -1,0 +1,12 @@
+{
+  "name": "mychatcafe",
+  "streamUrl": "https://stream.zeno.fm/8na18w2mcq8uv",
+  "languages": [
+    "en",
+    "ur"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6d316526-6b10-4d8e-9181-db478bf44461"
+  ],
+  "order": 108
+}

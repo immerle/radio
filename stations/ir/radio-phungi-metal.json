@@ -1,0 +1,18 @@
+{
+  "name": "Radio Phungi - Metal",
+  "streamUrl": "https://radio.phungi.ir:8040/metal.mp3",
+  "homepageUrl": "https://radio.phungi.ir/public/metal_radio",
+  "genres": [
+    "metal",
+    "indie"
+  ],
+  "languages": [
+    "ar",
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/26c9b572-d25b-4297-8a99-071662be9177"
+  ],
+  "order": 110
+}

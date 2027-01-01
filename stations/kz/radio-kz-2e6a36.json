@@ -1,0 +1,13 @@
+{
+  "name": "Радио КН",
+  "streamUrl": "https://player.radiokn.kz/56",
+  "homepageUrl": "https://radiokn.kz/",
+  "languages": [
+    "kk",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2e6a360a-f107-492f-83a0-96e1b9ea4963"
+  ],
+  "order": 107
+}

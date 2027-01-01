@@ -1,0 +1,12 @@
+{
+  "name": "良友电台友音乐频道",
+  "streamUrl": "https://c25.radioboss.fm:8334/stream",
+  "homepageUrl": "https://r1.lyradio.net/ly-platforms",
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8c0614be-7b3d-4bc8-93e1-6824ecfbfaa5"
+  ],
+  "order": 103
+}

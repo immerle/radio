@@ -1,0 +1,17 @@
+{
+  "name": "iMix Radio",
+  "streamUrl": "https://stream.zeno.fm/sbmi7cx5z8buv",
+  "homepageUrl": "https://play.google.com/store/apps/details?id=com.lacolinares.ragemusicph",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en",
+    "tl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fb544cc2-9eba-4abe-ac1c-ab9daf8488ba"
+  ],
+  "order": 105
+}

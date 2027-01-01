@@ -1,0 +1,9 @@
+{
+  "name": "Hamsada Radio",
+  "streamUrl": "https://stream.zeno.fm/ui78yc3qvotuv",
+  "homepageUrl": "https://zeno.fm/radio/hamsada/",
+  "sources": [
+    "https://www.radio-browser.info/history/26535cea-5f18-4ab1-94b1-1b91cda4af1c"
+  ],
+  "order": 107
+}

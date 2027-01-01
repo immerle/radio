@@ -1,0 +1,16 @@
+{
+  "name": "98.4 베르디 뉴스 - VERTHI News Seoul",
+  "streamUrl": "https://radio.verthi.me/stream/kr-news.aac",
+  "homepageUrl": "https://radio.verthi.me/?channel=kr-news",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/35d23dae-1d28-411e-8416-8710a7b671d0"
+  ],
+  "order": 102
+}

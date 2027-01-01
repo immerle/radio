@@ -1,0 +1,12 @@
+{
+  "name": "Mix2MaxFm",
+  "streamUrl": "https://cast3.my-control-panel.com/proxy/mix2maxfm/live",
+  "languages": [
+    "en",
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7cfec24b-8910-4b74-a290-6603138d7f63"
+  ],
+  "order": 114
+}

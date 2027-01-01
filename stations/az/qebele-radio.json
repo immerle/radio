@@ -1,0 +1,12 @@
+{
+  "name": "Qebele Radio",
+  "streamUrl": "https://a5.asurahosting.com:8040/radio.mp3",
+  "homepageUrl": "https://a5.asurahosting.com/",
+  "languages": [
+    "az"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/96eee1ee-1347-424b-b661-cfd171afea3b"
+  ],
+  "order": 107
+}

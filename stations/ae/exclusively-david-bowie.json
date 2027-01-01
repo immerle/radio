@@ -1,0 +1,12 @@
+{
+  "name": "Exclusively David Bowie",
+  "streamUrl": "https://streaming.exclusive.radio/er/davidbowie/icecast.audio",
+  "homepageUrl": "http://exclusive.radio/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f34a9d65-2fa5-499e-a9c8-f9da34c56145"
+  ],
+  "order": 108
+}

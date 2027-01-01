@@ -1,0 +1,16 @@
+{
+  "name": "2Day FM",
+  "streamUrl": "https://icecast1.sere.plus/2Day",
+  "homepageUrl": "https://sere.plus/2day_fm",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0c482012-8794-475b-9d79-2c57bb84a410"
+  ],
+  "order": 106
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Hit FM",
+  "streamUrl": "https://cdn.radioplayer.kg:8443/hitfm64",
+  "languages": [
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c187a0be-b365-4b29-ac68-0ec1d6037b14"
+  ],
+  "order": 103
+}

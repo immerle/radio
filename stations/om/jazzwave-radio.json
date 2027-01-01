@@ -1,0 +1,15 @@
+{
+  "name": "JazzWave Radio",
+  "streamUrl": "https://servidor19.brlogic.com:7126/live",
+  "homepageUrl": "https://jazzwaveradio.webradiosite.com/",
+  "genres": [
+    "jazz"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e06ee212-1fc0-4e10-aff8-6c97966e2b9e"
+  ],
+  "order": 102
+}

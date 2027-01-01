@@ -1,0 +1,15 @@
+{
+  "name": "Mars FM Uzbekistan",
+  "streamUrl": "https://marsfm.uz/stream.php",
+  "homepageUrl": "https://marsfm.uz/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "uz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5f23a96a-afda-40b4-881f-fef95d0328e5"
+  ],
+  "order": 101
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Lao National Radio 103.7",
+  "streamUrl": "https://radio.lnr.org.la/fm103",
+  "homepageUrl": "https://lnr.org.la/",
+  "sources": [
+    "https://www.radio-browser.info/history/6f2c8848-d39e-4e07-8a9c-046c2356c5de"
+  ],
+  "order": 101
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Gachi Station #2",
+  "streamUrl": "https://stream.zeno.fm/p7ume1dmbd0uv",
+  "homepageUrl": "https://felixfester.neocities.org/",
+  "genres": [
+    "pop",
+    "hits",
+    "rock"
+  ],
+  "languages": [
+    "en",
+    "ru",
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/17b8bfe8-3166-4931-9119-47b73c7f80b5"
+  ],
+  "order": 101
+}

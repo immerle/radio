@@ -1,0 +1,11 @@
+{
+  "name": "KSPX Sparkx Radio Network",
+  "streamUrl": "https://stream.zeno.fm/ydlthtqj9fkvv",
+  "languages": [
+    "ka"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ae0f1efa-018e-46c9-b229-e103eddbec7f"
+  ],
+  "order": 107
+}

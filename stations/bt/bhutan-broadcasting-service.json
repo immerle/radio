@@ -1,0 +1,12 @@
+{
+  "name": "Bhutan Broadcasting Service",
+  "streamUrl": "https://radio.bbs.bt/dz-ch",
+  "homepageUrl": "https://www.bbs.bt/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4a1caf35-e380-4b0d-8a7b-43c46958cfe5"
+  ],
+  "order": 101
+}

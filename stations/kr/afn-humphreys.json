@@ -1,0 +1,11 @@
+{
+  "name": "AFN Humphreys",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC",
+  "languages": [
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2e7e7eae-ce9e-4d5c-80c4-1304940b8f3c"
+  ],
+  "order": 107
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Олон улсын радио 92.1 (National Radio)",
+  "streamUrl": "https://nationalradio.mn/live",
+  "homepageUrl": "https://nationalradio.mn/",
+  "genres": [
+    "pop",
+    "talk"
+  ],
+  "languages": [
+    "mn"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/57679033-3312-4d85-b166-2c3dfbd319fd"
+  ],
+  "order": 104
+}

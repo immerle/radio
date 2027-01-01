@@ -1,0 +1,14 @@
+{
+  "name": "Stay.FM",
+  "streamUrl": "https://stayfm.com:8443/archive",
+  "homepageUrl": "https://stayfm.com/",
+  "genres": [
+    "hits",
+    "jazz",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a7d7ca76-674d-4523-960b-76cfc6dc0da7"
+  ],
+  "order": 111
+}

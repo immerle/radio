@@ -1,0 +1,16 @@
+{
+  "name": "Awa FM",
+  "streamUrl": "https://icast1.streamcom.net/Awa",
+  "homepageUrl": "https://awafm.co.nz/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "en",
+    "mi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/47922634-e328-4eac-8078-174c379d9b85"
+  ],
+  "order": 109
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Darhan Radio - Uzbek Skies",
+  "streamUrl": "https://stream.darhanradio.com/uzbek-skies",
+  "homepageUrl": "https://darhanradio.com/arnalar/",
+  "languages": [
+    "uz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a2a0eb8b-919b-46e0-b191-ceee651d5f20"
+  ],
+  "order": 110
+}

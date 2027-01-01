@@ -1,0 +1,16 @@
+{
+  "name": "Nesian FM",
+  "streamUrl": "https://s88.radiolize.com:8040/radio.mp3",
+  "homepageUrl": "https://nesianfm.com/",
+  "genres": [
+    "reggae"
+  ],
+  "languages": [
+    "en",
+    "sm"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e12e5d32-4a05-4a14-8f46-2b1476c9eb06"
+  ],
+  "order": 112
+}

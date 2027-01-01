@@ -1,0 +1,15 @@
+{
+  "name": "Quran Radio 93.3 FM Lebanon",
+  "streamUrl": "https://audio.osina.cloud:7987/stream",
+  "homepageUrl": "https://www.quranstream.me/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e82181dd-b7dd-4ba1-8c1b-2c7c8c715602"
+  ],
+  "order": 107
+}

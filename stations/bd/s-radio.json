@@ -1,0 +1,9 @@
+{
+  "name": "S-Radio",
+  "streamUrl": "https://as1.digitalsynapsebd.com/proxy/zkpnarpg/stream",
+  "homepageUrl": "https://www.shibirradio.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/f53d0d0c-6ef0-4fd8-ba29-43309cc5c443"
+  ],
+  "order": 109
+}

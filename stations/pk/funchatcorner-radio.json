@@ -1,0 +1,16 @@
+{
+  "name": "FunChatCorner Radio",
+  "streamUrl": "https://panel.radiochatcorner.com/listen/funchatcorner/radio.mp3",
+  "homepageUrl": "https://funchatcorner.com/",
+  "genres": [
+    "world"
+  ],
+  "languages": [
+    "hi",
+    "ur"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2b86495f-0dc2-4788-8b46-79c3e4c0e15b"
+  ],
+  "order": 104
+}

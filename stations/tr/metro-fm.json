@@ -1,0 +1,17 @@
+{
+  "name": "Metro FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM128AAC.aac",
+  "homepageUrl": "https://metrofm.com.tr/",
+  "genres": [
+    "news",
+    "pop",
+    "talk"
+  ],
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1b8e49a0-1e6b-4521-859b-3997da925f17"
+  ],
+  "order": 115
+}

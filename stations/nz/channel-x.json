@@ -1,0 +1,12 @@
+{
+  "name": "Channel X",
+  "streamUrl": "https://mediaworks.streamguys1.com/chx_net_icy",
+  "homepageUrl": "https://www.trb.co.nz/brand-profiles/channel-x",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/be963cd8-af71-4fa6-b87e-0eedddc667a9"
+  ],
+  "order": 106
+}

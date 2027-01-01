@@ -1,0 +1,17 @@
+{
+  "name": "Mellow Bangla",
+  "streamUrl": "https://radio.mellowbangla.com/stream",
+  "homepageUrl": "https://www.mellowbangla.com/",
+  "genres": [
+    "folk"
+  ],
+  "languages": [
+    "bn",
+    "en",
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/58940095-dc8b-477f-a7e1-cbac01932f5c"
+  ],
+  "order": 102
+}

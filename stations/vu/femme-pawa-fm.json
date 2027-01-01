@@ -1,0 +1,17 @@
+{
+  "name": "Femme Pawa FM",
+  "streamUrl": "https://radio.vbtc.vu/femmefm",
+  "homepageUrl": "https://vbtc.vu/radio",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "bi",
+    "en",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/faf5374c-ce55-40ff-bc81-8c2c286bf8b8"
+  ],
+  "order": 102
+}

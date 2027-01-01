@@ -1,0 +1,13 @@
+{
+  "name": "Radio Afghanistan International",
+  "streamUrl": "https://stream.radiojar.com/vemf3w2rv38uv",
+  "homepageUrl": "https://www.afintl.com/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/75ffc539-12d0-4c99-b348-bf903f2ed7a4"
+  ],
+  "order": 108
+}

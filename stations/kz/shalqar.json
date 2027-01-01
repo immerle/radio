@@ -1,0 +1,12 @@
+{
+  "name": "Shalqar",
+  "streamUrl": "https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio",
+  "homepageUrl": "https://qazradio.fm/",
+  "languages": [
+    "kk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/21745b17-764e-471a-ae34-5f92c88e7e34"
+  ],
+  "order": 106
+}

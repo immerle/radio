@@ -1,0 +1,13 @@
+{
+  "name": "Temp FM",
+  "streamUrl": "https://tempradio-live.uz/streamaac",
+  "homepageUrl": "https://tempradio-live.uz/",
+  "languages": [
+    "ru",
+    "uz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/13d27c32-f5b1-48b7-b66e-51d38ac8f93a"
+  ],
+  "order": 103
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Exclusively Queen",
+  "streamUrl": "https://nl4.mystreaming.net/er/queen/icecast.audio",
+  "homepageUrl": "https://play.you.radio/station/335",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5e044680-0a7b-45a5-a3ee-3d46ba544193"
+  ],
+  "order": 116
+}

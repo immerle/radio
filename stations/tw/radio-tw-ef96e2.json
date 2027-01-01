@@ -1,0 +1,12 @@
+{
+  "name": "連花廣播電台",
+  "streamUrl": "https://n05.rcs.revma.com/vh0xgcc59duvv",
+  "homepageUrl": "https://www.bestradio.com.tw/",
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ef96e230-8de7-4bd0-8c33-061d690fa1c7"
+  ],
+  "order": 108
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Radio Classica - Strauss",
+  "streamUrl": "https://drive.uber.radio/uber/crstrauss/icecast.audio",
+  "homepageUrl": "https://www.classicalradio.com/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/67a91981-4654-4d8e-9534-a970d4d60c3c"
+  ]
+}

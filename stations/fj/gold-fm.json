@@ -1,0 +1,17 @@
+{
+  "name": "Gold FM",
+  "streamUrl": "https://icecast1.sere.plus/Gold",
+  "homepageUrl": "https://sere.plus/",
+  "genres": [
+    "hits",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a83c3365-931f-4216-a1c8-42cb8feae481"
+  ],
+  "order": 103
+}

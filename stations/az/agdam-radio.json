@@ -1,0 +1,12 @@
+{
+  "name": "Ağdam radio",
+  "streamUrl": "https://a2.asurahosting.com:6650/radio.mp3",
+  "homepageUrl": "https://a2.asurahosting.com/",
+  "languages": [
+    "az"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/239d51d1-a21a-45fe-8a2c-fc5c62337f35"
+  ],
+  "order": 108
+}

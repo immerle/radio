@@ -1,0 +1,17 @@
+{
+  "name": "106.3 fm.az",
+  "streamUrl": "https://audiostr.atv.az/106.3fm",
+  "homepageUrl": "https://106-3fm.az/about",
+  "genres": [
+    "folk",
+    "pop",
+    "talk"
+  ],
+  "languages": [
+    "az"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ae302143-a684-407c-9b37-24e36595eb5b"
+  ],
+  "order": 101
+}

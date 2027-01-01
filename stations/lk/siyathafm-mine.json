@@ -1,0 +1,12 @@
+{
+  "name": "siyathafm mine",
+  "streamUrl": "https://srv01.onlineradio.voaplus.com/siyathafm",
+  "homepageUrl": "http://siyathafm.lk/",
+  "languages": [
+    "si"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dd004019-7ef3-4f39-af16-2f6a7ccde6b8"
+  ],
+  "order": 103
+}

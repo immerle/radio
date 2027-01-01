@@ -1,0 +1,13 @@
+{
+  "name": "Vetrof FM",
+  "streamUrl": "https://vetroffm.stream.laut.fm/vetroffm",
+  "homepageUrl": "https://laut.fm/vetroffm",
+  "genres": [
+    "pop",
+    "hiphop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ad0d5f19-4d5f-4db7-8d1d-28b40a2a8ac4"
+  ],
+  "order": 104
+}

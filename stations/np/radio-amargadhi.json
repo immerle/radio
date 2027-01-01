@@ -1,0 +1,13 @@
+{
+  "name": "Radio Amargadhi",
+  "streamUrl": "https://live.itech.host:8927/stream",
+  "homepageUrl": "https://itech.host/",
+  "languages": [
+    "en",
+    "ne"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bdc1aca4-7be6-472b-8043-35bc525d493d"
+  ],
+  "order": 105
+}

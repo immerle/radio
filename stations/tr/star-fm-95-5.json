@@ -1,0 +1,12 @@
+{
+  "name": "Star FM 95.5",
+  "streamUrl": "https://anadolu.liderhost.com.tr/9078/stream",
+  "homepageUrl": "https://ercisstar.com.tr/",
+  "languages": [
+    "ku",
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2a421ffc-d50e-43a1-8127-f931912fab17"
+  ]
+}

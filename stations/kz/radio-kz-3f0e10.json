@@ -1,0 +1,12 @@
+{
+  "name": "Русское Радио Азия",
+  "streamUrl": "https://rusradioreg.hostingradio.ru/asia.rusradio128.mp3",
+  "languages": [
+    "kk",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3f0e10ed-9019-4873-bff4-41bdc9887b41"
+  ],
+  "order": 103
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Café'in",
+  "streamUrl": "https://radio.cafein.nc/cafein",
+  "homepageUrl": "https://www.cafein.nc/",
+  "genres": [
+    "dance",
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/da473349-0c76-445c-9862-5b0387f80cdb"
+  ],
+  "order": 101
+}

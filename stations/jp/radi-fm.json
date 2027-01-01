@@ -1,0 +1,15 @@
+{
+  "name": "Radi.fm 中文古典音乐",
+  "streamUrl": "https://live.radi.fm/stream/zh.aac",
+  "homepageUrl": "https://radi.fm/ZhongwenGudianYinyue/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/836b2af3-7941-4c02-b5bc-ed28e46cda43"
+  ],
+  "order": 114
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Sabah Radio",
+  "streamUrl": "https://stream.zeno.fm/3p1ec6shguhvv",
+  "homepageUrl": "https://zeno.fm/radio/sabah-radio-lb",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c6d71255-a5e0-4631-a605-ff9eed2d092c"
+  ],
+  "order": 108
+}

@@ -1,0 +1,16 @@
+{
+  "name": "MH Swara Radio",
+  "streamUrl": "https://mhsradio.web.id/listen/streaming/radio.mp3",
+  "homepageUrl": "https://streamon.mhsradio.web.id/",
+  "genres": [
+    "electronic",
+    "jazz",
+    "news"
+  ],
+  "languages": [
+    "id"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/04e6308d-50da-4455-a4f4-99efa1504026"
+  ]
+}

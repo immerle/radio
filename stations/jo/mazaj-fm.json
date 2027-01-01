@@ -1,0 +1,9 @@
+{
+  "name": "Mazaj FM",
+  "streamUrl": "https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3",
+  "homepageUrl": "http://www.mazaj.fm/",
+  "sources": [
+    "https://www.radio-browser.info/history/d04217b3-11be-4f7e-b6d7-8e238ca27efa"
+  ],
+  "order": 105
+}

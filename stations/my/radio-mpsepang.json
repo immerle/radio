@@ -1,0 +1,13 @@
+{
+  "name": "Radio MPSepang",
+  "streamUrl": "https://listen.radioking.com/radio/668203/stream/732199",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "en",
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fbddc1c2-2528-4656-8366-262c36c556c7"
+  ],
+  "order": 113
+}

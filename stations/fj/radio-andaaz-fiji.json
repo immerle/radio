@@ -1,0 +1,12 @@
+{
+  "name": "Radio Andaaz Fiji",
+  "streamUrl": "https://stream.zeno.fm/7681nkdb0rhvv",
+  "languages": [
+    "en",
+    "fj"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6418fcef-1cf9-4f7b-98cf-5c5957ad3c0f"
+  ],
+  "order": 101
+}

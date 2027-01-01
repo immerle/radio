@@ -1,0 +1,19 @@
+{
+  "name": "Oye Radio",
+  "streamUrl": "https://stream.oye.radio/listen/oye_radio/radio.mp3",
+  "homepageUrl": "https://oye.radio/",
+  "genres": [
+    "world",
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "bn",
+    "en",
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/022ee200-6337-418d-b497-530fb365191e"
+  ],
+  "order": 103
+}

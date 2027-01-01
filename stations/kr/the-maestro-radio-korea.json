@@ -1,0 +1,14 @@
+{
+  "name": "The Maestro Radio - Korea",
+  "streamUrl": "https://radio.themaestroradio.com/listen/maestro_korea/radio.mp3",
+  "homepageUrl": "https://themaestroradio.com/station/maestro-korea",
+  "genres": [
+    "hiphop",
+    "pop",
+    "rnb"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/af3383f6-5452-4726-a2c1-c35b26312074"
+  ],
+  "order": 106
+}

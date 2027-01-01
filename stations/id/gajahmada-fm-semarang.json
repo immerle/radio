@@ -1,0 +1,16 @@
+{
+  "name": "Gajahmada FM Semarang",
+  "streamUrl": "https://server.radioimeldafm.co.id/radio/8040/gajahmadafm",
+  "homepageUrl": "http://www.gajahmadafm.co.id/",
+  "genres": [
+    "ambient",
+    "news",
+    "pop"
+  ],
+  "languages": [
+    "id"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/864b965b-cf12-48ba-acac-3599a3c6d0b7"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Gurbetçi FM",
+  "streamUrl": "https://live.radyositesihazir.com/8062/stream",
+  "homepageUrl": "https://gurbetcifm.com/anasayfa",
+  "genres": [
+    "folk",
+    "pop"
+  ],
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/82235d36-424c-4e08-a1ec-7459e1a47946"
+  ],
+  "order": 113
+}

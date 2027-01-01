@@ -1,0 +1,12 @@
+{
+  "name": "My Kampus Radio",
+  "streamUrl": "https://usa10.fastcast4u.com/voicespl",
+  "languages": [
+    "en",
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e08c3765-3d6e-4d82-a724-382452f68b00"
+  ],
+  "order": 107
+}

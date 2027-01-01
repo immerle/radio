@@ -1,0 +1,9 @@
+{
+  "name": "106 Family News Radio",
+  "streamUrl": "https://radio11.plathong.net/7138/;stream.mp3",
+  "homepageUrl": "https://onair.one/?page_id=405",
+  "sources": [
+    "https://www.radio-browser.info/history/08675eea-4c22-486d-920d-1bb997ed819e"
+  ],
+  "order": 101
+}

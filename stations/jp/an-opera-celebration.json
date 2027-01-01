@@ -1,0 +1,15 @@
+{
+  "name": "An Opera Celebration",
+  "streamUrl": "https://mpc1.mediacp.eu/stream/beethoveninsequence",
+  "homepageUrl": "https://tuneyou.com/radio/jp/an-opera-celebration",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/08f17b3c-6072-4cb9-8c42-5e5edd51bcda"
+  ],
+  "order": 110
+}

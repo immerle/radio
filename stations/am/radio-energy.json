@@ -1,0 +1,11 @@
+{
+  "name": "Radio Energy",
+  "streamUrl": "https://eu.stream4cast.com/proxy/energyfm/stream",
+  "languages": [
+    "hy"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c50dff82-04fc-4b24-84a4-7ccaa10b068a"
+  ],
+  "order": 103
+}

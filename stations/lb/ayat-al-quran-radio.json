@@ -1,0 +1,14 @@
+{
+  "name": "Ayat Al Quran Radio",
+  "streamUrl": "https://stream.zeno.fm/1fatuk10fkhvv",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/46d54920-eece-4b59-b6f9-9ef271c41371"
+  ],
+  "order": 106
+}

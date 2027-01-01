@@ -1,0 +1,12 @@
+{
+  "name": "Exclusively Frank Sinatra",
+  "streamUrl": "https://2.mystreaming.net/er/franksinatra/icecast.audio",
+  "homepageUrl": "https://play.you.radio/station/384",
+  "genres": [
+    "jazz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/392993a8-7601-4d2f-bda7-c6798406db1b"
+  ],
+  "order": 107
+}

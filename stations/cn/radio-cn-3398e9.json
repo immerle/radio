@@ -1,0 +1,15 @@
+{
+  "name": "德云社相声合集",
+  "streamUrl": "https://proxy.breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fstream.zeno.fm%2Fyqawwmweq8mtv",
+  "homepageUrl": "https://liveonlineradio.net/de-yun-she-xiang-sheng-he-ji",
+  "genres": [
+    "talk"
+  ],
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3398e9a7-40f4-454e-b0ec-de5b56a20270"
+  ],
+  "order": 102
+}

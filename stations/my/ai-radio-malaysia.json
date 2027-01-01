@@ -1,0 +1,13 @@
+{
+  "name": "AI Radio Malaysia",
+  "streamUrl": "https://radio.airadio.my/listen/airadio.my/radio.mp3",
+  "homepageUrl": "https://airadio.my/",
+  "genres": [
+    "pop",
+    "hits"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2b9cafe3-0682-43e6-91e0-d2ef40a1e638"
+  ],
+  "order": 116
+}

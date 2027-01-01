@@ -1,0 +1,12 @@
+{
+  "name": "Nightride FM Chillsynth",
+  "streamUrl": "https://stream.nightride.fm/chillsynth.mp3",
+  "homepageUrl": "https://nightride.fm/?station=chillsynth",
+  "genres": [
+    "ambient"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/241e1e0d-dbd0-4797-9fb9-ed3b391ac60a"
+  ],
+  "order": 104
+}

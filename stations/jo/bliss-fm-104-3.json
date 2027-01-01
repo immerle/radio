@@ -1,0 +1,12 @@
+{
+  "name": "Bliss FM 104.3",
+  "streamUrl": "https://bliss1-alrayamedia.radioca.st/;",
+  "homepageUrl": "https://www.bliss.jo/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/10d1310d-6141-49ee-8295-40685c999663"
+  ],
+  "order": 108
+}

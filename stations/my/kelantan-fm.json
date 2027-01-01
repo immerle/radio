@@ -1,0 +1,14 @@
+{
+  "name": "Kelantan FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac",
+  "homepageUrl": "https://kelantanfm.rtm.gov.my/",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0fd3faa9-6afe-46d4-b31a-5c53691cfbf9"
+  ]
+}

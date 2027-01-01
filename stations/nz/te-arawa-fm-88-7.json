@@ -1,0 +1,16 @@
+{
+  "name": "Te Arawa FM 88.7",
+  "streamUrl": "https://icast1.streamcom.net/TeArawa",
+  "homepageUrl": "https://www.iheart.com/live/te-arawa-fm-8243/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "en",
+    "mi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a00199c6-b197-4880-9060-4aa3069cffd8"
+  ],
+  "order": 111
+}

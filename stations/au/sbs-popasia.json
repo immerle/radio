@@ -1,0 +1,18 @@
+{
+  "name": "SBS PopAsia",
+  "streamUrl": "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web",
+  "homepageUrl": "https://www.sbs.com.au/popasia/",
+  "genres": [
+    "pop",
+    "culture"
+  ],
+  "languages": [
+    "en",
+    "ja",
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7078d270-62b8-49c3-a729-ad325d60d29c"
+  ],
+  "order": 105
+}

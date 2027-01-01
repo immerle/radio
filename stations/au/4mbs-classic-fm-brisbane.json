@@ -1,0 +1,15 @@
+{
+  "name": "4MBS Classic FM - Brisbane",
+  "streamUrl": "https://stream.4mbs.com.au/4mbsclassicfm",
+  "homepageUrl": "https://www.4mbs.com.au/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f7c55f81-cc54-4c43-b363-cd550e6a5ee1"
+  ],
+  "order": 108
+}

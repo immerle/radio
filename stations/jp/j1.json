@@ -1,0 +1,11 @@
+{
+  "name": "J1",
+  "streamUrl": "https://jenny.torontocast.com:8056/stream.nsv",
+  "languages": [
+    "ja"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/478cea0f-31ba-42f6-8fd1-442852c013d8"
+  ],
+  "order": 113
+}

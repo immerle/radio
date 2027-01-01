@@ -1,0 +1,12 @@
+{
+  "name": "moja",
+  "streamUrl": "https://listen.radioking.com/radio/280804/stream/451810",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fb31f765-7106-4ed0-9897-cdc8264d5a21"
+  ],
+  "order": 102
+}

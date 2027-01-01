@@ -1,0 +1,11 @@
+{
+  "name": "Konya İsra FM",
+  "streamUrl": "https://yayin2.canliyayin.org:8210/;stream",
+  "homepageUrl": "https://www.israfm.com/",
+  "genres": [
+    "religious"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2e728efe-5d69-410b-a5d2-e987ca66c09f"
+  ]
+}

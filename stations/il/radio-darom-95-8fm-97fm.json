@@ -1,0 +1,15 @@
+{
+  "name": "radio darom 95.8fm 97fm",
+  "streamUrl": "https://cdn.cybercdn.live/Darom_97FM/Live/icecast.audio",
+  "homepageUrl": "https://www.radiodarom.co.il/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "he"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/91929581-befa-4f52-bb5b-07cb376906d5"
+  ],
+  "order": 110
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Exclusively Madonna",
+  "streamUrl": "https://streaming.exclusive.radio/er/madonna/icecast.audio",
+  "homepageUrl": "http://exclusive.radio/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/319a9758-9b6b-4aa6-8415-432e43c46d1e"
+  ],
+  "order": 106
+}

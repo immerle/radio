@@ -1,0 +1,15 @@
+{
+  "name": "Radio Manna",
+  "streamUrl": "https://gains.reviveradio.net/proxy/radiomanna/;",
+  "homepageUrl": "https://radiomannalive.wordpress.com/",
+  "genres": [
+    "religious"
+  ],
+  "languages": [
+    "ml"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a3cc2f22-180a-40ae-aea0-a315c3ffb17e"
+  ],
+  "order": 102
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Darhan Radio - Kyrgyz Wind",
+  "streamUrl": "https://stream.darhanradio.com/kyrgyz-wind",
+  "homepageUrl": "https://darhanradio.com/arnalar/",
+  "languages": [
+    "ky"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/816ae9ff-8653-416b-93c4-4538ac64e719"
+  ],
+  "order": 109
+}

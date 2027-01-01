@@ -1,0 +1,12 @@
+{
+  "name": "Radio Bakwas",
+  "streamUrl": "https://stream.zeno.fm/9htu0k0vsuquv",
+  "languages": [
+    "en",
+    "ur"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2ca108ed-16bb-418f-8045-973d349b30f2"
+  ],
+  "order": 102
+}

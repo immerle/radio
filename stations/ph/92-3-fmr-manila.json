@@ -1,0 +1,14 @@
+{
+  "name": "92.3 FMR Manila",
+  "streamUrl": "https://us1.amfmph.com:8872/live",
+  "homepageUrl": "https://pcmc.com.ph/923fmrmanila/",
+  "genres": [
+    "jazz",
+    "news",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fff43f76-b085-469a-8982-cd18a69fe1b5"
+  ],
+  "order": 116
+}

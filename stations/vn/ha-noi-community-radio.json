@@ -1,0 +1,12 @@
+{
+  "name": "Hà Nội Community Radio",
+  "streamUrl": "https://ha-noi-community-radio.radiocult.fm/stream",
+  "homepageUrl": "https://www.hanoicommunityradio.com/",
+  "genres": [
+    "eclectic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6b0831ab-3ace-4529-9eb3-dd0074f9579c"
+  ],
+  "order": 102
+}

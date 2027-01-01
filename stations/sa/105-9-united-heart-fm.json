@@ -1,0 +1,13 @@
+{
+  "name": "105.9 United Heart FM",
+  "streamUrl": "https://radio.905heartfm.com:8000/radio.mp3",
+  "homepageUrl": "https://1095unitedheartfm.blogspot.com/?m=0",
+  "genres": [
+    "oldies",
+    "classical"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8e41a0f5-a573-4cc6-818d-e1468c1e54e0"
+  ],
+  "order": 106
+}

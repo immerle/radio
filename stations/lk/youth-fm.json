@@ -1,0 +1,17 @@
+{
+  "name": "Youth FM",
+  "streamUrl": "https://ec6.yesstreaming.net:1920/stream",
+  "homepageUrl": "https://radiovbn.com/our-channels/youth-fm/",
+  "genres": [
+    "dance",
+    "hits"
+  ],
+  "languages": [
+    "en",
+    "si"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b376776c-fc46-40e9-9124-2643bb6f596b"
+  ],
+  "order": 106
+}

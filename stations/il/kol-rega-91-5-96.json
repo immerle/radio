@@ -1,0 +1,17 @@
+{
+  "name": "Kol Rega קול רגע 91.5/96",
+  "streamUrl": "https://cdn.cybercdn.live/Kol_Rega/Live_Audio/icecast.audio",
+  "homepageUrl": "https://96fm.co.il/",
+  "genres": [
+    "news",
+    "pop",
+    "talk"
+  ],
+  "languages": [
+    "he"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b83ca2b1-4674-4944-9110-35c41fe25d70"
+  ],
+  "order": 107
+}

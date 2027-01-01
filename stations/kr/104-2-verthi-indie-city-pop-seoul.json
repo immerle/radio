@@ -1,0 +1,16 @@
+{
+  "name": "104.2 베르디 라디오 - VERTHI Indie & City-Pop Seoul",
+  "streamUrl": "https://radio.verthi.me/stream/kr-music.aac",
+  "homepageUrl": "https://radio.verthi.me/?channel=kr-music",
+  "genres": [
+    "ambient",
+    "indie"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2a81bde3-9c8f-44a7-8674-dd57510040f1"
+  ],
+  "order": 104
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Beirut Beats Station",
+  "streamUrl": "https://stream.zeno.fm/eepzp860exhvv",
+  "homepageUrl": "https://zeno.fm/radio/beirut-beats",
+  "genres": [
+    "dance",
+    "pop",
+    "hits"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2bf1823d-bee5-43cb-977b-9126c0727b2f"
+  ],
+  "order": 115
+}

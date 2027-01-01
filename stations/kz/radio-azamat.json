@@ -1,0 +1,16 @@
+{
+  "name": "Radio Azamat",
+  "streamUrl": "https://listen4.myradio24.com/8162",
+  "homepageUrl": "https://myradio24.com/8162",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "kk",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a4be486b-4dbc-443d-afbf-0d6483d80181"
+  ],
+  "order": 104
+}

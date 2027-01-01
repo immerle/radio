@@ -1,0 +1,18 @@
+{
+  "name": "Radio Phungi - Hip Hop",
+  "streamUrl": "https://radio.phungi.ir:8020/hiphop.mp3",
+  "homepageUrl": "https://radio.phungi.ir/public/hip_hop_radio",
+  "genres": [
+    "hiphop",
+    "rnb"
+  ],
+  "languages": [
+    "ar",
+    "en",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/66169dbe-f644-4f6b-8919-3d6be7e09a7c"
+  ],
+  "order": 104
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Radio Fiji Two",
+  "streamUrl": "https://icecast1.sere.plus/RFTwo",
+  "homepageUrl": "https://sere.plus/",
+  "genres": [
+    "culture",
+    "news"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6fe75c70-6b0f-41d3-b37c-f398bba44161"
+  ],
+  "order": 105
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Radio Phungi - Comedy",
+  "streamUrl": "https://radio.phungi.ir:8100/comedy.mp3",
+  "homepageUrl": "https://radio.phungi.ir/public/comedy_radio",
+  "languages": [
+    "en",
+    "fa"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8e5f8dae-5ee9-4014-8540-27cfcd0fd7b9"
+  ],
+  "order": 106
+}

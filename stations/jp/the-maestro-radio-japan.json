@@ -1,0 +1,13 @@
+{
+  "name": "The Maestro Radio - Japan",
+  "streamUrl": "https://radio.themaestroradio.com/listen/maestro_japan/radio.mp3",
+  "homepageUrl": "https://themaestroradio.com/station/maestro-japan",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4468b58f-7e19-417c-bb46-1fc58bd87f51"
+  ],
+  "order": 109
+}

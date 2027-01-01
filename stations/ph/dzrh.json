@@ -1,0 +1,9 @@
+{
+  "name": "DZRH",
+  "streamUrl": "https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3",
+  "homepageUrl": "https://www.dzrh.com.ph/",
+  "sources": [
+    "https://www.radio-browser.info/history/2940f5dc-195e-4547-ab7a-f33ae2f70f41"
+  ],
+  "order": 104
+}

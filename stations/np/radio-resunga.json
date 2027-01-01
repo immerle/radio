@@ -1,0 +1,13 @@
+{
+  "name": "Radio Resunga",
+  "streamUrl": "https://live.itech.host:3260/stream",
+  "homepageUrl": "https://itech.host/",
+  "languages": [
+    "en",
+    "ne"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a7f92bf5-1d15-4916-85cd-6acc440d8ede"
+  ],
+  "order": 106
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sandakan FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC",
+  "languages": [
+    "en",
+    "ms"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1b5b4631-7e31-4bae-8b3c-2932705f6185"
+  ],
+  "order": 110
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Exclusively Genesis",
+  "streamUrl": "https://2.mystreaming.net/er/genesis/icecast.audio",
+  "homepageUrl": "https://play.you.radio/station/507",
+  "genres": [
+    "rock"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e91f0c88-ab95-4278-9b8a-71ea66f8755e"
+  ],
+  "order": 111
+}

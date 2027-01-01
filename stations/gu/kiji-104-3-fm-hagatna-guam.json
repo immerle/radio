@@ -1,0 +1,15 @@
+{
+  "name": "KIJI 104.3 FM Hagatna, Guam",
+  "streamUrl": "https://ice10.securenetsystems.net:80/KIJI",
+  "homepageUrl": "https://boss104.gu/",
+  "genres": [
+    "hits"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6e6df096-631c-4975-b2e0-9331e237b905"
+  ],
+  "order": 102
+}

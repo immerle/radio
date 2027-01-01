@@ -1,0 +1,10 @@
+{
+  "name": "Radio Manpasand",
+  "streamUrl": "https://c5.radioboss.fm:18125/stream",
+  "languages": [
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/1f4efed5-7654-49f2-bd7d-533668b288da"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Hawa Dijlah Radio",
+  "streamUrl": "https://listen.radioking.com/radio/96766/stream/136030",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "ar",
+    "ku"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d39f1673-199a-416c-9882-8e15a3ac068a"
+  ],
+  "order": 101
+}

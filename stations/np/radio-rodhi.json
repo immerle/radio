@@ -1,0 +1,13 @@
+{
+  "name": "Radio Rodhi",
+  "streamUrl": "https://stream.hamropatro.com/8661",
+  "homepageUrl": "https://hamropatro.com/",
+  "languages": [
+    "en",
+    "ne"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7f77cd2c-6dfc-41ae-848a-d3c211586efd"
+  ],
+  "order": 107
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Radio Suno 91.7",
+  "streamUrl": "https://osrnstream.olivesuno.com/suno917.mp3",
+  "homepageUrl": "https://suno.qa/",
+  "genres": [
+    "hits"
+  ],
+  "languages": [
+    "ml"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7f339d78-918d-45f8-8caa-9a9ab7b1ed81"
+  ],
+  "order": 102
+}

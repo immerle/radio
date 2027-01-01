@@ -1,0 +1,17 @@
+{
+  "name": "Mosh Head Black Metal ID",
+  "streamUrl": "https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal",
+  "homepageUrl": "https://moshhead.org/",
+  "genres": [
+    "metal"
+  ],
+  "languages": [
+    "de",
+    "en",
+    "id"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/6bd67acb-e99e-4673-8270-19d55935be2a"
+  ],
+  "order": 110
+}

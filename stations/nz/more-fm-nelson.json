@@ -1,0 +1,12 @@
+{
+  "name": "More FM - Nelson",
+  "streamUrl": "https://mediaworks.streamguys1.com/more-nsn-high_icy",
+  "homepageUrl": "https://www.rova.nz/radio/more-fm",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0c144adf-06dd-481e-b425-be47c76cc0be"
+  ],
+  "order": 108
+}

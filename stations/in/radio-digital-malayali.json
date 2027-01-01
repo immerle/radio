@@ -1,0 +1,16 @@
+{
+  "name": "Radio Digital Malayali",
+  "streamUrl": "https://radio.digitalmalayali.in/listen/stream/radio.mp3",
+  "homepageUrl": "https://radio.digitalmalayali.in/",
+  "genres": [
+    "world",
+    "ambient"
+  ],
+  "languages": [
+    "ml"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/15d870bb-86aa-4f97-8360-b586f71886d4"
+  ],
+  "order": 108
+}

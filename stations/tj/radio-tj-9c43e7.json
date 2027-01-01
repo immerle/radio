@@ -1,0 +1,13 @@
+{
+  "name": "РАДИО \"Диёр\"",
+  "streamUrl": "https://c16.radioboss.fm:18234/stream",
+  "homepageUrl": "https://c16.radioboss.fm/",
+  "languages": [
+    "ru",
+    "tg"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9c43e7f8-e3dc-456d-942b-cf3f4e12f006"
+  ],
+  "order": 103
+}

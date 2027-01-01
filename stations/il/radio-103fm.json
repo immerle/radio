@@ -1,0 +1,9 @@
+{
+  "name": "Radio 103FM",
+  "streamUrl": "https://cdn.cybercdn.live/103FM/Live/icecast.audio",
+  "homepageUrl": "https://103fm.maariv.co.il/",
+  "sources": [
+    "https://www.radio-browser.info/history/91935dcb-e4fb-49fc-81d9-8b8f8e2549d5"
+  ],
+  "order": 102
+}

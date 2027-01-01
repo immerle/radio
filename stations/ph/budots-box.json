@@ -1,0 +1,17 @@
+{
+  "name": "BUDOTS BOX",
+  "streamUrl": "https://live.budava.stream/stream.aac",
+  "homepageUrl": "https://budava.stream/",
+  "genres": [
+    "electronic",
+    "dance"
+  ],
+  "languages": [
+    "en",
+    "tl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0c2cf01d-cb26-43ca-8dca-fa90706da2f2"
+  ],
+  "order": 112
+}

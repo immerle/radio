@@ -1,0 +1,12 @@
+{
+  "name": "Radio Bushra",
+  "streamUrl": "https://stream.zeno.fm/mzuka1fdxzzuv",
+  "languages": [
+    "bn",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b59a2320-d0ac-4617-a706-7610f31ea5e5"
+  ],
+  "order": 110
+}

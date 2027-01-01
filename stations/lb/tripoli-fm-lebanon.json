@@ -1,0 +1,12 @@
+{
+  "name": "Tripoli FM Lebanon",
+  "streamUrl": "https://cast4.my-control-panel.com/proxy/tripolifm/stream",
+  "homepageUrl": "https://tripolifm.org/",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7defb860-5ce0-481d-a827-1330c6611686"
+  ],
+  "order": 101
+}

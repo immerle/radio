@@ -1,0 +1,15 @@
+{
+  "name": "Radio Navahang",
+  "streamUrl": "https://navairan.com/;stream.nsv",
+  "homepageUrl": "https://www.navahang.com/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "fa"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/aa408a3b-3d07-415d-8af1-a60b64e07043"
+  ],
+  "order": 101
+}

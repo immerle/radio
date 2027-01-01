@@ -1,0 +1,16 @@
+{
+  "name": "Radio Phungi - Electro",
+  "streamUrl": "https://radio.phungi.ir:8010/electro.mp3",
+  "homepageUrl": "https://radio.phungi.ir/public/electro_radio",
+  "genres": [
+    "electronic",
+    "dance"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ae735eab-660a-4271-abba-3c73a9a0906f"
+  ],
+  "order": 109
+}

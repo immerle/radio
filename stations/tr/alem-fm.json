@@ -1,0 +1,12 @@
+{
+  "name": "Alem Fm",
+  "streamUrl": "https://turkmedya.radyotvonline.net/alemfmaac",
+  "homepageUrl": "https://www.alemfm.com/",
+  "genres": [
+    "classical"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a96f83d1-d225-4eda-91cd-1a99dc230032"
+  ],
+  "order": 101
+}

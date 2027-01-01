@@ -1,0 +1,17 @@
+{
+  "name": "Açık Kıyı | Open Shore",
+  "streamUrl": "https://a2.asurahosting.com:6130/radio.mp3",
+  "homepageUrl": "https://acikkiyi.com/",
+  "genres": [
+    "ambient",
+    "jazz"
+  ],
+  "languages": [
+    "en",
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a75194e0-0e0c-4a41-b6da-56c1a9daf314"
+  ],
+  "order": 110
+}

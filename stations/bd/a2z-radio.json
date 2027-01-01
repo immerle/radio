@@ -1,0 +1,12 @@
+{
+  "name": "A2Z RADIO",
+  "streamUrl": "https://listen.radioking.com/radio/1743/stream/125",
+  "homepageUrl": "https://www.liveonlineradio.net/bangla/a2z-radio.htm",
+  "languages": [
+    "bn"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4d01c3fb-75d8-11ea-b1cf-52543be04c81"
+  ],
+  "order": 106
+}

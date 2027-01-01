@@ -1,0 +1,17 @@
+{
+  "name": "HEY RADYO",
+  "streamUrl": "https://usa4.fastcast4u.com/proxy/radyoizmirfm/mp3stream128",
+  "homepageUrl": "http://www.heyradyo.com/",
+  "genres": [
+    "pop",
+    "hiphop",
+    "rock"
+  ],
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/34631647-80f2-4928-8a9f-1662f1e881ce"
+  ],
+  "order": 116
+}

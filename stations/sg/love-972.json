@@ -1,0 +1,12 @@
+{
+  "name": "LOVE 972",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FM_PREM.aac",
+  "homepageUrl": "https://www.melisten.sg/radio/love-972",
+  "languages": [
+    "zh"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8153ae5a-0cb6-4ed2-b54d-6e24ca5be5b6"
+  ],
+  "order": 101
+}

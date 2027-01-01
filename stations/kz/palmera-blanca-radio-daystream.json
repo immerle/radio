@@ -1,0 +1,17 @@
+{
+  "name": "Palmera Blanca radio - Daystream",
+  "streamUrl": "https://daystream.palmerablanca.com/daystream-128.mp3",
+  "homepageUrl": "https://palmerablanca.com/",
+  "genres": [
+    "ambient",
+    "oldies"
+  ],
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/465e8c27-0340-4e2b-a067-3319f55cdbff"
+  ],
+  "order": 102
+}

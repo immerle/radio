@@ -1,0 +1,9 @@
+{
+  "name": "City Radio Pattaya",
+  "streamUrl": "https://media.onair.one:8200/stream/1/?v=1769497160087",
+  "homepageUrl": "https://www.cityradiopattaya.com/",
+  "sources": [
+    "https://www.radio-browser.info/history/6b4b72d2-151a-4bf5-abd1-0f137a4465dd"
+  ],
+  "order": 105
+}

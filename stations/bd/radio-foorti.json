@@ -1,0 +1,15 @@
+{
+  "name": "Radio Foorti",
+  "streamUrl": "https://radiofoorti.fm/api/stream",
+  "homepageUrl": "https://radiofoorti.fm/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "bn"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/79faaa2b-9edb-44c6-a265-09cd7758306f"
+  ],
+  "order": 101
+}

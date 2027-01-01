@@ -1,0 +1,15 @@
+{
+  "name": "Radi.fm Classical Global",
+  "streamUrl": "https://live.radi.fm/stream/en.aac",
+  "homepageUrl": "https://radi.fm/ClassicalGlobal/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/a9e24bdd-0f5e-490e-88d5-a1fa1c0ac7e3"
+  ],
+  "order": 115
+}

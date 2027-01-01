@@ -1,0 +1,13 @@
+{
+  "name": "The Vox Populi - Unifiji Campus Radio",
+  "streamUrl": "https://s5.radio.co/s9ccc1e3bd/listen",
+  "homepageUrl": "https://s5.radio.co/",
+  "languages": [
+    "en",
+    "fj"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/acaa47f6-959d-46a1-a4d4-aa68696e3e73"
+  ],
+  "order": 104
+}

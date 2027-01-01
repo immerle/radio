@@ -1,0 +1,15 @@
+{
+  "name": "Mazaj Music 98.7 FM",
+  "streamUrl": "https://cast1.soundcast.ca:8443/mazaj",
+  "homepageUrl": "https://mazajmusic.com/",
+  "genres": [
+    "oldies",
+    "pop"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ebc377af-dba9-4bd3-8aab-1166edb12a8b"
+  ]
+}

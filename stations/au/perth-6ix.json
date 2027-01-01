@@ -1,0 +1,16 @@
+{
+  "name": "Perth 6IX",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/6IX.mp3",
+  "homepageUrl": "https://www.6ix.com.au/",
+  "genres": [
+    "oldies",
+    "hits"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/33bcb88f-14b8-494c-89f5-a4a2bd14969c"
+  ],
+  "order": 111
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Play 99.5 FM",
+  "streamUrl": "https://play995.radioca.st//stream",
+  "homepageUrl": "http://play.jo/",
+  "genres": [
+    "dance",
+    "hiphop",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/93c7e739-35d5-4a08-b95f-c3a2b37c21d1"
+  ],
+  "order": 109
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Radio Hotstar",
+  "streamUrl": "https://leo.streamerr.co/8004/stream",
+  "homepageUrl": "https://radiohotstar.com/",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "hi"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/db96d521-d1cf-4ce0-8044-e67566361400"
+  ],
+  "order": 110
+}

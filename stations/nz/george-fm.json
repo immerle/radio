@@ -1,0 +1,9 @@
+{
+  "name": "George FM",
+  "streamUrl": "https://mediaworks.streamguys1.com/george_net_icy",
+  "homepageUrl": "https://rova.nz/",
+  "sources": [
+    "https://www.radio-browser.info/history/0f9588db-66d9-411f-800d-de63753e741c"
+  ],
+  "order": 107
+}

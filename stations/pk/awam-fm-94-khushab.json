@@ -1,0 +1,13 @@
+{
+  "name": "Awam Fm 94 Khushab",
+  "streamUrl": "https://server.mediacast4u.stream/8010/stream",
+  "homepageUrl": "https://server.mediacast4u.stream/",
+  "languages": [
+    "en",
+    "ur"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/04a223b7-1997-420a-8f48-8e98c412058b"
+  ],
+  "order": 106
+}

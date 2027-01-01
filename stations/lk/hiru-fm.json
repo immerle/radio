@@ -1,0 +1,12 @@
+{
+  "name": "Hiru FM",
+  "streamUrl": "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1/",
+  "homepageUrl": "https://www.hirufm.lk/",
+  "genres": [
+    "talk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/756c4ac1-c020-4139-86c2-57cc4dd12643"
+  ],
+  "order": 102
+}

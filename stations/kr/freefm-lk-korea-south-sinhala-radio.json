@@ -1,0 +1,11 @@
+{
+  "name": "freefm.lk - Korea South Sinhala Radio",
+  "streamUrl": "https://stream.zeno.fm/tghzpiblktzvv",
+  "languages": [
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ec7f2f09-085f-4145-87f3-a47f38425310"
+  ],
+  "order": 103
+}

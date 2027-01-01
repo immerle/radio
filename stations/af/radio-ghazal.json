@@ -1,0 +1,12 @@
+{
+  "name": "Radio Ghazal",
+  "streamUrl": "https://radioghazal.com/live.mp3",
+  "homepageUrl": "https://radioghazal.com/",
+  "genres": [
+    "folk"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/85498a87-4e1a-432a-911d-276067be2d15"
+  ],
+  "order": 104
+}

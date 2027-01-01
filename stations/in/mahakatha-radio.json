@@ -1,0 +1,16 @@
+{
+  "name": "Mahakatha Radio",
+  "streamUrl": "https://mahakatharadio.com/api/station/live.mp3",
+  "homepageUrl": "https://mahakatharadio.com/",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "sa"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/75ac78d4-67f0-40a7-87a7-14a217d6764c"
+  ]
+}

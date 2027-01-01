@@ -1,0 +1,15 @@
+{
+  "name": "内蒙古草原之声 Inner Mongolia Voice of Grassland",
+  "streamUrl": "https://lhttp-hw.qtfm.cn/live/20973/64k.mp3",
+  "homepageUrl": "https://www.nmtv.cn/",
+  "genres": [
+    "culture"
+  ],
+  "languages": [
+    "mn"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/83cd32c9-2461-468f-afe8-4be8e5a4ee23"
+  ],
+  "order": 101
+}

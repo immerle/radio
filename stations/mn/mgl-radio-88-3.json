@@ -1,0 +1,16 @@
+{
+  "name": "MGL Radio 88.3",
+  "streamUrl": "https://s4.ssl-stream.com/listen/mgl_radio/stream",
+  "homepageUrl": "https://www.mglradio.com/",
+  "genres": [
+    "news",
+    "talk"
+  ],
+  "languages": [
+    "mn"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/d71dfa2c-126e-49ee-8cb2-d235b1b59c68"
+  ],
+  "order": 105
+}

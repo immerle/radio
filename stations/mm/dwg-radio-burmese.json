@@ -1,0 +1,13 @@
+{
+  "name": "DWG Radio Burmese",
+  "streamUrl": "https://server32349.streamplus.de/?type=http&nocache=227",
+  "homepageUrl": "https://server32349.streamplus.de/",
+  "languages": [
+    "en",
+    "my"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/fe3b1ab3-d9eb-4329-9d24-bcc02b1ad170"
+  ],
+  "order": 102
+}

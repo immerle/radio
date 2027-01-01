@@ -1,0 +1,17 @@
+{
+  "name": "Wa3 Radio وع - Arabica",
+  "streamUrl": "https://stream.wa3.live/arabica.mp3",
+  "homepageUrl": "https://wa3.live/?ch=Arabica",
+  "genres": [
+    "world",
+    "pop",
+    "hiphop"
+  ],
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bc4a1e21-668b-4039-a28e-9467c8ff03aa"
+  ],
+  "order": 111
+}

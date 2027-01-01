@@ -1,0 +1,18 @@
+{
+  "name": "yojosuknam Radio",
+  "streamUrl": "https://stream.yojosuknam.com/live.mp3",
+  "homepageUrl": "https://music.yojosuknam.com/radio",
+  "genres": [
+    "jazz",
+    "ambient",
+    "pop"
+  ],
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/24163c48-89c6-4d34-99b7-a3c2e9d4cadd"
+  ],
+  "order": 101
+}

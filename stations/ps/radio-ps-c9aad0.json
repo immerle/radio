@@ -1,0 +1,12 @@
+{
+  "name": "إذاعة القرآن الكريم",
+  "streamUrl": "https://live.atyaf.co/listen/shabab/stream",
+  "homepageUrl": "https://live.atyaf.co/radio/shabab",
+  "languages": [
+    "ar"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c9aad029-ef98-45a4-bc71-63fad986f4de"
+  ],
+  "order": 103
+}

@@ -1,0 +1,15 @@
+{
+  "name": "RadioTEDU Rock",
+  "streamUrl": "https://stream.radiotedu.com/rock",
+  "homepageUrl": "https://radiotedu.com/radyolar/rock/",
+  "genres": [
+    "indie",
+    "rock"
+  ],
+  "languages": [
+    "tr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5b8cfcd0-8f19-4401-95df-04eb344eebaf"
+  ]
+}
