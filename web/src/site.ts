@@ -66,43 +66,6 @@ async function offerLanguage(): Promise<void> {
 }
 offerLanguage().catch(() => {}); // offline: the menu is still there
 
-// ---- search: filters the home page as one types, leads to it elsewhere ----
-
-const q = $<HTMLInputElement>('#q');
-const found = document.querySelector<HTMLElement>('#found');
-if (found) {
-  const fold = (s: string) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
-  const groups = [...document.querySelectorAll<HTMLElement>('.group')].map((el) => ({
-    el,
-    items: [...el.querySelectorAll<HTMLElement>('[data-station]')].map((li) => ({ li, text: fold(li.dataset.station!) })),
-  }));
-  const filter = () => {
-    const words = fold(q.value).split(/\s+/).filter(Boolean);
-    let n = 0;
-    for (const { el, items } of groups) {
-      let shown = 0;
-      for (const { li, text } of items) {
-        li.hidden = !words.every((w) => text.includes(w));
-        if (!li.hidden) shown++;
-      }
-      el.hidden = !shown;
-      n += shown;
-    }
-    // Results take the place of the player and of the pills.
-    $('main').classList.toggle('searching', !!words.length);
-    found.hidden = !words.length;
-    found.textContent = n === 1 ? t('station1') : t('stationN', { n });
-    $('#none').hidden = n > 0;
-  };
-  q.value = new URLSearchParams(location.search).get('q') ?? '';
-  if (q.value) filter();
-  q.addEventListener('input', () => {
-    history.replaceState(null, '', q.value ? `?q=${encodeURIComponent(q.value)}` : location.pathname);
-    filter();
-  });
-  $('.search').addEventListener('submit', (e) => e.preventDefault());
-}
-
 // ---- player: the deck of the home page and the bar at the bottom show the same station ----
 
 interface Tuned {
@@ -300,6 +263,44 @@ function restore(): void {
   if (!deck) document.body.append(bar);
 }
 
+// ---- search: shows the matches on the home page as one types, leads to it elsewhere ----
+
+/** More thumbnails than this help nobody: the count tells to type more. */
+const MAX_RESULTS = 96;
+
+function search(found: HTMLElement): void {
+  const q = $<HTMLInputElement>('#q');
+  const results = $('#results');
+  const fold = (s: string) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
+  const texts = stations.map((s) => fold(`${s.name} ${s.sub}`));
+  const thumb = (s: Tuned) => {
+    const tile = h('span', { class: 'tile' });
+    fillTile(tile, s);
+    return h('li', { class: 'thumb' }, tile, h('a', { class: 'name', href: s.page }, s.name), h('small', {}, s.sub),
+      h('a', { class: 'play', href: s.url, rel: 'nofollow noopener', role: 'button', 'data-play': s.slug, 'aria-label': t('play', { name: s.name }) }, icon('play')));
+  };
+  const filter = () => {
+    const words = fold(q.value).split(/\s+/).filter(Boolean);
+    const matches = words.length ? stations.filter((_, i) => words.every((w) => texts[i]!.includes(w))) : [];
+    // A name that starts with what was typed comes first.
+    const starts = (s: Tuned) => Number(fold(s.name).startsWith(words.join(' ')));
+    results.replaceChildren(...matches.sort((a, b) => starts(b) - starts(a)).slice(0, MAX_RESULTS).map(thumb));
+    // Results take the place of everything else.
+    $('main').classList.toggle('searching', !!words.length);
+    results.hidden = found.hidden = !words.length;
+    found.textContent = matches.length === 1 ? t('station1') : t('stationN', { n: matches.length });
+    $('#none').hidden = !words.length || matches.length > 0;
+    render();
+  };
+  q.value ||= new URLSearchParams(location.search).get('q') ?? '';
+  if (q.value) filter();
+  q.addEventListener('input', () => {
+    history.replaceState(null, '', q.value ? `?q=${encodeURIComponent(q.value)}` : location.pathname);
+    filter();
+  });
+  $('.search').addEventListener('submit', (e) => e.preventDefault());
+}
+
 try {
   const res = await fetch(document.body.dataset.stations!);
   if (res.ok) stations = await res.json();
@@ -311,6 +312,8 @@ if (stations.length) {
   restore();
   render();
   renderBands();
+  const found = document.querySelector<HTMLElement>('#found');
+  if (found) search(found);
   if (deck) {
     // Two players at once would be one too many: the bar is there when the deck is not.
     new IntersectionObserver(([entry]) => {

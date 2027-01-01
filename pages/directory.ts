@@ -68,12 +68,11 @@ const PLAY = html`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l1
 const playLink = (lang: SiteLang, s: Station, className: string, label?: Html): Html =>
   html`<a class="${className}" href="${s.streamUrl}" rel="nofollow noopener" data-play="${s.slug}"${!label && html` aria-label="${pageText(lang)('play', { name: s.name })}"`}>${PLAY}${label}</a>`;
 
-/** Stations as thumbnails. Those past `max` only show up in a search. */
-const thumbs = (lang: SiteLang, list: Station[], opts: { max?: number; sub?: (s: Station) => string } = {}): Html => {
-  const { max = Infinity, sub = (s) => place(lang, s) } = opts;
+/** Stations as thumbnails. site.ts builds the same for the results of a search. */
+const thumbs = (lang: SiteLang, list: Station[], sub = (s: Station) => place(lang, s)): Html => {
   return html`<ul class="thumbs">${list.map(
-    (s, i) => html`
-<li class="thumb${i >= max && ' extra'}" data-station="${[s.name, subtitle(lang, s)].join(' ')}">${tile(s)}<a class="name" href="${stationPath(lang, s)}">${s.name}</a><small>${sub(s)}</small>${playLink(lang, s, 'play')}</li>`,
+    (s) => html`
+<li class="thumb">${tile(s)}<a class="name" href="${stationPath(lang, s)}">${s.name}</a><small>${sub(s)}</small>${playLink(lang, s, 'play')}</li>`,
   )}
 </ul>`;
 };
@@ -87,12 +86,18 @@ function groupBy(stations: Station[], keys: (s: Station) => string[]): Map<strin
 export const countriesOf = (stations: Station[]) => groupBy(stations, (s) => [s.country]);
 export const genresOf = (stations: Station[]) => groupBy(stations, (s) => s.genres);
 
+/** More pills than this hide the others behind a button: the largest stay. */
+const MAX_PILLS = 30;
+
 /** The genres, or the countries, as pills with their size. */
 function pills(lang: SiteLang, title: string, groups: Map<string, Station[]>, name: (k: string) => string, path: (k: string) => string): Html | false {
   if (!groups.size) return false;
-  const entries = [...groups].map(([k, list]) => ({ name: name(k), path: path(k), n: list.length })).sort((a, b) => a.name.localeCompare(b.name, localeOf(lang)));
+  const entries = [...groups].map(([k, list]) => ({ name: name(k), path: path(k), n: list.length })).sort((a, b) => b.n - a.n);
+  const list = (some: typeof entries) =>
+    html`<ul>${some.toSorted((a, b) => a.name.localeCompare(b.name, localeOf(lang))).map((e) => html`<li><a href="${localPath(lang, e.path)}">${e.name} <small>${e.n}</small></a></li>`)}</ul>`;
+  const rest = entries.slice(MAX_PILLS);
   return html`<nav class="pills" aria-label="${title}"><h2>${title}</h2>
-<ul>${entries.map((e) => html`<li><a href="${localPath(lang, e.path)}">${e.name} <small>${e.n}</small></a></li>`)}</ul></nav>`;
+<div>${list(entries.slice(0, MAX_PILLS))}${rest.length > 0 && html`<details><summary>${pageText(lang)('seeAll')} <small>${entries.length}</small></summary>${list(rest)}</details>`}</div></nav>`;
 }
 
 const allPills = (lang: SiteLang, stations: Station[]) => html`<div class="browse">
@@ -108,10 +113,12 @@ const STARTERS: Record<string, string> = {
 
 /** Columns of the widest grid of thumbnails. */
 const COLUMNS = 8;
+/** The home page shows the largest countries. The others are a pill, or a search, away. */
+const MAX_COUNTRIES = 16;
 
 /** Largest countries first, then the smaller ones that fit next to each other. */
 function inRows(groups: Map<string, Station[]>): [string, Station[]][] {
-  const left = [...groups].sort((a, b) => b[1].length - a[1].length);
+  const left = [...groups].sort((a, b) => b[1].length - a[1].length).slice(0, MAX_COUNTRIES);
   const sorted: [string, Station[]][] = [];
   while (left.length) {
     let room = COLUMNS;
@@ -178,10 +185,11 @@ ${playLink(lang, first, 'play')}
 ${allPills(lang, stations)}
 <h2 class="sr" id="all">${t('allStations')}</h2>
 <p class="found" id="found" role="status" hidden></p>
+<ul class="thumbs" id="results" hidden></ul>
 <div class="groups">
 ${inRows(groups).map(
   ([code, list]) => html`<section class="group w${Math.min(list.length, COLUMNS)}" aria-labelledby="c-${code}"><div class="head"><h2 id="c-${code}">${countryName(lang, code)} <small>${list.length}</small></h2>${list.length > max && html`<a href="${localPath(lang, countryPath(code))}">${t('seeAll')}<span class="sr"> ${countryName(lang, code)}</span></a>`}</div>
-${thumbs(lang, list, { max, sub: (s) => s.genres.map((g) => genreText(lang, g)).join(', ') })}</section>
+${thumbs(lang, list.slice(0, max), (s) => s.genres.map((g) => genreText(lang, g)).join(', '))}</section>
 `,
 )}</div>
 <p class="none" id="none" hidden>${t('noMatch')} <a href="${localPath(lang, '/contribute')}">${t('add')}</a></p>
@@ -201,7 +209,7 @@ function listPage(lang: SiteLang, path: string, name: string, list: Station[], d
     noindex: list.length < MIN_INDEXED,
     crumbs: [{ name, path }],
     graph: [{ '@type': 'CollectionPage', name: title, url: ORIGIN + localPath(lang, path), inLanguage: lang, ...(opts.about && { about: opts.about }), mainEntity: itemList(lang, sorted) }],
-    main: html`${thumbs(lang, sorted, { sub: (s) => (opts.hidePlace ? s.genres.map((g) => genreText(lang, g)).join(', ') || (s.city ?? '') : place(lang, s)) })}`,
+    main: html`${thumbs(lang, sorted, (s) => (opts.hidePlace ? s.genres.map((g) => genreText(lang, g)).join(', ') || (s.city ?? '') : place(lang, s)))}`,
     head: (crumbs) => html`<header class="bb list"><div class="light">${art(sorted[0]!)}</div><div class="wrap">
 <div class="bb-text">${crumbs}<h1>${name}</h1><p class="kicker">${count(lang, list.length)}</p></div>
 <div class="fan" aria-hidden="true">${sorted.filter((s) => s.cover).slice(0, 3).map((s) => tile(s, { eager: true }))}</div>
@@ -262,6 +270,8 @@ ${thumbs(lang, list.slice(0, 5))}</section>`;
     title: s.country === 'int' ? t('stationTitleInt', { name: s.name }) : t('stationTitle', { name: s.name, country }),
     description,
     updated: s.updated,
+    // Without a text, thousands of these pages would only differ by a name.
+    noindex: !s.description,
     crumbs: [{ name: country, path: countryPath(s.country) }, { name: s.name, path }],
     graph: [
       {
