@@ -1,0 +1,8 @@
+{
+  "name": "Times Radio",
+  "streamUrl": "https://times.live.stream.broadcasting.news/stream",
+  "homepageUrl": "https://www.thetimes.co.uk/radio",
+  "sources": [
+    "https://www.radio-browser.info/history/ac233e42-27af-4c7a-a067-ed54da3808c7"
+  ]
+}

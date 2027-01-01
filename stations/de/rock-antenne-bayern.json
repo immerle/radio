@@ -1,0 +1,15 @@
+{
+  "name": "Rock Antenne Bayern",
+  "streamUrl": "https://stream.rockantenne.bayern/rockantenne-bayern/stream/mp3",
+  "homepageUrl": "https://www.rockantenne.bayern/",
+  "genres": [
+    "metal",
+    "rock"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f8b20bea-61d6-4c96-bf9d-d6287a5ec69b"
+  ]
+}

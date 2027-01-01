@@ -1,0 +1,15 @@
+{
+  "name": "Deutschlandfunk Kultur | DLF",
+  "streamUrl": "https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web",
+  "homepageUrl": "https://www.deutschlandfunkkultur.de/",
+  "genres": [
+    "culture",
+    "news"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/10f16cf6-bc45-4b67-8f17-9758f249a61a"
+  ]
+}

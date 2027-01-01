@@ -1,0 +1,12 @@
+{
+  "name": "NPO 3FM",
+  "streamUrl": "https://icecast.omroep.nl/3fm-bb-mp3",
+  "homepageUrl": "https://www.npo3fm.nl/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0c62b9d7-8de0-4693-9842-6bf9b50229d3"
+  ],
+  "order": 104
+}

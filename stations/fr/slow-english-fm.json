@@ -1,0 +1,13 @@
+{
+  "name": "Slow English FM",
+  "streamUrl": "https://slowenglish.fm/live.mp3",
+  "homepageUrl": "https://slowenglish.fm/",
+  "genres": [
+    "news",
+    "sports",
+    "electronic"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/49476d42-0ff1-4de2-b083-0c55a7231d55"
+  ]
+}

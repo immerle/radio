@@ -1,0 +1,15 @@
+{
+  "name": "BR24",
+  "streamUrl": "https://dispatcher.rndfnk.com/br/br24/live/mp3/mid",
+  "homepageUrl": "https://www.br.de/radio/br24/index.html",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/787eda99-1532-4ee0-b14e-fdb88ec71530"
+  ],
+  "order": 110
+}

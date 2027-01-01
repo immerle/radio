@@ -1,0 +1,14 @@
+{
+  "name": "4U Kpop",
+  "streamUrl": "https://live.4uradios.com/4ukpop.mp3?provider=radiobrowser",
+  "homepageUrl": "https://www.4uradios.com/kpop/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "ko"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/36e7d57e-06bb-4da6-8e23-9e2f1317d421"
+  ]
+}

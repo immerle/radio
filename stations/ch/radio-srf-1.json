@@ -1,0 +1,16 @@
+{
+  "name": "Radio SRF 1",
+  "streamUrl": "https://stream.srg-ssr.ch/srgssr/srf1/aac/192",
+  "homepageUrl": "https://www.srf.ch/radio-srf-1",
+  "genres": [
+    "news",
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8f076a3b-5b85-4fc4-8989-a629caf2d912"
+  ],
+  "order": 113
+}

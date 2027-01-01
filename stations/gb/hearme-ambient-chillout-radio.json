@@ -1,0 +1,15 @@
+{
+  "name": "HearMe - Ambient Chillout Radio",
+  "streamUrl": "https://radio.hearme.fm:9170/stream",
+  "homepageUrl": "https://hearme.fm/radio/ambient-chillout/",
+  "genres": [
+    "ambient",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3c5ca0b0-f2f4-4e18-b76f-d9537884051a"
+  ]
+}

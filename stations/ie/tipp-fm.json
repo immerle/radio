@@ -1,0 +1,17 @@
+{
+  "name": "Tipp FM",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/TIPP_FM.mp3",
+  "homepageUrl": "https://tippfm.com/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "en",
+    "ga",
+    "gd"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/dc799d91-c6d6-4c8d-87c1-3e06e87c50df"
+  ],
+  "order": 114
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Sud Radio",
+  "streamUrl": "https://ice.creacast.com/sudradio_aac",
+  "homepageUrl": "https://www.sudradio.fr/",
+  "genres": [
+    "talk"
+  ],
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/12300aac-86c0-41ea-9a72-eba52a2c114d"
+  ]
+}

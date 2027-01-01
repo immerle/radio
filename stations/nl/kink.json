@@ -1,0 +1,12 @@
+{
+  "name": "KINK",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK.mp3",
+  "homepageUrl": "https://kink.nl/",
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cf10d104-e508-4dd2-ad05-8acd4b96a6e4"
+  ],
+  "order": 107
+}

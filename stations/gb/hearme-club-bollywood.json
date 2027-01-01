@@ -1,0 +1,16 @@
+{
+  "name": "HearMe - Club Bollywood",
+  "streamUrl": "https://radio.hearme.fm:8028/stream",
+  "homepageUrl": "https://hearme.fm/radio/club-bollywood/",
+  "genres": [
+    "world",
+    "dance",
+    "pop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/965247a3-cfe5-4892-9765-4a68f8e82522"
+  ]
+}

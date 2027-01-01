@@ -1,0 +1,15 @@
+{
+  "name": "Newstalk Ireland",
+  "streamUrl": "https://edge.audioxi.com/NT",
+  "homepageUrl": "https://www.newstalk.com/",
+  "genres": [
+    "news"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/395c7b09-6311-44d2-9593-61185e2c6b7a"
+  ],
+  "order": 101
+}

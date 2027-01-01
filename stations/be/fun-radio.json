@@ -1,0 +1,12 @@
+{
+  "name": "Fun Radio",
+  "streamUrl": "https://funradiobe.ice.infomaniak.ch/funradiobe-high.mp3",
+  "homepageUrl": "http://funradio.be/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/960ee5c9-0601-11e8-ae97-52543be04c81"
+  ],
+  "order": 107
+}

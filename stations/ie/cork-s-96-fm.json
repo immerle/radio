@@ -1,0 +1,12 @@
+{
+  "name": "Cork's 96 FM",
+  "streamUrl": "https://wg.cdn.tibus.net/96fm",
+  "languages": [
+    "en",
+    "ga"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/023480ba-cd60-44e4-95fd-7f9af7c9e96d"
+  ],
+  "order": 112
+}

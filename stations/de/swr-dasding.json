@@ -1,0 +1,15 @@
+{
+  "name": "SWR dasding",
+  "streamUrl": "https://liveradio.swr.de/d9zadj3/dasding/",
+  "homepageUrl": "https://dasding.de/",
+  "genres": [
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0fd40b7b-1ce5-4b4e-ae86-7a6d608f1b0e"
+  ]
+}

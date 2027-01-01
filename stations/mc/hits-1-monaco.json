@@ -1,0 +1,12 @@
+{
+  "name": "Hits 1 Monaco",
+  "streamUrl": "https://player.mc.hits1radio.com/",
+  "homepageUrl": "https://mc.hits1radio.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/adbc24fa-a17d-4ecb-b582-ac04f551ffe1"
+  ],
+  "order": 105
+}

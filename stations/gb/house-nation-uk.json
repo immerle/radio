@@ -1,0 +1,15 @@
+{
+  "name": "House Nation UK",
+  "streamUrl": "https://streaming.radio.co/s06bd9d805/listen",
+  "homepageUrl": "https://housenationuk.com/",
+  "genres": [
+    "dance"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8c78482a-17db-4057-a7c7-8fa14b3c3ce9"
+  ],
+  "order": 116
+}

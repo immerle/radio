@@ -1,0 +1,16 @@
+{
+  "name": "Qmusic",
+  "streamUrl": "https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live.mp3",
+  "homepageUrl": "http://www.qmusic.nl/",
+  "genres": [
+    "pop",
+    "hits"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c0357737-c4b3-4237-b8e9-1b14db02c157"
+  ],
+  "order": 102
+}

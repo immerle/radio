@@ -1,0 +1,18 @@
+{
+  "name": "Ràdio Valira",
+  "streamUrl": "https://mars.streamerr.co/8378/stream",
+  "homepageUrl": "https://radiovalira.ad/",
+  "genres": [
+    "news",
+    "sports",
+    "talk"
+  ],
+  "languages": [
+    "ca",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7cadedd4-b487-4b79-917d-e0751a4e5d65"
+  ],
+  "order": 108
+}

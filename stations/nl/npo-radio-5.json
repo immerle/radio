@@ -1,0 +1,16 @@
+{
+  "name": "NPO Radio 5",
+  "streamUrl": "https://icecast.omroep.nl/radio5-sb-aac",
+  "homepageUrl": "https://www.nporadio5.nl/",
+  "genres": [
+    "oldies",
+    "news"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5cb448f8-1f80-4d78-bc23-ef2394378708"
+  ],
+  "order": 108
+}

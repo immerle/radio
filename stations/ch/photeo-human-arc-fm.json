@@ -1,0 +1,14 @@
+{
+  "name": "Photeo Human Arc FM",
+  "streamUrl": "https://photeo.fm/api/stream/photeo-arc.mp3",
+  "homepageUrl": "https://photeo.fm/radio/photeo-arc",
+  "languages": [
+    "ar",
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9b2d96eb-dc8b-40e4-9e0d-a873c637d232"
+  ],
+  "order": 115
+}

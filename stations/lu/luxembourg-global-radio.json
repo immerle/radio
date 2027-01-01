@@ -1,0 +1,14 @@
+{
+  "name": "Luxembourg Global Radio",
+  "streamUrl": "https://radio.globalradio.lu:8000/radio.mp3",
+  "homepageUrl": "https://globalradio.lu/",
+  "genres": [
+    "electronic",
+    "rock",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/af7796b0-dece-4126-a789-e2d1eba574e1"
+  ],
+  "order": 105
+}

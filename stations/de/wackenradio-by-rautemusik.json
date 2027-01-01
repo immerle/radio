@@ -1,0 +1,17 @@
+{
+  "name": "WACKENRADIO by rautemusik",
+  "streamUrl": "https://wackenradio-high.rautemusik.fm/?ref=radiobrowser",
+  "homepageUrl": "https://www.rm.fm/wacken",
+  "genres": [
+    "indie",
+    "rock",
+    "metal"
+  ],
+  "languages": [
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/17028094-01a5-49f0-b35a-d792b6ea7da9"
+  ]
+}

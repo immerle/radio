@@ -1,0 +1,16 @@
+{
+  "name": "Nomad Radio 92.2FM",
+  "streamUrl": "https://artemis.streamerr.co/listen/nomad_radio/radio.mp3",
+  "homepageUrl": "https://www.nomadradio.co.uk/",
+  "genres": [
+    "world",
+    "eclectic"
+  ],
+  "languages": [
+    "en",
+    "so"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/06b86a4f-31e4-45a8-820d-e8558112dd62"
+  ]
+}

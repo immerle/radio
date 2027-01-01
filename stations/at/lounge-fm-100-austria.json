@@ -1,0 +1,16 @@
+{
+  "name": "Lounge.FM - 100% Austria",
+  "streamUrl": "https://s35.derstream.net/100austria.mp3",
+  "homepageUrl": "https://www.lounge.fm/",
+  "genres": [
+    "ambient",
+    "jazz"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/282facce-8ae7-46a5-9e24-a946abe9fc7d"
+  ],
+  "order": 103
+}

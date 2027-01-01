@@ -1,0 +1,13 @@
+{
+  "name": "Radio 32",
+  "streamUrl": "https://stream.streambase.ch/radio32/mp3-192/chmedia-today-web",
+  "homepageUrl": "https://www.radio32.ch/",
+  "genres": [
+    "news",
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/980d4891-994c-46d9-9096-4ed0eb556aa8"
+  ],
+  "order": 112
+}

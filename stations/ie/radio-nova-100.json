@@ -1,0 +1,15 @@
+{
+  "name": "Radio Nova 100",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3",
+  "homepageUrl": "https://www.nova.ie/",
+  "genres": [
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f3d6ed6f-bdd3-42bf-b4a6-6db8eadd5bc0"
+  ],
+  "order": 103
+}

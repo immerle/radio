@@ -1,0 +1,15 @@
+{
+  "name": "Lyca Radio Greater Manchester",
+  "streamUrl": "https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3",
+  "homepageUrl": "https://lycaradio.com/lyca-radio-greater-manchester/",
+  "genres": [
+    "world"
+  ],
+  "languages": [
+    "hi",
+    "ur"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/706db4fe-fb77-4fb4-825c-8e934653de7f"
+  ]
+}

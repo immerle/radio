@@ -1,0 +1,17 @@
+{
+  "name": "ENERGY ÖSTERREICH",
+  "streamUrl": "https://streaming.nrjaudio.fm/ouvfydoarp52",
+  "homepageUrl": "https://energy.at/",
+  "genres": [
+    "dance",
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f9e99aae-d4cc-47e3-ac1a-cecc842343a1"
+  ],
+  "order": 107
+}

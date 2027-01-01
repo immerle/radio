@@ -1,0 +1,11 @@
+{
+  "name": "Cymru FM",
+  "streamUrl": "https://streamer.radio.co/s6832865c1/listen",
+  "homepageUrl": "https://www.cymru.fm/",
+  "languages": [
+    "cy"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9ac7c634-49f3-4b72-a505-a0be280c4d96"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Ràdio 24 Andorra",
+  "streamUrl": "https://stream.radio24andorra.com/8020/stream",
+  "homepageUrl": "https://radio24andorra.com/",
+  "languages": [
+    "ca",
+    "es",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/25a3721f-aff4-40ec-9b6e-5093bd06600e"
+  ],
+  "order": 103
+}

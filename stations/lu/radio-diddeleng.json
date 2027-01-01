@@ -1,0 +1,13 @@
+{
+  "name": "Radio Diddeleng",
+  "streamUrl": "https://radiodudelange.ice.infomaniak.ch/radiodudelange-128.mp3",
+  "languages": [
+    "de",
+    "fr",
+    "lb"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0af2fe90-6c21-487e-a871-87dcf5964384"
+  ],
+  "order": 107
+}

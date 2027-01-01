@@ -1,0 +1,15 @@
+{
+  "name": "MyNoise Pure Nature",
+  "streamUrl": "https://purenature-mynoise.radioca.st/stream",
+  "homepageUrl": "https://mynoise.net/",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4dad0ae3-720a-434e-b350-7186e4c5ea6f"
+  ],
+  "order": 106
+}

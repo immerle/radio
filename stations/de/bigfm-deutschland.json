@@ -1,0 +1,17 @@
+{
+  "name": "bigFM Deutschland",
+  "streamUrl": "https://stream.bigfm.de/deutschland/mp3-128/radio-browser",
+  "homepageUrl": "https://www.bigfm.de/",
+  "genres": [
+    "hits",
+    "hiphop",
+    "news"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4e948485-984b-4ec3-9983-16e5d83c4b85"
+  ],
+  "order": 111
+}

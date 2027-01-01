@@ -1,0 +1,17 @@
+{
+  "name": "SCHLAGER OLDIES by rautemusik",
+  "streamUrl": "https://schlager-oldies-high.rautemusik.fm/?ref=radiobrowser",
+  "homepageUrl": "https://www.rm.fm/schlager-oldies",
+  "genres": [
+    "oldies",
+    "dance",
+    "folk"
+  ],
+  "languages": [
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bd0b7f45-2ff6-4318-84b6-77a3490723f7"
+  ]
+}

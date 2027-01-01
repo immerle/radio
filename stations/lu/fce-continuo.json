@@ -1,0 +1,14 @@
+{
+  "name": "FCE Continuo",
+  "streamUrl": "https://listen.radioking.com/radio/551009/stream/610262",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "de",
+    "fr",
+    "lb"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/72c70030-3943-4217-b36c-1a3c47d29d18"
+  ],
+  "order": 106
+}

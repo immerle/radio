@@ -1,0 +1,11 @@
+{
+  "name": "Arvorig FM",
+  "streamUrl": "https://stream.radios.bzh/listen/arvorig/radio.mp3",
+  "homepageUrl": "https://arvorigfm.bzh/",
+  "languages": [
+    "br"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7ca3cbaf-8980-46ed-9565-922bb5dd97e6"
+  ]
+}

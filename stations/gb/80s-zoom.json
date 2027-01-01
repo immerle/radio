@@ -1,0 +1,16 @@
+{
+  "name": "80s Zoom",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAM03AAC226_SC.mp3",
+  "homepageUrl": "http://www.80szoom.com/",
+  "genres": [
+    "oldies",
+    "rock",
+    "hits"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/5ba5ce07-cb82-46ef-874a-7c9613bf2abf"
+  ]
+}

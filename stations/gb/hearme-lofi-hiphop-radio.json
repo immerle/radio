@@ -1,0 +1,15 @@
+{
+  "name": "HearMe - Lofi HipHop Radio",
+  "streamUrl": "https://radio.hearme.fm:8366/stream",
+  "homepageUrl": "https://hearme.fm/radio/lofi-hiphop/",
+  "genres": [
+    "ambient",
+    "hiphop"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3487e1ab-2455-4e2e-a22c-9000bd5613c5"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Capital Dance",
+  "streamUrl": "https://icecast.thisisdax.com/CapitalDanceMP3",
+  "homepageUrl": "https://www.capitaldance.com/",
+  "genres": [
+    "dance"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/bee4aa5e-e55c-499d-9bbd-75ad1b9c76b9"
+  ],
+  "order": 113
+}

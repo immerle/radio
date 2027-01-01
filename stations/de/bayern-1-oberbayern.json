@@ -1,0 +1,15 @@
+{
+  "name": "Bayern 1 Oberbayern",
+  "streamUrl": "https://dispatcher.rndfnk.com/br/br1/obb/mp3/mid",
+  "homepageUrl": "https://www.br.de/radio/bayern1/index.html",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/7a49c017-1391-4e18-a4d8-a9bab58516e6"
+  ],
+  "order": 112
+}

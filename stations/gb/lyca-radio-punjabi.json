@@ -1,0 +1,11 @@
+{
+  "name": "Lyca Radio Punjabi",
+  "streamUrl": "https://listen-lycaradio.sharp-stream.com/lyca_radio_punjabi.mp3",
+  "homepageUrl": "https://lycaradio.com/",
+  "languages": [
+    "pa"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ddbdcaf4-b4cb-4fd4-8b80-19118e5178ea"
+  ]
+}

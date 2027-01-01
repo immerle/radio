@@ -1,0 +1,12 @@
+{
+  "name": "Antenne Vorarlberg",
+  "streamUrl": "https://web.radio.antennevorarlberg.at/av-live?aggregator=Radioplayer",
+  "homepageUrl": "https://www.antennevorarlberg.at/",
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/2e70591f-d42b-4b7b-84f1-62be2871d4a4"
+  ],
+  "order": 105
+}

@@ -1,0 +1,15 @@
+{
+  "name": "WDR4",
+  "streamUrl": "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3",
+  "homepageUrl": "https://www1.wdr.de/index.html",
+  "genres": [
+    "oldies"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/44ee797f-b7c4-4f94-8853-ce9a9c8731ed"
+  ],
+  "order": 108
+}

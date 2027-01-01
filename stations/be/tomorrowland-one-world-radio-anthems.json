@@ -1,0 +1,16 @@
+{
+  "name": "Tomorrowland One World Radio - Anthems",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_ANTHEMS_ADP.aac",
+  "homepageUrl": "https://www.tomorrowland.com/home/radio",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/93e04f4d-f964-453a-9c64-9dd7bc32f21d"
+  ],
+  "order": 110
+}

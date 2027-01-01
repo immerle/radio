@@ -1,0 +1,12 @@
+{
+  "name": "Qmusic",
+  "streamUrl": "https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/mp3",
+  "homepageUrl": "https://qmusic.be/",
+  "genres": [
+    "pop"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/130f37a8-bcba-4d2d-a39d-a1881df1f185"
+  ],
+  "order": 101
+}

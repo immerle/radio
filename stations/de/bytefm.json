@@ -1,0 +1,16 @@
+{
+  "name": "ByteFM",
+  "streamUrl": "https://bytefm.cast.addradio.de/bytefm/main/high/stream",
+  "homepageUrl": "https://www.byte.fm/",
+  "genres": [
+    "indie",
+    "pop",
+    "rock"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/efcd88c5-cd6f-11e8-a54a-52543be04c81"
+  ]
+}

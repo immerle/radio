@@ -1,0 +1,16 @@
+{
+  "name": "HouseTime.FM",
+  "streamUrl": "https://listen.housetime.fm/tunein-aac-hd-pls",
+  "homepageUrl": "https://housetime.fm/",
+  "genres": [
+    "dance",
+    "electronic",
+    "hiphop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/960ed525-0601-11e8-ae97-52543be04c81"
+  ]
+}

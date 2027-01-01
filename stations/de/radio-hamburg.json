@@ -1,0 +1,11 @@
+{
+  "name": "Radio Hamburg",
+  "streamUrl": "https://frontend.streamonkey.net/rhh-1036?aggregator=linkradiohamburgde",
+  "homepageUrl": "https://www.radiohamburg.de/",
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/15c35b54-4148-4a33-a298-048769f2f97a"
+  ]
+}

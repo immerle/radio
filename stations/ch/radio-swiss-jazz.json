@@ -1,0 +1,12 @@
+{
+  "name": "Radio Swiss Jazz",
+  "streamUrl": "https://stream.srg-ssr.ch/srgssr/rsj/aac/192",
+  "homepageUrl": "https://www.radioswissjazz.ch/de",
+  "genres": [
+    "jazz"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/766a0b33-3936-458b-ab92-db8500dccaf9"
+  ],
+  "order": 102
+}

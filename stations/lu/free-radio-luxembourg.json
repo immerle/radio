@@ -1,0 +1,14 @@
+{
+  "name": "Free Radio Luxembourg",
+  "streamUrl": "https://listen.radioking.com/radio/66160/stream/137599",
+  "homepageUrl": "https://radioking.com/",
+  "languages": [
+    "de",
+    "fr",
+    "lb"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/9352713e-1a08-4f4a-b49c-9c6ed81c3439"
+  ],
+  "order": 101
+}

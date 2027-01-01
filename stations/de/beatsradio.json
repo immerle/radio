@@ -1,0 +1,12 @@
+{
+  "name": "BeatsRadio",
+  "streamUrl": "https://live.streams.klassikradio.de/beats-radio",
+  "homepageUrl": "https://www.beatsradio.de/",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/b858831f-2733-40b8-9042-eca2b7920371"
+  ]
+}

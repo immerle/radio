@@ -1,0 +1,16 @@
+{
+  "name": "Capital XTRA UK",
+  "streamUrl": "https://media-ssl.musicradio.com/CapitalXTRANationalMP3",
+  "homepageUrl": "https://www.capitalxtra.com/",
+  "genres": [
+    "dance",
+    "hiphop",
+    "rnb"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/88858150-85a9-437c-8955-8c7996e51fe1"
+  ]
+}

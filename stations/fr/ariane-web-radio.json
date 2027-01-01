@@ -1,0 +1,18 @@
+{
+  "name": "Ariane Web Radio",
+  "streamUrl": "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3",
+  "homepageUrl": "https://arianeradio.com/",
+  "genres": [
+    "indie",
+    "reggae",
+    "electronic"
+  ],
+  "languages": [
+    "ar",
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/02fd3139-34c3-4c4a-8eb9-37cd5f8e50e1"
+  ]
+}

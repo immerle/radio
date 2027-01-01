@@ -1,0 +1,9 @@
+{
+  "name": "Superfly Radio",
+  "streamUrl": "https://web.stream.superfly.fm/superfly-live?aggregator=Website",
+  "homepageUrl": "https://superfly.fm/player/index.php?stream=web_main_playlist",
+  "sources": [
+    "https://www.radio-browser.info/history/5734cc64-61d7-4525-82f1-7c104ae10c19"
+  ],
+  "order": 110
+}

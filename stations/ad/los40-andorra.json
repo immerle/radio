@@ -1,0 +1,16 @@
+{
+  "name": "LOS40 Andorra",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_ANDORRA.mp3",
+  "homepageUrl": "https://los40.com/",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/64694da4-afbe-494b-a3d0-7170a63c0c1d"
+  ],
+  "order": 106
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bayern 3",
+  "streamUrl": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
+  "homepageUrl": "https://www.bayern3.de/",
+  "genres": [
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/0de82079-04e7-407b-b616-e0726eba5244"
+  ],
+  "order": 105
+}

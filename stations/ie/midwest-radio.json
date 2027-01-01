@@ -1,0 +1,12 @@
+{
+  "name": "Midwest Radio",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIOAAC.aac",
+  "homepageUrl": "https://www.midwestradio.ie/",
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/f72d4ff1-2da7-457b-a50b-6a41facab783"
+  ],
+  "order": 106
+}

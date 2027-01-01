@@ -1,0 +1,18 @@
+{
+  "name": "Ràdio SER Principat d'Andorra",
+  "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ANDORRA.mp3",
+  "homepageUrl": "https://cadenaser.com/radio-ser-principat-d-andorra/",
+  "genres": [
+    "news",
+    "sports",
+    "talk"
+  ],
+  "languages": [
+    "ca",
+    "es"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/577bb24e-0316-479f-933e-72848e760148"
+  ],
+  "order": 107
+}

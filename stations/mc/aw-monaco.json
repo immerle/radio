@@ -1,0 +1,12 @@
+{
+  "name": "AW Monaco",
+  "streamUrl": "https://principautedemonaco.radioantennaweb.com/awMonaco",
+  "homepageUrl": "https://principautedemonaco.radioantennaweb.com/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e4da5c12-c0e4-424c-bd3a-8a89eed9b864"
+  ],
+  "order": 108
+}

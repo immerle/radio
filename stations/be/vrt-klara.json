@@ -1,0 +1,15 @@
+{
+  "name": "VRT Klara",
+  "streamUrl": "https://icecast.vrtcdn.be/klara.aac",
+  "homepageUrl": "https://www.vrt.be/vrtmax/",
+  "genres": [
+    "classical"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/8ee993a7-df42-4579-9284-732155aafdc8"
+  ],
+  "order": 104
+}

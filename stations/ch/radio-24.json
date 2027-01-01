@@ -1,0 +1,16 @@
+{
+  "name": "Radio 24",
+  "streamUrl": "https://stream.streambase.ch/radio24/mp3-192/direct/",
+  "homepageUrl": "https://www.radio24.ch/",
+  "genres": [
+    "rock",
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3a19f974-53ee-4805-8432-4a592be49cd1"
+  ],
+  "order": 109
+}

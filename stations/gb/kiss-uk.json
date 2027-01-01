@@ -1,0 +1,17 @@
+{
+  "name": "KISS (UK)",
+  "streamUrl": "https://live-bauerkiss.sharp-stream.com/kissnational.mp3?direct=true&aw_0_1st.skey=1602676850",
+  "homepageUrl": "https://www.hellorayo.co.uk/kiss",
+  "genres": [
+    "dance",
+    "hiphop",
+    "hits"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/c781e30d-aa66-42ff-a83e-07451feaecd1"
+  ],
+  "order": 106
+}

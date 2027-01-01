@@ -1,0 +1,11 @@
+{
+  "name": "RFI Monde",
+  "streamUrl": "https://rfiafrique64k.ice.infomaniak.ch/rfimonde-64.mp3",
+  "homepageUrl": "https://www.karibshebdo.info/radios-web/rfi-radio",
+  "genres": [
+    "news"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/cbca0f46-ced9-4154-8157-c87039765207"
+  ]
+}

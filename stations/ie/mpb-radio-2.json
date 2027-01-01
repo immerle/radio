@@ -1,0 +1,18 @@
+{
+  "name": "MPB Radio 2",
+  "streamUrl": "https://sc.mpbnl.nl/radio2.mp3",
+  "homepageUrl": "https://mpbradio2.com/",
+  "genres": [
+    "oldies",
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "en",
+    "ga"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/128a4337-41ce-423a-bedf-28ff5d27e8dd"
+  ],
+  "order": 113
+}

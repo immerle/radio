@@ -1,0 +1,12 @@
+{
+  "name": "Klonoa",
+  "streamUrl": "https://klonoa.stream.laut.fm/klonoa",
+  "homepageUrl": "https://laut.fm/klonoa",
+  "genres": [
+    "dance"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/79f35e15-bc88-4d2e-b614-40ab2ddfc7fe"
+  ],
+  "order": 103
+}

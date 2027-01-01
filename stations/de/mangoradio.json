@@ -1,0 +1,16 @@
+{
+  "name": "MANGORADIO",
+  "streamUrl": "https://mangoradio.stream.laut.fm/mangoradio",
+  "homepageUrl": "https://mangoradio.de/",
+  "genres": [
+    "eclectic"
+  ],
+  "languages": [
+    "de",
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/78012206-1aa1-11e9-a80b-52543be04c81"
+  ],
+  "order": 106
+}

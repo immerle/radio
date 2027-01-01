@@ -1,0 +1,16 @@
+{
+  "name": "Energy Bern (NRJ)",
+  "streamUrl": "https://energybern.ice.infomaniak.ch/energybern-high.mp3",
+  "homepageUrl": "https://energy.ch/stations/energy-bern",
+  "genres": [
+    "news",
+    "pop"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/489f3786-3ff8-46c1-ad14-2a7c5d9cea99"
+  ],
+  "order": 104
+}

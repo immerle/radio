@@ -1,0 +1,16 @@
+{
+  "name": "Kerrang! Radio",
+  "streamUrl": "https://stream-al.hellorayo.co.uk/kerrang.mp3?direct=true&aw_0_1st.skey=1602676850",
+  "homepageUrl": "https://www.hellorayo.co.uk/kerrang",
+  "genres": [
+    "indie",
+    "metal",
+    "rock"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/147cfb7b-2442-4c23-887f-8092d24791a8"
+  ]
+}

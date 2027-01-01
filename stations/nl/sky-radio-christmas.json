@@ -1,0 +1,16 @@
+{
+  "name": "Sky Radio Christmas",
+  "streamUrl": "https://29043.live.streamtheworld.com/SRGSTR08.mp3",
+  "homepageUrl": "https://www.skyradio.nl/zenders/kerst",
+  "genres": [
+    "hits",
+    "pop"
+  ],
+  "languages": [
+    "nl"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/757e18f6-6592-4e99-b616-2ef71f6195c0"
+  ],
+  "order": 109
+}

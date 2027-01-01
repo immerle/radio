@@ -1,0 +1,16 @@
+{
+  "name": "Manx Radio Gold",
+  "streamUrl": "https://listen-manxradio.sharp-stream.com/manxgoldhigh.aac",
+  "homepageUrl": "https://gold.manxradio.com/",
+  "genres": [
+    "hits",
+    "oldies"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/75c31530-8e90-489b-bc64-ceba6f46574c"
+  ],
+  "order": 101
+}

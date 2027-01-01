@@ -1,0 +1,18 @@
+{
+  "name": "Radio Dawn 107.6 FM",
+  "streamUrl": "https://radiodawn.radioca.st/stream",
+  "homepageUrl": "https://www.radiodawn.com/",
+  "genres": [
+    "eclectic",
+    "religious",
+    "culture"
+  ],
+  "languages": [
+    "ar",
+    "en",
+    "pa"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/3fba760a-dd5e-4b6b-8762-aedde5fa6c94"
+  ]
+}

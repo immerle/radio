@@ -1,0 +1,13 @@
+{
+  "name": "Fantasy Italo Dance 90s radio",
+  "streamUrl": "https://mscp2.live-streams.nl:8152/italodance",
+  "homepageUrl": "https://italo.dance/",
+  "genres": [
+    "oldies",
+    "dance"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/efbb9af5-b84d-4da1-b762-5ed13d09fd93"
+  ],
+  "order": 114
+}

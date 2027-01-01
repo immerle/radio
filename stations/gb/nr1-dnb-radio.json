@@ -1,0 +1,15 @@
+{
+  "name": "NR1 DNB Radio",
+  "streamUrl": "https://radio.listen-nr1dnb.com/listen/nr1_dnb_radio/radio.mp3",
+  "homepageUrl": "https://listen-nr1dnb.com/",
+  "genres": [
+    "dance",
+    "electronic"
+  ],
+  "languages": [
+    "en"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/934abfbf-3482-4460-aa6d-af95247bdb5a"
+  ]
+}

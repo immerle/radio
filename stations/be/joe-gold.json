@@ -1,0 +1,9 @@
+{
+  "name": "JOE Gold",
+  "streamUrl": "https://streams.radio.dpgmedia.cloud/redirect/joe_gold/mp3",
+  "homepageUrl": "https://joe.be/",
+  "sources": [
+    "https://www.radio-browser.info/history/5588d97b-c204-4637-bf23-76cf863c4349"
+  ],
+  "order": 109
+}

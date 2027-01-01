@@ -1,0 +1,12 @@
+{
+  "name": "Arabella Relax",
+  "streamUrl": "https://frontend.streams.arabella.at/arabella-relax?aggregator=arabella-playlistfile",
+  "homepageUrl": "https://app.arabella.at/assets/channels/image/relax-list.png",
+  "genres": [
+    "ambient"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/649018d6-9239-4f28-9f9a-ae3f1732379f"
+  ],
+  "order": 109
+}

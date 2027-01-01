@@ -1,0 +1,16 @@
+{
+  "name": "Radio Orient",
+  "streamUrl": "https://stream.rcs.revma.com/7hnrkawf4p8uv.mp3",
+  "genres": [
+    "world",
+    "religious",
+    "news"
+  ],
+  "languages": [
+    "ar",
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/e3ecb332-be77-4641-9b52-39cb4e79e042"
+  ]
+}

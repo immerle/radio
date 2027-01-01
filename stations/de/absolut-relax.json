@@ -1,0 +1,15 @@
+{
+  "name": "Absolut Relax",
+  "streamUrl": "https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/aacp?maxvbr=3",
+  "homepageUrl": "https://absolutradio.de/sender/relax",
+  "genres": [
+    "ambient"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/ae209b3a-d20a-48f2-b303-22d68e385bf4"
+  ],
+  "order": 115
+}

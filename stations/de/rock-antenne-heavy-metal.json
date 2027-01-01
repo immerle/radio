@@ -1,0 +1,14 @@
+{
+  "name": "Rock Antenne Heavy Metal",
+  "streamUrl": "https://stream.rockantenne.de/heavy-metal/stream/aacp",
+  "homepageUrl": "https://www.rockantenne.de/",
+  "genres": [
+    "metal"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/4b473070-a3c2-41bd-8d98-c2db5f5954bc"
+  ]
+}

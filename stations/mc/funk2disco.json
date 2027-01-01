@@ -1,0 +1,12 @@
+{
+  "name": "Funk2Disco",
+  "streamUrl": "https://funk2disco.stream.laut.fm/funk2disco",
+  "homepageUrl": "https://funk2disco.stream.laut.fm/",
+  "languages": [
+    "fr"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/22d845fc-51ef-4255-92a3-9e5d354b3f6a"
+  ],
+  "order": 106
+}

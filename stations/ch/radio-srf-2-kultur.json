@@ -1,0 +1,17 @@
+{
+  "name": "Radio SRF 2 Kultur",
+  "streamUrl": "https://stream.srg-ssr.ch/srgssr/srf2/aac/192",
+  "homepageUrl": "https://www.srf.ch/radio-srf-2-kultur",
+  "genres": [
+    "classical",
+    "culture",
+    "jazz"
+  ],
+  "languages": [
+    "de"
+  ],
+  "sources": [
+    "https://www.radio-browser.info/history/212be1bd-8350-41d7-bec9-763a7041de7a"
+  ],
+  "order": 111
+}
