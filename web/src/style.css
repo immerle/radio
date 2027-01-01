@@ -225,6 +225,8 @@ h2 small { color: var(--muted); font: 0.85rem var(--mono); letter-spacing: 0; }
 .pills ul { display: flex; flex-wrap: wrap; gap: 0.45rem; }
 .pills a { display: block; padding: 0.38rem 0.85rem; border: 1px solid var(--border); border-radius: 99px; background: var(--surface); font-size: 0.93rem; text-decoration: none; }
 .pills a:hover { background: var(--surface-alt); }
+.pills summary { width: fit-content; margin-top: 0.45rem; padding: 0.38rem 0.2rem; color: var(--accent-text); font-size: 0.93rem; cursor: pointer; }
+.pills details[open] summary { margin-bottom: 0.45rem; }
 .pills small { margin-left: 0.15rem; color: var(--muted); font: 0.78rem var(--mono); }
 
 /* ---- thumbnails ---- */
@@ -237,12 +239,10 @@ h2 small { color: var(--muted); font: 0.85rem var(--mono); letter-spacing: 0; }
 .thumbs { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 1.4rem 1rem; }
 .group .thumbs { grid-template-columns: repeat(min(var(--n), var(--cols)), minmax(0, 1fr)); }
 .thumb { position: relative; min-width: 0; }
-.thumb.extra { display: none; }
-.searching .thumb.extra { display: block; }
 .thumb .tile { transition: transform 0.18s; }
 .thumb:hover .tile { transform: translateY(-3px); }
 .thumb.tuned .tile { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--accent); }
-.thumb .name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin-top: 0.55rem; font-weight: 600; line-height: 1.25; text-decoration: none; }
+.thumb .name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin-top: 0.55rem; font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; text-decoration: none; }
 /* The whole thumbnail leads to the page of the station. */
 .thumb .name::after { content: ''; position: absolute; inset: 0; border-radius: 0.9rem; }
 .thumb .name:hover { text-decoration: underline; }
@@ -254,8 +254,7 @@ h2 small { color: var(--muted); font: 0.85rem var(--mono); letter-spacing: 0; }
 .thumb .play { position: absolute; right: 0.45rem; top: calc(100cqw - 2.65rem); z-index: 1; width: 2.2rem; height: 2.2rem; background: rgb(10 10 12 / 0.72); color: #fff; }
 .thumb .play:hover, .thumb.tuned .play { background: var(--accent); color: var(--on-accent); filter: none; }
 .found { margin-block: 1.6rem 1rem; color: var(--accent-text); font: 0.85rem var(--mono); }
-.searching :is(.intro, .hero, .browse, .open) { display: none; }
-.searching .group .head :is(small, a) { display: none; }
+.searching :is(.intro, .hero, .browse, .groups, .open) { display: none; }
 .searching .page { padding-top: 1rem; }
 .none { padding-block: 2rem; color: var(--muted); }
 .open { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 3rem !important; }
