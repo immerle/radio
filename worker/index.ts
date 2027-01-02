@@ -2,12 +2,15 @@ import {
   COUNTRIES, COVER_TYPES, FIELDS, ID_PREFIX, LIMITS, SLUG, inspectCover, serializeStation, slugify, stationErrors, streamKey,
   type ByLang, type FieldError, type PublishedStation, type StationDetails, type StationFile,
 } from '../shared/station.ts';
+import { readSearch, search, searchKey, syncCatalogue, type Database } from './catalogue.ts';
 import { GitHub, GitHubError, NotInstalledError, type Pull, type TreeEntry, type User } from './github.ts';
 import { clearCookie, openCookie, sealCookie } from './session.ts';
 
 export interface Env {
   ASSETS: { fetch(req: Request | string): Promise<Response> };
   SUBMIT_LIMITER: { limit(o: { key: string }): Promise<{ success: boolean }> };
+  SEARCH_LIMITER: { limit(o: { key: string }): Promise<{ success: boolean }> };
+  DB: Database;
   GITHUB_REPO: string;
   /** Comma-separated GitHub user ids that may not contribute. */
   BLOCKED_USER_IDS?: string;
@@ -53,10 +56,16 @@ function redirect(location: string, ...cookies: string[]): Response {
 }
 
 export default {
-  async fetch(req: Request, env: Env): Promise<Response> {
+  async scheduled(_event: unknown, env: Env): Promise<void> {
+    const shards = await syncCatalogue(env.DB, env.ASSETS);
+    if (shards) console.log(`search: ${shards} parts updated`);
+  },
+
+  async fetch(req: Request, env: Env, ctx?: { waitUntil(p: Promise<unknown>): void }): Promise<Response> {
     const url = new URL(req.url);
-    if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(req);
     try {
+      if (url.pathname === '/v1/search') return await answerSearch(req, env, url, ctx);
+      if (!url.pathname.startsWith('/api/')) return await env.ASSETS.fetch(req);
       return await route(req, env, url);
     } catch (e) {
       if (e instanceof NotInstalledError) return json({ error: { code: 'not_open' } }, 503);
@@ -66,6 +75,26 @@ export default {
     }
   },
 };
+
+/** Public and the same for everyone, so it is cached. */
+async function answerSearch(req: Request, env: Env, url: URL, ctx?: { waitUntil(p: Promise<unknown>): void }): Promise<Response> {
+  if (req.method !== 'GET') throw new ApiError(405, 'method_not_allowed');
+  const wanted = readSearch(url.searchParams);
+  if (!wanted) throw new ApiError(400, 'invalid_search');
+  const key = `${url.origin}/v1/search?${searchKey(wanted)}`;
+  const cache = (globalThis as unknown as { caches?: { default: Cache } }).caches?.default;
+  const known = await cache?.match(key);
+  if (known) return known;
+  if (!(await env.SEARCH_LIMITER.limit({ key: req.headers.get('CF-Connecting-IP') ?? '' })).success) throw new ApiError(429, 'too_fast');
+  const body = await search(env.DB, env.ASSETS, wanted);
+  // Nothing found may only mean that the database is being filled.
+  const age = body.startsWith('{"version":1,"stations":[]') ? 60 : 3600;
+  const res = new Response(body, {
+    headers: { 'Content-Type': 'application/json', 'Cache-Control': `public, max-age=${age}`, 'X-Content-Type-Options': 'nosniff' },
+  });
+  if (cache) ctx?.waitUntil(cache.put(key, res.clone()));
+  return res;
+}
 
 async function route(req: Request, env: Env, url: URL): Promise<Response> {
   const { SESSION_SECRET: secret, GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, GITHUB_APP_PRIVATE_KEY } = env;

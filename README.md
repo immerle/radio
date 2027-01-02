@@ -60,8 +60,16 @@ attach the likes of their users to it.
 
 ## Data
 
-`https://radio.immerle.com/v1/stations.json` is what Immerle servers read, and
-anyone may use it:
+Anyone may use `https://radio.immerle.com/v1/`:
+
+- `search` finds stations, 48 at a time. Immerle servers use it, so that they only
+  fetch what they show. Its parameters are all optional: `q` (words of a name, a
+  country, a genre or a language), `country`, `genre`, `language` and `offset`
+  (the `next` of the page before, `null` on the last one). The first page also has
+  the `total`, and how many stations each genre and language would give.
+- `countries.json` has the number of stations per country.
+- `stations/<slug>.json` has everything about one station.
+- `stations.json` is the whole list:
 
 ```json
 {
@@ -85,11 +93,9 @@ anyone may use it:
 `coverBackground` is `light` when the logo needs a light background. Fields
 may be added to `/v1/`, but none changes or goes away.
 
-The optional fields above are in `/v1/stations/<slug>.json`, one file per station.
-
 ## How it works
 
-One Cloudflare Worker, no database.
+One Cloudflare Worker. The files of `stations/` are the only source.
 
 - `scripts/build-site.ts` checks `stations/` and writes the site as plain HTML
   files, from the templates in `pages/`: one page per station, country and genre,
@@ -116,6 +122,10 @@ The Worker is a public way to write to this repository, so:
 - Submissions need the site's own `Origin`, and are limited to 5 a minute and 20
   open pull requests per user, and 100 open pull requests in total.
 - The Worker never fetches an address given by a user.
+
+- `/v1/search` asks a D1 database, which only holds a copy. The build cuts the
+  list into 64 files in `dist/catalogue/`, and every five minutes the cron of the
+  Worker loads the ones that changed.
 
 ## Develop
 
@@ -200,6 +210,15 @@ openssl rand -hex 32 | npx wrangler secret put SESSION_SECRET
 ```
 
 Then delete the `.pem` file. Changing `SESSION_SECRET` signs everyone out.
+
+The search needs its database, created once. Put its id in `wrangler.jsonc`:
+
+```sh
+npx wrangler d1 create immerle-radio
+npx wrangler d1 migrations apply immerle-radio --remote
+```
+
+Run the second command again **before** merging a change that adds a migration.
 
 ### 4. Deploy on merge
 

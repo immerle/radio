@@ -39,6 +39,8 @@ let installation = 200;
 const env: Env = {
   ASSETS: { fetch: async (req) => (String(req).endsWith('/nrj.json') ? Response.json(deployed) : Response.json({ version: 1, stations: published })) },
   SUBMIT_LIMITER: { limit: async () => ({ success: allowed }) },
+  SEARCH_LIMITER: { limit: async () => ({ success: true }) },
+  DB: undefined as never, // see catalogue.test.ts
   GITHUB_REPO: 'immerle/radio',
   GITHUB_CLIENT_ID: 'Iv1.test',
   GITHUB_CLIENT_SECRET: 'client-secret',
