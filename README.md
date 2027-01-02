@@ -66,7 +66,9 @@ Anyone may use `https://radio.immerle.com/v1/`:
   fetch what they show. Its parameters are all optional: `q` (words of a name, a
   country, a genre or a language), `country`, `genre`, `language` and `offset`
   (the `next` of the page before, `null` on the last one). The first page also has
-  the `total`, and how many stations each genre and language would give.
+  the `total`, and how many stations each genre and language would give. The most
+  popular stations come first, from the votes and plays of
+  [Radio Browser](https://www.radio-browser.info) (`npm run popularity`).
 - `countries.json` has the number of stations per country.
 - `stations/<slug>.json` has everything about one station.
 - `stations.json` is the whole list:

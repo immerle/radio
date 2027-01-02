@@ -9,6 +9,7 @@
   "scripts": {
     "validate": "node scripts/validate.ts",
     "check-streams": "node scripts/check-streams.ts",
+    "popularity": "node scripts/popularity.ts",
     "typecheck": "tsc -p tsconfig.json && tsc -p worker/tsconfig.json",
     "check-site": "node scripts/check-site.ts",
     "test": "node --test \"test/*.test.ts\"",
