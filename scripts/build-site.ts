@@ -54,7 +54,7 @@ const published = stations.map(({ id, name, streamUrl, homepageUrl, country, gen
 write('v1/stations.json', `${JSON.stringify({ version: 1, stations: published })}\n`);
 write('v1/countries.json', `${JSON.stringify(countryCounts(published))}\n`);
 // For the search database, which the Worker fills from these files.
-const shards = catalogueShards(published.map((s, i) => ({ ...s, order: stations[i]!.order })));
+const shards = catalogueShards(published, JSON.parse(readFileSync(`${root}popularity.json`, 'utf8')));
 shards.forEach(({ hash, content }, i) => write(`catalogue/${i}.${hash}.json`, content));
 write('catalogue/manifest.json', JSON.stringify(shards.map((s) => s.hash)));
 for (const { slug, order: _order, coverFile: _coverFile, look: _look, css: _css, ...details } of stations) write(`v1/stations/${slug}.json`, `${JSON.stringify(details satisfies StationDetails)}\n`);

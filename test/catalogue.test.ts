@@ -7,9 +7,10 @@ import type { SearchResult } from '../shared/catalogue.ts';
 import type { PublishedStation } from '../shared/station.ts';
 import { readSearch, search, syncCatalogue, type Database } from '../worker/catalogue.ts';
 
-const station = (slug: string, name: string, country: string, genres: string[], languages: string[]): PublishedStation & { order: number } => ({
-  id: `builtin:${slug}`, name, streamUrl: `https://${slug}.example.org/live`, homepageUrl: '', country, genres, languages, cover: '', order: Infinity,
+const station = (slug: string, name: string, country: string, genres: string[], languages: string[]): PublishedStation => ({
+  id: `builtin:${slug}`, name, streamUrl: `https://${slug}.example.org/live`, homepageUrl: '', country, genres, languages, cover: '',
 });
+const popularity = { fip: 300, 'us-7': 200, rire: 100 };
 const all = [
   station('fip', 'FIP', 'fr', ['jazz', 'eclectic'], ['fr']),
   station('rire', 'Le "Rire" à Gogo', 'fr', ['pop'], ['fr']),
@@ -30,7 +31,7 @@ function setup() {
   let files = new Map<string, string>();
   const assets = { fetch: async (url: string) => new Response(files.get(new URL(url).pathname) ?? null, { status: files.has(new URL(url).pathname) ? 200 : 404 }) };
   const deploy = async (stations: typeof all) => {
-    const shards = catalogueShards(stations);
+    const shards = catalogueShards(stations, popularity);
     files = new Map(shards.map((s, i) => [`/catalogue/${i}.${s.hash}.json`, s.content]));
     files.set('/catalogue/manifest.json', JSON.stringify(shards.map((s) => s.hash)));
     files.set('/v1/countries.json', JSON.stringify(countryCounts(stations)));
@@ -73,7 +74,8 @@ test('gives every station once, page after page', async () => {
   assert.equal(first.total, 64);
   assert.equal(second.next, null);
   assert.equal(new Set([...first.stations, ...second.stations].map((s) => s.id)).size, 64);
-  assert.equal(first.stations[0]!.name, 'FIP');
+  // The most popular first, then by name.
+  assert.deepEqual(names(first).slice(0, 4), ['FIP', 'Station 7', 'Le "Rire" à Gogo', 'Radio France Suisse']);
 });
 
 test('a deploy only rewrites what it changed', async () => {
