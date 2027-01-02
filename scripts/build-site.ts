@@ -39,9 +39,9 @@ let looks = `.look-neutral{--tone:${NEUTRAL}}\n`;
 const stations = await Promise.all(loadOrExit().map(async (s) => {
   const base = `stations/${s.country}/${s.slug}`;
   const updated = [`${base}.json`, `${base}.${s.cover.split('.').at(-1)}`].map((f) => dates.get(f) ?? '').sort().at(-1)!;
-  if (!s.cover) return { ...s, updated, look: 'look-neutral letter', css: '' };
+  if (!s.cover) return { ...s, updated, coverBackground: undefined, look: 'look-neutral letter', css: '' };
   const { tone, tile, kind, tiny } = await lookOf(s.coverFile);
-  return { ...s, updated, look: `look-${s.slug} ${kind}${tiny ? ' tiny' : ''}`, css: `.look-${s.slug}{--tone:${tone}${tile ? `;--tile:${tile}` : ''}}\n` };
+  return { ...s, updated, ...(kind === 'plate' && { coverBackground: 'light' as const }), look: `look-${s.slug} ${kind}${tiny ? ' tiny' : ''}`, css: `.look-${s.slug}{--tone:${tone}${tile ? `;--tile:${tile}` : ''}}\n` };
 }));
 // In a file of its own: the CSP allows no inline style.
 for (const s of stations) looks += s.css;
@@ -49,7 +49,7 @@ for (const s of stations) looks += s.css;
 // Data.
 mkdirSync(`${dist}v1/covers`, { recursive: true });
 for (const s of stations) if (s.cover) copyFileSync(s.coverFile, `${dist}v1/${s.cover}`);
-const published = stations.map(({ id, name, streamUrl, homepageUrl, country, genres, cover }): PublishedStation => ({ id, name, streamUrl, homepageUrl, country, genres, cover }));
+const published = stations.map(({ id, name, streamUrl, homepageUrl, country, genres, languages, cover, coverBackground }): PublishedStation => ({ id, name, streamUrl, homepageUrl, country, genres, languages, cover, coverBackground }));
 write('v1/stations.json', `${JSON.stringify({ version: 1, stations: published })}\n`);
 for (const { slug, order: _order, coverFile: _coverFile, look: _look, css: _css, ...details } of stations) write(`v1/stations/${slug}.json`, `${JSON.stringify(details satisfies StationDetails)}\n`);
 

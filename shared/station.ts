@@ -291,8 +291,11 @@ export interface PublishedStation {
   homepageUrl: string;
   country: string;
   genres: string[];
+  languages?: string[];
   /** Relative to stations.json; changes with the image. Empty without a cover. */
   cover: string;
+  /** The logo has no background of its own, and needs a light one to be readable. */
+  coverBackground?: 'light';
 }
 
 /** /v1/stations/<slug>.json: everything known about one station. */

@@ -74,13 +74,15 @@ anyone may use it:
       "homepageUrl": "https://www.nrj.fr/",
       "country": "fr",
       "genres": [],
+      "languages": ["fr"],
       "cover": "covers/nrj.1ce5f0b5fc.webp"
     }
   ]
 }
 ```
 
-`cover` is relative to `stations.json`, and changes when the image does. Fields
+`cover` is relative to `stations.json`, and changes when the image does.
+`coverBackground` is `light` when the logo needs a light background. Fields
 may be added to `/v1/`, but none changes or goes away.
 
 The optional fields above are in `/v1/stations/<slug>.json`, one file per station.
