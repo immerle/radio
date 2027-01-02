@@ -10,6 +10,7 @@ import { countriesOf, countryPage, genresOf, genrePage, homePage, notFoundPage, 
 import { LANGS, SITE_LANGS, type SiteLang } from '../pages/lang/index.ts';
 import { ORIGIN, layout, localPath, type Assets, type Page } from '../pages/layout.ts';
 import type { PublishedStation, StationDetails } from '../shared/station.ts';
+import { catalogueShards, countryCounts } from './catalogue.ts';
 import { loadOrExit } from './data.ts';
 import { NEUTRAL, lookOf } from './looks.ts';
 
@@ -51,6 +52,11 @@ mkdirSync(`${dist}v1/covers`, { recursive: true });
 for (const s of stations) if (s.cover) copyFileSync(s.coverFile, `${dist}v1/${s.cover}`);
 const published = stations.map(({ id, name, streamUrl, homepageUrl, country, genres, languages, cover, coverBackground }): PublishedStation => ({ id, name, streamUrl, homepageUrl, country, genres, languages, cover, coverBackground }));
 write('v1/stations.json', `${JSON.stringify({ version: 1, stations: published })}\n`);
+write('v1/countries.json', `${JSON.stringify(countryCounts(published))}\n`);
+// For the search database, which the Worker fills from these files.
+const shards = catalogueShards(published.map((s, i) => ({ ...s, order: stations[i]!.order })));
+shards.forEach(({ hash, content }, i) => write(`catalogue/${i}.${hash}.json`, content));
+write('catalogue/manifest.json', JSON.stringify(shards.map((s) => s.hash)));
 for (const { slug, order: _order, coverFile: _coverFile, look: _look, css: _css, ...details } of stations) write(`v1/stations/${slug}.json`, `${JSON.stringify(details satisfies StationDetails)}\n`);
 
 // Pages.

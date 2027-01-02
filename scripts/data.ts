@@ -7,7 +7,7 @@ import {
 } from '../shared/station.ts';
 
 // The groups Immerle has always shown first, in its order; others follow by code.
-const FIRST_COUNTRIES = ['fr', 'es', 'gb', 'us', 'ch', 'int'];
+export const FIRST_COUNTRIES = ['fr', 'es', 'gb', 'us', 'ch', 'int'];
 
 export type Loaded = StationDetails & { slug: string; order: number; coverFile: string };
 
